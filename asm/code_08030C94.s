@@ -4647,7 +4647,7 @@ sub_08033008: @ 0x08033008
 	ldr r0, _08033098 @ =0x81000200
 	str r0, [r1, #8]
 	ldr r0, [r1, #8]
-	ldr r0, _0803309C @ =gOffsetRegs
+	ldr r0, _0803309C @ =gBgScrollRegs
 	strh r3, [r0]
 	strh r3, [r0, #2]
 	ldr r0, _080330A0 @ =sub_080330A4
@@ -4667,7 +4667,7 @@ _0803308C: .4byte 0x00001F03
 _08033090: .4byte 0x040000D4
 _08033094: .4byte 0x8100C000
 _08033098: .4byte 0x81000200
-_0803309C: .4byte gOffsetRegs
+_0803309C: .4byte gBgScrollRegs
 _080330A0: .4byte sub_080330A4
 
 	thumb_func_start sub_080330A4
@@ -5718,7 +5718,7 @@ sub_080338B4: @ 0x080338B4
 	ldr r1, _08033930 @ =0x06007080
 	ldr r2, _08033934 @ =0x01000300
 	bl CpuSet
-	ldr r0, _08033938 @ =gOffsetRegs
+	ldr r0, _08033938 @ =gBgScrollRegs
 	strh r4, [r0, #4]
 	strh r4, [r0, #6]
 	ldr r0, _0803393C @ =sub_08033B9C
@@ -5751,7 +5751,7 @@ _08033928: .4byte 0x0600E000
 _0803392C: .4byte 0x01000400
 _08033930: .4byte 0x06007080
 _08033934: .4byte 0x01000300
-_08033938: .4byte gOffsetRegs
+_08033938: .4byte gBgScrollRegs
 _0803393C: .4byte sub_08033B9C
 _08033940: .4byte nullsub_30
 _08033944: .4byte gUnk_03000010
@@ -455009,7 +455009,7 @@ _0810AD58:
 	lsls r3, r4, #0x10
 	asrs r3, r3, #0x10
 	str r3, [sp, #8]
-	ldr r3, _0810AE08 @ =gTransformRegs
+	ldr r3, _0810AE08 @ =gBgAffineRegs
 	str r3, [sp, #0xc]
 	movs r3, #0x40
 	bl sub_081548A8
@@ -455064,7 +455064,7 @@ _0810ADF8: .4byte gUnk_0203AD18
 _0810ADFC: .4byte gUnk_0203AD20
 _0810AE00: .4byte 0x000003FF
 _0810AE04: .4byte gUnk_02020EE0
-_0810AE08: .4byte gTransformRegs
+_0810AE08: .4byte gBgAffineRegs
 _0810AE0C: .4byte 0x00000135
 _0810AE10: .4byte 0x00000131
 _0810AE14:
@@ -455988,7 +455988,7 @@ _0810B4DC:
 	lsls r3, r7, #0x10
 	asrs r3, r3, #0x10
 	str r3, [sp, #8]
-	ldr r3, _0810B5E4 @ =gTransformRegs
+	ldr r3, _0810B5E4 @ =gBgAffineRegs
 	str r3, [sp, #0xc]
 	movs r3, #0x40
 	bl sub_081548A8
@@ -456082,7 +456082,7 @@ _0810B5D4: .4byte gUnk_0203AD18
 _0810B5D8: .4byte gUnk_0203AD20
 _0810B5DC: .4byte 0x000003FF
 _0810B5E0: .4byte gUnk_02020EE0
-_0810B5E4: .4byte gTransformRegs
+_0810B5E4: .4byte gBgAffineRegs
 _0810B5E8:
 	ldr r0, [r7, #8]
 	ldr r1, _0810B618 @ =0xFFFFFBFF
@@ -506600,7 +506600,7 @@ sub_08123950: @ 0x08123950
 	strb r0, [r1, #2]
 	movs r0, #0x40
 	strb r0, [r1, #3]
-	ldr r0, _081239FC @ =gOffsetRegs
+	ldr r0, _081239FC @ =gBgScrollRegs
 	strh r3, [r0]
 	strh r3, [r0, #2]
 	strh r3, [r0, #4]
@@ -506635,7 +506635,7 @@ _081239EC: .4byte 0x040000D4
 _081239F0: .4byte 0x85000010
 _081239F4: .4byte gUnk_030060A0
 _081239F8: .4byte gUnk_03002E80
-_081239FC: .4byte gOffsetRegs
+_081239FC: .4byte gBgScrollRegs
 _08123A00: .4byte sub_08123F18
 _08123A04:
 	ldrh r1, [r2, #6]
@@ -508019,7 +508019,7 @@ sub_08124430: @ 0x08124430
 	mov r2, r8
 	str r2, [r5, #8]
 	ldr r0, [r5, #8]
-	ldr r0, _08124550 @ =gOffsetRegs
+	ldr r0, _08124550 @ =gBgScrollRegs
 	strh r4, [r0]
 	strh r4, [r0, #2]
 	strh r4, [r0, #4]
@@ -508066,7 +508066,7 @@ _08124540: .4byte gBgCntRegs
 _08124544: .4byte 0x85000010
 _08124548: .4byte gUnk_030060A0
 _0812454C: .4byte gUnk_03002E80
-_08124550: .4byte gOffsetRegs
+_08124550: .4byte gBgScrollRegs
 _08124554: .4byte gDispCnt
 _08124558: .4byte 0x00000701
 _0812455C: .4byte 0x00000F04
@@ -510702,7 +510702,7 @@ sub_08125A4C: @ 0x08125A4C
 	strh r0, [r1, #2]
 	adds r0, #0xf9
 	strh r0, [r1, #4]
-	ldr r0, _08125AB8 @ =gOffsetRegs
+	ldr r0, _08125AB8 @ =gBgScrollRegs
 	movs r1, #8
 	strh r1, [r0]
 	strh r1, [r0, #2]
@@ -510735,7 +510735,7 @@ _08125AA8: .4byte gDispCnt
 _08125AAC: .4byte gBgCntRegs
 _08125AB0: .4byte 0x00001606
 _08125AB4: .4byte 0x00001708
-_08125AB8: .4byte gOffsetRegs
+_08125AB8: .4byte gBgScrollRegs
 _08125ABC: .4byte sub_08125B3C
 _08125AC0:
 	ldrh r1, [r5, #6]
@@ -513737,7 +513737,7 @@ sub_08127214: @ 0x08127214
 	movs r2, #0
 	ldr r0, _08127254 @ =0x00001708
 	strh r0, [r1, #2]
-	ldr r0, _08127258 @ =gOffsetRegs
+	ldr r0, _08127258 @ =gBgScrollRegs
 	strh r2, [r0, #4]
 	strh r2, [r0, #6]
 	ldr r3, _0812725C @ =gUnk_03002440
@@ -513756,7 +513756,7 @@ sub_08127214: @ 0x08127214
 _0812724C: .4byte gDispCnt
 _08127250: .4byte gBgCntRegs
 _08127254: .4byte 0x00001708
-_08127258: .4byte gOffsetRegs
+_08127258: .4byte gBgScrollRegs
 _0812725C: .4byte gUnk_03002440
 _08127260: .4byte gUnk_08361DF4
 _08127264:
@@ -514591,7 +514591,7 @@ sub_081278D4: @ 0x081278D4
 	strh r0, [r1, #2]
 	ldr r0, _08127944 @ =0x0000D881
 	strh r0, [r1, #4]
-	ldr r0, _08127948 @ =gOffsetRegs
+	ldr r0, _08127948 @ =gBgScrollRegs
 	movs r1, #8
 	strh r1, [r0, #2]
 	strh r1, [r0]
@@ -514625,7 +514625,7 @@ _08127938: .4byte gBgCntRegs
 _0812793C: .4byte 0x00001606
 _08127940: .4byte 0x00001708
 _08127944: .4byte 0x0000D881
-_08127948: .4byte gOffsetRegs
+_08127948: .4byte gBgScrollRegs
 _0812794C: .4byte sub_08127FCC
 _08127950: .4byte 0x00000714
 _08127954:
@@ -515227,7 +515227,7 @@ _08127DE4:
 	movs r2, #0
 	ldr r0, _08127EB0 @ =0x00001708
 	strh r0, [r1, #2]
-	ldr r0, _08127EB4 @ =gOffsetRegs
+	ldr r0, _08127EB4 @ =gBgScrollRegs
 	strh r2, [r0, #4]
 	strh r2, [r0, #6]
 	ldr r3, _08127EB8 @ =gUnk_03002440
@@ -515264,7 +515264,7 @@ _08127EA4: .4byte 0x000006E6
 _08127EA8: .4byte gDispCnt
 _08127EAC: .4byte gBgCntRegs
 _08127EB0: .4byte 0x00001708
-_08127EB4: .4byte gOffsetRegs
+_08127EB4: .4byte gBgScrollRegs
 _08127EB8: .4byte gUnk_03002440
 _08127EBC: .4byte gUnk_08361DF4
 _08127EC0:
@@ -515347,7 +515347,7 @@ _08127F3A:
 	str r0, [sp, #4]
 	movs r0, #0x50
 	str r0, [sp, #8]
-	ldr r0, _08127FBC @ =gTransformRegs
+	ldr r0, _08127FBC @ =gBgAffineRegs
 	str r0, [sp, #0xc]
 	movs r0, #0
 	adds r1, r2, #0
@@ -515391,7 +515391,7 @@ _08127FAC: .4byte 0x80000010
 _08127FB0: .4byte gUnk_08362104
 _08127FB4: .4byte 0x06009000
 _08127FB8: .4byte gUnk_083611F1
-_08127FBC: .4byte gTransformRegs
+_08127FBC: .4byte gBgAffineRegs
 _08127FC0: .4byte 0x0000FFFE
 _08127FC4: .4byte gUnk_0203ACC0
 _08127FC8: .4byte 0x0000FCFF
@@ -515559,7 +515559,7 @@ _081280E6:
 	str r0, [sp, #4]
 	movs r0, #0x50
 	str r0, [sp, #8]
-	ldr r0, _081281FC @ =gTransformRegs
+	ldr r0, _081281FC @ =gBgAffineRegs
 	str r0, [sp, #0xc]
 	movs r0, #0
 	adds r1, r2, #0
@@ -515680,7 +515680,7 @@ _081281E2:
 	b _081281E2
 	.align 2, 0
 _081281F8: .4byte gUnk_083611F1
-_081281FC: .4byte gTransformRegs
+_081281FC: .4byte gBgAffineRegs
 _08128200: .4byte 0x0000FFFE
 _08128204: .4byte 0x000006E6
 _08128208: .4byte 0x000006EC
@@ -515902,7 +515902,7 @@ _0812835E:
 	ldr r1, _081283E8 @ =gBgCntRegs
 	ldr r0, _081283EC @ =0x00001708
 	strh r0, [r1, #2]
-	ldr r0, _081283F0 @ =gOffsetRegs
+	ldr r0, _081283F0 @ =gBgScrollRegs
 	strh r5, [r0, #4]
 	strh r5, [r0, #6]
 	ldr r3, _081283F4 @ =gUnk_03002440
@@ -515922,7 +515922,7 @@ _081283E0: .4byte 0x000006E6
 _081283E4: .4byte gDispCnt
 _081283E8: .4byte gBgCntRegs
 _081283EC: .4byte 0x00001708
-_081283F0: .4byte gOffsetRegs
+_081283F0: .4byte gBgScrollRegs
 _081283F4: .4byte gUnk_03002440
 _081283F8: .4byte gUnk_08361DF4
 _081283FC:
@@ -516331,7 +516331,7 @@ sub_081286F0: @ 0x081286F0
 	movs r2, #0
 	ldr r0, _08128734 @ =0x00001708
 	strh r0, [r1, #2]
-	ldr r0, _08128738 @ =gOffsetRegs
+	ldr r0, _08128738 @ =gBgScrollRegs
 	strh r2, [r0, #4]
 	strh r2, [r0, #6]
 	ldr r3, _0812873C @ =gUnk_03002440
@@ -516350,7 +516350,7 @@ sub_081286F0: @ 0x081286F0
 _0812872C: .4byte gDispCnt
 _08128730: .4byte gBgCntRegs
 _08128734: .4byte 0x00001708
-_08128738: .4byte gOffsetRegs
+_08128738: .4byte gBgScrollRegs
 _0812873C: .4byte gUnk_03002440
 _08128740: .4byte gUnk_08361DF4
 _08128744:
@@ -520556,7 +520556,7 @@ sub_0812A77C: @ 0x0812A77C
 	strh r0, [r1]
 	movs r4, #0x10
 	strh r4, [r1, #4]
-	ldr r0, _0812A7FC @ =gOffsetRegs
+	ldr r0, _0812A7FC @ =gBgScrollRegs
 	movs r2, #8
 	strh r2, [r0]
 	movs r1, #0x58
@@ -520591,7 +520591,7 @@ _0812A7EC: .4byte gBgCntRegs
 _0812A7F0: .4byte 0x00001C02
 _0812A7F4: .4byte 0x00001D02
 _0812A7F8: .4byte gBldRegs
-_0812A7FC: .4byte gOffsetRegs
+_0812A7FC: .4byte gBgScrollRegs
 _0812A800: .4byte sub_0812A8F0
 _0812A804: .4byte sub_0812E588
 _0812A808:
@@ -523054,7 +523054,7 @@ _0812BC1C:
 	ldr r0, _0812BE4C @ =0x0000DFFF
 	ands r0, r1
 	strh r0, [r4]
-	ldr r4, _0812BE50 @ =gOffsetRegs
+	ldr r4, _0812BE50 @ =gBgScrollRegs
 	strh r5, [r4, #0xa]
 	ldr r0, _0812BE54 @ =gUnk_030035D0
 	ldr r1, [r0]
@@ -523155,7 +523155,7 @@ _0812BCE4:
 	adds r0, #0x84
 	str r0, [sp, #0x28]
 _0812BD20:
-	ldr r7, _0812BE50 @ =gOffsetRegs
+	ldr r7, _0812BE50 @ =gBgScrollRegs
 	ldr r0, [r6, #8]
 	asrs r0, r0, #3
 	movs r2, #8
@@ -523288,7 +523288,7 @@ _0812BE40: .4byte gDispCnt
 _0812BE44: .4byte 0x0600F000
 _0812BE48: .4byte 0x05000100
 _0812BE4C: .4byte 0x0000DFFF
-_0812BE50: .4byte gOffsetRegs
+_0812BE50: .4byte gBgScrollRegs
 _0812BE54: .4byte gUnk_030035D0
 _0812BE58: .4byte sub_0812BEE0
 _0812BE5C: .4byte gUnk_030068D8
@@ -523714,7 +523714,7 @@ sub_0812C168: @ 0x0812C168
 	strh r0, [r1]
 	ldr r0, _0812C27C @ =0x00001D06
 	strh r0, [r1, #2]
-	ldr r0, _0812C280 @ =gOffsetRegs
+	ldr r0, _0812C280 @ =gBgScrollRegs
 	movs r1, #8
 	strh r1, [r0]
 	strh r2, [r0, #2]
@@ -523816,7 +523816,7 @@ _0812C270: .4byte 0x0000FBFF
 _0812C274: .4byte gBgCntRegs
 _0812C278: .4byte 0x00001C06
 _0812C27C: .4byte 0x00001D06
-_0812C280: .4byte gOffsetRegs
+_0812C280: .4byte gBgScrollRegs
 _0812C284: .4byte 0x000005F2
 _0812C288: .4byte gUnk_08364FCC
 _0812C28C: .4byte gUnk_08D60A80
@@ -524096,7 +524096,7 @@ sub_0812C490: @ 0x0812C490
 	adds r0, r5, r1
 	movs r1, #3
 	bl sub_0812C528
-	ldr r0, _0812C520 @ =gOffsetRegs
+	ldr r0, _0812C520 @ =gBgScrollRegs
 	movs r3, #0
 	movs r2, #8
 	strh r2, [r0]
@@ -524121,7 +524121,7 @@ _0812C510: .4byte gUnk_0836F6C8
 _0812C514: .4byte 0x0600E800
 _0812C518: .4byte gDispCnt
 _0812C51C: .4byte 0x0000FBFF
-_0812C520: .4byte gOffsetRegs
+_0812C520: .4byte gBgScrollRegs
 _0812C524: .4byte 0x000005F2
 
 	thumb_func_start sub_0812C528
@@ -525532,7 +525532,7 @@ sub_0812D060: @ 0x0812D060
 	movs r2, #0
 	ldr r0, _0812D0E0 @ =0x00001E0D
 	strh r0, [r1, #4]
-	ldr r1, _0812D0E4 @ =gOffsetRegs
+	ldr r1, _0812D0E4 @ =gBgScrollRegs
 	strh r2, [r1, #8]
 	ldr r0, _0812D0E8 @ =0x0000FFBA
 	strh r0, [r1, #0xa]
@@ -525589,7 +525589,7 @@ sub_0812D060: @ 0x0812D060
 	.align 2, 0
 _0812D0DC: .4byte gBgCntRegs
 _0812D0E0: .4byte 0x00001E0D
-_0812D0E4: .4byte gOffsetRegs
+_0812D0E4: .4byte gBgScrollRegs
 _0812D0E8: .4byte 0x0000FFBA
 _0812D0EC: .4byte gDispCnt
 _0812D0F0: .4byte gWinRegs
@@ -525622,7 +525622,7 @@ sub_0812D124: @ 0x0812D124
 	bls _0812D140
 	movs r4, #0x10
 _0812D140:
-	ldr r0, _0812D180 @ =gOffsetRegs
+	ldr r0, _0812D180 @ =gBgScrollRegs
 	lsls r1, r5, #0x10
 	asrs r3, r1, #0x10
 	adds r1, r3, #0
@@ -525655,7 +525655,7 @@ _0812D152:
 	bl m4aSongNumStart
 	b _0812D194
 	.align 2, 0
-_0812D180: .4byte gOffsetRegs
+_0812D180: .4byte gBgScrollRegs
 _0812D184: .4byte 0x0000FFEF
 _0812D188: .4byte 0x00000229
 _0812D18C:
@@ -527139,7 +527139,7 @@ _0812DD24:
 	orrs r0, r1
 	strh r0, [r4, #0x24]
 _0812DD2C:
-	ldr r1, _0812DD80 @ =gOffsetRegs
+	ldr r1, _0812DD80 @ =gBgScrollRegs
 	movs r0, #0
 	ldrsb r0, [r5, r0]
 	ldrh r3, [r1, #2]
@@ -527180,7 +527180,7 @@ _0812DD2C:
 	bl m4aSongNumStart
 	b _0812DD90
 	.align 2, 0
-_0812DD80: .4byte gOffsetRegs
+_0812DD80: .4byte gBgScrollRegs
 _0812DD84: .4byte 0x00000231
 _0812DD88:
 	movs r0, #0x8c
@@ -527415,7 +527415,7 @@ _0812DF3C:
 	movs r0, #2
 	orrs r0, r1
 	strh r0, [r4, #0x24]
-	ldr r1, _0812DFBC @ =gOffsetRegs
+	ldr r1, _0812DFBC @ =gBgScrollRegs
 	adds r2, r4, #0
 	adds r2, #0x26
 	movs r0, #0
@@ -527470,7 +527470,7 @@ _0812DF3C:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0812DFBC: .4byte gOffsetRegs
+_0812DFBC: .4byte gBgScrollRegs
 _0812DFC0: .4byte gUnk_03000530
 _0812DFC4: .4byte gUnk_03002470
 _0812DFC8: .4byte gUnk_03006070
@@ -528307,7 +528307,7 @@ sub_0812E640: @ 0x0812E640
 	movs r2, #0
 	ldr r0, _0812E68C @ =0x00001E01
 	strh r0, [r1, #4]
-	ldr r0, _0812E690 @ =gOffsetRegs
+	ldr r0, _0812E690 @ =gBgScrollRegs
 	strh r2, [r0, #8]
 	strh r2, [r0, #0xa]
 	str r2, [sp]
@@ -528332,7 +528332,7 @@ _0812E680: .4byte gDispCnt
 _0812E684: .4byte 0x0000DBFF
 _0812E688: .4byte gBgCntRegs
 _0812E68C: .4byte 0x00001E01
-_0812E690: .4byte gOffsetRegs
+_0812E690: .4byte gBgScrollRegs
 _0812E694: .4byte 0x040000D4
 _0812E698: .4byte 0x0600F000
 _0812E69C: .4byte 0x85000200
@@ -530714,7 +530714,7 @@ sub_0812F91C: @ 0x0812F91C
 	strh r0, [r1]
 	movs r4, #0x10
 	strh r4, [r1, #4]
-	ldr r0, _0812F998 @ =gOffsetRegs
+	ldr r0, _0812F998 @ =gBgScrollRegs
 	strh r2, [r0]
 	strh r2, [r0, #2]
 	strh r2, [r0, #4]
@@ -530748,7 +530748,7 @@ _0812F988: .4byte gBgCntRegs
 _0812F98C: .4byte 0x00001C01
 _0812F990: .4byte 0x00001D01
 _0812F994: .4byte gBldRegs
-_0812F998: .4byte gOffsetRegs
+_0812F998: .4byte gBgScrollRegs
 _0812F99C: .4byte sub_0812FA28
 _0812F9A0: .4byte sub_08133118
 _0812F9A4:
@@ -532452,7 +532452,7 @@ _081307BC:
 	lsls r2, r2, #3
 	adds r0, r7, r2
 	strb r1, [r0]
-	ldr r2, _08130970 @ =gOffsetRegs
+	ldr r2, _08130970 @ =gBgScrollRegs
 	movs r0, #7
 	ands r0, r1
 	strh r0, [r2]
@@ -532620,7 +532620,7 @@ _08130960: .4byte 0x0000045C
 _08130964: .4byte 0x00000579
 _08130968: .4byte 0xFFFFFE80
 _0813096C: .4byte 0x00000574
-_08130970: .4byte gOffsetRegs
+_08130970: .4byte gBgScrollRegs
 _08130974: .4byte gUnk_03000530
 _08130978: .4byte gUnk_03002470
 _0813097C: .4byte gUnk_03006070
@@ -533309,7 +533309,7 @@ _08130EF8:
 	movs r0, #0x24
 	strb r0, [r4]
 _08130F5E:
-	ldr r2, _08130F74 @ =gOffsetRegs
+	ldr r2, _08130F74 @ =gBgScrollRegs
 	ldrb r1, [r4]
 	b _08131006
 	.align 2, 0
@@ -533317,7 +533317,7 @@ _08130F64: .4byte 0x0000057D
 _08130F68: .4byte 0xFFFFFE80
 _08130F6C: .4byte 0x00000574
 _08130F70: .4byte gUnk_0837EA54
-_08130F74: .4byte gOffsetRegs
+_08130F74: .4byte gBgScrollRegs
 _08130F78:
 	adds r2, r7, #0
 	adds r2, #0xe0
@@ -533391,7 +533391,7 @@ _08130FBE:
 	lsls r2, r2, #3
 	adds r0, r7, r2
 	strb r1, [r0]
-	ldr r2, _08131174 @ =gOffsetRegs
+	ldr r2, _08131174 @ =gBgScrollRegs
 _08131006:
 	movs r0, #7
 	ands r0, r1
@@ -533557,7 +533557,7 @@ _0813114C:
 _08131168: .4byte 0xFFFFFE80
 _0813116C: .4byte 0x00000579
 _08131170: .4byte 0x00000574
-_08131174: .4byte gOffsetRegs
+_08131174: .4byte gBgScrollRegs
 _08131178: .4byte gUnk_03000530
 _0813117C: .4byte gUnk_03002470
 _08131180: .4byte gUnk_03006070
@@ -533602,7 +533602,7 @@ _081311CC:
 	beq _081311DA
 	b _0813133E
 _081311DA:
-	ldr r1, _081312D8 @ =gOffsetRegs
+	ldr r1, _081312D8 @ =gBgScrollRegs
 	movs r4, #0
 	strh r6, [r1, #4]
 	movs r0, #0x50
@@ -533726,7 +533726,7 @@ _081311DA:
 	adds r0, r0, r1
 	b _08131310
 	.align 2, 0
-_081312D8: .4byte gOffsetRegs
+_081312D8: .4byte gBgScrollRegs
 _081312DC: .4byte gUnk_030035D0
 _081312E0: .4byte sub_0813134C
 _081312E4: .4byte gUnk_0837EA54
@@ -541240,7 +541240,7 @@ sub_08134D64: @ 0x08134D64
 	strh r0, [r1]
 	movs r4, #0x10
 	strh r4, [r1, #4]
-	ldr r1, _08134DE0 @ =gOffsetRegs
+	ldr r1, _08134DE0 @ =gBgScrollRegs
 	movs r0, #8
 	strh r0, [r1]
 	strh r0, [r1, #2]
@@ -541274,7 +541274,7 @@ _08134DD0: .4byte gDispCnt
 _08134DD4: .4byte gBgCntRegs
 _08134DD8: .4byte 0x00001C02
 _08134DDC: .4byte gBldRegs
-_08134DE0: .4byte gOffsetRegs
+_08134DE0: .4byte gBgScrollRegs
 _08134DE4: .4byte sub_08134E54
 _08134DE8: .4byte nullsub_128
 _08134DEC:
@@ -545955,7 +545955,7 @@ _08137328:
 	lsls r0, r0, #0x12
 	adds r3, r1, r0
 _08137330:
-	ldr r4, _0813739C @ =gOffsetRegs
+	ldr r4, _0813739C @ =gBgScrollRegs
 	ldr r2, _081373A0 @ =gUnk_0837F488
 	ldrb r0, [r3]
 	adds r0, r0, r2
@@ -546009,7 +546009,7 @@ _08137394:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0813739C: .4byte gOffsetRegs
+_0813739C: .4byte gBgScrollRegs
 _081373A0: .4byte gUnk_0837F488
 _081373A4: .4byte gUnk_0837F497
 
@@ -546038,7 +546038,7 @@ _081373CC:
 	lsls r0, r0, #0x12
 	adds r2, r1, r0
 _081373D4:
-	ldr r3, _08137414 @ =gOffsetRegs
+	ldr r3, _08137414 @ =gBgScrollRegs
 	ldr r1, _08137418 @ =gUnk_0837F4A6
 	ldrb r0, [r2]
 	adds r0, r0, r1
@@ -546070,7 +546070,7 @@ _0813740C:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08137414: .4byte gOffsetRegs
+_08137414: .4byte gBgScrollRegs
 _08137418: .4byte gUnk_0837F4A6
 _0813741C: .4byte gUnk_0837F4B5
 
@@ -548648,7 +548648,7 @@ sub_081387B0: @ 0x081387B0
 	strh r0, [r1, #2]
 	movs r2, #0
 	add r6, sp, #8
-	ldr r4, _08138840 @ =gOffsetRegs
+	ldr r4, _08138840 @ =gBgScrollRegs
 	adds r5, r4, #2
 	movs r3, #0
 _081387EE:
@@ -548688,7 +548688,7 @@ _08138830: .4byte gBldRegs
 _08138834: .4byte gDispCnt
 _08138838: .4byte gBgCntRegs
 _0813883C: .4byte 0x00001D09
-_08138840: .4byte gOffsetRegs
+_08138840: .4byte gBgScrollRegs
 _08138844: .4byte sub_0813887C
 _08138848: .4byte nullsub_33
 _0813884C:
@@ -549146,7 +549146,7 @@ _08138B84:
 	cmp r4, #2
 	bls _08138B84
 	movs r4, #0
-	ldr r3, _08138C30 @ =gOffsetRegs
+	ldr r3, _08138C30 @ =gBgScrollRegs
 	movs r2, #0
 	adds r5, r3, #2
 _08138BAE:
@@ -549207,7 +549207,7 @@ _08138C20: .4byte gBldRegs
 _08138C24: .4byte sub_08141E74
 _08138C28: .4byte sub_08139218
 _08138C2C: .4byte gBgCntRegs
-_08138C30: .4byte gOffsetRegs
+_08138C30: .4byte gBgScrollRegs
 _08138C34: .4byte gUnk_030036A0
 _08138C38: .4byte 0x00000BF4
 _08138C3C:
@@ -549407,7 +549407,7 @@ _08138DAA:
 	movs r4, #0
 	mov r0, r8
 	lsls r6, r0, #0x18
-	ldr r3, _08138E4C @ =gOffsetRegs
+	ldr r3, _08138E4C @ =gBgScrollRegs
 	movs r2, #0
 	adds r5, r3, #2
 _08138DD8:
@@ -549462,7 +549462,7 @@ _08138E3C: .4byte gDispCnt
 _08138E40: .4byte gBldRegs
 _08138E44: .4byte gUnk_08386518
 _08138E48: .4byte gBgCntRegs
-_08138E4C: .4byte gOffsetRegs
+_08138E4C: .4byte gBgScrollRegs
 _08138E50: .4byte gUnk_030036A0
 _08138E54: .4byte sub_08141E74
 _08138E58: .4byte 0x00000BF4
@@ -549644,7 +549644,7 @@ _08138FA8:
 	cmp r4, #2
 	bls _08138FA8
 	movs r4, #0
-	ldr r3, _08139048 @ =gOffsetRegs
+	ldr r3, _08139048 @ =gBgScrollRegs
 	movs r2, #0
 	adds r5, r3, #2
 _08138FD2:
@@ -549699,7 +549699,7 @@ _08139038: .4byte gDispCnt
 _0813903C: .4byte gBldRegs
 _08139040: .4byte gUnk_08386518
 _08139044: .4byte gBgCntRegs
-_08139048: .4byte gOffsetRegs
+_08139048: .4byte gBgScrollRegs
 _0813904C: .4byte gUnk_030036A0
 _08139050: .4byte sub_08141E74
 _08139054: .4byte 0x00000BF4
@@ -556376,7 +556376,7 @@ _0813C5A0: .4byte gUnk_08385C14
 _0813C5A4: .4byte gUnk_082D7850
 _0813C5A8: .4byte 0x0600FD40
 _0813C5AC:
-	ldr r1, _0813C5C8 @ =gOffsetRegs
+	ldr r1, _0813C5C8 @ =gBgScrollRegs
 	movs r0, #0x18
 	strh r0, [r1, #6]
 _0813C5B2:
@@ -556391,7 +556391,7 @@ _0813C5B2:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0813C5C8: .4byte gOffsetRegs
+_0813C5C8: .4byte gBgScrollRegs
 _0813C5CC: .4byte 0x00000BDC
 
 	thumb_func_start sub_0813C5D0
@@ -556414,7 +556414,7 @@ sub_0813C5D0: @ 0x0813C5D0
 	ldrb r0, [r5]
 	cmp r0, #0
 	bne _0813C60E
-	ldr r4, _0813C680 @ =gOffsetRegs
+	ldr r4, _0813C680 @ =gBgScrollRegs
 	movs r0, #0
 	ldrsh r1, [r6, r0]
 	lsls r0, r1, #1
@@ -556482,7 +556482,7 @@ _0813C664:
 	bx r0
 	.align 2, 0
 _0813C67C: .4byte 0x000009D8
-_0813C680: .4byte gOffsetRegs
+_0813C680: .4byte gBgScrollRegs
 _0813C684: .4byte 0x000009CC
 _0813C688: .4byte sub_0813C6A0
 _0813C68C: .4byte 0x00000BE4
@@ -556786,7 +556786,7 @@ sub_0813C8D8: @ 0x0813C8D8
 	adds r1, #0x96
 	strh r0, [r1]
 	movs r4, #0
-	ldr r6, _0813CA04 @ =gOffsetRegs
+	ldr r6, _0813CA04 @ =gBgScrollRegs
 _0813C91A:
 	lsls r0, r4, #2
 	adds r0, r0, r4
@@ -556902,7 +556902,7 @@ _0813C9E8:
 	bx r0
 	.align 2, 0
 _0813CA00: .4byte 0x000009D8
-_0813CA04: .4byte gOffsetRegs
+_0813CA04: .4byte gBgScrollRegs
 _0813CA08: .4byte 0x000009CC
 _0813CA0C: .4byte sub_08141FC4
 _0813CA10: .4byte 0x00000BE4
@@ -557076,7 +557076,7 @@ sub_0813CB78: @ 0x0813CB78
 	adds r0, #1
 	strh r0, [r1]
 	movs r6, #0
-	ldr r7, _0813CC60 @ =gOffsetRegs
+	ldr r7, _0813CC60 @ =gBgScrollRegs
 _0813CB8A:
 	lsls r4, r6, #2
 	adds r4, r4, r6
@@ -557178,7 +557178,7 @@ _0813CB8A:
 	b _0813CC98
 	.align 2, 0
 _0813CC5C: .4byte 0x000009D8
-_0813CC60: .4byte gOffsetRegs
+_0813CC60: .4byte gBgScrollRegs
 _0813CC64: .4byte 0x000009CC
 _0813CC68: .4byte sub_0813CDE4
 _0813CC6C: .4byte 0x00000BDC
@@ -557226,7 +557226,7 @@ sub_0813CCA8: @ 0x0813CCA8
 	bl __divsi3
 	strh r0, [r4, #4]
 	movs r5, #0
-	ldr r7, _0813CDD0 @ =gOffsetRegs
+	ldr r7, _0813CDD0 @ =gBgScrollRegs
 _0813CCCA:
 	lsls r4, r5, #2
 	adds r4, r4, r5
@@ -557351,7 +557351,7 @@ _0813CDAE:
 	.align 2, 0
 _0813CDC8: .4byte 0x000009D8
 _0813CDCC: .4byte gBldRegs
-_0813CDD0: .4byte gOffsetRegs
+_0813CDD0: .4byte gBgScrollRegs
 _0813CDD4: .4byte 0x000009CC
 _0813CDD8: .4byte sub_081420EC
 _0813CDDC: .4byte 0x000002A7
@@ -557922,7 +557922,7 @@ sub_0813D234: @ 0x0813D234
 	cmp r0, #7
 	bne _0813D2C8
 _0813D2B4:
-	ldr r4, _0813D350 @ =gOffsetRegs
+	ldr r4, _0813D350 @ =gBgScrollRegs
 	movs r0, #0
 	ldrsh r1, [r6, r0]
 	lsls r0, r1, #1
@@ -557994,7 +557994,7 @@ _0813D340: .4byte 0x000002EE
 _0813D344: .4byte 0x00000316
 _0813D348: .4byte 0x0000033E
 _0813D34C: .4byte 0x00000366
-_0813D350: .4byte gOffsetRegs
+_0813D350: .4byte gBgScrollRegs
 _0813D354: .4byte 0x000009CC
 _0813D358: .4byte sub_0813D784
 _0813D35C: .4byte 0x000002A7
@@ -558290,7 +558290,7 @@ _0813D5AC:
 	movs r1, #1
 	orrs r0, r1
 	str r0, [r2]
-	ldr r1, _0813D65C @ =gOffsetRegs
+	ldr r1, _0813D65C @ =gBgScrollRegs
 	movs r2, #0
 	movs r0, #0x18
 	strh r0, [r1, #2]
@@ -558356,7 +558356,7 @@ _0813D64C: .4byte 0x000009DA
 _0813D650: .4byte gBgPalette
 _0813D654: .4byte 0x80000090
 _0813D658: .4byte gUnk_03002440
-_0813D65C: .4byte gOffsetRegs
+_0813D65C: .4byte gBgScrollRegs
 _0813D660: .4byte 0x000002EE
 _0813D664: .4byte 0x0000033E
 _0813D668: .4byte 0x000009D8
@@ -559540,7 +559540,7 @@ sub_0813DFCC: @ 0x0813DFCC
 	cmp r0, #7
 	bne _0813E05A
 _0813E042:
-	ldr r4, _0813E088 @ =gOffsetRegs
+	ldr r4, _0813E088 @ =gBgScrollRegs
 	movs r2, #0
 	ldrsh r1, [r6, r2]
 	lsls r0, r1, #1
@@ -559572,7 +559572,7 @@ _0813E05A:
 	b _0813E0E8
 	.align 2, 0
 _0813E084: .4byte 0x000009D8
-_0813E088: .4byte gOffsetRegs
+_0813E088: .4byte gBgScrollRegs
 _0813E08C: .4byte 0x000009CC
 _0813E090: .4byte sub_081427BC
 _0813E094: .4byte 0x00000BDC
@@ -560596,7 +560596,7 @@ _0813E8B8:
 	adds r4, r2, #0
 	ldr r0, _0813EA40 @ =gUnk_08386504
 	mov sb, r0
-	ldr r1, _0813EA44 @ =gOffsetRegs
+	ldr r1, _0813EA44 @ =gBgScrollRegs
 	mov ip, r1
 	ldr r2, _0813EA48 @ =gUnk_08D62511
 	mov r8, r2
@@ -560741,7 +560741,7 @@ _0813EA34: .4byte gUnk_083864B4
 _0813EA38: .4byte 0x000003BA
 _0813EA3C: .4byte 0x000003E2
 _0813EA40: .4byte gUnk_08386504
-_0813EA44: .4byte gOffsetRegs
+_0813EA44: .4byte gBgScrollRegs
 _0813EA48: .4byte gUnk_08D62511
 _0813EA4C: .4byte 0x0000040A
 _0813EA50: .4byte 0x0000029E
@@ -560883,7 +560883,7 @@ sub_0813EAC0: @ 0x0813EAC0
 	adds r2, r4, r6
 	movs r1, #0x56
 	strh r1, [r2]
-	ldr r1, _0813EBD8 @ =gOffsetRegs
+	ldr r1, _0813EBD8 @ =gBgScrollRegs
 	movs r2, #0
 	strh r2, [r1, #0xa]
 	strh r2, [r1, #6]
@@ -560922,7 +560922,7 @@ _0813EBC8: .4byte gUnk_08386504
 _0813EBCC: .4byte 0x0000029E
 _0813EBD0: .4byte 0x000003BA
 _0813EBD4: .4byte 0x000003E2
-_0813EBD8: .4byte gOffsetRegs
+_0813EBD8: .4byte gBgScrollRegs
 
 	thumb_func_start sub_0813EBDC
 sub_0813EBDC: @ 0x0813EBDC
@@ -561000,7 +561000,7 @@ sub_0813EBDC: @ 0x0813EBDC
 	ldrb r0, [r6, #2]
 	cmp r0, #1
 	bne _0813EC8E
-	ldr r4, _0813ECA4 @ =gOffsetRegs
+	ldr r4, _0813ECA4 @ =gBgScrollRegs
 	movs r0, #0
 	ldrsh r1, [r7, r0]
 	lsls r0, r1, #1
@@ -561023,7 +561023,7 @@ _0813EC8E:
 	b _0813ECB6
 	.align 2, 0
 _0813ECA0: .4byte 0x000009D8
-_0813ECA4: .4byte gOffsetRegs
+_0813ECA4: .4byte gBgScrollRegs
 _0813ECA8: .4byte 0x000009CC
 _0813ECAC: .4byte sub_08142A9C
 _0813ECB0:
@@ -561127,7 +561127,7 @@ _0813ED5C:
 	cmp r4, r5
 	blo _0813ED5C
 _0813ED78:
-	ldr r0, _0813EE24 @ =gOffsetRegs
+	ldr r0, _0813EE24 @ =gBgScrollRegs
 	movs r5, #0
 	movs r3, #0
 	strh r3, [r0]
@@ -561205,7 +561205,7 @@ _0813EE14: .4byte gUnk_08385C14
 _0813EE18: .4byte gUnk_08D60A80
 _0813EE1C: .4byte gUnk_082D7850
 _0813EE20: .4byte 0x0600FB40
-_0813EE24: .4byte gOffsetRegs
+_0813EE24: .4byte gBgScrollRegs
 _0813EE28: .4byte 0x040000D4
 _0813EE2C: .4byte 0x000009DA
 _0813EE30: .4byte gBgPalette
@@ -563514,7 +563514,7 @@ _08140124:
 	orrs r2, r0
 	str r2, [r3]
 _08140144:
-	ldr r1, _08140170 @ =gOffsetRegs
+	ldr r1, _08140170 @ =gBgScrollRegs
 	movs r0, #0x18
 	strh r0, [r1, #2]
 	adds r0, r4, #0
@@ -563531,7 +563531,7 @@ _08140160: .4byte 0x040000D4
 _08140164: .4byte gUnk_082D7850
 _08140168: .4byte gBgPalette
 _0814016C: .4byte 0x80000100
-_08140170: .4byte gOffsetRegs
+_08140170: .4byte gBgScrollRegs
 _08140174: .4byte 0x000009CC
 _08140178: .4byte sub_0813CDE4
 _0814017C:
@@ -563805,7 +563805,7 @@ sub_08140380: @ 0x08140380
 	ldr r1, _081403DC @ =0x0600F800
 	ldr r2, _081403E0 @ =0x01000400
 	bl CpuSet
-	ldr r1, _081403E4 @ =gOffsetRegs
+	ldr r1, _081403E4 @ =gBgScrollRegs
 	movs r6, #0
 	movs r0, #0x18
 	strh r0, [r1, #2]
@@ -563823,7 +563823,7 @@ _081403D4: .4byte 0x01002000
 _081403D8: .4byte 0x000001FF
 _081403DC: .4byte 0x0600F800
 _081403E0: .4byte 0x01000400
-_081403E4: .4byte gOffsetRegs
+_081403E4: .4byte gBgScrollRegs
 _081403E8:
 	cmp r0, #7
 	beq _08140404
@@ -564162,7 +564162,7 @@ sub_0814069C: @ 0x0814069C
 	subs r1, r1, r0
 	strh r1, [r4, #4]
 	movs r5, #0
-	ldr r7, _0814079C @ =gOffsetRegs
+	ldr r7, _0814079C @ =gBgScrollRegs
 _081406C2:
 	lsls r4, r5, #2
 	adds r4, r4, r5
@@ -564268,7 +564268,7 @@ _08140788:
 	.align 2, 0
 _08140794: .4byte 0x000009D8
 _08140798: .4byte gBldRegs
-_0814079C: .4byte gOffsetRegs
+_0814079C: .4byte gBgScrollRegs
 _081407A0: .4byte 0x000007F4
 _081407A4: .4byte 0x00000844
 _081407A8: .4byte 0x000009CC
@@ -564373,7 +564373,7 @@ sub_0814086C: @ 0x0814086C
 	bl __divsi3
 	strh r0, [r4, #4]
 	movs r6, #0
-	ldr r7, _0814095C @ =gOffsetRegs
+	ldr r7, _0814095C @ =gBgScrollRegs
 _0814088E:
 	lsls r4, r6, #2
 	adds r4, r4, r6
@@ -564471,7 +564471,7 @@ _0814088E:
 	.align 2, 0
 _08140954: .4byte 0x000009D8
 _08140958: .4byte gBldRegs
-_0814095C: .4byte gOffsetRegs
+_0814095C: .4byte gBgScrollRegs
 _08140960: .4byte 0x000007F4
 _08140964: .4byte 0x00000844
 _08140968: .4byte 0x000009CC
@@ -565003,7 +565003,7 @@ _08140D7E:
 	lsls r0, r0, #3
 	movs r1, #5
 	bl __divsi3
-	ldr r1, _08140E2C @ =gOffsetRegs
+	ldr r1, _08140E2C @ =gBgScrollRegs
 	strh r0, [r1, #2]
 	movs r2, #0
 	ldrsh r0, [r4, r2]
@@ -565063,7 +565063,7 @@ _08140DEA:
 	.align 2, 0
 _08140E24: .4byte 0x000002EE
 _08140E28: .4byte 0x000009D8
-_08140E2C: .4byte gOffsetRegs
+_08140E2C: .4byte gBgScrollRegs
 _08140E30: .4byte 0x000009CC
 _08140E34: .4byte sub_08141300
 _08140E38: .4byte 0x000002A7
@@ -565155,7 +565155,7 @@ _08140ECC:
 	movs r1, #1
 	orrs r0, r1
 	str r0, [r2]
-	ldr r1, _08140F98 @ =gOffsetRegs
+	ldr r1, _08140F98 @ =gBgScrollRegs
 	movs r5, #0
 	movs r4, #0
 	movs r0, #0x18
@@ -565233,7 +565233,7 @@ _08140F88: .4byte 0x040000D4
 _08140F8C: .4byte gBgPalette
 _08140F90: .4byte 0x80000090
 _08140F94: .4byte gUnk_03002440
-_08140F98: .4byte gOffsetRegs
+_08140F98: .4byte gBgScrollRegs
 _08140F9C: .4byte gUnk_08385CD4
 _08140FA0: .4byte 0x0000FF64
 _08140FA4:
@@ -565505,7 +565505,7 @@ sub_081411A4: @ 0x081411A4
 	ldr r0, _08141200 @ =sub_08141258
 	str r0, [r1]
 _081411D6:
-	ldr r0, _08141204 @ =gOffsetRegs
+	ldr r0, _08141204 @ =gBgScrollRegs
 	movs r1, #0x18
 	strh r1, [r0, #2]
 	ldrb r0, [r6]
@@ -565524,7 +565524,7 @@ _081411F4: .4byte 0x000009D8
 _081411F8: .4byte gBldRegs
 _081411FC: .4byte 0x000009CC
 _08141200: .4byte sub_08141258
-_08141204: .4byte gOffsetRegs
+_08141204: .4byte gBgScrollRegs
 _08141208:
 	movs r1, #0xa3
 	lsls r1, r1, #2
@@ -566526,7 +566526,7 @@ _08141A58:
 	adds r0, #1
 	strh r0, [r1]
 	movs r5, #0
-	ldr r0, _08141B64 @ =gOffsetRegs
+	ldr r0, _08141B64 @ =gBgScrollRegs
 	mov sl, r0
 	movs r1, #0xa3
 	lsls r1, r1, #2
@@ -566649,7 +566649,7 @@ _08141B2A:
 	bx r0
 	.align 2, 0
 _08141B60: .4byte 0x000009D8
-_08141B64: .4byte gOffsetRegs
+_08141B64: .4byte gBgScrollRegs
 _08141B68: .4byte 0x000009CC
 _08141B6C: .4byte sub_081431C0
 _08141B70: .4byte 0x000002A7
@@ -571052,7 +571052,7 @@ sub_08143E6C: @ 0x08143E6C
 	adds r1, r2, r3
 	ldr r3, _08143EE0 @ =0x0600F800
 	adds r6, r2, r3
-	ldr r3, _08143EE4 @ =gOffsetRegs
+	ldr r3, _08143EE4 @ =gBgScrollRegs
 	strh r2, [r3]
 	strh r2, [r3, #2]
 	bl LZ77UnCompVram
@@ -571088,7 +571088,7 @@ _08143ED4: .4byte gUnk_08386664
 _08143ED8: .4byte gUnk_08D60A80
 _08143EDC: .4byte gUnk_082D7850
 _08143EE0: .4byte 0x0600F800
-_08143EE4: .4byte gOffsetRegs
+_08143EE4: .4byte gBgScrollRegs
 _08143EE8: .4byte 0x040000D4
 _08143EEC: .4byte 0x80000020
 _08143EF0: .4byte sub_08143EF4
@@ -571116,7 +571116,7 @@ sub_08143EF4: @ 0x08143EF4
 	ldr r5, [r1, #0x18]
 	ldrh r4, [r1, #2]
 	ldr r6, _08143F70 @ =0x0600F340
-	ldr r2, _08143F74 @ =gOffsetRegs
+	ldr r2, _08143F74 @ =gBgScrollRegs
 	movs r1, #0
 	strh r1, [r2, #4]
 	strh r1, [r2, #6]
@@ -571155,7 +571155,7 @@ _08143F64: .4byte gUnk_08386A50
 _08143F68: .4byte gUnk_08D60A80
 _08143F6C: .4byte gUnk_082D7850
 _08143F70: .4byte 0x0600F340
-_08143F74: .4byte gOffsetRegs
+_08143F74: .4byte gBgScrollRegs
 _08143F78: .4byte 0x06004000
 _08143F7C: .4byte 0x040000D4
 _08143F80: .4byte 0x80000020
@@ -571634,7 +571634,7 @@ sub_08144304: @ 0x08144304
 	ldr r5, [r1, #0x18]
 	ldrh r4, [r1, #2]
 	ldr r6, _0814439C @ =0x0600F340
-	ldr r2, _081443A0 @ =gOffsetRegs
+	ldr r2, _081443A0 @ =gBgScrollRegs
 	movs r1, #0
 	strh r1, [r2, #4]
 	strh r1, [r2, #6]
@@ -571668,7 +571668,7 @@ _08144390: .4byte gUnk_08386A50
 _08144394: .4byte gUnk_08D60A80
 _08144398: .4byte gUnk_082D7850
 _0814439C: .4byte 0x0600F340
-_081443A0: .4byte gOffsetRegs
+_081443A0: .4byte gBgScrollRegs
 _081443A4: .4byte 0x06004000
 _081443A8: .4byte 0x040000D4
 _081443AC: .4byte 0x80000020
@@ -572331,7 +572331,7 @@ sub_08144864: @ 0x08144864
 	ldr r6, [r1, #0x18]
 	ldrh r4, [r1, #2]
 	ldr r7, _08144994 @ =0x0600F340
-	ldr r2, _08144998 @ =gOffsetRegs
+	ldr r2, _08144998 @ =gBgScrollRegs
 	movs r1, #0
 	strh r1, [r2, #4]
 	strh r1, [r2, #6]
@@ -572456,7 +572456,7 @@ _08144988: .4byte gUnk_08386664
 _0814498C: .4byte gUnk_08D60A80
 _08144990: .4byte gUnk_082D7850
 _08144994: .4byte 0x0600F340
-_08144998: .4byte gOffsetRegs
+_08144998: .4byte gBgScrollRegs
 _0814499C: .4byte 0x06004000
 _081449A0: .4byte 0x040000D4
 _081449A4: .4byte 0x80000020
@@ -572680,7 +572680,7 @@ sub_08144B38: @ 0x08144B38
 	ldr r6, [r1, #0x18]
 	ldrh r4, [r1, #2]
 	ldr r7, _08144C00 @ =0x0600F340
-	ldr r2, _08144C04 @ =gOffsetRegs
+	ldr r2, _08144C04 @ =gBgScrollRegs
 	movs r1, #0
 	strh r1, [r2, #4]
 	strh r1, [r2, #6]
@@ -572754,7 +572754,7 @@ _08144BF4: .4byte gUnk_08386664
 _08144BF8: .4byte gUnk_08D60A80
 _08144BFC: .4byte gUnk_082D7850
 _08144C00: .4byte 0x0600F340
-_08144C04: .4byte gOffsetRegs
+_08144C04: .4byte gBgScrollRegs
 _08144C08: .4byte 0x06004000
 _08144C0C: .4byte 0x040000D4
 _08144C10: .4byte 0x80000020
@@ -574821,7 +574821,7 @@ sub_08145B64: @ 0x08145B64
 	ldr r0, _08145C08 @ =0x00005808
 	strh r0, [r1, #6]
 	movs r2, #0
-	ldr r5, _08145C0C @ =gOffsetRegs
+	ldr r5, _08145C0C @ =gBgScrollRegs
 	ldr r0, _08145C10 @ =sub_08145D94
 	mov ip, r0
 	ldr r7, _08145C14 @ =sub_08145D1C
@@ -574869,7 +574869,7 @@ _08145BFC: .4byte gBgCntRegs
 _08145C00: .4byte 0x00005E02
 _08145C04: .4byte 0x00005A08
 _08145C08: .4byte 0x00005808
-_08145C0C: .4byte gOffsetRegs
+_08145C0C: .4byte gBgScrollRegs
 _08145C10: .4byte sub_08145D94
 _08145C14: .4byte sub_08145D1C
 _08145C18: .4byte 0x0000141C
@@ -575037,7 +575037,7 @@ _08145D5A:
 	lsrs r5, r0, #0x18
 	cmp r5, #0x1f
 	bls _08145D42
-	ldr r0, _08145D90 @ =gOffsetRegs
+	ldr r0, _08145D90 @ =gBgScrollRegs
 	movs r2, #0
 	movs r1, #0x80
 	lsls r1, r1, #1
@@ -575061,7 +575061,7 @@ _08145D76:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08145D90: .4byte gOffsetRegs
+_08145D90: .4byte gBgScrollRegs
 
 	thumb_func_start sub_08145D94
 sub_08145D94: @ 0x08145D94
@@ -575745,7 +575745,7 @@ sub_08146308: @ 0x08146308
 	ldrh r1, [r4]
 	adds r0, r0, r1
 	strh r0, [r4]
-	ldr r2, _08146384 @ =gOffsetRegs
+	ldr r2, _08146384 @ =gBgScrollRegs
 	lsls r1, r6, #2
 	adds r2, r1, r2
 	lsls r0, r0, #0x10
@@ -575783,7 +575783,7 @@ _08146376:
 	bx r0
 	.align 2, 0
 _08146380: .4byte gUnk_083877D2
-_08146384: .4byte gOffsetRegs
+_08146384: .4byte gBgScrollRegs
 _08146388: .4byte gBgCntRegs
 _0814638C: .4byte 0xFFFFFF00
 _08146390: .4byte 0xFFFFC000
@@ -575807,7 +575807,7 @@ sub_08146398: @ 0x08146398
 	ldrh r2, [r3]
 	adds r0, r0, r2
 	strh r0, [r3]
-	ldr r2, _08146400 @ =gOffsetRegs
+	ldr r2, _08146400 @ =gBgScrollRegs
 	lsrs r1, r1, #0x16
 	adds r1, r1, r2
 	lsls r0, r0, #0x10
@@ -575845,7 +575845,7 @@ _081463F8:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08146400: .4byte gOffsetRegs
+_08146400: .4byte gBgScrollRegs
 _08146404: .4byte 0xFFFFFF00
 _08146408: .4byte 0xFFFFC000
 _0814640C: .4byte gUnk_083877EE
@@ -575865,7 +575865,7 @@ sub_08146414: @ 0x08146414
 	lsls r0, r0, #0x18
 	lsrs r0, r0, #0x18
 	adds r7, r0, #0
-	ldr r1, _081464BC @ =gOffsetRegs
+	ldr r1, _081464BC @ =gBgScrollRegs
 	lsls r0, r7, #2
 	adds r4, r0, r1
 	ldrh r0, [r4]
@@ -575938,7 +575938,7 @@ _081464AE:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_081464BC: .4byte gOffsetRegs
+_081464BC: .4byte gBgScrollRegs
 _081464C0: .4byte gUnk_083877D6
 _081464C4: .4byte 0xFFFFFF00
 _081464C8: .4byte 0xFFFFC000
@@ -575971,7 +575971,7 @@ sub_081464D4: @ 0x081464D4
 	adds r0, r0, r1
 	movs r6, #0
 	strh r0, [r2]
-	ldr r1, _08146540 @ =gOffsetRegs
+	ldr r1, _08146540 @ =gBgScrollRegs
 	lsls r4, r4, #2
 	adds r4, r4, r1
 	lsls r0, r0, #0x10
@@ -576001,7 +576001,7 @@ _08146534:
 	bx r0
 	.align 2, 0
 _0814653C: .4byte gUnk_083877DA
-_08146540: .4byte gOffsetRegs
+_08146540: .4byte gBgScrollRegs
 _08146544: .4byte 0x000001FF
 _08146548: .4byte gDispCnt
 
@@ -581576,7 +581576,7 @@ _081490D8:
 	ldrh r3, [r1]
 	adds r0, r2, r3
 	strh r0, [r1]
-	ldr r1, _08149144 @ =gOffsetRegs
+	ldr r1, _08149144 @ =gBgScrollRegs
 	lsls r0, r0, #0x10
 	asrs r0, r0, #0x16
 	strh r0, [r1]
@@ -581620,7 +581620,7 @@ _0814912E:
 	.align 2, 0
 _0814913C: .4byte 0x000013EC
 _08149140: .4byte 0x000005CC
-_08149144: .4byte gOffsetRegs
+_08149144: .4byte gBgScrollRegs
 _08149148: .4byte gUnk_083877EE
 _0814914C: .4byte 0x000013F8
 _08149150: .4byte sub_08149154
@@ -582150,7 +582150,7 @@ _08149564: .4byte sub_08149568
 sub_08149568: @ 0x08149568
 	push {r4, r5, lr}
 	adds r4, r0, #0
-	ldr r0, _081495A0 @ =gOffsetRegs
+	ldr r0, _081495A0 @ =gBgScrollRegs
 	movs r5, #0
 	movs r2, #0x80
 	lsls r2, r2, #1
@@ -582176,7 +582176,7 @@ sub_08149568: @ 0x08149568
 	pop {r0}
 	bx r0
 	.align 2, 0
-_081495A0: .4byte gOffsetRegs
+_081495A0: .4byte gBgScrollRegs
 _081495A4: .4byte gUnk_083871D8
 _081495A8: .4byte gUnk_08D60A80
 _081495AC: .4byte 0x000013F8
@@ -582293,7 +582293,7 @@ nullsub_133: @ 0x0814967C
 sub_08149680: @ 0x08149680
 	push {r4, r5, r6, r7, lr}
 	movs r4, #0
-	ldr r5, _081496BC @ =gOffsetRegs
+	ldr r5, _081496BC @ =gBgScrollRegs
 	ldr r1, _081496C0 @ =0x00001414
 	adds r7, r0, r1
 	adds r1, r5, #2
@@ -582323,7 +582323,7 @@ _08149692:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_081496BC: .4byte gOffsetRegs
+_081496BC: .4byte gBgScrollRegs
 _081496C0: .4byte 0x00001414
 _081496C4: .4byte 0x00001415
 
@@ -582331,7 +582331,7 @@ _081496C4: .4byte 0x00001415
 sub_081496C8: @ 0x081496C8
 	push {r4, r5, r6, r7, lr}
 	movs r3, #0
-	ldr r4, _08149704 @ =gOffsetRegs
+	ldr r4, _08149704 @ =gBgScrollRegs
 	ldr r1, _08149708 @ =0x00001414
 	adds r6, r0, r1
 	adds r2, r4, #2
@@ -582361,7 +582361,7 @@ _081496DA:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08149704: .4byte gOffsetRegs
+_08149704: .4byte gBgScrollRegs
 _08149708: .4byte 0x00001414
 _0814970C: .4byte 0x00001415
 
@@ -583206,7 +583206,7 @@ sub_08149CE4: @ 0x08149CE4
 	strh r0, [r1, #2]
 	subs r0, #0xfb
 	strh r0, [r1, #4]
-	ldr r1, _08149D74 @ =gOffsetRegs
+	ldr r1, _08149D74 @ =gBgScrollRegs
 	movs r0, #0x80
 	lsls r0, r0, #1
 	strh r0, [r1]
@@ -583260,7 +583260,7 @@ _08149D64: .4byte gDispCnt
 _08149D68: .4byte gBgCntRegs
 _08149D6C: .4byte 0x00005E01
 _08149D70: .4byte 0x00001D06
-_08149D74: .4byte gOffsetRegs
+_08149D74: .4byte gBgScrollRegs
 _08149D78: .4byte gBldRegs
 _08149D7C: .4byte sub_08149DC0
 _08149D80: .4byte sub_0814A1C8
@@ -584918,7 +584918,7 @@ sub_0814AA50: @ 0x0814AA50
 	lsls r2, r2, #5
 	adds r0, r2, #0
 	strh r0, [r1]
-	ldr r0, _0814AAD0 @ =gOffsetRegs
+	ldr r0, _0814AAD0 @ =gBgScrollRegs
 	movs r3, #0
 	movs r1, #0
 	strh r1, [r0]
@@ -584971,7 +584971,7 @@ sub_0814AA50: @ 0x0814AA50
 	bx r0
 	.align 2, 0
 _0814AACC: .4byte gDispCnt
-_0814AAD0: .4byte gOffsetRegs
+_0814AAD0: .4byte gBgScrollRegs
 _0814AAD4: .4byte gBgCntRegs
 _0814AAD8: .4byte 0x00001F0A
 _0814AADC: .4byte 0x06008000
@@ -584992,7 +584992,7 @@ sub_0814AAF4: @ 0x0814AAF4
 	lsls r0, r0, #2
 	adds r0, r0, r1
 	ldr r7, [r0]
-	ldr r1, _0814AB68 @ =gOffsetRegs
+	ldr r1, _0814AB68 @ =gBgScrollRegs
 	movs r0, #0
 	strh r0, [r1, #4]
 	strh r0, [r1, #6]
@@ -585037,7 +585037,7 @@ _0814AB2A:
 _0814AB5C: .4byte gUnk_08D64A24
 _0814AB60: .4byte gUnk_089331AC
 _0814AB64: .4byte 0x00007D46
-_0814AB68: .4byte gOffsetRegs
+_0814AB68: .4byte gBgScrollRegs
 _0814AB6C: .4byte gBgCntRegs
 _0814AB70: .4byte 0x00001E03
 _0814AB74: .4byte 0x0600F000
@@ -593277,7 +593277,7 @@ sub_0814EBE4: @ 0x0814EBE4
 	ldr r0, _0814EC6C @ =sub_0814EF9C
 	mov ip, r0
 	ldr r7, _0814EC70 @ =nullsub_139
-	ldr r4, _0814EC74 @ =gOffsetRegs
+	ldr r4, _0814EC74 @ =gBgScrollRegs
 	adds r6, r4, #2
 	movs r3, #0
 _0814EC14:
@@ -593322,7 +593322,7 @@ _0814EC64: .4byte 0x00001F02
 _0814EC68: .4byte gBldRegs
 _0814EC6C: .4byte sub_0814EF9C
 _0814EC70: .4byte nullsub_139
-_0814EC74: .4byte gOffsetRegs
+_0814EC74: .4byte gBgScrollRegs
 _0814EC78:
 	ldrh r1, [r1, #6]
 	movs r0, #0xc0
@@ -593676,7 +593676,7 @@ sub_0814EF1C: @ 0x0814EF1C
 	str r0, [r5]
 	ands r0, r3
 	subs r0, #3
-	ldr r2, _0814EF8C @ =gOffsetRegs
+	ldr r2, _0814EF8C @ =gBgScrollRegs
 	lsls r1, r1, #0x18
 	asrs r1, r1, #0x18
 	strh r1, [r2, #0xc]
@@ -593691,7 +593691,7 @@ _0814EF60:
 	ldrsh r0, [r6, r1]
 	cmp r0, #0x2c
 	ble _0814EF78
-	ldr r1, _0814EF8C @ =gOffsetRegs
+	ldr r1, _0814EF8C @ =gBgScrollRegs
 	ldr r0, _0814EF90 @ =0x0000FFF4
 	strh r0, [r1, #0xe]
 	strh r0, [r1, #0xa]
@@ -593707,7 +593707,7 @@ _0814EF78:
 _0814EF80: .4byte gUnk_030068D8
 _0814EF84: .4byte 0x00196225
 _0814EF88: .4byte 0x3C6EF35F
-_0814EF8C: .4byte gOffsetRegs
+_0814EF8C: .4byte gBgScrollRegs
 _0814EF90: .4byte 0x0000FFF4
 _0814EF94: .4byte sub_0814F164
 
@@ -593935,7 +593935,7 @@ sub_0814F124: @ 0x0814F124
 	adds r1, r3, #0
 	orrs r0, r1
 	strh r0, [r2]
-	ldr r1, _0814F158 @ =gOffsetRegs
+	ldr r1, _0814F158 @ =gBgScrollRegs
 	movs r4, #0
 	ldr r0, _0814F15C @ =0x0000FFF4
 	strh r0, [r1, #0xe]
@@ -593950,7 +593950,7 @@ sub_0814F124: @ 0x0814F124
 	bx r0
 	.align 2, 0
 _0814F154: .4byte gDispCnt
-_0814F158: .4byte gOffsetRegs
+_0814F158: .4byte gBgScrollRegs
 _0814F15C: .4byte 0x0000FFF4
 _0814F160: .4byte sub_0814EF1C
 
