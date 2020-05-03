@@ -4915,7 +4915,7 @@ _08033298: .4byte 0xFFFFFBFF
 sub_0803329C: @ 0x0803329C
 	push {lr}
 	adds r2, r0, #0
-	ldr r0, _080332B4 @ =gUnk_030039FC
+	ldr r0, _080332B4 @ =gPressedKeys
 	ldrh r1, [r0]
 	movs r0, #0xb
 	ands r0, r1
@@ -4927,7 +4927,7 @@ _080332B0:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080332B4: .4byte gUnk_030039FC
+_080332B4: .4byte gPressedKeys
 _080332B8: .4byte sub_08033214
 
 	thumb_func_start sub_080332BC
@@ -507332,7 +507332,7 @@ _08123F82:
 	ldr r0, [r4]
 	cmp r0, #0xf0
 	bls _08123FAA
-	ldr r0, _08123FC0 @ =gUnk_030039FC
+	ldr r0, _08123FC0 @ =gPressedKeys
 	ldrh r1, [r0]
 	movs r0, #9
 	ands r0, r1
@@ -507359,7 +507359,7 @@ _08123FAA:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08123FC0: .4byte gUnk_030039FC
+_08123FC0: .4byte gPressedKeys
 _08123FC4: .4byte gUnk_030035D0
 _08123FC8: .4byte sub_08123EA8
 _08123FCC: .4byte 0x06005000
@@ -507460,7 +507460,7 @@ _0812405E:
 _08124084: .4byte gUnk_0203AD10
 _08124088: .4byte gUnk_020382D0
 _0812408C:
-	ldr r0, _0812409C @ =gUnk_030039FC
+	ldr r0, _0812409C @ =gPressedKeys
 	ldrh r0, [r0]
 	strh r0, [r3, #8]
 	ldr r0, _081240A0 @ =gInput
@@ -507472,7 +507472,7 @@ _08124098:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0812409C: .4byte gUnk_030039FC
+_0812409C: .4byte gPressedKeys
 _081240A0: .4byte gInput
 
 	thumb_func_start sub_081240A4
@@ -518280,7 +518280,7 @@ _081295DE:
 _081295F0: .4byte gUnk_0203AD10
 _081295F4: .4byte gUnk_020382D0
 _081295F8:
-	ldr r0, _0812962C @ =gUnk_030039FC
+	ldr r0, _0812962C @ =gPressedKeys
 	ldrh r2, [r0]
 _081295FC:
 	movs r0, #0xab
@@ -518308,7 +518308,7 @@ _08129622:
 	strb r0, [r5]
 	b _08129796
 	.align 2, 0
-_0812962C: .4byte gUnk_030039FC
+_0812962C: .4byte gPressedKeys
 _08129630: .4byte 0x0000021E
 _08129634:
 	movs r0, #2
@@ -524546,7 +524546,7 @@ _0812C850:
 _0812C868: .4byte gUnk_0203AD10
 _0812C86C: .4byte gUnk_020382D0
 _0812C870:
-	ldr r0, _0812C89C @ =gUnk_030039FC
+	ldr r0, _0812C89C @ =gPressedKeys
 	ldrh r0, [r0]
 _0812C874:
 	movs r3, #1
@@ -524569,7 +524569,7 @@ _0812C874:
 	str r3, [sp, #4]
 	b _0812C8C0
 	.align 2, 0
-_0812C89C: .4byte gUnk_030039FC
+_0812C89C: .4byte gPressedKeys
 _0812C8A0: .4byte gUnk_0203AD3C
 _0812C8A4: .4byte gUnk_08D60A80
 _0812C8A8: .4byte gUnk_08364ACC
@@ -525293,12 +525293,12 @@ _0812CE84:
 	adds r1, r5, #0
 	adds r1, #0xd6
 	strh r0, [r1]
-	ldr r0, _0812CED0 @ =gUnk_030039FC
+	ldr r0, _0812CED0 @ =gPressedKeys
 	ldrh r1, [r0]
 	adds r0, r5, #0
 	adds r0, #0xd4
 	strh r1, [r0]
-	ldr r0, _0812CED4 @ =gUnk_030035EC
+	ldr r0, _0812CED4 @ =gReleasedKeys
 	ldrh r1, [r0]
 	adds r0, r5, #0
 	adds r0, #0xda
@@ -525321,8 +525321,8 @@ _0812CEAA:
 	.align 2, 0
 _0812CEC8: .4byte gPrevInput
 _0812CECC: .4byte gInput
-_0812CED0: .4byte gUnk_030039FC
-_0812CED4: .4byte gUnk_030035EC
+_0812CED0: .4byte gPressedKeys
+_0812CED4: .4byte gReleasedKeys
 
 	thumb_func_start sub_0812CED8
 sub_0812CED8: @ 0x0812CED8
@@ -533822,7 +533822,7 @@ _08131384:
 _081313A0: .4byte gUnk_0203AD10
 _081313A4: .4byte gUnk_020382D0
 _081313A8:
-	ldr r0, _081313D8 @ =gUnk_030039FC
+	ldr r0, _081313D8 @ =gPressedKeys
 	ldrh r2, [r0]
 	ldr r0, _081313DC @ =gInput
 	ldrh r1, [r0]
@@ -533848,7 +533848,7 @@ _081313B0:
 	str r3, [sp, #4]
 	b _08131400
 	.align 2, 0
-_081313D8: .4byte gUnk_030039FC
+_081313D8: .4byte gPressedKeys
 _081313DC: .4byte gInput
 _081313E0: .4byte gUnk_0203AD3C
 _081313E4: .4byte gUnk_08D60A80
@@ -534207,12 +534207,12 @@ _0813169C:
 	adds r1, r3, #0
 	adds r1, #0xba
 	strh r0, [r1]
-	ldr r0, _081316E8 @ =gUnk_030039FC
+	ldr r0, _081316E8 @ =gPressedKeys
 	ldrh r1, [r0]
 	adds r0, r3, #0
 	adds r0, #0xb8
 	strh r1, [r0]
-	ldr r0, _081316EC @ =gUnk_030035EC
+	ldr r0, _081316EC @ =gReleasedKeys
 	ldrh r1, [r0]
 _081316BE:
 	adds r0, r3, #0
@@ -534237,8 +534237,8 @@ _081316D0:
 	.align 2, 0
 _081316E0: .4byte gPrevInput
 _081316E4: .4byte gInput
-_081316E8: .4byte gUnk_030039FC
-_081316EC: .4byte gUnk_030035EC
+_081316E8: .4byte gPressedKeys
+_081316EC: .4byte gReleasedKeys
 
 	thumb_func_start sub_081316F0
 sub_081316F0: @ 0x081316F0
@@ -544838,7 +544838,7 @@ _08136A78:
 _08136A94: .4byte gUnk_0203AD10
 _08136A98: .4byte gUnk_020382D0
 _08136A9C:
-	ldr r0, _08136ACC @ =gUnk_030039FC
+	ldr r0, _08136ACC @ =gPressedKeys
 	ldrh r2, [r0]
 	ldr r0, _08136AD0 @ =gInput
 	ldrh r1, [r0]
@@ -544864,7 +544864,7 @@ _08136AA4:
 	str r3, [sp, #4]
 	b _08136AF4
 	.align 2, 0
-_08136ACC: .4byte gUnk_030039FC
+_08136ACC: .4byte gPressedKeys
 _08136AD0: .4byte gInput
 _08136AD4: .4byte gUnk_0203AD3C
 _08136AD8: .4byte gUnk_08D60A80
@@ -545155,12 +545155,12 @@ _08136D0C:
 	adds r1, r3, #0
 	adds r1, #0xe6
 	strh r0, [r1]
-	ldr r0, _08136D54 @ =gUnk_030039FC
+	ldr r0, _08136D54 @ =gPressedKeys
 	ldrh r1, [r0]
 	adds r0, r3, #0
 	adds r0, #0xe4
 	strh r1, [r0]
-	ldr r0, _08136D58 @ =gUnk_030035EC
+	ldr r0, _08136D58 @ =gReleasedKeys
 	ldrh r1, [r0]
 	adds r0, r3, #0
 	adds r0, #0xea
@@ -545181,8 +545181,8 @@ _08136D32:
 	.align 2, 0
 _08136D4C: .4byte gPrevInput
 _08136D50: .4byte gInput
-_08136D54: .4byte gUnk_030039FC
-_08136D58: .4byte gUnk_030035EC
+_08136D54: .4byte gPressedKeys
+_08136D58: .4byte gReleasedKeys
 
 	thumb_func_start sub_08136D5C
 sub_08136D5C: @ 0x08136D5C
@@ -554236,7 +554236,7 @@ _0813B480: .4byte 0x000007E4
 	thumb_func_start sub_0813B484
 sub_0813B484: @ 0x0813B484
 	push {lr}
-	ldr r0, _0813B4A0 @ =gUnk_030039FC
+	ldr r0, _0813B4A0 @ =gPressedKeys
 	ldrh r1, [r0]
 	movs r0, #1
 	ands r0, r1
@@ -554250,7 +554250,7 @@ _0813B49A:
 	movs r0, #1
 	b _0813B4EA
 	.align 2, 0
-_0813B4A0: .4byte gUnk_030039FC
+_0813B4A0: .4byte gPressedKeys
 _0813B4A4:
 	movs r0, #2
 	ands r0, r1
@@ -554473,7 +554473,7 @@ sub_0813B61C: @ 0x0813B61C
 	movs r0, #0
 	strh r0, [r1]
 _0813B646:
-	ldr r0, _0813B684 @ =gUnk_030039FC
+	ldr r0, _0813B684 @ =gPressedKeys
 	ldrh r1, [r0]
 	movs r0, #2
 	ands r0, r1
@@ -554503,7 +554503,7 @@ _0813B65C:
 	b _0813B69A
 	.align 2, 0
 _0813B680: .4byte 0x000007DE
-_0813B684: .4byte gUnk_030039FC
+_0813B684: .4byte gPressedKeys
 _0813B688: .4byte 0x00000BE8
 _0813B68C: .4byte 0x000009CC
 _0813B690: .4byte sub_08140198
@@ -554540,7 +554540,7 @@ sub_0813B6B0: @ 0x0813B6B0
 	ldrh r1, [r3, #0xe]
 	cmp r1, #1
 	bne _0813B718
-	ldr r0, _0813B70C @ =gUnk_030039FC
+	ldr r0, _0813B70C @ =gPressedKeys
 	ldrh r2, [r0]
 	ands r1, r2
 	cmp r1, #0
@@ -554571,7 +554571,7 @@ _0813B6FE:
 	.align 2, 0
 _0813B704: .4byte 0x000007D1
 _0813B708: .4byte 0x00000BE8
-_0813B70C: .4byte gUnk_030039FC
+_0813B70C: .4byte gPressedKeys
 _0813B710: .4byte 0x0000021E
 _0813B714: .4byte 0x000007DE
 _0813B718:
@@ -567809,7 +567809,7 @@ sub_081424C8: @ 0x081424C8
 	ands r0, r1
 	cmp r0, #0
 	bne _081424EE
-	ldr r0, _08142508 @ =gUnk_030039FC
+	ldr r0, _08142508 @ =gPressedKeys
 	ldrh r1, [r0]
 	movs r0, #0xb
 	ands r0, r1
@@ -567829,7 +567829,7 @@ _081424FE:
 	bx r0
 	.align 2, 0
 _08142504: .4byte 0x00000BEC
-_08142508: .4byte gUnk_030039FC
+_08142508: .4byte gPressedKeys
 _0814250C: .4byte gUnk_030016A0
 _08142510: .4byte 0x000009CC
 _08142514: .4byte sub_08142518
@@ -568439,7 +568439,7 @@ sub_081429EC: @ 0x081429EC
 	asrs r0, r0, #0x10
 	cmp r0, #0x1d
 	bgt _08142A0E
-	ldr r0, _08142A44 @ =gUnk_030039FC
+	ldr r0, _08142A44 @ =gPressedKeys
 	ldrh r1, [r0]
 	movs r0, #2
 	ands r0, r1
@@ -568470,7 +568470,7 @@ _08142A20:
 	bx r0
 	.align 2, 0
 _08142A40: .4byte 0x000009D8
-_08142A44: .4byte gUnk_030039FC
+_08142A44: .4byte gPressedKeys
 _08142A48: .4byte 0x0000021F
 _08142A4C: .4byte 0x000009CC
 _08142A50: .4byte sub_08142A54
@@ -568570,7 +568570,7 @@ _08142B08: .4byte sub_0813EE48
 sub_08142B0C: @ 0x08142B0C
 	push {r4, lr}
 	adds r4, r0, #0
-	ldr r0, _08142B38 @ =gUnk_030039FC
+	ldr r0, _08142B38 @ =gPressedKeys
 	ldrh r1, [r0]
 	movs r0, #2
 	ands r0, r1
@@ -568590,7 +568590,7 @@ _08142B2A:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08142B38: .4byte gUnk_030039FC
+_08142B38: .4byte gPressedKeys
 _08142B3C: .4byte 0x0000021F
 _08142B40: .4byte 0x000009CC
 _08142B44: .4byte sub_08142B48
@@ -571275,7 +571275,7 @@ sub_0814405C: @ 0x0814405C
 	bl sub_081447E0
 	cmp r0, #0
 	bne _081440B6
-	ldr r0, _0814408C @ =gUnk_030039FC
+	ldr r0, _0814408C @ =gPressedKeys
 	ldrh r1, [r0]
 	movs r0, #2
 	ands r0, r1
@@ -571287,7 +571287,7 @@ sub_0814405C: @ 0x0814405C
 	str r0, [r4, #0x38]
 	b _081440B6
 	.align 2, 0
-_0814408C: .4byte gUnk_030039FC
+_0814408C: .4byte gPressedKeys
 _08144090: .4byte 0x0000021F
 _08144094: .4byte sub_08145848
 _08144098:
@@ -572239,7 +572239,7 @@ _081447DC: .4byte gUnk_08386A12
 sub_081447E0: @ 0x081447E0
 	push {lr}
 	adds r3, r0, #0
-	ldr r0, _08144818 @ =gUnk_030039FC
+	ldr r0, _08144818 @ =gPressedKeys
 	ldrh r1, [r0]
 	movs r0, #1
 	ands r0, r1
@@ -572267,7 +572267,7 @@ _08144814:
 	movs r0, #0
 	b _08144856
 	.align 2, 0
-_08144818: .4byte gUnk_030039FC
+_08144818: .4byte gPressedKeys
 _0814481C: .4byte gUnk_08386A50
 _08144820:
 	lsls r0, r0, #0x18
@@ -572518,7 +572518,7 @@ sub_08144A0C: @ 0x08144A0C
 _08144A1E:
 	adds r0, r5, #0
 	bl sub_08145490
-	ldr r2, _08144A98 @ =gUnk_030039FC
+	ldr r2, _08144A98 @ =gPressedKeys
 	ldrh r1, [r2]
 	movs r3, #2
 	adds r0, r3, #0
@@ -572577,7 +572577,7 @@ _08144A7A:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08144A98: .4byte gUnk_030039FC
+_08144A98: .4byte gPressedKeys
 _08144A9C: .4byte sub_08144B38
 _08144AA0: .4byte sub_08145AA8
 
@@ -572593,7 +572593,7 @@ sub_08144AA4: @ 0x08144AA4
 _08144AB6:
 	adds r0, r5, #0
 	bl sub_08145574
-	ldr r2, _08144B2C @ =gUnk_030039FC
+	ldr r2, _08144B2C @ =gPressedKeys
 	ldrh r1, [r2]
 	movs r0, #2
 	ands r0, r1
@@ -572651,7 +572651,7 @@ _08144B10:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08144B2C: .4byte gUnk_030039FC
+_08144B2C: .4byte gPressedKeys
 _08144B30: .4byte sub_08144B38
 _08144B34: .4byte sub_08145A50
 
@@ -572783,7 +572783,7 @@ sub_08144C1C: @ 0x08144C1C
 	ldrh r0, [r2]
 	adds r7, r2, #0
 	mov r8, r3
-	ldr r2, _08144CA8 @ =gUnk_030039FC
+	ldr r2, _08144CA8 @ =gPressedKeys
 	mov sb, r2
 	ldrh r3, [r1]
 	cmp r0, r3
@@ -572834,7 +572834,7 @@ _08144C9A:
 	.align 2, 0
 _08144CA0: .4byte gUnk_08386A50
 _08144CA4: .4byte gUnk_08386B28
-_08144CA8: .4byte gUnk_030039FC
+_08144CA8: .4byte gPressedKeys
 _08144CAC:
 	ldr r0, _08144CD4 @ =gUnk_03002EB8
 	ldrh r1, [r0]
@@ -573146,7 +573146,7 @@ sub_08144EB4: @ 0x08144EB4
 	ldrh r0, [r2]
 	adds r7, r2, #0
 	mov r8, r3
-	ldr r2, _08144F40 @ =gUnk_030039FC
+	ldr r2, _08144F40 @ =gPressedKeys
 	mov sb, r2
 	ldrh r3, [r1]
 	cmp r0, r3
@@ -573197,7 +573197,7 @@ _08144F34:
 	.align 2, 0
 _08144F38: .4byte gUnk_08386A50
 _08144F3C: .4byte gUnk_08386BD0
-_08144F40: .4byte gUnk_030039FC
+_08144F40: .4byte gPressedKeys
 _08144F44:
 	ldr r0, _08144F6C @ =gUnk_03002EB8
 	ldrh r1, [r0]
@@ -573909,7 +573909,7 @@ sub_08145490: @ 0x08145490
 	mov r7, r8
 	push {r7}
 	adds r4, r0, #0
-	ldr r0, _081454A8 @ =gUnk_030039FC
+	ldr r0, _081454A8 @ =gPressedKeys
 	ldrh r1, [r0]
 	movs r0, #1
 	ands r0, r1
@@ -573918,7 +573918,7 @@ sub_08145490: @ 0x08145490
 	movs r0, #0
 	b _08145564
 	.align 2, 0
-_081454A8: .4byte gUnk_030039FC
+_081454A8: .4byte gPressedKeys
 _081454AC:
 	movs r3, #0
 	ldr r7, _08145520 @ =gUnk_08386A50
@@ -574024,7 +574024,7 @@ sub_08145574: @ 0x08145574
 	mov r7, r8
 	push {r7}
 	adds r4, r0, #0
-	ldr r0, _0814558C @ =gUnk_030039FC
+	ldr r0, _0814558C @ =gPressedKeys
 	ldrh r1, [r0]
 	movs r0, #1
 	ands r0, r1
@@ -574033,7 +574033,7 @@ sub_08145574: @ 0x08145574
 	movs r0, #0
 	b _08145610
 	.align 2, 0
-_0814558C: .4byte gUnk_030039FC
+_0814558C: .4byte gPressedKeys
 _08145590:
 	movs r3, #0
 	ldr r6, _081455F4 @ =gUnk_08386A50
@@ -575127,7 +575127,7 @@ _08145DF0:
 _08145E0A:
 	adds r0, r4, #0
 	bl sub_081497B0
-	ldr r0, _08145E74 @ =gUnk_030039FC
+	ldr r0, _08145E74 @ =gPressedKeys
 	ldrh r1, [r0]
 	movs r0, #0xb
 	ands r0, r1
@@ -575176,7 +575176,7 @@ _08145E68:
 	bx r0
 	.align 2, 0
 _08145E70: .4byte 0x00001408
-_08145E74: .4byte gUnk_030039FC
+_08145E74: .4byte gPressedKeys
 _08145E78: .4byte 0x00010038
 _08145E7C: .4byte sub_081494E4
 _08145E80: .4byte 0x000013F8
@@ -583329,7 +583329,7 @@ _08149DE8:
 	beq _08149E1C
 	cmp r0, #0x4a
 	bls _08149E1C
-	ldr r0, _08149E14 @ =gUnk_030039FC
+	ldr r0, _08149E14 @ =gPressedKeys
 	ldrh r1, [r0]
 	movs r0, #9
 	ands r0, r1
@@ -583341,7 +583341,7 @@ _08149DE8:
 	ldr r1, _08149E18 @ =sub_0814A6BC
 	b _08149E32
 	.align 2, 0
-_08149E14: .4byte gUnk_030039FC
+_08149E14: .4byte gPressedKeys
 _08149E18: .4byte sub_0814A6BC
 _08149E1C:
 	ldr r1, [r4]
@@ -584807,7 +584807,7 @@ _0814A988: .4byte gUnk_0203AD10
 _0814A98C: .4byte gUnk_0203AD30
 _0814A990: .4byte gUnk_020382D0
 _0814A994:
-	ldr r0, _0814A9DC @ =gUnk_030039FC
+	ldr r0, _0814A9DC @ =gPressedKeys
 	ldrh r1, [r0]
 	movs r0, #0xb
 	ands r0, r1
@@ -584846,7 +584846,7 @@ _0814A9CE:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0814A9DC: .4byte gUnk_030039FC
+_0814A9DC: .4byte gPressedKeys
 _0814A9E0: .4byte 0x80000007
 _0814A9E4: .4byte sub_0814E290
 
@@ -593983,7 +593983,7 @@ _0814F18C: .4byte sub_0814F190
 sub_0814F190: @ 0x0814F190
 	push {lr}
 	adds r2, r0, #0
-	ldr r0, _0814F1CC @ =gUnk_030039FC
+	ldr r0, _0814F1CC @ =gPressedKeys
 	ldrh r0, [r0]
 	movs r1, #0xb
 	ands r1, r0
@@ -594012,7 +594012,7 @@ _0814F1C6:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0814F1CC: .4byte gUnk_030039FC
+_0814F1CC: .4byte gPressedKeys
 _0814F1D0: .4byte gBldRegs
 _0814F1D4: .4byte sub_0814F1D8
 
