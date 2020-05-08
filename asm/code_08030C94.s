@@ -36,7 +36,7 @@ sub_08030C94: @ 0x08030C94
 	movs r1, #0x20
 	movs r2, #1
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	str r2, [r4]
 	ldrh r1, [r2, #0x12]
@@ -1055,7 +1055,7 @@ _0803148A:
 	thumb_func_start sub_0803149C
 sub_0803149C: @ 0x0803149C
 	push {r4, r5, r6, r7, lr}
-	ldr r0, _080314B8 @ =gUnk_030035D0
+	ldr r0, _080314B8 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -1069,7 +1069,7 @@ sub_0803149C: @ 0x0803149C
 	adds r0, r0, r1
 	b _080314C4
 	.align 2, 0
-_080314B8: .4byte gUnk_030035D0
+_080314B8: .4byte gCurGameState
 _080314BC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -2042,7 +2042,7 @@ sub_08031C3C: @ 0x08031C3C
 	push {r4, lr}
 	ldr r4, _08031C50 @ =gUnk_020382A0
 	ldr r0, [r4]
-	bl sub_08152C3C
+	bl DestroyState
 	movs r0, #0
 	str r0, [r4]
 	pop {r4}
@@ -2168,7 +2168,7 @@ sub_08031D24: @ 0x08031D24
 	push {r4, r5, r6, lr}
 	sub sp, #8
 	bl sub_081589E8
-	ldr r0, _08031D48 @ =gUnk_030035D0
+	ldr r0, _08031D48 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -2182,7 +2182,7 @@ sub_08031D24: @ 0x08031D24
 	adds r6, r0, r1
 	b _08031D54
 	.align 2, 0
-_08031D48: .4byte gUnk_030035D0
+_08031D48: .4byte gCurGameState
 _08031D4C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -2232,7 +2232,7 @@ _08031D54:
 	adds r0, r6, #0
 	adds r0, #0x58
 	strh r4, [r0]
-	ldr r0, _08031DE8 @ =gUnk_030035D0
+	ldr r0, _08031DE8 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08031DEC @ =sub_08031DF0
 	str r0, [r1, #8]
@@ -2250,13 +2250,13 @@ _08031DD8: .4byte gUnk_03000478
 _08031DDC: .4byte 0x01000004
 _08031DE0: .4byte gUnk_0300050C
 _08031DE4: .4byte gUnk_03000480
-_08031DE8: .4byte gUnk_030035D0
+_08031DE8: .4byte gCurGameState
 _08031DEC: .4byte sub_08031DF0
 
 	thumb_func_start sub_08031DF0
 sub_08031DF0: @ 0x08031DF0
 	push {r4, r5, r6, lr}
-	ldr r0, _08031E0C @ =gUnk_030035D0
+	ldr r0, _08031E0C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -2270,7 +2270,7 @@ sub_08031DF0: @ 0x08031DF0
 	adds r0, r0, r1
 	b _08031E18
 	.align 2, 0
-_08031E0C: .4byte gUnk_030035D0
+_08031E0C: .4byte gCurGameState
 _08031E10:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -2288,12 +2288,12 @@ _08031E18:
 	bl sub_08030B38
 	movs r0, #7
 	strh r0, [r4, #0xe]
-	ldr r0, _08031E38 @ =gUnk_030035D0
+	ldr r0, _08031E38 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08031E3C @ =nullsub_118
 	b _08031F9A
 	.align 2, 0
-_08031E38: .4byte gUnk_030035D0
+_08031E38: .4byte gCurGameState
 _08031E3C: .4byte nullsub_118
 _08031E40:
 	movs r0, #1
@@ -2320,7 +2320,7 @@ _08031E40:
 	ldrb r0, [r2, #1]
 	strb r0, [r1]
 	bl sub_08030B38
-	ldr r0, _08031E8C @ =gUnk_030035D0
+	ldr r0, _08031E8C @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08031E90 @ =sub_08032BEC
 	b _08031F9A
@@ -2329,7 +2329,7 @@ _08031E7C: .4byte gUnk_03000490
 _08031E80: .4byte gUnk_0300050C
 _08031E84: .4byte gUnk_0203AD3C
 _08031E88: .4byte gUnk_0203AD30
-_08031E8C: .4byte gUnk_030035D0
+_08031E8C: .4byte gCurGameState
 _08031E90: .4byte sub_08032BEC
 _08031E94:
 	adds r5, r4, #0
@@ -2382,12 +2382,12 @@ _08031EE2:
 	bl sub_08030B38
 	movs r0, #8
 	strh r0, [r4, #0xe]
-	ldr r0, _08031F00 @ =gUnk_030035D0
+	ldr r0, _08031F00 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08031F04 @ =nullsub_118
 	b _08031F9A
 	.align 2, 0
-_08031F00: .4byte gUnk_030035D0
+_08031F00: .4byte gCurGameState
 _08031F04: .4byte nullsub_118
 _08031F08:
 	ldrb r0, [r1, #3]
@@ -2447,19 +2447,19 @@ _08031F66:
 	bl sub_08030B38
 	movs r0, #8
 	strh r0, [r4, #0xe]
-	ldr r0, _08031F84 @ =gUnk_030035D0
+	ldr r0, _08031F84 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08031F88 @ =nullsub_118
 	b _08031F9A
 	.align 2, 0
-_08031F84: .4byte gUnk_030035D0
+_08031F84: .4byte gCurGameState
 _08031F88: .4byte nullsub_118
 _08031F8C:
 	bl sub_08030B38
 	strb r5, [r4, #0x10]
 	strb r5, [r4, #0x11]
 _08031F94:
-	ldr r0, _08031FA4 @ =gUnk_030035D0
+	ldr r0, _08031FA4 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08031FA8 @ =sub_08031D24
 _08031F9A:
@@ -2469,14 +2469,14 @@ _08031F9C:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08031FA4: .4byte gUnk_030035D0
+_08031FA4: .4byte gCurGameState
 _08031FA8: .4byte sub_08031D24
 
 	thumb_func_start sub_08031FAC
 sub_08031FAC: @ 0x08031FAC
 	push {lr}
 	sub sp, #8
-	ldr r0, _08031FCC @ =gUnk_030035D0
+	ldr r0, _08031FCC @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -2490,7 +2490,7 @@ sub_08031FAC: @ 0x08031FAC
 	adds r1, r0, r1
 	b _08031FD8
 	.align 2, 0
-_08031FCC: .4byte gUnk_030035D0
+_08031FCC: .4byte gCurGameState
 _08031FD0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -2522,7 +2522,7 @@ _08031FF6:
 	strb r0, [r1, #2]
 	movs r0, #1
 	bl sub_08030C94
-	ldr r0, _0803201C @ =gUnk_030035D0
+	ldr r0, _0803201C @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08032020 @ =sub_08032024
 	str r0, [r1, #8]
@@ -2531,7 +2531,7 @@ _08031FF6:
 	bx r0
 	.align 2, 0
 _08032018: .4byte gUnk_0203ADE0
-_0803201C: .4byte gUnk_030035D0
+_0803201C: .4byte gCurGameState
 _08032020: .4byte sub_08032024
 
 	thumb_func_start sub_08032024
@@ -2539,7 +2539,7 @@ sub_08032024: @ 0x08032024
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r2, _08032044 @ =gUnk_030035D0
+	ldr r2, _08032044 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -2553,7 +2553,7 @@ sub_08032024: @ 0x08032024
 	adds r4, r0, r1
 	b _08032050
 	.align 2, 0
-_08032044: .4byte gUnk_030035D0
+_08032044: .4byte gCurGameState
 _08032048:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -2637,7 +2637,7 @@ _080320C6:
 	bls _080320C6
 _080320E2:
 	bl sub_08031C3C
-	ldr r0, _08032100 @ =gUnk_030035D0
+	ldr r0, _08032100 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08032104 @ =sub_08032C3C
 	str r0, [r1, #8]
@@ -2647,19 +2647,19 @@ _080320F0: .4byte gUnk_0203AD30
 _080320F4: .4byte gUnk_020382A0
 _080320F8: .4byte gUnk_0203AD1C
 _080320FC: .4byte 0x0000FFFF
-_08032100: .4byte gUnk_030035D0
+_08032100: .4byte gCurGameState
 _08032104: .4byte sub_08032C3C
 _08032108:
-	ldr r0, _0803211C @ =gUnk_030035D0
+	ldr r0, _0803211C @ =gCurGameState
 	ldr r0, [r0]
 _0803210C:
-	bl sub_08152C3C
+	bl DestroyState
 	ldr r0, _08032120 @ =gUnk_02038580
 	str r6, [r0]
 	bl sub_08032E98
 	b _0803215A
 	.align 2, 0
-_0803211C: .4byte gUnk_030035D0
+_0803211C: .4byte gCurGameState
 _08032120: .4byte gUnk_02038580
 _08032124:
 	cmp r0, #1
@@ -2677,13 +2677,13 @@ _0803213C:
 	cmp r0, #0
 	bge _08032158
 	bl sub_08031C3C
-	ldr r0, _08032150 @ =gUnk_030035D0
+	ldr r0, _08032150 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08032154 @ =sub_08031FAC
 	str r0, [r1, #8]
 	b _0803215A
 	.align 2, 0
-_08032150: .4byte gUnk_030035D0
+_08032150: .4byte gCurGameState
 _08032154: .4byte sub_08031FAC
 _08032158:
 	strh r6, [r4, #0x20]
@@ -2697,7 +2697,7 @@ _0803215A:
 	thumb_func_start sub_08032164
 sub_08032164: @ 0x08032164
 	push {r4, r5, r6, lr}
-	ldr r0, _08032180 @ =gUnk_030035D0
+	ldr r0, _08032180 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -2711,7 +2711,7 @@ sub_08032164: @ 0x08032164
 	adds r1, r0, r1
 	b _0803218C
 	.align 2, 0
-_08032180: .4byte gUnk_030035D0
+_08032180: .4byte gCurGameState
 _08032184:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -2745,7 +2745,7 @@ _080321A2:
 	movs r0, #2
 	bl sub_08031C70
 	bl sub_08031CD4
-	ldr r0, _080321D4 @ =gUnk_030035D0
+	ldr r0, _080321D4 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _080321D8 @ =sub_08032DA4
 	str r0, [r1, #8]
@@ -2753,7 +2753,7 @@ _080321A2:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080321D4: .4byte gUnk_030035D0
+_080321D4: .4byte gCurGameState
 _080321D8: .4byte sub_08032DA4
 
 	thumb_func_start sub_080321DC
@@ -2767,7 +2767,7 @@ sub_080321DC: @ 0x080321DC
 	movs r0, #0
 	str r0, [sp]
 	movs r7, #0
-	ldr r2, _08032208 @ =gUnk_030035D0
+	ldr r2, _08032208 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -2781,7 +2781,7 @@ sub_080321DC: @ 0x080321DC
 	adds r0, r0, r1
 	b _08032214
 	.align 2, 0
-_08032208: .4byte gUnk_030035D0
+_08032208: .4byte gCurGameState
 _0803220C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -2881,7 +2881,7 @@ _080322BA:
 	ldr r0, [sp]
 	cmp r0, #0
 	beq _080322CE
-	ldr r2, _080322E0 @ =gUnk_030035D0
+	ldr r2, _080322E0 @ =gCurGameState
 	ldr r1, [r2]
 	ldr r0, _080322E4 @ =sub_08032C50
 	str r0, [r1, #8]
@@ -2895,13 +2895,13 @@ _080322CE:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080322E0: .4byte gUnk_030035D0
+_080322E0: .4byte gCurGameState
 _080322E4: .4byte sub_08032C50
 
 	thumb_func_start sub_080322E8
 sub_080322E8: @ 0x080322E8
 	push {r4, lr}
-	ldr r0, _08032304 @ =gUnk_030035D0
+	ldr r0, _08032304 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -2915,7 +2915,7 @@ sub_080322E8: @ 0x080322E8
 	adds r2, r0, r1
 	b _08032310
 	.align 2, 0
-_08032304: .4byte gUnk_030035D0
+_08032304: .4byte gCurGameState
 _08032308:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -2938,7 +2938,7 @@ _08032310:
 	strb r0, [r4, #1]
 	strb r1, [r4, #2]
 	strb r1, [r4, #3]
-	ldr r0, _08032344 @ =gUnk_030035D0
+	ldr r0, _08032344 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08032348 @ =sub_0803234C
 	str r0, [r1, #8]
@@ -2948,13 +2948,13 @@ _0803233A:
 	bx r0
 	.align 2, 0
 _08032340: .4byte gUnk_030036B0
-_08032344: .4byte gUnk_030035D0
+_08032344: .4byte gCurGameState
 _08032348: .4byte sub_0803234C
 
 	thumb_func_start sub_0803234C
 sub_0803234C: @ 0x0803234C
 	push {r4, r5, lr}
-	ldr r0, _08032368 @ =gUnk_030035D0
+	ldr r0, _08032368 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -2968,7 +2968,7 @@ sub_0803234C: @ 0x0803234C
 	adds r0, r0, r1
 	b _08032374
 	.align 2, 0
-_08032368: .4byte gUnk_030035D0
+_08032368: .4byte gCurGameState
 _0803236C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -3015,7 +3015,7 @@ _080323C0:
 	movs r0, #8
 _080323C2:
 	strh r0, [r5, #0x16]
-	ldr r0, _080323D4 @ =gUnk_030035D0
+	ldr r0, _080323D4 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _080323D8 @ =sub_080323DC
 	str r0, [r1, #8]
@@ -3023,13 +3023,13 @@ _080323C2:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080323D4: .4byte gUnk_030035D0
+_080323D4: .4byte gCurGameState
 _080323D8: .4byte sub_080323DC
 
 	thumb_func_start sub_080323DC
 sub_080323DC: @ 0x080323DC
 	push {r4, lr}
-	ldr r2, _080323FC @ =gUnk_030035D0
+	ldr r2, _080323FC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -3044,7 +3044,7 @@ sub_080323DC: @ 0x080323DC
 	adds r2, r0, r1
 	b _08032408
 	.align 2, 0
-_080323FC: .4byte gUnk_030035D0
+_080323FC: .4byte gCurGameState
 _08032400:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -3089,7 +3089,7 @@ sub_08032448: @ 0x08032448
 	push {r4, r5, lr}
 	sub sp, #4
 	ldr r5, _08032468 @ =gUnk_030036B0
-	ldr r0, _0803246C @ =gUnk_030035D0
+	ldr r0, _0803246C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -3104,7 +3104,7 @@ sub_08032448: @ 0x08032448
 	b _08032478
 	.align 2, 0
 _08032468: .4byte gUnk_030036B0
-_0803246C: .4byte gUnk_030035D0
+_0803246C: .4byte gCurGameState
 _08032470:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -3129,7 +3129,7 @@ _08032478:
 	strb r0, [r5, #1]
 	strb r4, [r5, #2]
 	strb r4, [r5, #3]
-	ldr r0, _080324B4 @ =gUnk_030035D0
+	ldr r0, _080324B4 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _080324B8 @ =sub_080324BC
 	str r0, [r1, #8]
@@ -3139,7 +3139,7 @@ _08032478:
 	bx r0
 	.align 2, 0
 _080324B0: .4byte 0x0100000A
-_080324B4: .4byte gUnk_030035D0
+_080324B4: .4byte gCurGameState
 _080324B8: .4byte sub_080324BC
 
 	thumb_func_start sub_080324BC
@@ -3150,7 +3150,7 @@ sub_080324BC: @ 0x080324BC
 	push {r6, r7}
 	ldr r0, _080324E4 @ =gUnk_030036B0
 	mov r8, r0
-	ldr r2, _080324E8 @ =gUnk_030035D0
+	ldr r2, _080324E8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -3165,7 +3165,7 @@ sub_080324BC: @ 0x080324BC
 	b _080324F4
 	.align 2, 0
 _080324E4: .4byte gUnk_030036B0
-_080324E8: .4byte gUnk_030035D0
+_080324E8: .4byte gCurGameState
 _080324EC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -3301,7 +3301,7 @@ _080325E0:
 	cmp r0, #0x10
 	bls _08032604
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	ldr r1, _08032600 @ =gUnk_02038580
 	movs r0, #0
 	str r0, [r1]
@@ -3327,7 +3327,7 @@ _08032604:
 	lsrs r0, r0, #0x10
 	cmp r1, r0
 	blo _08032632
-	ldr r0, _08032644 @ =gUnk_030035D0
+	ldr r0, _08032644 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08032648 @ =sub_08032CA8
 	str r0, [r1, #8]
@@ -3340,7 +3340,7 @@ _08032632:
 	bx r0
 	.align 2, 0
 _08032640: .4byte gUnk_082D91FC
-_08032644: .4byte gUnk_030035D0
+_08032644: .4byte gCurGameState
 _08032648: .4byte sub_08032CA8
 
 	thumb_func_start sub_0803264C
@@ -3348,7 +3348,7 @@ sub_0803264C: @ 0x0803264C
 	push {r4, r5, lr}
 	sub sp, #4
 	ldr r5, _0803266C @ =gUnk_030036B0
-	ldr r0, _08032670 @ =gUnk_030035D0
+	ldr r0, _08032670 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -3363,7 +3363,7 @@ sub_0803264C: @ 0x0803264C
 	b _0803267C
 	.align 2, 0
 _0803266C: .4byte gUnk_030036B0
-_08032670: .4byte gUnk_030035D0
+_08032670: .4byte gCurGameState
 _08032674:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -3389,7 +3389,7 @@ _0803267C:
 	movs r0, #1
 	strb r0, [r5, #2]
 	strb r4, [r5, #3]
-	ldr r0, _080326B8 @ =gUnk_030035D0
+	ldr r0, _080326B8 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _080326BC @ =sub_080326C0
 	str r0, [r1, #8]
@@ -3399,7 +3399,7 @@ _0803267C:
 	bx r0
 	.align 2, 0
 _080326B4: .4byte 0x0100000A
-_080326B8: .4byte gUnk_030035D0
+_080326B8: .4byte gCurGameState
 _080326BC: .4byte sub_080326C0
 
 	thumb_func_start sub_080326C0
@@ -3409,7 +3409,7 @@ sub_080326C0: @ 0x080326C0
 	push {r7}
 	ldr r0, _080326E4 @ =gUnk_030036B0
 	mov r8, r0
-	ldr r2, _080326E8 @ =gUnk_030035D0
+	ldr r2, _080326E8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -3424,7 +3424,7 @@ sub_080326C0: @ 0x080326C0
 	b _080326F4
 	.align 2, 0
 _080326E4: .4byte gUnk_030036B0
-_080326E8: .4byte gUnk_030035D0
+_080326E8: .4byte gCurGameState
 _080326EC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -3450,7 +3450,7 @@ _080326F4:
 	cmp r0, #0x40
 	bls _08032802
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	ldr r0, _0803272C @ =gUnk_02038580
 	str r5, [r0]
 	bl sub_08032E98
@@ -3471,7 +3471,7 @@ _08032730:
 	cmp r0, #0x10
 	bls _08032802
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	ldr r1, _08032758 @ =gUnk_02038580
 	movs r0, #0
 	str r0, [r1]
@@ -3561,7 +3561,7 @@ _080327EC:
 	lsrs r0, r0, #0x10
 	cmp r1, r0
 	blo _08032802
-	ldr r0, _08032810 @ =gUnk_030035D0
+	ldr r0, _08032810 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08032814 @ =sub_08032CA8
 	str r0, [r1, #8]
@@ -3573,14 +3573,14 @@ _08032802:
 	bx r0
 	.align 2, 0
 _0803280C: .4byte gUnk_082D91FC
-_08032810: .4byte gUnk_030035D0
+_08032810: .4byte gCurGameState
 _08032814: .4byte sub_08032CA8
 
 	thumb_func_start sub_08032818
 sub_08032818: @ 0x08032818
 	push {lr}
 	sub sp, #8
-	ldr r0, _08032838 @ =gUnk_030035D0
+	ldr r0, _08032838 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -3594,7 +3594,7 @@ sub_08032818: @ 0x08032818
 	adds r3, r0, r1
 	b _08032844
 	.align 2, 0
-_08032838: .4byte gUnk_030035D0
+_08032838: .4byte gCurGameState
 _0803283C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -3616,7 +3616,7 @@ _08032844:
 	strh r0, [r1, #4]
 	movs r0, #1
 	bl sub_08030C94
-	ldr r0, _08032880 @ =gUnk_030035D0
+	ldr r0, _08032880 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08032884 @ =sub_08032888
 	str r0, [r1, #8]
@@ -3627,7 +3627,7 @@ _08032844:
 _08032874: .4byte gUnk_030068D8
 _08032878: .4byte 0x00196225
 _0803287C: .4byte 0x3C6EF35F
-_08032880: .4byte gUnk_030035D0
+_08032880: .4byte gCurGameState
 _08032884: .4byte sub_08032888
 
 	thumb_func_start sub_08032888
@@ -3636,7 +3636,7 @@ sub_08032888: @ 0x08032888
 	mov r7, sb
 	mov r6, r8
 	push {r6, r7}
-	ldr r2, _080328AC @ =gUnk_030035D0
+	ldr r2, _080328AC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -3650,7 +3650,7 @@ sub_08032888: @ 0x08032888
 	adds r4, r0, r1
 	b _080328B8
 	.align 2, 0
-_080328AC: .4byte gUnk_030035D0
+_080328AC: .4byte gCurGameState
 _080328B0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -3717,9 +3717,9 @@ _0803290A:
 _0803292A:
 	cmp r7, r5
 	beq _08032954
-	ldr r0, _0803294C @ =gUnk_030035D0
+	ldr r0, _0803294C @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	ldr r1, _08032950 @ =gUnk_02038580
 	movs r0, #0
 	str r0, [r1]
@@ -3728,29 +3728,29 @@ _0803292A:
 	.align 2, 0
 _08032944: .4byte gUnk_0203AD30
 _08032948: .4byte gUnk_020382A0
-_0803294C: .4byte gUnk_030035D0
+_0803294C: .4byte gCurGameState
 _08032950: .4byte gUnk_02038580
 _08032954:
-	ldr r0, _08032960 @ =gUnk_030035D0
+	ldr r0, _08032960 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08032964 @ =sub_08032CE8
 	str r0, [r1, #8]
 	b _080329BC
 	.align 2, 0
-_08032960: .4byte gUnk_030035D0
+_08032960: .4byte gCurGameState
 _08032964: .4byte sub_08032CE8
 _08032968:
-	ldr r0, _0803297C @ =gUnk_030035D0
+	ldr r0, _0803297C @ =gCurGameState
 	ldr r0, [r0]
 _0803296C:
-	bl sub_08152C3C
+	bl DestroyState
 	ldr r0, _08032980 @ =gUnk_02038580
 	mov r1, r8
 	str r1, [r0]
 	bl sub_08032E98
 	b _080329BC
 	.align 2, 0
-_0803297C: .4byte gUnk_030035D0
+_0803297C: .4byte gCurGameState
 _08032980: .4byte gUnk_02038580
 _08032984:
 	cmp r0, #1
@@ -3768,13 +3768,13 @@ _0803299C:
 	cmp r0, #0
 	bge _080329B8
 	bl sub_08031C3C
-	ldr r0, _080329B0 @ =gUnk_030035D0
+	ldr r0, _080329B0 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _080329B4 @ =sub_08032818
 	str r0, [r1, #8]
 	b _080329BC
 	.align 2, 0
-_080329B0: .4byte gUnk_030035D0
+_080329B0: .4byte gCurGameState
 _080329B4: .4byte sub_08032818
 _080329B8:
 	mov r0, r8
@@ -3791,7 +3791,7 @@ _080329BC:
 sub_080329C8: @ 0x080329C8
 	push {r4, r5, r6, r7, lr}
 	sub sp, #0x3c
-	ldr r0, _080329E8 @ =gUnk_030035D0
+	ldr r0, _080329E8 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -3805,7 +3805,7 @@ sub_080329C8: @ 0x080329C8
 	adds r0, r0, r1
 	b _080329F4
 	.align 2, 0
-_080329E8: .4byte gUnk_030035D0
+_080329E8: .4byte gCurGameState
 _080329EC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -3858,7 +3858,7 @@ _08032A00:
 	add r2, sp, #4
 	adds r3, r7, #0
 	bl sub_080332BC
-	ldr r0, _08032A78 @ =gUnk_030035D0
+	ldr r0, _08032A78 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08032A7C @ =sub_08032A80
 	str r0, [r1, #8]
@@ -3871,13 +3871,13 @@ _08032A68: .4byte gUnk_030068D8
 _08032A6C: .4byte gUnk_0203AD24
 _08032A70: .4byte gUnk_0203AD10
 _08032A74: .4byte gUnk_0203AD30
-_08032A78: .4byte gUnk_030035D0
+_08032A78: .4byte gCurGameState
 _08032A7C: .4byte sub_08032A80
 
 	thumb_func_start sub_08032A80
 sub_08032A80: @ 0x08032A80
 	push {r4, lr}
-	ldr r0, _08032A9C @ =gUnk_030035D0
+	ldr r0, _08032A9C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -3891,7 +3891,7 @@ sub_08032A80: @ 0x08032A80
 	adds r3, r0, r1
 	b _08032AA8
 	.align 2, 0
-_08032A9C: .4byte gUnk_030035D0
+_08032A9C: .4byte gCurGameState
 _08032AA0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -3923,25 +3923,25 @@ _08032AA8:
 	bl sub_08030D4C
 	cmp r0, #0
 	bne _08032AF8
-	ldr r0, _08032AF4 @ =gUnk_030035D0
+	ldr r0, _08032AF4 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	bl sub_08032E98
 	b _08032B00
 	.align 2, 0
 _08032AEC: .4byte gUnk_03002440
 _08032AF0: .4byte 0xFFFFFBFF
-_08032AF4: .4byte gUnk_030035D0
+_08032AF4: .4byte gCurGameState
 _08032AF8:
-	ldr r0, _08032B08 @ =gUnk_030035D0
+	ldr r0, _08032B08 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _08032B00:
 	pop {r4}
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08032B08: .4byte gUnk_030035D0
+_08032B08: .4byte gCurGameState
 
 	thumb_func_start sub_08032B0C
 sub_08032B0C: @ 0x08032B0C
@@ -3953,7 +3953,7 @@ sub_08032B0C: @ 0x08032B0C
 	str r1, [sp]
 	movs r1, #0x5c
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r5, r0, #0
 	ldrh r1, [r5, #0x12]
 	movs r0, #0x10
@@ -4015,7 +4015,7 @@ sub_08032B84: @ 0x08032B84
 	b _08032BA0
 _08032B98:
 	ldr r0, [r1]
-	bl sub_08152C3C
+	bl DestroyState
 	movs r0, #1
 _08032BA0:
 	pop {r1}
@@ -4072,7 +4072,7 @@ _08032BE6:
 	thumb_func_start sub_08032BEC
 sub_08032BEC: @ 0x08032BEC
 	push {r4, lr}
-	ldr r0, _08032C08 @ =gUnk_030035D0
+	ldr r0, _08032C08 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -4086,7 +4086,7 @@ sub_08032BEC: @ 0x08032BEC
 	adds r4, r0, r1
 	b _08032C14
 	.align 2, 0
-_08032C08: .4byte gUnk_030035D0
+_08032C08: .4byte gCurGameState
 _08032C0C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -4100,7 +4100,7 @@ _08032C14:
 	strh r0, [r4, #0x1e]
 	movs r0, #2
 	strh r0, [r4, #0xe]
-	ldr r0, _08032C34 @ =gUnk_030035D0
+	ldr r0, _08032C34 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08032C38 @ =sub_08032D3C
 	str r0, [r1, #8]
@@ -4108,24 +4108,24 @@ _08032C14:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08032C34: .4byte gUnk_030035D0
+_08032C34: .4byte gCurGameState
 _08032C38: .4byte sub_08032D3C
 
 	thumb_func_start sub_08032C3C
 sub_08032C3C: @ 0x08032C3C
-	ldr r0, _08032C48 @ =gUnk_030035D0
+	ldr r0, _08032C48 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08032C4C @ =sub_08032D90
 	str r0, [r1, #8]
 	bx lr
 	.align 2, 0
-_08032C48: .4byte gUnk_030035D0
+_08032C48: .4byte gCurGameState
 _08032C4C: .4byte sub_08032D90
 
 	thumb_func_start sub_08032C50
 sub_08032C50: @ 0x08032C50
 	push {r4, lr}
-	ldr r2, _08032C70 @ =gUnk_030035D0
+	ldr r2, _08032C70 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -4140,7 +4140,7 @@ sub_08032C50: @ 0x08032C50
 	adds r3, r0, r1
 	b _08032C7C
 	.align 2, 0
-_08032C70: .4byte gUnk_030035D0
+_08032C70: .4byte gCurGameState
 _08032C74:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -4170,7 +4170,7 @@ _08032CA4: .4byte sub_080322E8
 	thumb_func_start sub_08032CA8
 sub_08032CA8: @ 0x08032CA8
 	push {lr}
-	ldr r2, _08032CC4 @ =gUnk_030035D0
+	ldr r2, _08032CC4 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -4184,7 +4184,7 @@ sub_08032CA8: @ 0x08032CA8
 	adds r1, r0, r1
 	b _08032CD0
 	.align 2, 0
-_08032CC4: .4byte gUnk_030035D0
+_08032CC4: .4byte gCurGameState
 _08032CC8:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -4206,7 +4206,7 @@ _08032CE4: .4byte sub_08032E08
 	thumb_func_start sub_08032CE8
 sub_08032CE8: @ 0x08032CE8
 	push {r4, lr}
-	ldr r2, _08032D08 @ =gUnk_030035D0
+	ldr r2, _08032D08 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -4221,7 +4221,7 @@ sub_08032CE8: @ 0x08032CE8
 	adds r2, r0, r1
 	b _08032D14
 	.align 2, 0
-_08032D08: .4byte gUnk_030035D0
+_08032D08: .4byte gCurGameState
 _08032D0C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -4255,7 +4255,7 @@ nullsub_118: @ 0x08032D38
 	thumb_func_start sub_08032D3C
 sub_08032D3C: @ 0x08032D3C
 	push {lr}
-	ldr r0, _08032D58 @ =gUnk_030035D0
+	ldr r0, _08032D58 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -4269,7 +4269,7 @@ sub_08032D3C: @ 0x08032D3C
 	adds r1, r0, r1
 	b _08032D64
 	.align 2, 0
-_08032D58: .4byte gUnk_030035D0
+_08032D58: .4byte gCurGameState
 _08032D5C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -4284,7 +4284,7 @@ _08032D64:
 	cmp r0, r1
 	bne _08032D7E
 	bl sub_0815898C
-	ldr r0, _08032D88 @ =gUnk_030035D0
+	ldr r0, _08032D88 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08032D8C @ =sub_08031FAC
 	str r0, [r1, #8]
@@ -4293,24 +4293,24 @@ _08032D7E:
 	bx r0
 	.align 2, 0
 _08032D84: .4byte 0xFFFF0000
-_08032D88: .4byte gUnk_030035D0
+_08032D88: .4byte gCurGameState
 _08032D8C: .4byte sub_08031FAC
 
 	thumb_func_start sub_08032D90
 sub_08032D90: @ 0x08032D90
-	ldr r0, _08032D9C @ =gUnk_030035D0
+	ldr r0, _08032D9C @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08032DA0 @ =sub_08032164
 	str r0, [r1, #8]
 	bx lr
 	.align 2, 0
-_08032D9C: .4byte gUnk_030035D0
+_08032D9C: .4byte gCurGameState
 _08032DA0: .4byte sub_08032164
 
 	thumb_func_start sub_08032DA4
 sub_08032DA4: @ 0x08032DA4
 	push {lr}
-	ldr r0, _08032DC0 @ =gUnk_030035D0
+	ldr r0, _08032DC0 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -4324,7 +4324,7 @@ sub_08032DA4: @ 0x08032DA4
 	adds r2, r0, r1
 	b _08032DCC
 	.align 2, 0
-_08032DC0: .4byte gUnk_030035D0
+_08032DC0: .4byte gCurGameState
 _08032DC4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -4349,7 +4349,7 @@ _08032DCC:
 	bl sub_08032E98
 	b _08032DFA
 _08032DF2:
-	ldr r0, _08032E00 @ =gUnk_030035D0
+	ldr r0, _08032E00 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08032E04 @ =sub_08032E50
 	str r0, [r1, #8]
@@ -4357,13 +4357,13 @@ _08032DFA:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08032E00: .4byte gUnk_030035D0
+_08032E00: .4byte gCurGameState
 _08032E04: .4byte sub_08032E50
 
 	thumb_func_start sub_08032E08
 sub_08032E08: @ 0x08032E08
 	push {lr}
-	ldr r2, _08032E24 @ =gUnk_030035D0
+	ldr r2, _08032E24 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -4377,7 +4377,7 @@ sub_08032E08: @ 0x08032E08
 	adds r1, r0, r1
 	b _08032E30
 	.align 2, 0
-_08032E24: .4byte gUnk_030035D0
+_08032E24: .4byte gCurGameState
 _08032E28:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -4404,7 +4404,7 @@ _08032E4C: .4byte sub_08032818
 	thumb_func_start sub_08032E50
 sub_08032E50: @ 0x08032E50
 	push {r4, lr}
-	ldr r2, _08032E70 @ =gUnk_030035D0
+	ldr r2, _08032E70 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -4419,7 +4419,7 @@ sub_08032E50: @ 0x08032E50
 	adds r2, r0, r1
 	b _08032E7C
 	.align 2, 0
-_08032E70: .4byte gUnk_030035D0
+_08032E70: .4byte gCurGameState
 _08032E74:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -4474,7 +4474,7 @@ sub_08032E98: @ 0x08032E98
 	movs r1, #0x48
 	movs r2, #1
 	movs r3, #0xc
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -4824,7 +4824,7 @@ _080331DC: .4byte gBldRegs
 	thumb_func_start sub_080331E0
 sub_080331E0: @ 0x080331E0
 	push {lr}
-	ldr r0, _080331FC @ =gUnk_030035D0
+	ldr r0, _080331FC @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -4838,7 +4838,7 @@ sub_080331E0: @ 0x080331E0
 	adds r0, r0, r1
 	b _08033208
 	.align 2, 0
-_080331FC: .4byte gUnk_030035D0
+_080331FC: .4byte gCurGameState
 _08033200:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -5729,7 +5729,7 @@ sub_080338B4: @ 0x080338B4
 	ldr r3, _08033940 @ =nullsub_30
 	str r3, [sp]
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r5, r0, #0
 	ldr r0, _08033944 @ =gUnk_03000010
 	str r5, [r0]
@@ -6042,7 +6042,7 @@ sub_08033B9C: @ 0x08033B9C
 	mov r6, sb
 	mov r5, r8
 	push {r5, r6, r7}
-	ldr r0, _08033BC0 @ =gUnk_030035D0
+	ldr r0, _08033BC0 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -6056,7 +6056,7 @@ sub_08033B9C: @ 0x08033B9C
 	adds r0, r0, r1
 	b _08033BCC
 	.align 2, 0
-_08033BC0: .4byte gUnk_030035D0
+_08033BC0: .4byte gCurGameState
 _08033BC4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -6688,7 +6688,7 @@ sub_080340A8: @ 0x080340A8
 	mov r7, sb
 	mov r6, r8
 	push {r6, r7}
-	ldr r0, _080340CC @ =gUnk_030035D0
+	ldr r0, _080340CC @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -6702,7 +6702,7 @@ sub_080340A8: @ 0x080340A8
 	adds r0, r0, r1
 	b _080340D8
 	.align 2, 0
-_080340CC: .4byte gUnk_030035D0
+_080340CC: .4byte gCurGameState
 _080340D0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -8458,7 +8458,7 @@ _08034E40:
 	ands r0, r1
 	cmp r0, #0
 	bne _08034E9A
-	ldr r0, _08034EA4 @ =gUnk_030035D0
+	ldr r0, _08034EA4 @ =gCurGameState
 	ldr r0, [r0]
 	ldr r1, [r0, #8]
 	ldr r0, _08034EA8 @ =sub_08035FA8
@@ -8500,7 +8500,7 @@ _08034E9A:
 	b _08034F9E
 	.align 2, 0
 _08034EA0: .4byte gUnk_0203AD10
-_08034EA4: .4byte gUnk_030035D0
+_08034EA4: .4byte gCurGameState
 _08034EA8: .4byte sub_08035FA8
 _08034EAC: .4byte sub_080340A8
 _08034EB0: .4byte gUnk_02020EE0
@@ -10613,7 +10613,7 @@ _08035FA4: .4byte gUnk_0203AD3C
 	thumb_func_start sub_08035FA8
 sub_08035FA8: @ 0x08035FA8
 	push {lr}
-	ldr r0, _08035FC4 @ =gUnk_030035D0
+	ldr r0, _08035FC4 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -10627,7 +10627,7 @@ sub_08035FA8: @ 0x08035FA8
 	adds r0, r0, r1
 	b _08035FD0
 	.align 2, 0
-_08035FC4: .4byte gUnk_030035D0
+_08035FC4: .4byte gCurGameState
 _08035FC8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -11177,7 +11177,7 @@ sub_0803641C: @ 0x0803641C
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	ldr r0, _08036464 @ =gUnk_0203AD40
 	movs r1, #0
 	str r1, [r0]
@@ -17966,7 +17966,7 @@ sub_08039600: @ 0x08039600
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldr r0, _0803963C @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18060,7 +18060,7 @@ sub_080396BC: @ 0x080396BC
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldr r0, _080396F4 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18113,7 +18113,7 @@ sub_08039728: @ 0x08039728
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldr r0, _08039760 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18166,7 +18166,7 @@ sub_08039794: @ 0x08039794
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldr r0, _080397CC @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18219,7 +18219,7 @@ sub_08039800: @ 0x08039800
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldr r0, _08039838 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18272,7 +18272,7 @@ sub_0803986C: @ 0x0803986C
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldr r0, _080398A4 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18325,7 +18325,7 @@ sub_080398D8: @ 0x080398D8
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldr r0, _08039910 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18378,7 +18378,7 @@ sub_08039944: @ 0x08039944
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldr r0, _0803997C @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18432,7 +18432,7 @@ sub_080399B0: @ 0x080399B0
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldr r0, _080399E8 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18485,7 +18485,7 @@ sub_08039A1C: @ 0x08039A1C
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldr r0, _08039A54 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18538,7 +18538,7 @@ sub_08039A88: @ 0x08039A88
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldr r0, _08039AC0 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18591,7 +18591,7 @@ sub_08039AF4: @ 0x08039AF4
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldr r0, _08039B2C @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18644,7 +18644,7 @@ sub_08039B60: @ 0x08039B60
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldr r0, _08039B98 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18697,7 +18697,7 @@ sub_08039BCC: @ 0x08039BCC
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldr r0, _08039C04 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18750,7 +18750,7 @@ sub_08039C38: @ 0x08039C38
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldr r0, _08039C70 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18803,7 +18803,7 @@ sub_08039CA4: @ 0x08039CA4
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldr r0, _08039CDC @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18856,7 +18856,7 @@ sub_08039D10: @ 0x08039D10
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldr r0, _08039D48 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18902,7 +18902,7 @@ _08039D78: .4byte gUnk_03002440
 	thumb_func_start sub_08039D7C
 sub_08039D7C: @ 0x08039D7C
 	push {lr}
-	ldr r0, _08039D98 @ =gUnk_030035D0
+	ldr r0, _08039D98 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -18916,7 +18916,7 @@ sub_08039D7C: @ 0x08039D7C
 	adds r0, r0, r1
 	b _08039DA4
 	.align 2, 0
-_08039D98: .4byte gUnk_030035D0
+_08039D98: .4byte gCurGameState
 _08039D9C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -19198,13 +19198,13 @@ _08039FE0: .4byte sub_08039FE4
 	thumb_func_start sub_08039FE4
 sub_08039FE4: @ 0x08039FE4
 	push {lr}
-	ldr r0, _08039FF4 @ =gUnk_030035D0
+	ldr r0, _08039FF4 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08039FF4: .4byte gUnk_030035D0
+_08039FF4: .4byte gCurGameState
 
 	thumb_func_start sub_08039FF8
 sub_08039FF8: @ 0x08039FF8
@@ -19222,7 +19222,7 @@ sub_08039FF8: @ 0x08039FF8
 	str r1, [sp]
 	movs r1, #0
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	str r0, [r4]
 	movs r1, #0
 	adds r3, r6, #0
@@ -25801,7 +25801,7 @@ sub_0803D208: @ 0x0803D208
 	push {lr}
 	ldr r0, _0803D218 @ =gUnk_02022920
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -28852,7 +28852,7 @@ sub_0803E920: @ 0x0803E920
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	adds r0, r7, #0
 	adds r0, #0xcc
@@ -29475,7 +29475,7 @@ sub_0803EE18: @ 0x0803EE18
 	sub sp, #4
 	movs r0, #0
 	str r0, [sp]
-	ldr r0, _0803EE44 @ =gUnk_030035D0
+	ldr r0, _0803EE44 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -29489,7 +29489,7 @@ sub_0803EE18: @ 0x0803EE18
 	adds r0, r0, r1
 	b _0803EE50
 	.align 2, 0
-_0803EE44: .4byte gUnk_030035D0
+_0803EE44: .4byte gCurGameState
 _0803EE48:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -129936,13 +129936,13 @@ sub_0806F780: @ 0x0806F780
 	ands r0, r6
 	cmp r0, #0
 	beq _0806F7A0
-	ldr r0, _0806F79C @ =gUnk_030035D0
+	ldr r0, _0806F79C @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	movs r0, #1
 	b _0806F8B6
 	.align 2, 0
-_0806F79C: .4byte gUnk_030035D0
+_0806F79C: .4byte gCurGameState
 _0806F7A0:
 	adds r0, r4, #0
 	bl sub_0803D80C
@@ -130782,7 +130782,7 @@ sub_0806FDF4: @ 0x0806FDF4
 	str r1, [sp]
 	movs r1, #0x20
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldr r0, _0806FE30 @ =gUnk_03000518
 	str r2, [r0]
@@ -131596,7 +131596,7 @@ _080703F4:
 	thumb_func_start sub_08070404
 sub_08070404: @ 0x08070404
 	push {r4, r5, lr}
-	ldr r0, _08070420 @ =gUnk_030035D0
+	ldr r0, _08070420 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -131610,7 +131610,7 @@ sub_08070404: @ 0x08070404
 	adds r4, r0, r1
 	b _0807042C
 	.align 2, 0
-_08070420: .4byte gUnk_030035D0
+_08070420: .4byte gCurGameState
 _08070424:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -131807,7 +131807,7 @@ _0807057C: .4byte gUnk_0203AD44
 	thumb_func_start sub_08070580
 sub_08070580: @ 0x08070580
 	push {r4, r5, lr}
-	ldr r0, _0807059C @ =gUnk_030035D0
+	ldr r0, _0807059C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -131821,7 +131821,7 @@ sub_08070580: @ 0x08070580
 	adds r0, r0, r1
 	b _080705A8
 	.align 2, 0
-_0807059C: .4byte gUnk_030035D0
+_0807059C: .4byte gCurGameState
 _080705A0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -131976,7 +131976,7 @@ sub_080706A0: @ 0x080706A0
 	str r1, [sp]
 	movs r1, #0x50
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -132139,7 +132139,7 @@ _08070804: .4byte 0x06012000
 	thumb_func_start sub_08070808
 sub_08070808: @ 0x08070808
 	push {r4, r5, lr}
-	ldr r2, _08070824 @ =gUnk_030035D0
+	ldr r2, _08070824 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -132153,7 +132153,7 @@ sub_08070808: @ 0x08070808
 	adds r0, r0, r1
 	b _08070830
 	.align 2, 0
-_08070824: .4byte gUnk_030035D0
+_08070824: .4byte gCurGameState
 _08070828:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -132169,7 +132169,7 @@ _08070830:
 	cmp r0, #0
 	beq _08070848
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080708D6
 _08070848:
 	ldr r1, [r4, #0x4c]
@@ -132585,7 +132585,7 @@ _08070B64: .4byte gUnk_03000518
 	thumb_func_start sub_08070B68
 sub_08070B68: @ 0x08070B68
 	push {r4, lr}
-	ldr r0, _08070B84 @ =gUnk_030035D0
+	ldr r0, _08070B84 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -132599,7 +132599,7 @@ sub_08070B68: @ 0x08070B68
 	adds r4, r0, r1
 	b _08070B90
 	.align 2, 0
-_08070B84: .4byte gUnk_030035D0
+_08070B84: .4byte gCurGameState
 _08070B88:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -133483,7 +133483,7 @@ sub_080711A8: @ 0x080711A8
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -133850,7 +133850,7 @@ _0807149C: .4byte gUnk_0203AD10
 	thumb_func_start sub_080714A0
 sub_080714A0: @ 0x080714A0
 	push {r4, r5, lr}
-	ldr r0, _080714BC @ =gUnk_030035D0
+	ldr r0, _080714BC @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -133864,7 +133864,7 @@ sub_080714A0: @ 0x080714A0
 	adds r0, r0, r1
 	b _080714C8
 	.align 2, 0
-_080714BC: .4byte gUnk_030035D0
+_080714BC: .4byte gCurGameState
 _080714C0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -134134,7 +134134,7 @@ sub_080716BC: @ 0x080716BC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -134245,7 +134245,7 @@ _080717A8: .4byte 0x30400042
 	thumb_func_start sub_080717AC
 sub_080717AC: @ 0x080717AC
 	push {r4, r5, lr}
-	ldr r0, _080717C8 @ =gUnk_030035D0
+	ldr r0, _080717C8 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -134259,7 +134259,7 @@ sub_080717AC: @ 0x080717AC
 	adds r0, r0, r1
 	b _080717D4
 	.align 2, 0
-_080717C8: .4byte gUnk_030035D0
+_080717C8: .4byte gCurGameState
 _080717CC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -134505,7 +134505,7 @@ sub_08071994: @ 0x08071994
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -134684,7 +134684,7 @@ _08071B08: .4byte gUnk_02022F50
 	thumb_func_start sub_08071B0C
 sub_08071B0C: @ 0x08071B0C
 	push {r4, r5, lr}
-	ldr r0, _08071B28 @ =gUnk_030035D0
+	ldr r0, _08071B28 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -134698,7 +134698,7 @@ sub_08071B0C: @ 0x08071B0C
 	adds r0, r0, r1
 	b _08071B34
 	.align 2, 0
-_08071B28: .4byte gUnk_030035D0
+_08071B28: .4byte gCurGameState
 _08071B2C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -134903,7 +134903,7 @@ sub_08071C9C: @ 0x08071C9C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -135096,7 +135096,7 @@ sub_08071E34: @ 0x08071E34
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r0, _08071E54 @ =gUnk_030035D0
+	ldr r0, _08071E54 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -135110,7 +135110,7 @@ sub_08071E34: @ 0x08071E34
 	adds r0, r0, r1
 	b _08071E60
 	.align 2, 0
-_08071E54: .4byte gUnk_030035D0
+_08071E54: .4byte gCurGameState
 _08071E58:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -135307,7 +135307,7 @@ sub_08071FC0: @ 0x08071FC0
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -135453,7 +135453,7 @@ _080720F4: .4byte 0x06010400
 sub_080720F8: @ 0x080720F8
 	push {r4, r5, r6, lr}
 	sub sp, #4
-	ldr r0, _08072118 @ =gUnk_030035D0
+	ldr r0, _08072118 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -135467,7 +135467,7 @@ sub_080720F8: @ 0x080720F8
 	adds r0, r0, r1
 	b _08072124
 	.align 2, 0
-_08072118: .4byte gUnk_030035D0
+_08072118: .4byte gCurGameState
 _0807211C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -135736,7 +135736,7 @@ sub_08072314: @ 0x08072314
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -135935,7 +135935,7 @@ _080724C0: .4byte gUnk_0203AD10
 	thumb_func_start sub_080724C4
 sub_080724C4: @ 0x080724C4
 	push {r4, lr}
-	ldr r0, _080724E0 @ =gUnk_030035D0
+	ldr r0, _080724E0 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -135949,7 +135949,7 @@ sub_080724C4: @ 0x080724C4
 	adds r0, r0, r1
 	b _080724EC
 	.align 2, 0
-_080724E0: .4byte gUnk_030035D0
+_080724E0: .4byte gCurGameState
 _080724E4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -136098,7 +136098,7 @@ sub_080725E0: @ 0x080725E0
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -136433,7 +136433,7 @@ _080728AC: .4byte gUnk_0203AD10
 	thumb_func_start sub_080728B0
 sub_080728B0: @ 0x080728B0
 	push {r4, r5, lr}
-	ldr r0, _080728CC @ =gUnk_030035D0
+	ldr r0, _080728CC @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -136447,7 +136447,7 @@ sub_080728B0: @ 0x080728B0
 	adds r0, r0, r1
 	b _080728D8
 	.align 2, 0
-_080728CC: .4byte gUnk_030035D0
+_080728CC: .4byte gCurGameState
 _080728D0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -136931,7 +136931,7 @@ sub_08072C5C: @ 0x08072C5C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -137163,7 +137163,7 @@ _08072E3C: .4byte gUnk_02022F50
 	thumb_func_start sub_08072E40
 sub_08072E40: @ 0x08072E40
 	push {r4, r5, r6, r7, lr}
-	ldr r0, _08072E5C @ =gUnk_030035D0
+	ldr r0, _08072E5C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -137177,7 +137177,7 @@ sub_08072E40: @ 0x08072E40
 	adds r0, r0, r1
 	b _08072E68
 	.align 2, 0
-_08072E5C: .4byte gUnk_030035D0
+_08072E5C: .4byte gCurGameState
 _08072E60:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -137294,7 +137294,7 @@ _08072F20:
 	str r3, [r4, #8]
 	movs r0, #2
 	strb r0, [r6]
-	ldr r0, _08072FE0 @ =gUnk_030035D0
+	ldr r0, _08072FE0 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08072FE4 @ =sub_08084B1C
 	str r0, [r1, #8]
@@ -137367,7 +137367,7 @@ _08072FB6:
 	str r0, [r4, #8]
 	movs r0, #2
 	strb r0, [r6]
-	ldr r0, _08072FE0 @ =gUnk_030035D0
+	ldr r0, _08072FE0 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08072FE4 @ =sub_08084B1C
 	str r0, [r1, #8]
@@ -137382,7 +137382,7 @@ _08072FD8:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08072FE0: .4byte gUnk_030035D0
+_08072FE0: .4byte gCurGameState
 _08072FE4: .4byte sub_08084B1C
 _08072FE8: .4byte gUnk_02023530
 _08072FEC: .4byte gUnk_082D88B8
@@ -138065,7 +138065,7 @@ sub_080734F8: @ 0x080734F8
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -138405,7 +138405,7 @@ sub_080737D8: @ 0x080737D8
 	mov r7, sb
 	mov r6, r8
 	push {r6, r7}
-	ldr r2, _080737FC @ =gUnk_030035D0
+	ldr r2, _080737FC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -138419,7 +138419,7 @@ sub_080737D8: @ 0x080737D8
 	adds r0, r0, r1
 	b _08073808
 	.align 2, 0
-_080737FC: .4byte gUnk_030035D0
+_080737FC: .4byte gCurGameState
 _08073800:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -138436,7 +138436,7 @@ _08073808:
 	cmp r0, #0
 	beq _08073822
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08073A68
 _08073822:
 	adds r0, r4, #0
@@ -138749,7 +138749,7 @@ sub_08073A74: @ 0x08073A74
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -138862,7 +138862,7 @@ _08073B60: .4byte 0x20000103
 	thumb_func_start sub_08073B64
 sub_08073B64: @ 0x08073B64
 	push {r4, lr}
-	ldr r2, _08073B80 @ =gUnk_030035D0
+	ldr r2, _08073B80 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -138876,7 +138876,7 @@ sub_08073B64: @ 0x08073B64
 	adds r0, r0, r1
 	b _08073B8C
 	.align 2, 0
-_08073B80: .4byte gUnk_030035D0
+_08073B80: .4byte gCurGameState
 _08073B84:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -138891,7 +138891,7 @@ _08073B8C:
 	cmp r0, #0
 	beq _08073BA2
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08073C8A
 _08073BA2:
 	ldr r0, _08073BCC @ =gUnk_03000510
@@ -139115,7 +139115,7 @@ sub_08073D2C: @ 0x08073D2C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -139314,7 +139314,7 @@ sub_08073ECC: @ 0x08073ECC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -139530,7 +139530,7 @@ sub_08074088: @ 0x08074088
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -139741,7 +139741,7 @@ sub_08074240: @ 0x08074240
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -139979,7 +139979,7 @@ sub_08074420: @ 0x08074420
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -140168,7 +140168,7 @@ _080745C0: .4byte gUnk_0203AD10
 	thumb_func_start sub_080745C4
 sub_080745C4: @ 0x080745C4
 	push {r4, lr}
-	ldr r0, _080745E0 @ =gUnk_030035D0
+	ldr r0, _080745E0 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -140182,7 +140182,7 @@ sub_080745C4: @ 0x080745C4
 	adds r0, r0, r1
 	b _080745EC
 	.align 2, 0
-_080745E0: .4byte gUnk_030035D0
+_080745E0: .4byte gCurGameState
 _080745E4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -140268,7 +140268,7 @@ _08074670: .4byte 0xFFFFFDFF
 sub_08074674: @ 0x08074674
 	push {r4, lr}
 	sub sp, #4
-	ldr r0, _08074694 @ =gUnk_030035D0
+	ldr r0, _08074694 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -140282,7 +140282,7 @@ sub_08074674: @ 0x08074674
 	adds r0, r0, r1
 	b _080746A0
 	.align 2, 0
-_08074694: .4byte gUnk_030035D0
+_08074694: .4byte gCurGameState
 _08074698:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -140377,7 +140377,7 @@ _0807473A:
 sub_08074744: @ 0x08074744
 	push {r4, lr}
 	sub sp, #4
-	ldr r0, _08074764 @ =gUnk_030035D0
+	ldr r0, _08074764 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -140391,7 +140391,7 @@ sub_08074744: @ 0x08074744
 	adds r0, r0, r1
 	b _08074770
 	.align 2, 0
-_08074764: .4byte gUnk_030035D0
+_08074764: .4byte gCurGameState
 _08074768:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -140523,7 +140523,7 @@ sub_08074860: @ 0x08074860
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -140633,7 +140633,7 @@ _0807494C: .4byte 0x20001003
 	thumb_func_start sub_08074950
 sub_08074950: @ 0x08074950
 	push {r4, lr}
-	ldr r0, _0807496C @ =gUnk_030035D0
+	ldr r0, _0807496C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -140647,7 +140647,7 @@ sub_08074950: @ 0x08074950
 	adds r0, r0, r1
 	b _08074978
 	.align 2, 0
-_0807496C: .4byte gUnk_030035D0
+_0807496C: .4byte gCurGameState
 _08074970:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -140828,7 +140828,7 @@ sub_08074AB0: @ 0x08074AB0
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -141000,7 +141000,7 @@ sub_08074C1C: @ 0x08074C1C
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x34
-	ldr r2, _08074C44 @ =gUnk_030035D0
+	ldr r2, _08074C44 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -141014,7 +141014,7 @@ sub_08074C1C: @ 0x08074C1C
 	adds r0, r0, r1
 	b _08074C50
 	.align 2, 0
-_08074C44: .4byte gUnk_030035D0
+_08074C44: .4byte gCurGameState
 _08074C48:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -141031,7 +141031,7 @@ _08074C50:
 	cmp r3, #0
 	beq _08074C6A
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0807528A
 _08074C6A:
 	adds r0, r7, #0
@@ -141835,7 +141835,7 @@ sub_0807529C: @ 0x0807529C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -141981,7 +141981,7 @@ sub_080753CC: @ 0x080753CC
 	sub sp, #0x14
 	movs r0, #0
 	mov r8, r0
-	ldr r2, _080753F8 @ =gUnk_030035D0
+	ldr r2, _080753F8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -141995,7 +141995,7 @@ sub_080753CC: @ 0x080753CC
 	adds r0, r0, r1
 	b _08075404
 	.align 2, 0
-_080753F8: .4byte gUnk_030035D0
+_080753F8: .4byte gCurGameState
 _080753FC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -142013,7 +142013,7 @@ _08075404:
 	cmp r0, #0
 	beq _08075422
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	bl _08075D96
 _08075422:
 	ldr r1, _08075468 @ =0xFFFFDBFE
@@ -143179,7 +143179,7 @@ sub_08075DB0: @ 0x08075DB0
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -143320,7 +143320,7 @@ sub_08075EDC: @ 0x08075EDC
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x14
-	ldr r2, _08075F04 @ =gUnk_030035D0
+	ldr r2, _08075F04 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -143334,7 +143334,7 @@ sub_08075EDC: @ 0x08075EDC
 	adds r0, r0, r1
 	b _08075F10
 	.align 2, 0
-_08075F04: .4byte gUnk_030035D0
+_08075F04: .4byte gCurGameState
 _08075F08:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -143353,7 +143353,7 @@ _08075F10:
 	cmp r0, #0
 	beq _08075F30
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	bl _08076A46
 _08075F30:
 	ldr r1, _08075F70 @ =0xFFFFDBFE
@@ -144722,7 +144722,7 @@ sub_08076A60: @ 0x08076A60
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -144862,7 +144862,7 @@ sub_08076B84: @ 0x08076B84
 	sub sp, #0x14
 	movs r0, #0
 	mov sl, r0
-	ldr r2, _08076BB0 @ =gUnk_030035D0
+	ldr r2, _08076BB0 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -144876,7 +144876,7 @@ sub_08076B84: @ 0x08076B84
 	adds r0, r0, r1
 	b _08076BBC
 	.align 2, 0
-_08076BB0: .4byte gUnk_030035D0
+_08076BB0: .4byte gCurGameState
 _08076BB4:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -144895,7 +144895,7 @@ _08076BBC:
 	cmp r0, #0
 	beq _08076BDC
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	bl _0807743A
 _08076BDC:
 	ldr r1, _08076C1C @ =0xFFFFDBFE
@@ -146001,7 +146001,7 @@ sub_08077454: @ 0x08077454
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -146138,7 +146138,7 @@ sub_08077574: @ 0x08077574
 	sub sp, #0x14
 	movs r0, #0
 	str r0, [sp, #4]
-	ldr r2, _080775A0 @ =gUnk_030035D0
+	ldr r2, _080775A0 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -146152,7 +146152,7 @@ sub_08077574: @ 0x08077574
 	adds r0, r0, r1
 	b _080775AC
 	.align 2, 0
-_080775A0: .4byte gUnk_030035D0
+_080775A0: .4byte gCurGameState
 _080775A4:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -146171,7 +146171,7 @@ _080775AC:
 	cmp r0, #0
 	beq _080775CA
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08077CB6
 _080775CA:
 	ldr r1, _08077608 @ =0xFFFFDBFE
@@ -147102,7 +147102,7 @@ sub_08077CD0: @ 0x08077CD0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -147189,7 +147189,7 @@ sub_08077D84: @ 0x08077D84
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #8
-	ldr r2, _08077DAC @ =gUnk_030035D0
+	ldr r2, _08077DAC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -147203,7 +147203,7 @@ sub_08077D84: @ 0x08077D84
 	adds r0, r0, r1
 	b _08077DB8
 	.align 2, 0
-_08077DAC: .4byte gUnk_030035D0
+_08077DAC: .4byte gCurGameState
 _08077DB0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -147222,7 +147222,7 @@ _08077DB8:
 	cmp r0, #0
 	beq _08077DD6
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0807824E
 _08077DD6:
 	ldr r2, _08077DE8 @ =0x00000103
@@ -147832,7 +147832,7 @@ sub_08078260: @ 0x08078260
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -147919,7 +147919,7 @@ sub_08078314: @ 0x08078314
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #8
-	ldr r2, _0807833C @ =gUnk_030035D0
+	ldr r2, _0807833C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -147933,7 +147933,7 @@ sub_08078314: @ 0x08078314
 	adds r0, r0, r1
 	b _08078348
 	.align 2, 0
-_0807833C: .4byte gUnk_030035D0
+_0807833C: .4byte gCurGameState
 _08078340:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -147952,7 +147952,7 @@ _08078348:
 	cmp r0, #0
 	beq _08078366
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080787DE
 _08078366:
 	ldr r2, _08078378 @ =0x00000103
@@ -148561,7 +148561,7 @@ sub_080787F0: @ 0x080787F0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -148652,7 +148652,7 @@ sub_080788AC: @ 0x080788AC
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #4
-	ldr r2, _080788D4 @ =gUnk_030035D0
+	ldr r2, _080788D4 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -148666,7 +148666,7 @@ sub_080788AC: @ 0x080788AC
 	adds r0, r0, r1
 	b _080788E0
 	.align 2, 0
-_080788D4: .4byte gUnk_030035D0
+_080788D4: .4byte gCurGameState
 _080788D8:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -148684,7 +148684,7 @@ _080788E0:
 	cmp r0, #0
 	beq _080788FC
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08078EEA
 _080788FC:
 	ldr r2, _08078944 @ =0x0000DBFE
@@ -149484,7 +149484,7 @@ sub_08078EFC: @ 0x08078EFC
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -150338,7 +150338,7 @@ sub_0807958C: @ 0x0807958C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -150524,7 +150524,7 @@ _08079710: .4byte gUnk_02022F50
 	thumb_func_start sub_08079714
 sub_08079714: @ 0x08079714
 	push {r4, r5, lr}
-	ldr r0, _08079730 @ =gUnk_030035D0
+	ldr r0, _08079730 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -150538,7 +150538,7 @@ sub_08079714: @ 0x08079714
 	adds r0, r0, r1
 	b _0807973C
 	.align 2, 0
-_08079730: .4byte gUnk_030035D0
+_08079730: .4byte gCurGameState
 _08079734:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -150727,7 +150727,7 @@ sub_0807988C: @ 0x0807988C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -150977,7 +150977,7 @@ _08079A98: .4byte gUnk_0203AD10
 sub_08079A9C: @ 0x08079A9C
 	push {r4, r5, lr}
 	sub sp, #4
-	ldr r0, _08079ABC @ =gUnk_030035D0
+	ldr r0, _08079ABC @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -150991,7 +150991,7 @@ sub_08079A9C: @ 0x08079A9C
 	adds r0, r0, r1
 	b _08079AC8
 	.align 2, 0
-_08079ABC: .4byte gUnk_030035D0
+_08079ABC: .4byte gCurGameState
 _08079AC0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -151192,7 +151192,7 @@ sub_08079C28: @ 0x08079C28
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -151339,7 +151339,7 @@ sub_08079D64: @ 0x08079D64
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #4
-	ldr r2, _08079D8C @ =gUnk_030035D0
+	ldr r2, _08079D8C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -151353,7 +151353,7 @@ sub_08079D64: @ 0x08079D64
 	adds r0, r0, r1
 	b _08079D98
 	.align 2, 0
-_08079D8C: .4byte gUnk_030035D0
+_08079D8C: .4byte gCurGameState
 _08079D90:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -151370,7 +151370,7 @@ _08079D98:
 	cmp r0, #0
 	beq _08079DB2
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0807A0FC
 _08079DB2:
 	movs r5, #0
@@ -151832,7 +151832,7 @@ sub_0807A10C: @ 0x0807A10C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -152009,7 +152009,7 @@ _0807A27C: .4byte gUnk_02022F50
 	thumb_func_start sub_0807A280
 sub_0807A280: @ 0x0807A280
 	push {r4, lr}
-	ldr r0, _0807A29C @ =gUnk_030035D0
+	ldr r0, _0807A29C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -152023,7 +152023,7 @@ sub_0807A280: @ 0x0807A280
 	adds r0, r0, r1
 	b _0807A2A8
 	.align 2, 0
-_0807A29C: .4byte gUnk_030035D0
+_0807A29C: .4byte gCurGameState
 _0807A2A0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -152205,7 +152205,7 @@ sub_0807A3E4: @ 0x0807A3E4
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -152333,7 +152333,7 @@ _0807A4F0: .4byte 0x30000043
 	thumb_func_start sub_0807A4F4
 sub_0807A4F4: @ 0x0807A4F4
 	push {r4, r5, r6, r7, lr}
-	ldr r0, _0807A510 @ =gUnk_030035D0
+	ldr r0, _0807A510 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -152347,7 +152347,7 @@ sub_0807A4F4: @ 0x0807A4F4
 	adds r0, r0, r1
 	b _0807A51C
 	.align 2, 0
-_0807A510: .4byte gUnk_030035D0
+_0807A510: .4byte gCurGameState
 _0807A514:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -152723,7 +152723,7 @@ sub_0807A7E8: @ 0x0807A7E8
 	str r1, [sp]
 	movs r1, #0x7c
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -153088,7 +153088,7 @@ _0807AAD0: .4byte gUnk_08351648
 sub_0807AAD4: @ 0x0807AAD4
 	push {r4, r5, r6, r7, lr}
 	sub sp, #0x28
-	ldr r0, _0807AAF4 @ =gUnk_030035D0
+	ldr r0, _0807AAF4 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -153102,7 +153102,7 @@ sub_0807AAD4: @ 0x0807AAD4
 	adds r0, r0, r1
 	b _0807AB00
 	.align 2, 0
-_0807AAF4: .4byte gUnk_030035D0
+_0807AAF4: .4byte gCurGameState
 _0807AAF8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -153337,13 +153337,13 @@ _0807ACCA:
 	movs r0, #0
 	strh r0, [r5, #4]
 	bl sub_0807AEF4
-	ldr r0, _0807ACDC @ =gUnk_030035D0
+	ldr r0, _0807ACDC @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0807ACE0 @ =sub_0807AEF4
 	str r0, [r1, #8]
 	b _0807AEE6
 	.align 2, 0
-_0807ACDC: .4byte gUnk_030035D0
+_0807ACDC: .4byte gCurGameState
 _0807ACE0: .4byte sub_0807AEF4
 _0807ACE4:
 	ldrb r4, [r6, #1]
@@ -153619,7 +153619,7 @@ _0807AEF0: .4byte 0xFFFFF800
 sub_0807AEF4: @ 0x0807AEF4
 	push {r4, r5, r6, r7, lr}
 	sub sp, #0x28
-	ldr r0, _0807AF14 @ =gUnk_030035D0
+	ldr r0, _0807AF14 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -153633,7 +153633,7 @@ sub_0807AEF4: @ 0x0807AEF4
 	adds r0, r0, r1
 	b _0807AF20
 	.align 2, 0
-_0807AF14: .4byte gUnk_030035D0
+_0807AF14: .4byte gCurGameState
 _0807AF18:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -154085,7 +154085,7 @@ _0807B27A:
 	rsbs r0, r0, #0
 	strh r0, [r1]
 _0807B28E:
-	ldr r0, _0807B2A0 @ =gUnk_030035D0
+	ldr r0, _0807B2A0 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0807B2A4 @ =sub_0807B2A8
 	str r0, [r1, #8]
@@ -154094,7 +154094,7 @@ _0807B28E:
 	bx r0
 	.align 2, 0
 _0807B29C: .4byte 0x0000FE36
-_0807B2A0: .4byte gUnk_030035D0
+_0807B2A0: .4byte gCurGameState
 _0807B2A4: .4byte sub_0807B2A8
 
 	thumb_func_start sub_0807B2A8
@@ -154105,7 +154105,7 @@ sub_0807B2A8: @ 0x0807B2A8
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x28
-	ldr r0, _0807B2D0 @ =gUnk_030035D0
+	ldr r0, _0807B2D0 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -154119,7 +154119,7 @@ sub_0807B2A8: @ 0x0807B2A8
 	adds r0, r0, r1
 	b _0807B2DC
 	.align 2, 0
-_0807B2D0: .4byte gUnk_030035D0
+_0807B2D0: .4byte gCurGameState
 _0807B2D4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -154554,7 +154554,7 @@ _0807B624:
 	lsls r0, r0, #2
 _0807B63A:
 	strh r0, [r1]
-	ldr r0, _0807B6B4 @ =gUnk_030035D0
+	ldr r0, _0807B6B4 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0807B6B8 @ =sub_0807B6D4
 	str r0, [r1, #8]
@@ -154618,7 +154618,7 @@ _0807B6AE:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0807B6B4: .4byte gUnk_030035D0
+_0807B6B4: .4byte gCurGameState
 _0807B6B8: .4byte sub_0807B6D4
 _0807B6BC: .4byte gUnk_02020EE0
 _0807B6C0: .4byte gUnk_0203AD3C
@@ -154631,7 +154631,7 @@ _0807B6D0: .4byte gUnk_0203AD10
 sub_0807B6D4: @ 0x0807B6D4
 	push {r4, r5, r6, lr}
 	sub sp, #0x28
-	ldr r0, _0807B6F4 @ =gUnk_030035D0
+	ldr r0, _0807B6F4 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -154645,7 +154645,7 @@ sub_0807B6D4: @ 0x0807B6D4
 	adds r0, r0, r1
 	b _0807B700
 	.align 2, 0
-_0807B6F4: .4byte gUnk_030035D0
+_0807B6F4: .4byte gCurGameState
 _0807B6F8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -155142,7 +155142,7 @@ sub_0807BAE0: @ 0x0807BAE0
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -155260,7 +155260,7 @@ _0807BBD2:
 	thumb_func_start sub_0807BBDC
 sub_0807BBDC: @ 0x0807BBDC
 	push {r4, r5, r6, lr}
-	ldr r2, _0807BBF8 @ =gUnk_030035D0
+	ldr r2, _0807BBF8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -155274,7 +155274,7 @@ sub_0807BBDC: @ 0x0807BBDC
 	adds r0, r0, r1
 	b _0807BC04
 	.align 2, 0
-_0807BBF8: .4byte gUnk_030035D0
+_0807BBF8: .4byte gCurGameState
 _0807BBFC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -155290,7 +155290,7 @@ _0807BC04:
 	cmp r0, #0
 	beq _0807BC1C
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0807BCD2
 _0807BC1C:
 	ldr r6, [r5, #0x70]
@@ -155408,7 +155408,7 @@ sub_0807BCE0: @ 0x0807BCE0
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -155694,7 +155694,7 @@ sub_0807BF2C: @ 0x0807BF2C
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -156393,7 +156393,7 @@ sub_0807C48C: @ 0x0807C48C
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -156665,7 +156665,7 @@ sub_0807C6C0: @ 0x0807C6C0
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -156990,7 +156990,7 @@ sub_0807C954: @ 0x0807C954
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -157337,7 +157337,7 @@ sub_0807CC14: @ 0x0807CC14
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -157586,7 +157586,7 @@ sub_0807CDFC: @ 0x0807CDFC
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -157837,7 +157837,7 @@ sub_0807CFE4: @ 0x0807CFE4
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -158208,7 +158208,7 @@ sub_0807D2D0: @ 0x0807D2D0
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -158454,7 +158454,7 @@ sub_0807D4B0: @ 0x0807D4B0
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -158702,7 +158702,7 @@ sub_0807D690: @ 0x0807D690
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -159358,7 +159358,7 @@ sub_0807DBCC: @ 0x0807DBCC
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -160079,7 +160079,7 @@ sub_0807E190: @ 0x0807E190
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -160252,7 +160252,7 @@ _0807E2F8: .4byte gUnk_02022F50
 	thumb_func_start sub_0807E2FC
 sub_0807E2FC: @ 0x0807E2FC
 	push {r4, r5, lr}
-	ldr r0, _0807E318 @ =gUnk_030035D0
+	ldr r0, _0807E318 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -160266,7 +160266,7 @@ sub_0807E2FC: @ 0x0807E2FC
 	adds r0, r0, r1
 	b _0807E324
 	.align 2, 0
-_0807E318: .4byte gUnk_030035D0
+_0807E318: .4byte gCurGameState
 _0807E31C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -160424,7 +160424,7 @@ sub_0807E430: @ 0x0807E430
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -160534,7 +160534,7 @@ _0807E514: .4byte 0x20008003
 	thumb_func_start sub_0807E518
 sub_0807E518: @ 0x0807E518
 	push {r4, r5, r6, r7, lr}
-	ldr r0, _0807E534 @ =gUnk_030035D0
+	ldr r0, _0807E534 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -160548,7 +160548,7 @@ sub_0807E518: @ 0x0807E518
 	adds r4, r0, r1
 	b _0807E540
 	.align 2, 0
-_0807E534: .4byte gUnk_030035D0
+_0807E534: .4byte gCurGameState
 _0807E538:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -160726,7 +160726,7 @@ sub_0807E66C: @ 0x0807E66C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -160926,7 +160926,7 @@ _0807E81C: .4byte gUnk_0203AD10
 sub_0807E820: @ 0x0807E820
 	push {r4, r5, lr}
 	sub sp, #4
-	ldr r2, _0807E840 @ =gUnk_030035D0
+	ldr r2, _0807E840 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -160940,7 +160940,7 @@ sub_0807E820: @ 0x0807E820
 	adds r0, r0, r1
 	b _0807E84C
 	.align 2, 0
-_0807E840: .4byte gUnk_030035D0
+_0807E840: .4byte gCurGameState
 _0807E844:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -160957,7 +160957,7 @@ _0807E84C:
 	cmp r3, #0
 	beq _0807E866
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0807EA6E
 _0807E866:
 	mov r1, ip
@@ -161243,7 +161243,7 @@ sub_0807EA78: @ 0x0807EA78
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -161394,7 +161394,7 @@ sub_0807EBAC: @ 0x0807EBAC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -161545,7 +161545,7 @@ sub_0807ECE0: @ 0x0807ECE0
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -161812,7 +161812,7 @@ sub_0807EF0C: @ 0x0807EF0C
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -162074,7 +162074,7 @@ sub_0807F128: @ 0x0807F128
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -162331,7 +162331,7 @@ sub_0807F344: @ 0x0807F344
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -162466,7 +162466,7 @@ _0807F468: .4byte 0x000001FD
 sub_0807F46C: @ 0x0807F46C
 	push {r4, r5, r6, r7, lr}
 	sub sp, #4
-	ldr r2, _0807F48C @ =gUnk_030035D0
+	ldr r2, _0807F48C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -162480,7 +162480,7 @@ sub_0807F46C: @ 0x0807F46C
 	adds r0, r0, r1
 	b _0807F498
 	.align 2, 0
-_0807F48C: .4byte gUnk_030035D0
+_0807F48C: .4byte gCurGameState
 _0807F490:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -162496,7 +162496,7 @@ _0807F498:
 	cmp r3, #0
 	beq _0807F4B0
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0807F718
 _0807F4B0:
 	ldr r0, [r6, #0x40]
@@ -162826,7 +162826,7 @@ sub_0807F720: @ 0x0807F720
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -162960,7 +162960,7 @@ _0807F83C: .4byte 0x30000043
 	thumb_func_start sub_0807F840
 sub_0807F840: @ 0x0807F840
 	push {r4, lr}
-	ldr r2, _0807F85C @ =gUnk_030035D0
+	ldr r2, _0807F85C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -162974,7 +162974,7 @@ sub_0807F840: @ 0x0807F840
 	adds r0, r0, r1
 	b _0807F868
 	.align 2, 0
-_0807F85C: .4byte gUnk_030035D0
+_0807F85C: .4byte gCurGameState
 _0807F860:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -162991,7 +162991,7 @@ _0807F868:
 	cmp r0, #0
 	beq _0807F882
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0807F9DE
 _0807F882:
 	ldr r0, _0807F8AC @ =gUnk_03000510
@@ -163190,7 +163190,7 @@ sub_0807F9EC: @ 0x0807F9EC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -163377,7 +163377,7 @@ _0807FB7C: .4byte gUnk_0203AD10
 sub_0807FB80: @ 0x0807FB80
 	push {r4, r5, lr}
 	sub sp, #4
-	ldr r2, _0807FBA0 @ =gUnk_030035D0
+	ldr r2, _0807FBA0 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -163392,7 +163392,7 @@ sub_0807FB80: @ 0x0807FB80
 	adds r0, r0, r1
 	b _0807FBAC
 	.align 2, 0
-_0807FBA0: .4byte gUnk_030035D0
+_0807FBA0: .4byte gCurGameState
 _0807FBA4:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -163408,7 +163408,7 @@ _0807FBAC:
 	cmp r3, #0
 	beq _0807FBC4
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0807FCCA
 _0807FBC4:
 	ldr r0, [r2, #0x40]
@@ -163566,7 +163566,7 @@ sub_0807FCD4: @ 0x0807FCD4
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -163681,7 +163681,7 @@ _0807FDC4: .4byte 0x30001043
 sub_0807FDC8: @ 0x0807FDC8
 	push {r4, r5, r6, lr}
 	sub sp, #4
-	ldr r0, _0807FDE8 @ =gUnk_030035D0
+	ldr r0, _0807FDE8 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -163695,7 +163695,7 @@ sub_0807FDC8: @ 0x0807FDC8
 	adds r0, r0, r1
 	b _0807FDF4
 	.align 2, 0
-_0807FDE8: .4byte gUnk_030035D0
+_0807FDE8: .4byte gCurGameState
 _0807FDEC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -163976,7 +163976,7 @@ sub_08080004: @ 0x08080004
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -164116,7 +164116,7 @@ _0808012C: .4byte 0x06010600
 sub_08080130: @ 0x08080130
 	push {r4, lr}
 	sub sp, #4
-	ldr r2, _08080150 @ =gUnk_030035D0
+	ldr r2, _08080150 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -164130,7 +164130,7 @@ sub_08080130: @ 0x08080130
 	adds r0, r0, r1
 	b _0808015C
 	.align 2, 0
-_08080150: .4byte gUnk_030035D0
+_08080150: .4byte gCurGameState
 _08080154:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -164146,7 +164146,7 @@ _0808015C:
 	cmp r0, #0
 	beq _08080174
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080802C2
 _08080174:
 	ldr r1, _080801A0 @ =0x00000103
@@ -164349,7 +164349,7 @@ sub_080802CC: @ 0x080802CC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -164556,7 +164556,7 @@ _08080498: .4byte gUnk_0203AD10
 sub_0808049C: @ 0x0808049C
 	push {r4, r5, lr}
 	sub sp, #4
-	ldr r2, _080804BC @ =gUnk_030035D0
+	ldr r2, _080804BC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -164570,7 +164570,7 @@ sub_0808049C: @ 0x0808049C
 	adds r0, r0, r1
 	b _080804C8
 	.align 2, 0
-_080804BC: .4byte gUnk_030035D0
+_080804BC: .4byte gCurGameState
 _080804C0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -164587,7 +164587,7 @@ _080804C8:
 	cmp r0, #0
 	beq _080804E2
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080806F2
 _080804E2:
 	ldr r0, [r3, #0x40]
@@ -164882,7 +164882,7 @@ sub_080806FC: @ 0x080806FC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -165057,7 +165057,7 @@ sub_08080870: @ 0x08080870
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x14
-	ldr r2, _08080898 @ =gUnk_030035D0
+	ldr r2, _08080898 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -165071,7 +165071,7 @@ sub_08080870: @ 0x08080870
 	adds r0, r0, r1
 	b _080808A4
 	.align 2, 0
-_08080898: .4byte gUnk_030035D0
+_08080898: .4byte gCurGameState
 _0808089C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -165087,7 +165087,7 @@ _080808A4:
 	cmp r0, #0
 	beq _080808BC
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08080E82
 _080808BC:
 	ldr r1, _080808F8 @ =0xFFFFDBFE
@@ -165865,7 +165865,7 @@ sub_08080E9C: @ 0x08080E9C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -166001,7 +166001,7 @@ sub_08080FBC: @ 0x08080FBC
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x10
-	ldr r2, _08080FE4 @ =gUnk_030035D0
+	ldr r2, _08080FE4 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -166015,7 +166015,7 @@ sub_08080FBC: @ 0x08080FBC
 	adds r0, r0, r1
 	b _08080FF0
 	.align 2, 0
-_08080FE4: .4byte gUnk_030035D0
+_08080FE4: .4byte gCurGameState
 _08080FE8:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -166034,7 +166034,7 @@ _08080FF0:
 	cmp r0, #0
 	beq _0808100E
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08081596
 _0808100E:
 	ldr r1, _08081048 @ =0xFFFFDBFE
@@ -166785,7 +166785,7 @@ sub_080815B0: @ 0x080815B0
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -166961,7 +166961,7 @@ _08081720: .4byte gUnk_02022F50
 	thumb_func_start sub_08081724
 sub_08081724: @ 0x08081724
 	push {r4, lr}
-	ldr r0, _08081740 @ =gUnk_030035D0
+	ldr r0, _08081740 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -166975,7 +166975,7 @@ sub_08081724: @ 0x08081724
 	adds r0, r0, r1
 	b _0808174C
 	.align 2, 0
-_08081740: .4byte gUnk_030035D0
+_08081740: .4byte gCurGameState
 _08081744:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -167146,7 +167146,7 @@ sub_08081864: @ 0x08081864
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -167432,7 +167432,7 @@ sub_08081ABC: @ 0x08081ABC
 	mov r6, sb
 	mov r5, r8
 	push {r5, r6, r7}
-	ldr r0, _08081AE0 @ =gUnk_030035D0
+	ldr r0, _08081AE0 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -167446,7 +167446,7 @@ sub_08081ABC: @ 0x08081ABC
 	adds r0, r0, r1
 	b _08081AEC
 	.align 2, 0
-_08081AE0: .4byte gUnk_030035D0
+_08081AE0: .4byte gCurGameState
 _08081AE4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -167946,7 +167946,7 @@ _08081EA2:
 	thumb_func_start sub_08081EB0
 sub_08081EB0: @ 0x08081EB0
 	push {r4, r5, r6, r7, lr}
-	ldr r0, _08081ECC @ =gUnk_030035D0
+	ldr r0, _08081ECC @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -167960,7 +167960,7 @@ sub_08081EB0: @ 0x08081EB0
 	adds r0, r0, r1
 	b _08081ED8
 	.align 2, 0
-_08081ECC: .4byte gUnk_030035D0
+_08081ECC: .4byte gCurGameState
 _08081ED0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -168303,7 +168303,7 @@ _08082164:
 	ldrb r0, [r1]
 	adds r0, #0x10
 	strb r0, [r1]
-	ldr r0, _08082184 @ =gUnk_030035D0
+	ldr r0, _08082184 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08082188 @ =sub_08081ABC
 	str r0, [r1, #8]
@@ -168312,7 +168312,7 @@ _08082164:
 	.align 2, 0
 _0808217C: .4byte gUnk_02023530
 _08082180: .4byte gUnk_082D88B8
-_08082184: .4byte gUnk_030035D0
+_08082184: .4byte gCurGameState
 _08082188: .4byte sub_08081ABC
 _0808218C:
 	adds r0, r4, #0
@@ -168607,7 +168607,7 @@ sub_08082380: @ 0x08082380
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r6, r0, #0
 	ldrh r1, [r6, #0x12]
 	movs r0, #0x10
@@ -168981,7 +168981,7 @@ _08082698: .4byte 0x0000025A
 	thumb_func_start sub_0808269C
 sub_0808269C: @ 0x0808269C
 	push {r4, lr}
-	ldr r0, _080826B8 @ =gUnk_030035D0
+	ldr r0, _080826B8 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -168995,7 +168995,7 @@ sub_0808269C: @ 0x0808269C
 	adds r0, r0, r1
 	b _080826C4
 	.align 2, 0
-_080826B8: .4byte gUnk_030035D0
+_080826B8: .4byte gCurGameState
 _080826BC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -169070,7 +169070,7 @@ _08082742:
 	thumb_func_start sub_08082748
 sub_08082748: @ 0x08082748
 	push {r4, r5, r6, r7, lr}
-	ldr r0, _08082764 @ =gUnk_030035D0
+	ldr r0, _08082764 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -169084,7 +169084,7 @@ sub_08082748: @ 0x08082748
 	adds r0, r0, r1
 	b _08082770
 	.align 2, 0
-_08082764: .4byte gUnk_030035D0
+_08082764: .4byte gCurGameState
 _08082768:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -169199,7 +169199,7 @@ _08082830:
 	lsls r1, r1, #4
 	orrs r0, r1
 	str r0, [r4, #8]
-	ldr r0, _0808285C @ =gUnk_030035D0
+	ldr r0, _0808285C @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08082860 @ =sub_0808269C
 	str r0, [r1, #8]
@@ -169208,7 +169208,7 @@ _08082830:
 	b _0808294A
 	.align 2, 0
 _08082858: .4byte 0x00000296
-_0808285C: .4byte gUnk_030035D0
+_0808285C: .4byte gCurGameState
 _08082860: .4byte sub_0808269C
 _08082864:
 	adds r1, r4, #0
@@ -169334,7 +169334,7 @@ _0808294A:
 	thumb_func_start sub_08082950
 sub_08082950: @ 0x08082950
 	push {r4, r5, r6, r7, lr}
-	ldr r0, _0808296C @ =gUnk_030035D0
+	ldr r0, _0808296C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -169348,7 +169348,7 @@ sub_08082950: @ 0x08082950
 	adds r0, r0, r1
 	b _08082978
 	.align 2, 0
-_0808296C: .4byte gUnk_030035D0
+_0808296C: .4byte gCurGameState
 _08082970:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -169435,7 +169435,7 @@ _080829EC:
 	lsls r1, r1, #4
 	orrs r0, r1
 	str r0, [r4, #8]
-	ldr r0, _08082A24 @ =gUnk_030035D0
+	ldr r0, _08082A24 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08082A28 @ =sub_0808269C
 	str r0, [r1, #8]
@@ -169443,7 +169443,7 @@ _080829EC:
 	bl sub_0806F8BC
 	b _08082B4A
 	.align 2, 0
-_08082A24: .4byte gUnk_030035D0
+_08082A24: .4byte gCurGameState
 _08082A28: .4byte sub_0808269C
 _08082A2C:
 	ldr r0, [r4, #8]
@@ -169611,7 +169611,7 @@ sub_08082B5C: @ 0x08082B5C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -169782,7 +169782,7 @@ _08082CC8: .4byte 0x06010600
 	thumb_func_start sub_08082CCC
 sub_08082CCC: @ 0x08082CCC
 	push {r4, lr}
-	ldr r0, _08082CE8 @ =gUnk_030035D0
+	ldr r0, _08082CE8 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -169796,7 +169796,7 @@ sub_08082CCC: @ 0x08082CCC
 	adds r0, r0, r1
 	b _08082CF4
 	.align 2, 0
-_08082CE8: .4byte gUnk_030035D0
+_08082CE8: .4byte gCurGameState
 _08082CEC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -169913,7 +169913,7 @@ sub_08082DB4: @ 0x08082DB4
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -170039,7 +170039,7 @@ _08082EB8: .4byte 0x00010003
 	thumb_func_start sub_08082EBC
 sub_08082EBC: @ 0x08082EBC
 	push {r4, r5, r6, lr}
-	ldr r0, _08082ED8 @ =gUnk_030035D0
+	ldr r0, _08082ED8 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -170053,7 +170053,7 @@ sub_08082EBC: @ 0x08082EBC
 	adds r0, r0, r1
 	b _08082EE4
 	.align 2, 0
-_08082ED8: .4byte gUnk_030035D0
+_08082ED8: .4byte gCurGameState
 _08082EDC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -170254,7 +170254,7 @@ sub_08083040: @ 0x08083040
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -170379,7 +170379,7 @@ _0808314C: .4byte gUnk_08350E04
 	thumb_func_start sub_08083150
 sub_08083150: @ 0x08083150
 	push {r4, r5, lr}
-	ldr r0, _0808316C @ =gUnk_030035D0
+	ldr r0, _0808316C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -170393,7 +170393,7 @@ sub_08083150: @ 0x08083150
 	adds r0, r0, r1
 	b _08083178
 	.align 2, 0
-_0808316C: .4byte gUnk_030035D0
+_0808316C: .4byte gCurGameState
 _08083170:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -170587,7 +170587,7 @@ _080832CE:
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0xc
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -170804,7 +170804,7 @@ _08083490: .4byte gUnk_0203AD20
 sub_08083494: @ 0x08083494
 	push {r4, r5, r6, lr}
 	sub sp, #0x28
-	ldr r0, _080834B4 @ =gUnk_030035D0
+	ldr r0, _080834B4 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -170818,7 +170818,7 @@ sub_08083494: @ 0x08083494
 	adds r0, r0, r1
 	b _080834C0
 	.align 2, 0
-_080834B4: .4byte gUnk_030035D0
+_080834B4: .4byte gCurGameState
 _080834B8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -171365,7 +171365,7 @@ sub_080838DC: @ 0x080838DC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -171620,7 +171620,7 @@ sub_08083B04: @ 0x08083B04
 	mov r6, r8
 	push {r6, r7}
 	sub sp, #4
-	ldr r0, _08083B28 @ =gUnk_030035D0
+	ldr r0, _08083B28 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -171634,7 +171634,7 @@ sub_08083B04: @ 0x08083B04
 	adds r0, r0, r1
 	b _08083B34
 	.align 2, 0
-_08083B28: .4byte gUnk_030035D0
+_08083B28: .4byte gCurGameState
 _08083B2C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -172222,7 +172222,7 @@ sub_08083FC0: @ 0x08083FC0
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -172337,7 +172337,7 @@ _080840B4: .4byte 0x20001843
 	thumb_func_start sub_080840B8
 sub_080840B8: @ 0x080840B8
 	push {r4, r5, lr}
-	ldr r0, _080840D4 @ =gUnk_030035D0
+	ldr r0, _080840D4 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -172351,7 +172351,7 @@ sub_080840B8: @ 0x080840B8
 	adds r0, r0, r1
 	b _080840E0
 	.align 2, 0
-_080840D4: .4byte gUnk_030035D0
+_080840D4: .4byte gCurGameState
 _080840D8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -172457,7 +172457,7 @@ sub_08084188: @ 0x08084188
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -172572,7 +172572,7 @@ _0808427C: .4byte 0x20000043
 	thumb_func_start sub_08084280
 sub_08084280: @ 0x08084280
 	push {r4, lr}
-	ldr r0, _0808429C @ =gUnk_030035D0
+	ldr r0, _0808429C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -172586,7 +172586,7 @@ sub_08084280: @ 0x08084280
 	adds r0, r0, r1
 	b _080842A8
 	.align 2, 0
-_0808429C: .4byte gUnk_030035D0
+_0808429C: .4byte gCurGameState
 _080842A0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -172728,7 +172728,7 @@ sub_08084398: @ 0x08084398
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -172916,7 +172916,7 @@ _08084520: .4byte gUnk_02022F50
 	thumb_func_start sub_08084524
 sub_08084524: @ 0x08084524
 	push {r4, lr}
-	ldr r0, _08084540 @ =gUnk_030035D0
+	ldr r0, _08084540 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -172930,7 +172930,7 @@ sub_08084524: @ 0x08084524
 	adds r0, r0, r1
 	b _0808454C
 	.align 2, 0
-_08084540: .4byte gUnk_030035D0
+_08084540: .4byte gCurGameState
 _08084544:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -173103,7 +173103,7 @@ sub_0808466C: @ 0x0808466C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -173381,7 +173381,7 @@ _080848C0: .4byte gUnk_02022F50
 	thumb_func_start sub_080848C4
 sub_080848C4: @ 0x080848C4
 	push {r4, lr}
-	ldr r0, _080848E0 @ =gUnk_030035D0
+	ldr r0, _080848E0 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -173395,7 +173395,7 @@ sub_080848C4: @ 0x080848C4
 	adds r4, r0, r1
 	b _080848EC
 	.align 2, 0
-_080848E0: .4byte gUnk_030035D0
+_080848E0: .4byte gCurGameState
 _080848E4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -173476,7 +173476,7 @@ sub_08084968: @ 0x08084968
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -173562,7 +173562,7 @@ _08084A1C: .4byte gUnk_03000510
 	thumb_func_start sub_08084A20
 sub_08084A20: @ 0x08084A20
 	push {r4, r5, lr}
-	ldr r0, _08084A3C @ =gUnk_030035D0
+	ldr r0, _08084A3C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -173576,7 +173576,7 @@ sub_08084A20: @ 0x08084A20
 	adds r0, r0, r1
 	b _08084A48
 	.align 2, 0
-_08084A3C: .4byte gUnk_030035D0
+_08084A3C: .4byte gCurGameState
 _08084A40:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -173699,7 +173699,7 @@ _08084B18: .4byte gUnk_0203AD3C
 	thumb_func_start sub_08084B1C
 sub_08084B1C: @ 0x08084B1C
 	push {r4, lr}
-	ldr r0, _08084B38 @ =gUnk_030035D0
+	ldr r0, _08084B38 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -173713,7 +173713,7 @@ sub_08084B1C: @ 0x08084B1C
 	adds r4, r0, r1
 	b _08084B44
 	.align 2, 0
-_08084B38: .4byte gUnk_030035D0
+_08084B38: .4byte gCurGameState
 _08084B3C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -174504,7 +174504,7 @@ _080850C4: .4byte gUnk_0203AD3C
 	thumb_func_start sub_080850C8
 sub_080850C8: @ 0x080850C8
 	push {r4, r5, lr}
-	ldr r0, _080850E4 @ =gUnk_030035D0
+	ldr r0, _080850E4 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -174518,7 +174518,7 @@ sub_080850C8: @ 0x080850C8
 	adds r0, r0, r1
 	b _080850F0
 	.align 2, 0
-_080850E4: .4byte gUnk_030035D0
+_080850E4: .4byte gCurGameState
 _080850E8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -174587,20 +174587,20 @@ _08085164:
 	ldrsh r0, [r5, r1]
 	cmp r0, #0
 	bne _08085174
-	ldr r0, _0808517C @ =gUnk_030035D0
+	ldr r0, _0808517C @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _08085174:
 	pop {r4, r5}
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0808517C: .4byte gUnk_030035D0
+_0808517C: .4byte gCurGameState
 
 	thumb_func_start sub_08085180
 sub_08085180: @ 0x08085180
 	push {r4, r5, lr}
-	ldr r2, _080851A0 @ =gUnk_030035D0
+	ldr r2, _080851A0 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -174615,7 +174615,7 @@ sub_08085180: @ 0x08085180
 	adds r0, r0, r1
 	b _080851AC
 	.align 2, 0
-_080851A0: .4byte gUnk_030035D0
+_080851A0: .4byte gCurGameState
 _080851A4:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -174659,7 +174659,7 @@ _080851E6:
 	cmp r0, r1
 	beq _08085200
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08085204
 	.align 2, 0
 _080851FC: .4byte gUnk_03000510
@@ -174690,7 +174690,7 @@ sub_0808520C: @ 0x0808520C
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -174752,7 +174752,7 @@ _0808529C:
 	thumb_func_start sub_080852A4
 sub_080852A4: @ 0x080852A4
 	push {r4, r5, lr}
-	ldr r2, _080852C4 @ =gUnk_030035D0
+	ldr r2, _080852C4 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -174767,7 +174767,7 @@ sub_080852A4: @ 0x080852A4
 	adds r0, r0, r1
 	b _080852D0
 	.align 2, 0
-_080852C4: .4byte gUnk_030035D0
+_080852C4: .4byte gCurGameState
 _080852C8:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -174783,7 +174783,7 @@ _080852D0:
 	cmp r0, #0
 	beq _080852E8
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808531E
 _080852E8:
 	cmp r1, #0
@@ -174812,7 +174812,7 @@ _0808530C:
 	cmp r0, #0
 	bne _0808531E
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 _0808531E:
 	pop {r4, r5}
 	pop {r0}
@@ -174863,7 +174863,7 @@ sub_08085328: @ 0x08085328
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -174947,7 +174947,7 @@ sub_080853C8: @ 0x080853C8
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -174988,7 +174988,7 @@ _08085464: .4byte 0x02800808
 	thumb_func_start sub_08085468
 sub_08085468: @ 0x08085468
 	push {r4, r5, lr}
-	ldr r2, _08085488 @ =gUnk_030035D0
+	ldr r2, _08085488 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -175003,7 +175003,7 @@ sub_08085468: @ 0x08085468
 	adds r0, r0, r1
 	b _08085494
 	.align 2, 0
-_08085488: .4byte gUnk_030035D0
+_08085488: .4byte gCurGameState
 _0808548C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -175046,7 +175046,7 @@ _080854C0:
 	bne _080854DC
 _080854D6:
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 _080854DC:
 	pop {r4, r5}
 	pop {r0}
@@ -175060,7 +175060,7 @@ sub_080854E8: @ 0x080854E8
 	mov r7, sb
 	mov r6, r8
 	push {r6, r7}
-	ldr r2, _0808550C @ =gUnk_030035D0
+	ldr r2, _0808550C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -175075,7 +175075,7 @@ sub_080854E8: @ 0x080854E8
 	adds r0, r0, r1
 	b _08085518
 	.align 2, 0
-_0808550C: .4byte gUnk_030035D0
+_0808550C: .4byte gCurGameState
 _08085510:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -175112,7 +175112,7 @@ _08085546:
 	cmp r0, #0x78
 	ble _0808555C
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080856BE
 	.align 2, 0
 _08085558: .4byte gUnk_03000510
@@ -175318,7 +175318,7 @@ _080856F0: .4byte 0x3C6EF35F
 	thumb_func_start sub_080856F4
 sub_080856F4: @ 0x080856F4
 	push {r4, r5, r6, lr}
-	ldr r2, _08085714 @ =gUnk_030035D0
+	ldr r2, _08085714 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -175333,7 +175333,7 @@ sub_080856F4: @ 0x080856F4
 	adds r0, r0, r1
 	b _08085720
 	.align 2, 0
-_08085714: .4byte gUnk_030035D0
+_08085714: .4byte gCurGameState
 _08085718:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -175349,7 +175349,7 @@ _08085720:
 	cmp r0, #0
 	beq _08085738
 	ldr r0, [r6]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808579A
 _08085738:
 	cmp r4, #0
@@ -175402,7 +175402,7 @@ _0808578C:
 	cmp r0, #0
 	bne _0808579A
 	ldr r0, [r6]
-	bl sub_08152C3C
+	bl DestroyState
 _0808579A:
 	pop {r4, r5, r6}
 	pop {r0}
@@ -175420,7 +175420,7 @@ sub_080857A0: @ 0x080857A0
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -175490,7 +175490,7 @@ _08085830: .4byte gUnk_08351648
 	thumb_func_start sub_08085834
 sub_08085834: @ 0x08085834
 	push {r4, r5, lr}
-	ldr r2, _08085854 @ =gUnk_030035D0
+	ldr r2, _08085854 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -175505,7 +175505,7 @@ sub_08085834: @ 0x08085834
 	adds r0, r0, r1
 	b _08085860
 	.align 2, 0
-_08085854: .4byte gUnk_030035D0
+_08085854: .4byte gCurGameState
 _08085858:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -175591,7 +175591,7 @@ _080858F0:
 	bne _08085902
 _080858FA:
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08085906
 _08085902:
 	subs r0, r1, #1
@@ -175690,7 +175690,7 @@ _080859B0: .4byte gUnk_0203AD3C
 	thumb_func_start sub_080859B4
 sub_080859B4: @ 0x080859B4
 	push {r4, lr}
-	ldr r0, _080859D0 @ =gUnk_030035D0
+	ldr r0, _080859D0 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -175704,7 +175704,7 @@ sub_080859B4: @ 0x080859B4
 	adds r4, r0, r1
 	b _080859DC
 	.align 2, 0
-_080859D0: .4byte gUnk_030035D0
+_080859D0: .4byte gCurGameState
 _080859D4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -175738,15 +175738,15 @@ _080859DC:
 	ldr r0, [r2]
 	cmp r0, r1
 	beq _08085A30
-	ldr r0, _08085A2C @ =gUnk_030035D0
+	ldr r0, _08085A2C @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08085A48
 	.align 2, 0
 _08085A20: .4byte gUnk_03000510
 _08085A24: .4byte gUnk_02023530
 _08085A28: .4byte 0x0000065E
-_08085A2C: .4byte gUnk_030035D0
+_08085A2C: .4byte gCurGameState
 _08085A30:
 	ldrh r0, [r4, #2]
 	subs r0, #1
@@ -175756,22 +175756,22 @@ _08085A30:
 	str r0, [r2]
 	cmp r0, #0
 	bne _08085A48
-	ldr r0, _08085A50 @ =gUnk_030035D0
+	ldr r0, _08085A50 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _08085A48:
 	pop {r4}
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08085A50: .4byte gUnk_030035D0
+_08085A50: .4byte gCurGameState
 
 	thumb_func_start sub_08085A54
 sub_08085A54: @ 0x08085A54
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r0, _08085A74 @ =gUnk_030035D0
+	ldr r0, _08085A74 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -175785,7 +175785,7 @@ sub_08085A54: @ 0x08085A54
 	adds r0, r0, r1
 	b _08085A80
 	.align 2, 0
-_08085A74: .4byte gUnk_030035D0
+_08085A74: .4byte gCurGameState
 _08085A78:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -175962,13 +175962,13 @@ _08085BAC:
 	movs r1, #0xc0
 	lsls r1, r1, #2
 	strh r1, [r0]
-	ldr r0, _08085BE0 @ =gUnk_030035D0
+	ldr r0, _08085BE0 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08085C24
 	.align 2, 0
 _08085BDC: .4byte 0x00000664
-_08085BE0: .4byte gUnk_030035D0
+_08085BE0: .4byte gCurGameState
 _08085BE4:
 	adds r0, r7, #0
 	adds r0, #0xd4
@@ -175998,9 +175998,9 @@ _08085BE4:
 	movs r1, #0xc0
 	lsls r1, r1, #2
 	strh r1, [r0]
-	ldr r0, _08085C34 @ =gUnk_030035D0
+	ldr r0, _08085C34 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _08085C24:
 	pop {r3}
 	mov r8, r3
@@ -176009,12 +176009,12 @@ _08085C24:
 	bx r0
 	.align 2, 0
 _08085C30: .4byte 0x00000664
-_08085C34: .4byte gUnk_030035D0
+_08085C34: .4byte gCurGameState
 
 	thumb_func_start sub_08085C38
 sub_08085C38: @ 0x08085C38
 	push {r4, r5, lr}
-	ldr r2, _08085C58 @ =gUnk_030035D0
+	ldr r2, _08085C58 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -176029,7 +176029,7 @@ sub_08085C38: @ 0x08085C38
 	adds r0, r0, r1
 	b _08085C64
 	.align 2, 0
-_08085C58: .4byte gUnk_030035D0
+_08085C58: .4byte gCurGameState
 _08085C5C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -176100,7 +176100,7 @@ _08085CC8:
 	b _08085CE2
 _08085CDC:
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 _08085CE2:
 	pop {r4, r5}
 	pop {r0}
@@ -176134,7 +176134,7 @@ _08085D0C:
 	str r1, [sp]
 	movs r1, #0xc
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -176310,7 +176310,7 @@ sub_08085E60: @ 0x08085E60
 	mov r6, r8
 	push {r6, r7}
 	sub sp, #0x28
-	ldr r2, _08085E88 @ =gUnk_030035D0
+	ldr r2, _08085E88 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -176325,7 +176325,7 @@ sub_08085E60: @ 0x08085E60
 	adds r0, r0, r1
 	b _08085E94
 	.align 2, 0
-_08085E88: .4byte gUnk_030035D0
+_08085E88: .4byte gCurGameState
 _08085E8C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -176391,9 +176391,9 @@ _08085EE8:
 _08085EFE:
 	adds r0, r4, #0
 	bl sub_08085D74
-	ldr r0, _08085F24 @ =gUnk_030035D0
+	ldr r0, _08085F24 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08086096
 	.align 2, 0
 _08085F10: .4byte gUnk_0203AD44
@@ -176401,7 +176401,7 @@ _08085F14: .4byte gUnk_02020EE0
 _08085F18: .4byte gUnk_02026D50
 _08085F1C: .4byte gUnk_02023530
 _08085F20: .4byte 0x0000065E
-_08085F24: .4byte gUnk_030035D0
+_08085F24: .4byte gCurGameState
 _08085F28:
 	ldr r0, _08085FB4 @ =gUnk_03000524
 	ldrb r0, [r0]
@@ -176473,7 +176473,7 @@ _08085F78:
 _08085FA8:
 	mov r1, sb
 	ldr r0, [r1]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08086096
 	.align 2, 0
 _08085FB4: .4byte gUnk_03000524
@@ -176613,7 +176613,7 @@ sub_080860A8: @ 0x080860A8
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -176718,7 +176718,7 @@ _08086190: .4byte 0x0000E0FF
 	thumb_func_start sub_08086194
 sub_08086194: @ 0x08086194
 	push {r4, r5, r6, lr}
-	ldr r0, _080861B0 @ =gUnk_030035D0
+	ldr r0, _080861B0 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -176732,7 +176732,7 @@ sub_08086194: @ 0x08086194
 	adds r0, r0, r1
 	b _080861BC
 	.align 2, 0
-_080861B0: .4byte gUnk_030035D0
+_080861B0: .4byte gCurGameState
 _080861B4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -176776,9 +176776,9 @@ _08086200:
 	ldrb r0, [r4, #1]
 	cmp r0, #0
 	bne _0808620E
-	ldr r0, _08086264 @ =gUnk_030035D0
+	ldr r0, _08086264 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _0808620E:
 	ldr r2, _08086258 @ =gUnk_02020EE0
 	ldr r0, _0808625C @ =gUnk_0203AD3C
@@ -176820,7 +176820,7 @@ _0808620E:
 _08086258: .4byte gUnk_02020EE0
 _0808625C: .4byte gUnk_0203AD3C
 _08086260: .4byte gUnk_03002440
-_08086264: .4byte gUnk_030035D0
+_08086264: .4byte gCurGameState
 _08086268: .4byte gDispCnt
 _0808626C: .4byte 0x0000E0FF
 _08086270: .4byte 0x00000396
@@ -176990,7 +176990,7 @@ _080863BC: .4byte 0x0000FDFF
 sub_080863C0: @ 0x080863C0
 	push {r4, r5, lr}
 	sub sp, #0x28
-	ldr r0, _080863E0 @ =gUnk_030035D0
+	ldr r0, _080863E0 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -177004,7 +177004,7 @@ sub_080863C0: @ 0x080863C0
 	adds r0, r0, r1
 	b _080863EC
 	.align 2, 0
-_080863E0: .4byte gUnk_030035D0
+_080863E0: .4byte gCurGameState
 _080863E4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -177124,9 +177124,9 @@ _080864AE:
 	cmp r0, #0x35
 	bne _080864D6
 _080864CE:
-	ldr r0, _080864E4 @ =gUnk_030035D0
+	ldr r0, _080864E4 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _080864D6:
 	add sp, #0x28
 	pop {r4, r5}
@@ -177134,12 +177134,12 @@ _080864D6:
 	bx r0
 	.align 2, 0
 _080864E0: .4byte 0x00000103
-_080864E4: .4byte gUnk_030035D0
+_080864E4: .4byte gCurGameState
 
 	thumb_func_start sub_080864E8
 sub_080864E8: @ 0x080864E8
 	push {r4, lr}
-	ldr r0, _08086504 @ =gUnk_030035D0
+	ldr r0, _08086504 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -177153,7 +177153,7 @@ sub_080864E8: @ 0x080864E8
 	adds r0, r0, r1
 	b _08086510
 	.align 2, 0
-_08086504: .4byte gUnk_030035D0
+_08086504: .4byte gCurGameState
 _08086508:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -177255,20 +177255,20 @@ _080865CC:
 	cmp r0, #0x36
 	beq _080865DE
 _080865D6:
-	ldr r0, _080865E4 @ =gUnk_030035D0
+	ldr r0, _080865E4 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _080865DE:
 	pop {r4}
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080865E4: .4byte gUnk_030035D0
+_080865E4: .4byte gCurGameState
 
 	thumb_func_start sub_080865E8
 sub_080865E8: @ 0x080865E8
 	push {r4, r5, r6, lr}
-	ldr r2, _08086608 @ =gUnk_030035D0
+	ldr r2, _08086608 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -177283,7 +177283,7 @@ sub_080865E8: @ 0x080865E8
 	adds r0, r0, r1
 	b _08086614
 	.align 2, 0
-_08086608: .4byte gUnk_030035D0
+_08086608: .4byte gCurGameState
 _0808660C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -177303,7 +177303,7 @@ _08086614:
 	ands r3, r0
 	str r3, [r4, #8]
 	ldr r0, [r6]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808667C
 	.align 2, 0
 _08086634: .4byte 0x01001000
@@ -177340,7 +177340,7 @@ _08086662:
 	ands r0, r1
 	str r0, [r4, #8]
 	ldr r0, [r6]
-	bl sub_08152C3C
+	bl DestroyState
 _0808667C:
 	pop {r4, r5, r6}
 	pop {r0}
@@ -177352,7 +177352,7 @@ _08086688: .4byte 0xFEFFFFFF
 	thumb_func_start sub_0808668C
 sub_0808668C: @ 0x0808668C
 	push {r4, r5, lr}
-	ldr r2, _080866AC @ =gUnk_030035D0
+	ldr r2, _080866AC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -177367,7 +177367,7 @@ sub_0808668C: @ 0x0808668C
 	adds r0, r0, r1
 	b _080866B8
 	.align 2, 0
-_080866AC: .4byte gUnk_030035D0
+_080866AC: .4byte gCurGameState
 _080866B0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -177382,7 +177382,7 @@ _080866B8:
 	cmp r0, #0
 	beq _080866CE
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808670E
 _080866CE:
 	cmp r4, #0
@@ -177416,7 +177416,7 @@ _080866F4:
 	ands r0, r1
 	str r0, [r4, #0x5c]
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 _0808670E:
 	pop {r4, r5}
 	pop {r0}
@@ -177437,7 +177437,7 @@ sub_0808671C: @ 0x0808671C
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -177530,7 +177530,7 @@ _080867E0: .4byte 0x00003FFF
 	thumb_func_start sub_080867E4
 sub_080867E4: @ 0x080867E4
 	push {r4, r5, r6, lr}
-	ldr r2, _08086800 @ =gUnk_030035D0
+	ldr r2, _08086800 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -177544,7 +177544,7 @@ sub_080867E4: @ 0x080867E4
 	adds r0, r0, r1
 	b _0808680C
 	.align 2, 0
-_08086800: .4byte gUnk_030035D0
+_08086800: .4byte gCurGameState
 _08086804:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -177560,7 +177560,7 @@ _0808680C:
 	cmp r0, #0
 	beq _08086824
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080868BC
 _08086824:
 	movs r0, #5
@@ -177635,9 +177635,9 @@ _08086886:
 	bne _080868BC
 	movs r0, #2
 	strh r0, [r6]
-	ldr r0, _080868D0 @ =gUnk_030035D0
+	ldr r0, _080868D0 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _080868BC:
 	pop {r4, r5, r6}
 	pop {r0}
@@ -177646,7 +177646,7 @@ _080868BC:
 _080868C4: .4byte gUnk_02020EE0
 _080868C8: .4byte gUnk_0203AD3C
 _080868CC: .4byte gUnk_03000510
-_080868D0: .4byte gUnk_030035D0
+_080868D0: .4byte gCurGameState
 
 	thumb_func_start sub_080868D4
 sub_080868D4: @ 0x080868D4
@@ -177716,7 +177716,7 @@ sub_08086938: @ 0x08086938
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -177902,7 +177902,7 @@ _08086A9C:
 	thumb_func_start sub_08086AC0
 sub_08086AC0: @ 0x08086AC0
 	push {r4, r5, lr}
-	ldr r2, _08086AE0 @ =gUnk_030035D0
+	ldr r2, _08086AE0 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -177917,7 +177917,7 @@ sub_08086AC0: @ 0x08086AC0
 	adds r3, r0, r1
 	b _08086AEC
 	.align 2, 0
-_08086AE0: .4byte gUnk_030035D0
+_08086AE0: .4byte gCurGameState
 _08086AE4:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -177932,7 +177932,7 @@ _08086AEC:
 	cmp r0, #0
 	beq _08086B02
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08086B36
 _08086B02:
 	ldr r0, _08086B3C @ =gUnk_03000510
@@ -177959,7 +177959,7 @@ _08086B02:
 	movs r0, #2
 	strh r0, [r3]
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 _08086B36:
 	pop {r4, r5}
 	pop {r0}
@@ -178123,7 +178123,7 @@ sub_08086C48: @ 0x08086C48
 	str r1, [sp]
 	movs r1, #0xc
 	movs r3, #0xc
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -178280,7 +178280,7 @@ _08086D9C:
 	thumb_func_start sub_08086DAC
 sub_08086DAC: @ 0x08086DAC
 	push {r4, lr}
-	ldr r0, _08086DC8 @ =gUnk_030035D0
+	ldr r0, _08086DC8 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -178294,7 +178294,7 @@ sub_08086DAC: @ 0x08086DAC
 	adds r4, r0, r1
 	b _08086DD4
 	.align 2, 0
-_08086DC8: .4byte gUnk_030035D0
+_08086DC8: .4byte gCurGameState
 _08086DCC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -178343,9 +178343,9 @@ _08086DD4:
 	adds r0, r2, #0
 	bl m4aSongNumStart
 _08086E2A:
-	ldr r0, _08086E4C @ =gUnk_030035D0
+	ldr r0, _08086E4C @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _08086E32:
 	pop {r4}
 	pop {r0}
@@ -178356,12 +178356,12 @@ _08086E3C: .4byte gUnk_0203AD3C
 _08086E40: .4byte gUnk_02023530
 _08086E44: .4byte 0x0000065E
 _08086E48: .4byte gUnk_0203AD20
-_08086E4C: .4byte gUnk_030035D0
+_08086E4C: .4byte gCurGameState
 
 	thumb_func_start sub_08086E50
 sub_08086E50: @ 0x08086E50
 	push {r4, r5, r6, lr}
-	ldr r0, _08086E6C @ =gUnk_030035D0
+	ldr r0, _08086E6C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -178375,7 +178375,7 @@ sub_08086E50: @ 0x08086E50
 	adds r1, r0, r1
 	b _08086E78
 	.align 2, 0
-_08086E6C: .4byte gUnk_030035D0
+_08086E6C: .4byte gCurGameState
 _08086E70:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -178496,9 +178496,9 @@ _08086F36:
 	orrs r0, r1
 	str r0, [r4, #8]
 _08086F5E:
-	ldr r0, _08086F94 @ =gUnk_030035D0
+	ldr r0, _08086F94 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _08086F66:
 	pop {r4, r5, r6}
 	pop {r0}
@@ -178514,7 +178514,7 @@ _08086F84: .4byte 0x00000BD8
 _08086F88: .4byte gUnk_0203AD10
 _08086F8C: .4byte 0x0000017B
 _08086F90: .4byte gUnk_08350E58
-_08086F94: .4byte gUnk_030035D0
+_08086F94: .4byte gCurGameState
 
 	thumb_func_start sub_08086F98
 sub_08086F98: @ 0x08086F98
@@ -179526,7 +179526,7 @@ sub_08087770: @ 0x08087770
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r2, _08087794 @ =gUnk_030035D0
+	ldr r2, _08087794 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -179541,7 +179541,7 @@ sub_08087770: @ 0x08087770
 	adds r1, r0, r1
 	b _080877A0
 	.align 2, 0
-_08087794: .4byte gUnk_030035D0
+_08087794: .4byte gCurGameState
 _08087798:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -179595,7 +179595,7 @@ _080877F0:
 	bne _080877FC
 	mov r4, r8
 	ldr r0, [r4]
-	bl sub_08152C3C
+	bl DestroyState
 _080877FC:
 	pop {r3}
 	mov r8, r3
@@ -179619,7 +179619,7 @@ sub_0808781C: @ 0x0808781C
 	sub sp, #0xc
 	movs r0, #0
 	mov sb, r0
-	ldr r2, _08087848 @ =gUnk_030035D0
+	ldr r2, _08087848 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -179633,7 +179633,7 @@ sub_0808781C: @ 0x0808781C
 	adds r0, r0, r1
 	b _08087854
 	.align 2, 0
-_08087848: .4byte gUnk_030035D0
+_08087848: .4byte gCurGameState
 _0808784C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -179688,9 +179688,9 @@ _080878A0:
 _080878AA:
 	cmp r5, #0
 	bne _080878D0
-	ldr r2, _080878CC @ =gUnk_030035D0
+	ldr r2, _080878CC @ =gCurGameState
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08087A68
 	.align 2, 0
 _080878B8: .4byte gUnk_0203AD44
@@ -179698,7 +179698,7 @@ _080878BC: .4byte gUnk_02020EE0
 _080878C0: .4byte gUnk_02026D50
 _080878C4: .4byte gUnk_02023530
 _080878C8: .4byte 0x0000065E
-_080878CC: .4byte gUnk_030035D0
+_080878CC: .4byte gCurGameState
 _080878D0:
 	movs r0, #0
 	mov r8, r0
@@ -179927,7 +179927,7 @@ sub_08087A78: @ 0x08087A78
 	mov r7, sb
 	mov r6, r8
 	push {r6, r7}
-	ldr r2, _08087A9C @ =gUnk_030035D0
+	ldr r2, _08087A9C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -179942,7 +179942,7 @@ sub_08087A78: @ 0x08087A78
 	adds r0, r0, r1
 	b _08087AA8
 	.align 2, 0
-_08087A9C: .4byte gUnk_030035D0
+_08087A9C: .4byte gCurGameState
 _08087AA0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -179998,7 +179998,7 @@ _08087AFC:
 	bne _08087B20
 	mov r1, sb
 	ldr r0, [r1]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08087B42
 	.align 2, 0
 _08087B0C: .4byte gUnk_0203AD44
@@ -180019,7 +180019,7 @@ _08087B20:
 	bl sub_080027A8
 	movs r0, #0
 	str r0, [r4, #8]
-	ldr r0, _08087B50 @ =gUnk_030035D0
+	ldr r0, _08087B50 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08087B54 @ =sub_08087B58
 	str r0, [r1, #8]
@@ -180031,7 +180031,7 @@ _08087B42:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08087B50: .4byte gUnk_030035D0
+_08087B50: .4byte gCurGameState
 _08087B54: .4byte sub_08087B58
 
 	thumb_func_start sub_08087B58
@@ -180041,7 +180041,7 @@ sub_08087B58: @ 0x08087B58
 	mov r6, sb
 	mov r5, r8
 	push {r5, r6, r7}
-	ldr r2, _08087B80 @ =gUnk_030035D0
+	ldr r2, _08087B80 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -180056,7 +180056,7 @@ sub_08087B58: @ 0x08087B58
 	adds r0, r0, r1
 	b _08087B8C
 	.align 2, 0
-_08087B80: .4byte gUnk_030035D0
+_08087B80: .4byte gCurGameState
 _08087B84:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -180113,7 +180113,7 @@ _08087BE2:
 	bne _08087C04
 	mov r1, sl
 	ldr r0, [r1]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08087CD2
 	.align 2, 0
 _08087BF0: .4byte gUnk_0203AD44
@@ -180222,7 +180222,7 @@ _08087CB0:
 	strh r1, [r0, #6]
 	movs r0, #0x28
 	strh r0, [r4, #4]
-	ldr r0, _08087CE4 @ =gUnk_030035D0
+	ldr r0, _08087CE4 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08087CE8 @ =sub_08087CEC
 	str r0, [r1, #8]
@@ -180236,7 +180236,7 @@ _08087CD2:
 	bx r0
 	.align 2, 0
 _08087CE0: .4byte 0x0000FFFF
-_08087CE4: .4byte gUnk_030035D0
+_08087CE4: .4byte gCurGameState
 _08087CE8: .4byte sub_08087CEC
 
 	thumb_func_start sub_08087CEC
@@ -180250,7 +180250,7 @@ sub_08087CEC: @ 0x08087CEC
 	movs r0, #0
 	mov sl, r0
 	mov r8, r0
-	ldr r2, _08087D18 @ =gUnk_030035D0
+	ldr r2, _08087D18 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -180264,7 +180264,7 @@ sub_08087CEC: @ 0x08087CEC
 	adds r0, r0, r1
 	b _08087D24
 	.align 2, 0
-_08087D18: .4byte gUnk_030035D0
+_08087D18: .4byte gCurGameState
 _08087D1C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -180318,9 +180318,9 @@ _08087D6E:
 _08087D78:
 	cmp r4, #0
 	bne _08087DA0
-	ldr r1, _08087D9C @ =gUnk_030035D0
+	ldr r1, _08087D9C @ =gCurGameState
 	ldr r0, [r1]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08087EA4
 	.align 2, 0
 _08087D88: .4byte gUnk_0203AD44
@@ -180328,7 +180328,7 @@ _08087D8C: .4byte gUnk_02020EE0
 _08087D90: .4byte gUnk_02026D50
 _08087D94: .4byte gUnk_02023530
 _08087D98: .4byte 0x0000065E
-_08087D9C: .4byte gUnk_030035D0
+_08087D9C: .4byte gCurGameState
 _08087DA0:
 	ldrh r0, [r5, #4]
 	subs r0, #1
@@ -180344,13 +180344,13 @@ _08087DA0:
 	movs r1, #1
 	rsbs r1, r1, #0
 	strh r1, [r0, #6]
-	ldr r0, _08087DCC @ =gUnk_030035D0
+	ldr r0, _08087DCC @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08087EA4
 	.align 2, 0
 _08087DC8: .4byte 0x0000FFFF
-_08087DCC: .4byte gUnk_030035D0
+_08087DCC: .4byte gCurGameState
 _08087DD0:
 	cmp r0, #4
 	bne _08087EA4
@@ -180482,7 +180482,7 @@ _08087EC8: .4byte gUnk_02020EE0
 sub_08087ECC: @ 0x08087ECC
 	push {r4, r5, r6, r7, lr}
 	movs r6, #1
-	ldr r2, _08087EEC @ =gUnk_030035D0
+	ldr r2, _08087EEC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -180497,7 +180497,7 @@ sub_08087ECC: @ 0x08087ECC
 	adds r0, r0, r1
 	b _08087EF8
 	.align 2, 0
-_08087EEC: .4byte gUnk_030035D0
+_08087EEC: .4byte gCurGameState
 _08087EF0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -180580,7 +180580,7 @@ _08087F74:
 _08087F80:
 	mov r1, ip
 	ldr r0, [r1]
-	bl sub_08152C3C
+	bl DestroyState
 _08087F88:
 	pop {r4, r5, r6, r7}
 	pop {r0}
@@ -180594,7 +180594,7 @@ sub_08087F98: @ 0x08087F98
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r0, _08087FB8 @ =gUnk_030035D0
+	ldr r0, _08087FB8 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -180608,7 +180608,7 @@ sub_08087F98: @ 0x08087F98
 	adds r4, r0, r1
 	b _08087FC4
 	.align 2, 0
-_08087FB8: .4byte gUnk_030035D0
+_08087FB8: .4byte gCurGameState
 _08087FBC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -180640,15 +180640,15 @@ _08087FC4:
 	ldrb r0, [r7]
 	bl sub_08035E28
 _08087FF6:
-	ldr r0, _0808800C @ =gUnk_030035D0
+	ldr r0, _0808800C @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808804E
 	.align 2, 0
 _08088000: .4byte gUnk_03000510
 _08088004: .4byte 0x00000103
 _08088008: .4byte gUnk_0203AD3C
-_0808800C: .4byte gUnk_030035D0
+_0808800C: .4byte gCurGameState
 _08088010:
 	ldrh r0, [r4, #2]
 	subs r0, #1
@@ -180676,9 +180676,9 @@ _0808802E:
 	ldrb r0, [r7]
 	bl sub_08035E28
 _08088046:
-	ldr r0, _0808805C @ =gUnk_030035D0
+	ldr r0, _0808805C @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _0808804E:
 	pop {r3}
 	mov r8, r3
@@ -180687,7 +180687,7 @@ _0808804E:
 	bx r0
 	.align 2, 0
 _08088058: .4byte gUnk_0203AD3C
-_0808805C: .4byte gUnk_030035D0
+_0808805C: .4byte gCurGameState
 
 	thumb_func_start sub_08088060
 sub_08088060: @ 0x08088060
@@ -180701,7 +180701,7 @@ sub_08088060: @ 0x08088060
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -180746,7 +180746,7 @@ sub_080880AC: @ 0x080880AC
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -180797,7 +180797,7 @@ sub_08088118: @ 0x08088118
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -180846,7 +180846,7 @@ sub_08088178: @ 0x08088178
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -180901,7 +180901,7 @@ sub_080881E0: @ 0x080881E0
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -180948,7 +180948,7 @@ sub_08088234: @ 0x08088234
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181010,7 +181010,7 @@ sub_080882B4: @ 0x080882B4
 	str r1, [sp]
 	movs r1, #0xc
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181070,7 +181070,7 @@ sub_08088324: @ 0x08088324
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181134,7 +181134,7 @@ sub_08088398: @ 0x08088398
 	str r1, [sp]
 	movs r1, #0xc
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181196,7 +181196,7 @@ sub_0808840C: @ 0x0808840C
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181246,7 +181246,7 @@ sub_0808845C: @ 0x0808845C
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181300,7 +181300,7 @@ sub_080884C4: @ 0x080884C4
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181348,7 +181348,7 @@ sub_08088528: @ 0x08088528
 	str r1, [sp]
 	movs r1, #0xc
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181410,7 +181410,7 @@ sub_0808859C: @ 0x0808859C
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181503,7 +181503,7 @@ sub_08088640: @ 0x08088640
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181546,7 +181546,7 @@ sub_080886A8: @ 0x080886A8
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181595,7 +181595,7 @@ sub_08088700: @ 0x08088700
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181832,7 +181832,7 @@ _080888B4: .4byte 0xFFFFFBFF
 	thumb_func_start sub_080888B8
 sub_080888B8: @ 0x080888B8
 	push {r4, lr}
-	ldr r2, _080888D8 @ =gUnk_030035D0
+	ldr r2, _080888D8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -181847,7 +181847,7 @@ sub_080888B8: @ 0x080888B8
 	adds r1, r0, r1
 	b _080888E4
 	.align 2, 0
-_080888D8: .4byte gUnk_030035D0
+_080888D8: .4byte gCurGameState
 _080888DC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -181862,7 +181862,7 @@ _080888E4:
 	cmp r0, #0
 	beq _080888FA
 	ldr r0, [r4]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08088914
 _080888FA:
 	movs r0, #0x80
@@ -181876,7 +181876,7 @@ _080888FA:
 	cmp r0, #0
 	bne _08088914
 	ldr r0, [r4]
-	bl sub_08152C3C
+	bl DestroyState
 _08088914:
 	pop {r4}
 	pop {r0}
@@ -182059,7 +182059,7 @@ sub_08088A38: @ 0x08088A38
 	str r1, [sp]
 	movs r1, #0xc
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -182123,7 +182123,7 @@ sub_08088AC8: @ 0x08088AC8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -182272,7 +182272,7 @@ _08088C08: .4byte 0x06010200
 	thumb_func_start sub_08088C0C
 sub_08088C0C: @ 0x08088C0C
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08088C28 @ =gUnk_030035D0
+	ldr r2, _08088C28 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -182286,7 +182286,7 @@ sub_08088C0C: @ 0x08088C0C
 	adds r0, r0, r1
 	b _08088C34
 	.align 2, 0
-_08088C28: .4byte gUnk_030035D0
+_08088C28: .4byte gCurGameState
 _08088C2C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -182301,7 +182301,7 @@ _08088C34:
 	cmp r0, #0
 	beq _08088C4A
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08088F78
 _08088C4A:
 	ldr r0, _08088CD8 @ =gUnk_0203AD44
@@ -182739,7 +182739,7 @@ sub_08088F84: @ 0x08088F84
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -182828,7 +182828,7 @@ _0808904C: .4byte 0x00000295
 	thumb_func_start sub_08089050
 sub_08089050: @ 0x08089050
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08089070 @ =gUnk_030035D0
+	ldr r2, _08089070 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -182843,7 +182843,7 @@ sub_08089050: @ 0x08089050
 	adds r0, r0, r1
 	b _0808907C
 	.align 2, 0
-_08089070: .4byte gUnk_030035D0
+_08089070: .4byte gCurGameState
 _08089074:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -182862,7 +182862,7 @@ _0808907C:
 	cmp r2, #0
 	beq _0808909A
 	ldr r0, [r6]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08089256
 _0808909A:
 	adds r1, r3, #0
@@ -183110,7 +183110,7 @@ sub_0808925C: @ 0x0808925C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -183218,7 +183218,7 @@ _0808934C: .4byte 0x00000291
 	thumb_func_start sub_08089350
 sub_08089350: @ 0x08089350
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08089370 @ =gUnk_030035D0
+	ldr r2, _08089370 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -183233,7 +183233,7 @@ sub_08089350: @ 0x08089350
 	adds r0, r0, r1
 	b _0808937C
 	.align 2, 0
-_08089370: .4byte gUnk_030035D0
+_08089370: .4byte gCurGameState
 _08089374:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -183251,7 +183251,7 @@ _0808937C:
 	cmp r3, #0
 	beq _08089398
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08089530
 _08089398:
 	ldr r1, [r4, #0x44]
@@ -183480,7 +183480,7 @@ sub_08089538: @ 0x08089538
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -183578,7 +183578,7 @@ _08089614: .4byte 0x000002A3
 	thumb_func_start sub_08089618
 sub_08089618: @ 0x08089618
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08089638 @ =gUnk_030035D0
+	ldr r2, _08089638 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -183593,7 +183593,7 @@ sub_08089618: @ 0x08089618
 	adds r0, r0, r1
 	b _08089644
 	.align 2, 0
-_08089638: .4byte gUnk_030035D0
+_08089638: .4byte gCurGameState
 _0808963C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -183611,7 +183611,7 @@ _08089644:
 	cmp r2, #0
 	beq _08089660
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808979A
 _08089660:
 	ldr r1, [r3, #0x44]
@@ -183790,7 +183790,7 @@ sub_080897A0: @ 0x080897A0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -183896,7 +183896,7 @@ sub_08089864: @ 0x08089864
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -183996,7 +183996,7 @@ _08089948: .4byte 0x00000293
 	thumb_func_start sub_0808994C
 sub_0808994C: @ 0x0808994C
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _0808996C @ =gUnk_030035D0
+	ldr r2, _0808996C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -184011,7 +184011,7 @@ sub_0808994C: @ 0x0808994C
 	adds r0, r0, r1
 	b _08089978
 	.align 2, 0
-_0808996C: .4byte gUnk_030035D0
+_0808996C: .4byte gCurGameState
 _08089970:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -184029,7 +184029,7 @@ _08089978:
 	cmp r3, #0
 	beq _08089994
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08089B0C
 _08089994:
 	ldr r1, [r4, #0x44]
@@ -184241,7 +184241,7 @@ sub_08089B14: @ 0x08089B14
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -184326,7 +184326,7 @@ _08089BC8: .4byte 0x00000293
 	thumb_func_start sub_08089BCC
 sub_08089BCC: @ 0x08089BCC
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08089BEC @ =gUnk_030035D0
+	ldr r2, _08089BEC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -184341,7 +184341,7 @@ sub_08089BCC: @ 0x08089BCC
 	adds r0, r0, r1
 	b _08089BF8
 	.align 2, 0
-_08089BEC: .4byte gUnk_030035D0
+_08089BEC: .4byte gCurGameState
 _08089BF0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -184359,7 +184359,7 @@ _08089BF8:
 	cmp r3, #0
 	beq _08089C14
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08089D90
 _08089C14:
 	ldr r1, [r4, #0x44]
@@ -184573,7 +184573,7 @@ sub_08089D98: @ 0x08089D98
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -184660,7 +184660,7 @@ sub_08089E50: @ 0x08089E50
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r2, _08089E74 @ =gUnk_030035D0
+	ldr r2, _08089E74 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -184675,7 +184675,7 @@ sub_08089E50: @ 0x08089E50
 	adds r0, r0, r1
 	b _08089E80
 	.align 2, 0
-_08089E74: .4byte gUnk_030035D0
+_08089E74: .4byte gCurGameState
 _08089E78:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -184693,7 +184693,7 @@ _08089E80:
 	cmp r3, #0
 	beq _08089E9C
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808A0EE
 _08089E9C:
 	ldr r1, [r4, #0x44]
@@ -185030,7 +185030,7 @@ sub_0808A0F8: @ 0x0808A0F8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -185156,7 +185156,7 @@ sub_0808A208: @ 0x0808A208
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r2, _0808A22C @ =gUnk_030035D0
+	ldr r2, _0808A22C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -185171,7 +185171,7 @@ sub_0808A208: @ 0x0808A208
 	adds r0, r0, r1
 	b _0808A238
 	.align 2, 0
-_0808A22C: .4byte gUnk_030035D0
+_0808A22C: .4byte gCurGameState
 _0808A230:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -185189,7 +185189,7 @@ _0808A238:
 	cmp r3, #0
 	beq _0808A254
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808A3D6
 _0808A254:
 	ldr r1, [r4, #0x44]
@@ -185409,7 +185409,7 @@ sub_0808A3E0: @ 0x0808A3E0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -185488,7 +185488,7 @@ sub_0808A490: @ 0x0808A490
 	mov r6, sb
 	mov r5, r8
 	push {r5, r6, r7}
-	ldr r2, _0808A4B4 @ =gUnk_030035D0
+	ldr r2, _0808A4B4 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -185502,7 +185502,7 @@ sub_0808A490: @ 0x0808A490
 	adds r0, r0, r1
 	b _0808A4C0
 	.align 2, 0
-_0808A4B4: .4byte gUnk_030035D0
+_0808A4B4: .4byte gCurGameState
 _0808A4B8:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -185521,7 +185521,7 @@ _0808A4C0:
 	cmp r0, #0
 	beq _0808A4DE
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808A8FA
 _0808A4DE:
 	ldr r0, _0808A584 @ =gUnk_03000510
@@ -186069,7 +186069,7 @@ sub_0808A90C: @ 0x0808A90C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -186153,7 +186153,7 @@ sub_0808A9C4: @ 0x0808A9C4
 	mov r6, sb
 	mov r5, r8
 	push {r5, r6, r7}
-	ldr r2, _0808A9E8 @ =gUnk_030035D0
+	ldr r2, _0808A9E8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -186167,7 +186167,7 @@ sub_0808A9C4: @ 0x0808A9C4
 	adds r0, r0, r1
 	b _0808A9F4
 	.align 2, 0
-_0808A9E8: .4byte gUnk_030035D0
+_0808A9E8: .4byte gCurGameState
 _0808A9EC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -186184,7 +186184,7 @@ _0808A9F4:
 	cmp r0, #0
 	beq _0808AA0E
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808AE1E
 _0808AA0E:
 	ldr r0, _0808AAA4 @ =gUnk_03000510
@@ -186735,7 +186735,7 @@ sub_0808AE30: @ 0x0808AE30
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -186867,7 +186867,7 @@ sub_0808AF48: @ 0x0808AF48
 	sub sp, #0x34
 	movs r0, #0
 	str r0, [sp, #0x28]
-	ldr r2, _0808AF74 @ =gUnk_030035D0
+	ldr r2, _0808AF74 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -186881,7 +186881,7 @@ sub_0808AF48: @ 0x0808AF48
 	adds r0, r0, r1
 	b _0808AF80
 	.align 2, 0
-_0808AF74: .4byte gUnk_030035D0
+_0808AF74: .4byte gCurGameState
 _0808AF78:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -186896,7 +186896,7 @@ _0808AF80:
 	cmp r0, #0
 	beq _0808AF96
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808B236
 _0808AF96:
 	adds r1, r5, #0
@@ -187263,7 +187263,7 @@ sub_0808B248: @ 0x0808B248
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -187390,7 +187390,7 @@ sub_0808B360: @ 0x0808B360
 	push {r4, r5, r6, r7, lr}
 	sub sp, #0x28
 	movs r7, #0
-	ldr r2, _0808B380 @ =gUnk_030035D0
+	ldr r2, _0808B380 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -187404,7 +187404,7 @@ sub_0808B360: @ 0x0808B360
 	adds r0, r0, r1
 	b _0808B38C
 	.align 2, 0
-_0808B380: .4byte gUnk_030035D0
+_0808B380: .4byte gCurGameState
 _0808B384:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -187419,7 +187419,7 @@ _0808B38C:
 	cmp r0, #0
 	beq _0808B3A2
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808B622
 _0808B3A2:
 	adds r1, r5, #0
@@ -187772,7 +187772,7 @@ sub_0808B62C: @ 0x0808B62C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -187907,7 +187907,7 @@ sub_0808B754: @ 0x0808B754
 	sub sp, #0x2c
 	movs r0, #0
 	mov sl, r0
-	ldr r2, _0808B780 @ =gUnk_030035D0
+	ldr r2, _0808B780 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -187921,7 +187921,7 @@ sub_0808B754: @ 0x0808B754
 	adds r0, r0, r1
 	b _0808B78C
 	.align 2, 0
-_0808B780: .4byte gUnk_030035D0
+_0808B780: .4byte gCurGameState
 _0808B784:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -187937,7 +187937,7 @@ _0808B78C:
 	cmp r0, #0
 	beq _0808B7A4
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808BA5A
 _0808B7A4:
 	ldr r0, [r5, #0x44]
@@ -188318,7 +188318,7 @@ sub_0808BA6C: @ 0x0808BA6C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -188461,7 +188461,7 @@ sub_0808BB98: @ 0x0808BB98
 	sub sp, #0x28
 	movs r0, #0
 	mov sl, r0
-	ldr r2, _0808BBC4 @ =gUnk_030035D0
+	ldr r2, _0808BBC4 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -188475,7 +188475,7 @@ sub_0808BB98: @ 0x0808BB98
 	adds r0, r0, r1
 	b _0808BBD0
 	.align 2, 0
-_0808BBC4: .4byte gUnk_030035D0
+_0808BBC4: .4byte gCurGameState
 _0808BBC8:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -188493,7 +188493,7 @@ _0808BBD0:
 	cmp r0, #0
 	beq _0808BBEC
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808BE94
 _0808BBEC:
 	mov r2, sb
@@ -188865,7 +188865,7 @@ sub_0808BEA4: @ 0x0808BEA4
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -188968,7 +188968,7 @@ sub_0808BF88: @ 0x0808BF88
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #8
-	ldr r2, _0808BFB0 @ =gUnk_030035D0
+	ldr r2, _0808BFB0 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -188982,7 +188982,7 @@ sub_0808BF88: @ 0x0808BF88
 	adds r0, r0, r1
 	b _0808BFBC
 	.align 2, 0
-_0808BFB0: .4byte gUnk_030035D0
+_0808BFB0: .4byte gCurGameState
 _0808BFB4:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -188999,7 +188999,7 @@ _0808BFBC:
 	cmp r0, #0
 	beq _0808BFD6
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808C452
 _0808BFD6:
 	ldr r0, _0808C0C0 @ =gUnk_0203AD44
@@ -189611,7 +189611,7 @@ sub_0808C464: @ 0x0808C464
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -189710,7 +189710,7 @@ _0808C534: .4byte 0x06012000
 	thumb_func_start sub_0808C538
 sub_0808C538: @ 0x0808C538
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _0808C558 @ =gUnk_030035D0
+	ldr r2, _0808C558 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -189725,7 +189725,7 @@ sub_0808C538: @ 0x0808C538
 	adds r0, r0, r1
 	b _0808C564
 	.align 2, 0
-_0808C558: .4byte gUnk_030035D0
+_0808C558: .4byte gCurGameState
 _0808C55C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -189743,7 +189743,7 @@ _0808C564:
 	cmp r3, #0
 	beq _0808C580
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808C6EE
 _0808C580:
 	ldr r1, [r4, #0x44]
@@ -189948,7 +189948,7 @@ sub_0808C6F4: @ 0x0808C6F4
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -190087,7 +190087,7 @@ _0808C824: .4byte 0x00000291
 	thumb_func_start sub_0808C828
 sub_0808C828: @ 0x0808C828
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _0808C844 @ =gUnk_030035D0
+	ldr r2, _0808C844 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -190101,7 +190101,7 @@ sub_0808C828: @ 0x0808C828
 	adds r0, r0, r1
 	b _0808C850
 	.align 2, 0
-_0808C844: .4byte gUnk_030035D0
+_0808C844: .4byte gCurGameState
 _0808C848:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -190119,7 +190119,7 @@ _0808C850:
 	cmp r3, #0
 	beq _0808C86C
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808CBC4
 _0808C86C:
 	ldr r1, [r4, #0x44]
@@ -190570,7 +190570,7 @@ sub_0808CBCC: @ 0x0808CBCC
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -190650,7 +190650,7 @@ sub_0808CC78: @ 0x0808CC78
 	mov r7, sb
 	mov r6, r8
 	push {r6, r7}
-	ldr r2, _0808CC9C @ =gUnk_030035D0
+	ldr r2, _0808CC9C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -190664,7 +190664,7 @@ sub_0808CC78: @ 0x0808CC78
 	adds r0, r0, r1
 	b _0808CCA8
 	.align 2, 0
-_0808CC9C: .4byte gUnk_030035D0
+_0808CC9C: .4byte gCurGameState
 _0808CCA0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -190683,7 +190683,7 @@ _0808CCA8:
 	cmp r4, #0
 	beq _0808CCC6
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808CFB2
 _0808CCC6:
 	adds r1, r3, #0
@@ -191092,7 +191092,7 @@ sub_0808CFC0: @ 0x0808CFC0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -191239,7 +191239,7 @@ sub_0808D100: @ 0x0808D100
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r2, _0808D120 @ =gUnk_030035D0
+	ldr r2, _0808D120 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -191253,7 +191253,7 @@ sub_0808D100: @ 0x0808D100
 	adds r0, r0, r1
 	b _0808D12C
 	.align 2, 0
-_0808D120: .4byte gUnk_030035D0
+_0808D120: .4byte gCurGameState
 _0808D124:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -191275,7 +191275,7 @@ _0808D12C:
 	cmp r0, #0
 	beq _0808D150
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808D5C4
 _0808D150:
 	movs r0, #0x80
@@ -191873,7 +191873,7 @@ sub_0808D5E0: @ 0x0808D5E0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -192026,7 +192026,7 @@ sub_0808D728: @ 0x0808D728
 	mov r7, sb
 	mov r6, r8
 	push {r6, r7}
-	ldr r2, _0808D74C @ =gUnk_030035D0
+	ldr r2, _0808D74C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -192040,7 +192040,7 @@ sub_0808D728: @ 0x0808D728
 	adds r0, r0, r1
 	b _0808D758
 	.align 2, 0
-_0808D74C: .4byte gUnk_030035D0
+_0808D74C: .4byte gCurGameState
 _0808D750:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -192060,7 +192060,7 @@ _0808D758:
 	cmp r3, #0
 	beq _0808D778
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808D94A
 _0808D778:
 	mov r1, ip
@@ -192326,7 +192326,7 @@ sub_0808D95C: @ 0x0808D95C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -192491,7 +192491,7 @@ _0808DAC4: .4byte 0x00000297
 	thumb_func_start sub_0808DAC8
 sub_0808DAC8: @ 0x0808DAC8
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _0808DAE8 @ =gUnk_030035D0
+	ldr r2, _0808DAE8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -192506,7 +192506,7 @@ sub_0808DAC8: @ 0x0808DAC8
 	adds r0, r0, r1
 	b _0808DAF4
 	.align 2, 0
-_0808DAE8: .4byte gUnk_030035D0
+_0808DAE8: .4byte gCurGameState
 _0808DAEC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -192524,7 +192524,7 @@ _0808DAF4:
 	cmp r2, #0
 	beq _0808DB10
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808DC76
 _0808DB10:
 	ldr r1, [r3, #0x44]
@@ -192732,7 +192732,7 @@ sub_0808DC80: @ 0x0808DC80
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -192888,7 +192888,7 @@ sub_0808DDD0: @ 0x0808DDD0
 	mov r6, sb
 	mov r5, r8
 	push {r5, r6, r7}
-	ldr r2, _0808DDF4 @ =gUnk_030035D0
+	ldr r2, _0808DDF4 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -192902,7 +192902,7 @@ sub_0808DDD0: @ 0x0808DDD0
 	adds r0, r0, r1
 	b _0808DE00
 	.align 2, 0
-_0808DDF4: .4byte gUnk_030035D0
+_0808DDF4: .4byte gCurGameState
 _0808DDF8:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -192922,7 +192922,7 @@ _0808DE00:
 	cmp r3, #0
 	beq _0808DE20
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808E012
 _0808DE20:
 	mov r1, ip
@@ -193198,7 +193198,7 @@ sub_0808E024: @ 0x0808E024
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -193311,7 +193311,7 @@ _0808E118: .4byte 0x000002A6
 	thumb_func_start sub_0808E11C
 sub_0808E11C: @ 0x0808E11C
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _0808E13C @ =gUnk_030035D0
+	ldr r2, _0808E13C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -193326,7 +193326,7 @@ sub_0808E11C: @ 0x0808E11C
 	adds r0, r0, r1
 	b _0808E148
 	.align 2, 0
-_0808E13C: .4byte gUnk_030035D0
+_0808E13C: .4byte gCurGameState
 _0808E140:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -193345,7 +193345,7 @@ _0808E148:
 	cmp r2, #0
 	beq _0808E166
 	ldr r0, [r6]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808E2E4
 _0808E166:
 	adds r1, r5, #0
@@ -193565,7 +193565,7 @@ sub_0808E2EC: @ 0x0808E2EC
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -193692,7 +193692,7 @@ sub_0808E404: @ 0x0808E404
 	mov r7, sb
 	mov r6, r8
 	push {r6, r7}
-	ldr r2, _0808E428 @ =gUnk_030035D0
+	ldr r2, _0808E428 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -193706,7 +193706,7 @@ sub_0808E404: @ 0x0808E404
 	adds r0, r0, r1
 	b _0808E434
 	.align 2, 0
-_0808E428: .4byte gUnk_030035D0
+_0808E428: .4byte gCurGameState
 _0808E42C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -193726,7 +193726,7 @@ _0808E434:
 	cmp r3, #0
 	beq _0808E454
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808E652
 _0808E454:
 	mov r1, ip
@@ -194017,7 +194017,7 @@ sub_0808E66C: @ 0x0808E66C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -194159,7 +194159,7 @@ sub_0808E7A4: @ 0x0808E7A4
 	mov r7, sb
 	mov r6, r8
 	push {r6, r7}
-	ldr r2, _0808E7C8 @ =gUnk_030035D0
+	ldr r2, _0808E7C8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -194173,7 +194173,7 @@ sub_0808E7A4: @ 0x0808E7A4
 	adds r0, r0, r1
 	b _0808E7D4
 	.align 2, 0
-_0808E7C8: .4byte gUnk_030035D0
+_0808E7C8: .4byte gCurGameState
 _0808E7CC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -194193,7 +194193,7 @@ _0808E7D4:
 	cmp r3, #0
 	beq _0808E7F4
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808E9B0
 _0808E7F4:
 	mov r1, ip
@@ -194449,7 +194449,7 @@ sub_0808E9C8: @ 0x0808E9C8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -194596,7 +194596,7 @@ sub_0808EB08: @ 0x0808EB08
 	mov r6, sb
 	mov r5, r8
 	push {r5, r6, r7}
-	ldr r2, _0808EB2C @ =gUnk_030035D0
+	ldr r2, _0808EB2C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -194610,7 +194610,7 @@ sub_0808EB08: @ 0x0808EB08
 	adds r0, r0, r1
 	b _0808EB38
 	.align 2, 0
-_0808EB2C: .4byte gUnk_030035D0
+_0808EB2C: .4byte gCurGameState
 _0808EB30:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -194628,7 +194628,7 @@ _0808EB38:
 	cmp r0, #0
 	beq _0808EB54
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808EDA8
 _0808EB54:
 	mov r2, sl
@@ -194954,7 +194954,7 @@ sub_0808EDB8: @ 0x0808EDB8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -195101,7 +195101,7 @@ _0808EEF0: .4byte gUnk_0203AD10
 	thumb_func_start sub_0808EEF4
 sub_0808EEF4: @ 0x0808EEF4
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _0808EF14 @ =gUnk_030035D0
+	ldr r2, _0808EF14 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -195116,7 +195116,7 @@ sub_0808EEF4: @ 0x0808EEF4
 	adds r0, r0, r1
 	b _0808EF20
 	.align 2, 0
-_0808EF14: .4byte gUnk_030035D0
+_0808EF14: .4byte gCurGameState
 _0808EF18:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -195135,7 +195135,7 @@ _0808EF20:
 	cmp r2, #0
 	beq _0808EF3E
 	ldr r0, [r6]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808F0DE
 _0808EF3E:
 	adds r1, r3, #0
@@ -195363,7 +195363,7 @@ sub_0808F0E8: @ 0x0808F0E8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -195472,7 +195472,7 @@ sub_0808F1C8: @ 0x0808F1C8
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #4
-	ldr r2, _0808F1F0 @ =gUnk_030035D0
+	ldr r2, _0808F1F0 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -195486,7 +195486,7 @@ sub_0808F1C8: @ 0x0808F1C8
 	adds r0, r0, r1
 	b _0808F1FC
 	.align 2, 0
-_0808F1F0: .4byte gUnk_030035D0
+_0808F1F0: .4byte gCurGameState
 _0808F1F4:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -195503,7 +195503,7 @@ _0808F1FC:
 	cmp r0, #0
 	beq _0808F216
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808F762
 _0808F216:
 	ldr r0, _0808F288 @ =gUnk_0203AD44
@@ -196198,7 +196198,7 @@ sub_0808F774: @ 0x0808F774
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -196353,7 +196353,7 @@ sub_0808F8C0: @ 0x0808F8C0
 	mov r7, sb
 	mov r6, r8
 	push {r6, r7}
-	ldr r2, _0808F8E4 @ =gUnk_030035D0
+	ldr r2, _0808F8E4 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -196367,7 +196367,7 @@ sub_0808F8C0: @ 0x0808F8C0
 	adds r0, r0, r1
 	b _0808F8F0
 	.align 2, 0
-_0808F8E4: .4byte gUnk_030035D0
+_0808F8E4: .4byte gCurGameState
 _0808F8E8:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -196389,7 +196389,7 @@ _0808F8F0:
 	cmp r0, #0
 	beq _0808F914
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808FB24
 _0808F914:
 	movs r0, #0x80
@@ -196692,7 +196692,7 @@ sub_0808FB44: @ 0x0808FB44
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -196790,7 +196790,7 @@ _0808FC18: .4byte 0x06010600
 	thumb_func_start sub_0808FC1C
 sub_0808FC1C: @ 0x0808FC1C
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _0808FC38 @ =gUnk_030035D0
+	ldr r2, _0808FC38 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -196804,7 +196804,7 @@ sub_0808FC1C: @ 0x0808FC1C
 	adds r0, r0, r1
 	b _0808FC44
 	.align 2, 0
-_0808FC38: .4byte gUnk_030035D0
+_0808FC38: .4byte gCurGameState
 _0808FC3C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -196826,7 +196826,7 @@ _0808FC44:
 	cmp r0, #0
 	beq _0808FC68
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0808FE06
 _0808FC68:
 	ldr r0, _0808FCD0 @ =gUnk_0203AD44
@@ -197057,7 +197057,7 @@ sub_0808FE0C: @ 0x0808FE0C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -197237,7 +197237,7 @@ _0808FF88: .4byte gUnk_0203AD10
 	thumb_func_start sub_0808FF8C
 sub_0808FF8C: @ 0x0808FF8C
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _0808FFA8 @ =gUnk_030035D0
+	ldr r2, _0808FFA8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -197251,7 +197251,7 @@ sub_0808FF8C: @ 0x0808FF8C
 	adds r0, r0, r1
 	b _0808FFB4
 	.align 2, 0
-_0808FFA8: .4byte gUnk_030035D0
+_0808FFA8: .4byte gCurGameState
 _0808FFAC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -197273,7 +197273,7 @@ _0808FFB4:
 	cmp r0, #0
 	beq _0808FFD8
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08090192
 _0808FFD8:
 	ldr r0, _08090040 @ =gUnk_0203AD44
@@ -197521,7 +197521,7 @@ sub_08090198: @ 0x08090198
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -197696,7 +197696,7 @@ _08090308: .4byte gUnk_0203AD10
 	thumb_func_start sub_0809030C
 sub_0809030C: @ 0x0809030C
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08090328 @ =gUnk_030035D0
+	ldr r2, _08090328 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -197710,7 +197710,7 @@ sub_0809030C: @ 0x0809030C
 	adds r0, r0, r1
 	b _08090334
 	.align 2, 0
-_08090328: .4byte gUnk_030035D0
+_08090328: .4byte gCurGameState
 _0809032C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -197732,7 +197732,7 @@ _08090334:
 	cmp r0, #0
 	beq _08090358
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08090512
 _08090358:
 	ldr r0, _080903C0 @ =gUnk_0203AD44
@@ -197980,7 +197980,7 @@ sub_08090518: @ 0x08090518
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -198160,7 +198160,7 @@ _08090694: .4byte gUnk_0203AD10
 	thumb_func_start sub_08090698
 sub_08090698: @ 0x08090698
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _080906B4 @ =gUnk_030035D0
+	ldr r2, _080906B4 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -198174,7 +198174,7 @@ sub_08090698: @ 0x08090698
 	adds r0, r0, r1
 	b _080906C0
 	.align 2, 0
-_080906B4: .4byte gUnk_030035D0
+_080906B4: .4byte gCurGameState
 _080906B8:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -198196,7 +198196,7 @@ _080906C0:
 	cmp r0, #0
 	beq _080906E4
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0809089E
 _080906E4:
 	ldr r0, _0809074C @ =gUnk_0203AD44
@@ -198444,7 +198444,7 @@ sub_080908A4: @ 0x080908A4
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -198538,7 +198538,7 @@ sub_08090968: @ 0x08090968
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r2, _0809098C @ =gUnk_030035D0
+	ldr r2, _0809098C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -198553,7 +198553,7 @@ sub_08090968: @ 0x08090968
 	adds r0, r0, r1
 	b _08090998
 	.align 2, 0
-_0809098C: .4byte gUnk_030035D0
+_0809098C: .4byte gCurGameState
 _08090990:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -198576,7 +198576,7 @@ _08090998:
 	cmp r0, #0
 	beq _080909BE
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08090B96
 _080909BE:
 	movs r0, #2
@@ -198846,7 +198846,7 @@ sub_08090BAC: @ 0x08090BAC
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -198974,7 +198974,7 @@ sub_08090CB8: @ 0x08090CB8
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r2, _08090CD8 @ =gUnk_030035D0
+	ldr r2, _08090CD8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -198988,7 +198988,7 @@ sub_08090CB8: @ 0x08090CB8
 	adds r0, r0, r1
 	b _08090CE4
 	.align 2, 0
-_08090CD8: .4byte gUnk_030035D0
+_08090CD8: .4byte gCurGameState
 _08090CDC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -199011,7 +199011,7 @@ _08090CE4:
 	cmp r0, #0
 	beq _08090D0A
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08090F5C
 _08090D0A:
 	movs r0, #2
@@ -199340,7 +199340,7 @@ sub_08090F68: @ 0x08090F68
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -199444,7 +199444,7 @@ _08091048: .4byte 0x00000129
 	thumb_func_start sub_0809104C
 sub_0809104C: @ 0x0809104C
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08091068 @ =gUnk_030035D0
+	ldr r2, _08091068 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -199458,7 +199458,7 @@ sub_0809104C: @ 0x0809104C
 	adds r0, r0, r1
 	b _08091074
 	.align 2, 0
-_08091068: .4byte gUnk_030035D0
+_08091068: .4byte gCurGameState
 _0809106C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -199480,7 +199480,7 @@ _08091074:
 	cmp r0, #0
 	beq _08091098
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08091252
 _08091098:
 	ldr r0, _08091104 @ =gUnk_0203AD44
@@ -199738,7 +199738,7 @@ sub_08091258: @ 0x08091258
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -199964,7 +199964,7 @@ sub_08091438: @ 0x08091438
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r2, _08091458 @ =gUnk_030035D0
+	ldr r2, _08091458 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -199978,7 +199978,7 @@ sub_08091438: @ 0x08091438
 	adds r0, r0, r1
 	b _08091464
 	.align 2, 0
-_08091458: .4byte gUnk_030035D0
+_08091458: .4byte gCurGameState
 _0809145C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -200000,7 +200000,7 @@ _08091464:
 	cmp r0, #0
 	beq _08091488
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0809160A
 _08091488:
 	ldr r0, _08091520 @ =gUnk_0203AD44
@@ -200224,7 +200224,7 @@ sub_08091614: @ 0x08091614
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -200341,7 +200341,7 @@ _08091710: .4byte 0x00000297
 	thumb_func_start sub_08091714
 sub_08091714: @ 0x08091714
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08091734 @ =gUnk_030035D0
+	ldr r2, _08091734 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -200356,7 +200356,7 @@ sub_08091714: @ 0x08091714
 	adds r0, r0, r1
 	b _08091740
 	.align 2, 0
-_08091734: .4byte gUnk_030035D0
+_08091734: .4byte gCurGameState
 _08091738:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -200380,7 +200380,7 @@ _08091740:
 	cmp r2, #0
 	beq _08091768
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080918C6
 _08091768:
 	ldr r1, [r3, #0x44]
@@ -200578,7 +200578,7 @@ sub_080918CC: @ 0x080918CC
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -200667,7 +200667,7 @@ _0809198C: .4byte 0x00000293
 	thumb_func_start sub_08091990
 sub_08091990: @ 0x08091990
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _080919B0 @ =gUnk_030035D0
+	ldr r2, _080919B0 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -200682,7 +200682,7 @@ sub_08091990: @ 0x08091990
 	adds r0, r0, r1
 	b _080919BC
 	.align 2, 0
-_080919B0: .4byte gUnk_030035D0
+_080919B0: .4byte gCurGameState
 _080919B4:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -200706,7 +200706,7 @@ _080919BC:
 	cmp r2, #0
 	beq _080919E4
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08091B50
 _080919E4:
 	ldr r1, [r3, #0x44]
@@ -200915,7 +200915,7 @@ sub_08091B5C: @ 0x08091B5C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -201049,7 +201049,7 @@ sub_08091C7C: @ 0x08091C7C
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r2, _08091C9C @ =gUnk_030035D0
+	ldr r2, _08091C9C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -201063,7 +201063,7 @@ sub_08091C7C: @ 0x08091C7C
 	adds r0, r0, r1
 	b _08091CA8
 	.align 2, 0
-_08091C9C: .4byte gUnk_030035D0
+_08091C9C: .4byte gCurGameState
 _08091CA0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -201085,7 +201085,7 @@ _08091CA8:
 	cmp r0, #0
 	beq _08091CCC
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08091F2C
 _08091CCC:
 	ldr r0, _08091D6C @ =gUnk_0203AD44
@@ -201421,7 +201421,7 @@ sub_08091F38: @ 0x08091F38
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -201587,7 +201587,7 @@ sub_080920A0: @ 0x080920A0
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r2, _080920C0 @ =gUnk_030035D0
+	ldr r2, _080920C0 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -201601,7 +201601,7 @@ sub_080920A0: @ 0x080920A0
 	adds r0, r0, r1
 	b _080920CC
 	.align 2, 0
-_080920C0: .4byte gUnk_030035D0
+_080920C0: .4byte gCurGameState
 _080920C4:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -201623,7 +201623,7 @@ _080920CC:
 	cmp r0, #0
 	beq _080920F0
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08092374
 _080920F0:
 	ldr r0, _08092190 @ =gUnk_0203AD44
@@ -201977,7 +201977,7 @@ sub_08092380: @ 0x08092380
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -202095,7 +202095,7 @@ sub_08092474: @ 0x08092474
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -202212,7 +202212,7 @@ sub_08092568: @ 0x08092568
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -202327,7 +202327,7 @@ sub_08092654: @ 0x08092654
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -202432,7 +202432,7 @@ _08092744: .4byte 0x06010780
 	thumb_func_start sub_08092748
 sub_08092748: @ 0x08092748
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08092764 @ =gUnk_030035D0
+	ldr r2, _08092764 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -202446,7 +202446,7 @@ sub_08092748: @ 0x08092748
 	adds r0, r0, r1
 	b _08092770
 	.align 2, 0
-_08092764: .4byte gUnk_030035D0
+_08092764: .4byte gCurGameState
 _08092768:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -202468,7 +202468,7 @@ _08092770:
 	cmp r0, #0
 	beq _08092794
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0809293E
 _08092794:
 	ldr r0, _0809283C @ =gUnk_0203AD44
@@ -202716,7 +202716,7 @@ sub_08092944: @ 0x08092944
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -202841,7 +202841,7 @@ sub_08092A54: @ 0x08092A54
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r2, _08092A74 @ =gUnk_030035D0
+	ldr r2, _08092A74 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -202855,7 +202855,7 @@ sub_08092A54: @ 0x08092A54
 	adds r0, r0, r1
 	b _08092A80
 	.align 2, 0
-_08092A74: .4byte gUnk_030035D0
+_08092A74: .4byte gCurGameState
 _08092A78:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -202872,7 +202872,7 @@ _08092A80:
 	cmp r0, #0
 	beq _08092A9A
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08092BF0
 _08092A9A:
 	ldr r0, [r5, #8]
@@ -203078,7 +203078,7 @@ sub_08092C10: @ 0x08092C10
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -203231,7 +203231,7 @@ _08092D4C: .4byte 0x00000293
 	thumb_func_start sub_08092D50
 sub_08092D50: @ 0x08092D50
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08092D70 @ =gUnk_030035D0
+	ldr r2, _08092D70 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -203246,7 +203246,7 @@ sub_08092D50: @ 0x08092D50
 	adds r0, r0, r1
 	b _08092D7C
 	.align 2, 0
-_08092D70: .4byte gUnk_030035D0
+_08092D70: .4byte gCurGameState
 _08092D74:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -203271,7 +203271,7 @@ _08092D7C:
 	cmp r2, #0
 	beq _08092DA6
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08092F3E
 _08092DA6:
 	ldr r1, [r3, #0x44]
@@ -203506,7 +203506,7 @@ sub_08092F44: @ 0x08092F44
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -203627,7 +203627,7 @@ _08093040: .4byte 0x06010600
 	thumb_func_start sub_08093044
 sub_08093044: @ 0x08093044
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08093060 @ =gUnk_030035D0
+	ldr r2, _08093060 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -203641,7 +203641,7 @@ sub_08093044: @ 0x08093044
 	adds r0, r0, r1
 	b _0809306C
 	.align 2, 0
-_08093060: .4byte gUnk_030035D0
+_08093060: .4byte gCurGameState
 _08093064:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -203663,7 +203663,7 @@ _0809306C:
 	cmp r0, #0
 	beq _08093090
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0809325E
 _08093090:
 	ldr r0, _080930FC @ =gUnk_0203AD44
@@ -203927,7 +203927,7 @@ sub_08093264: @ 0x08093264
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -204078,7 +204078,7 @@ sub_08093390: @ 0x08093390
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -204176,7 +204176,7 @@ _08093464: .4byte 0x06012000
 	thumb_func_start sub_08093468
 sub_08093468: @ 0x08093468
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08093488 @ =gUnk_030035D0
+	ldr r2, _08093488 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -204191,7 +204191,7 @@ sub_08093468: @ 0x08093468
 	adds r0, r0, r1
 	b _08093494
 	.align 2, 0
-_08093488: .4byte gUnk_030035D0
+_08093488: .4byte gCurGameState
 _0809348C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -204209,7 +204209,7 @@ _08093494:
 	cmp r2, #0
 	beq _080934B0
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08093616
 _080934B0:
 	ldr r1, [r3, #0x44]
@@ -204411,7 +204411,7 @@ sub_0809361C: @ 0x0809361C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -204511,7 +204511,7 @@ _080936F0: .4byte 0x000002AD
 	thumb_func_start sub_080936F4
 sub_080936F4: @ 0x080936F4
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08093714 @ =gUnk_030035D0
+	ldr r2, _08093714 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -204526,7 +204526,7 @@ sub_080936F4: @ 0x080936F4
 	adds r0, r0, r1
 	b _08093720
 	.align 2, 0
-_08093714: .4byte gUnk_030035D0
+_08093714: .4byte gCurGameState
 _08093718:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -204551,7 +204551,7 @@ _08093720:
 	cmp r2, #0
 	beq _0809374A
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08093912
 _0809374A:
 	ldr r1, [r3, #0x44]
@@ -204813,7 +204813,7 @@ sub_08093918: @ 0x08093918
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -204961,7 +204961,7 @@ _08093A48: .4byte 0x000001D5
 	thumb_func_start sub_08093A4C
 sub_08093A4C: @ 0x08093A4C
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08093A68 @ =gUnk_030035D0
+	ldr r2, _08093A68 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -204975,7 +204975,7 @@ sub_08093A4C: @ 0x08093A4C
 	adds r0, r0, r1
 	b _08093A74
 	.align 2, 0
-_08093A68: .4byte gUnk_030035D0
+_08093A68: .4byte gCurGameState
 _08093A6C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -204997,7 +204997,7 @@ _08093A74:
 	cmp r0, #0
 	beq _08093A98
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08093C6E
 _08093A98:
 	ldr r0, _08093B04 @ =gUnk_0203AD44
@@ -205261,7 +205261,7 @@ sub_08093C74: @ 0x08093C74
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -205329,7 +205329,7 @@ _08093D0C: .4byte 0x000002B5
 	thumb_func_start sub_08093D10
 sub_08093D10: @ 0x08093D10
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08093D2C @ =gUnk_030035D0
+	ldr r2, _08093D2C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -205343,7 +205343,7 @@ sub_08093D10: @ 0x08093D10
 	adds r0, r0, r1
 	b _08093D38
 	.align 2, 0
-_08093D2C: .4byte gUnk_030035D0
+_08093D2C: .4byte gCurGameState
 _08093D30:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -205361,7 +205361,7 @@ _08093D38:
 	cmp r3, #0
 	beq _08093D54
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08093EF0
 _08093D54:
 	ldr r1, [r4, #0x44]
@@ -205592,7 +205592,7 @@ sub_08093F00: @ 0x08093F00
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -205655,7 +205655,7 @@ _08093F8C: .4byte 0x06012000
 	thumb_func_start sub_08093F90
 sub_08093F90: @ 0x08093F90
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08093FB0 @ =gUnk_030035D0
+	ldr r2, _08093FB0 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -205670,7 +205670,7 @@ sub_08093F90: @ 0x08093F90
 	adds r0, r0, r1
 	b _08093FBC
 	.align 2, 0
-_08093FB0: .4byte gUnk_030035D0
+_08093FB0: .4byte gCurGameState
 _08093FB4:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -205688,7 +205688,7 @@ _08093FBC:
 	cmp r2, #0
 	beq _08093FD8
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0809411E
 _08093FD8:
 	ldr r1, [r3, #0x44]
@@ -205872,7 +205872,7 @@ sub_08094124: @ 0x08094124
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -205964,7 +205964,7 @@ _080941EC: .4byte 0x00000205
 	thumb_func_start sub_080941F0
 sub_080941F0: @ 0x080941F0
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _0809420C @ =gUnk_030035D0
+	ldr r2, _0809420C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -205978,7 +205978,7 @@ sub_080941F0: @ 0x080941F0
 	adds r0, r0, r1
 	b _08094218
 	.align 2, 0
-_0809420C: .4byte gUnk_030035D0
+_0809420C: .4byte gCurGameState
 _08094210:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -206000,7 +206000,7 @@ _08094218:
 	cmp r0, #0
 	beq _0809423C
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08094474
 _0809423C:
 	ldr r0, _080942E8 @ =gUnk_0203AD44
@@ -206308,7 +206308,7 @@ sub_0809447C: @ 0x0809447C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -206398,7 +206398,7 @@ _0809453C: .4byte 0x000002B7
 	thumb_func_start sub_08094540
 sub_08094540: @ 0x08094540
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08094560 @ =gUnk_030035D0
+	ldr r2, _08094560 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -206413,7 +206413,7 @@ sub_08094540: @ 0x08094540
 	adds r0, r0, r1
 	b _0809456C
 	.align 2, 0
-_08094560: .4byte gUnk_030035D0
+_08094560: .4byte gCurGameState
 _08094564:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -206438,7 +206438,7 @@ _0809456C:
 	cmp r2, #0
 	beq _08094596
 	ldr r0, [r6]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08094910
 _08094596:
 	ldr r1, [r4, #0x44]
@@ -206918,7 +206918,7 @@ sub_08094930: @ 0x08094930
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -206987,7 +206987,7 @@ sub_080949C8: @ 0x080949C8
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r2, _080949EC @ =gUnk_030035D0
+	ldr r2, _080949EC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -207002,7 +207002,7 @@ sub_080949C8: @ 0x080949C8
 	adds r0, r0, r1
 	b _080949F8
 	.align 2, 0
-_080949EC: .4byte gUnk_030035D0
+_080949EC: .4byte gCurGameState
 _080949F0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -207027,7 +207027,7 @@ _080949F8:
 	cmp r3, #0
 	beq _08094A22
 	ldr r0, [r6]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08094C24
 _08094A22:
 	adds r1, r5, #0
@@ -207318,7 +207318,7 @@ sub_08094C50: @ 0x08094C50
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -207417,7 +207417,7 @@ _08094D2C: .4byte 0x00000291
 	thumb_func_start sub_08094D30
 sub_08094D30: @ 0x08094D30
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08094D50 @ =gUnk_030035D0
+	ldr r2, _08094D50 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -207432,7 +207432,7 @@ sub_08094D30: @ 0x08094D30
 	adds r0, r0, r1
 	b _08094D5C
 	.align 2, 0
-_08094D50: .4byte gUnk_030035D0
+_08094D50: .4byte gCurGameState
 _08094D54:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -207456,7 +207456,7 @@ _08094D5C:
 	cmp r3, #0
 	beq _08094D84
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08094ED4
 _08094D84:
 	ldr r1, [r4, #0x44]
@@ -207647,7 +207647,7 @@ sub_08094EDC: @ 0x08094EDC
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -207717,7 +207717,7 @@ _08094F78: .4byte 0x06012000
 	thumb_func_start sub_08094F7C
 sub_08094F7C: @ 0x08094F7C
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08094F9C @ =gUnk_030035D0
+	ldr r2, _08094F9C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -207732,7 +207732,7 @@ sub_08094F7C: @ 0x08094F7C
 	adds r0, r0, r1
 	b _08094FA8
 	.align 2, 0
-_08094F9C: .4byte gUnk_030035D0
+_08094F9C: .4byte gCurGameState
 _08094FA0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -207756,7 +207756,7 @@ _08094FA8:
 	cmp r2, #0
 	beq _08094FD0
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08095130
 _08094FD0:
 	ldr r1, [r3, #0x44]
@@ -207961,7 +207961,7 @@ sub_0809513C: @ 0x0809513C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -208035,7 +208035,7 @@ sub_080951E4: @ 0x080951E4
 	mov r7, sb
 	mov r6, r8
 	push {r6, r7}
-	ldr r2, _08095208 @ =gUnk_030035D0
+	ldr r2, _08095208 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -208049,7 +208049,7 @@ sub_080951E4: @ 0x080951E4
 	adds r0, r0, r1
 	b _08095214
 	.align 2, 0
-_08095208: .4byte gUnk_030035D0
+_08095208: .4byte gCurGameState
 _0809520C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -208065,7 +208065,7 @@ _08095214:
 	cmp r0, #0
 	beq _0809522C
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080953C6
 _0809522C:
 	ldr r0, _080952C8 @ =gUnk_0203AD44
@@ -208303,7 +208303,7 @@ sub_080953D4: @ 0x080953D4
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -208369,7 +208369,7 @@ sub_08095468: @ 0x08095468
 	mov r6, r8
 	push {r6, r7}
 	sub sp, #0x28
-	ldr r2, _0809548C @ =gUnk_030035D0
+	ldr r2, _0809548C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -208383,7 +208383,7 @@ sub_08095468: @ 0x08095468
 	adds r0, r0, r1
 	b _08095498
 	.align 2, 0
-_0809548C: .4byte gUnk_030035D0
+_0809548C: .4byte gCurGameState
 _08095490:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -208399,7 +208399,7 @@ _08095498:
 	cmp r0, #0
 	beq _080954B0
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08095706
 _080954B0:
 	ldr r0, _0809554C @ =gUnk_0203AD44
@@ -208716,7 +208716,7 @@ sub_08095714: @ 0x08095714
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -208822,7 +208822,7 @@ sub_080957F4: @ 0x080957F4
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r2, _08095814 @ =gUnk_030035D0
+	ldr r2, _08095814 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -208836,7 +208836,7 @@ sub_080957F4: @ 0x080957F4
 	adds r0, r0, r1
 	b _08095820
 	.align 2, 0
-_08095814: .4byte gUnk_030035D0
+_08095814: .4byte gCurGameState
 _08095818:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -208858,7 +208858,7 @@ _08095820:
 	cmp r0, #0
 	beq _08095844
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080959E8
 _08095844:
 	ldr r0, _080958DC @ =gUnk_0203AD44
@@ -209099,7 +209099,7 @@ sub_080959F4: @ 0x080959F4
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -209207,7 +209207,7 @@ sub_08095AD4: @ 0x08095AD4
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #4
-	ldr r2, _08095AFC @ =gUnk_030035D0
+	ldr r2, _08095AFC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -209221,7 +209221,7 @@ sub_08095AD4: @ 0x08095AD4
 	adds r0, r0, r1
 	b _08095B08
 	.align 2, 0
-_08095AFC: .4byte gUnk_030035D0
+_08095AFC: .4byte gCurGameState
 _08095B00:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -209241,7 +209241,7 @@ _08095B08:
 	cmp r0, #0
 	beq _08095B28
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08095F56
 _08095B28:
 	ldr r2, _08095B6C @ =0x0000DBFA
@@ -209811,7 +209811,7 @@ sub_08095F68: @ 0x08095F68
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -209913,7 +209913,7 @@ sub_0809603C: @ 0x0809603C
 	mov r6, sb
 	mov r5, r8
 	push {r5, r6, r7}
-	ldr r2, _08096060 @ =gUnk_030035D0
+	ldr r2, _08096060 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -209927,7 +209927,7 @@ sub_0809603C: @ 0x0809603C
 	adds r0, r0, r1
 	b _0809606C
 	.align 2, 0
-_08096060: .4byte gUnk_030035D0
+_08096060: .4byte gCurGameState
 _08096064:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -209946,7 +209946,7 @@ _0809606C:
 	cmp r0, #0
 	beq _0809608A
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08096456
 _0809608A:
 	ldr r2, _080960D0 @ =0x0000FBFE
@@ -210453,7 +210453,7 @@ sub_08096464: @ 0x08096464
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -210573,7 +210573,7 @@ _08096568: .4byte 0x0000025B
 	thumb_func_start sub_0809656C
 sub_0809656C: @ 0x0809656C
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _0809658C @ =gUnk_030035D0
+	ldr r2, _0809658C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -210588,7 +210588,7 @@ sub_0809656C: @ 0x0809656C
 	adds r0, r0, r1
 	b _08096598
 	.align 2, 0
-_0809658C: .4byte gUnk_030035D0
+_0809658C: .4byte gCurGameState
 _08096590:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -210655,7 +210655,7 @@ _080965F4:
 	cmp r2, #0
 	beq _08096610
 	ldr r0, [r6]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080967B0
 _08096610:
 	ldr r1, [r3, #0x44]
@@ -210888,7 +210888,7 @@ sub_080967B8: @ 0x080967B8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -210993,7 +210993,7 @@ sub_08096898: @ 0x08096898
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r2, _080968B8 @ =gUnk_030035D0
+	ldr r2, _080968B8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -211007,7 +211007,7 @@ sub_08096898: @ 0x08096898
 	adds r0, r0, r1
 	b _080968C4
 	.align 2, 0
-_080968B8: .4byte gUnk_030035D0
+_080968B8: .4byte gCurGameState
 _080968BC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -211024,7 +211024,7 @@ _080968C4:
 	cmp r0, #0
 	beq _080968DE
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08096AB4
 _080968DE:
 	ldr r0, _08096948 @ =gUnk_0203AD44
@@ -211296,7 +211296,7 @@ sub_08096AC4: @ 0x08096AC4
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -211456,7 +211456,7 @@ _08096C24: .4byte 0x06010400
 	thumb_func_start sub_08096C28
 sub_08096C28: @ 0x08096C28
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08096C44 @ =gUnk_030035D0
+	ldr r2, _08096C44 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -211470,7 +211470,7 @@ sub_08096C28: @ 0x08096C28
 	adds r0, r0, r1
 	b _08096C50
 	.align 2, 0
-_08096C44: .4byte gUnk_030035D0
+_08096C44: .4byte gCurGameState
 _08096C48:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -211499,7 +211499,7 @@ _08096C50:
 	cmp r0, #0
 	beq _08096C82
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08096E1C
 _08096C82:
 	ldr r0, _08096CEC @ =gUnk_0203AD44
@@ -211743,7 +211743,7 @@ _08096E44:
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -211889,7 +211889,7 @@ sub_08096F80: @ 0x08096F80
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #8
-	ldr r2, _08096FA8 @ =gUnk_030035D0
+	ldr r2, _08096FA8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -211903,7 +211903,7 @@ sub_08096F80: @ 0x08096F80
 	adds r0, r0, r1
 	b _08096FB4
 	.align 2, 0
-_08096FA8: .4byte gUnk_030035D0
+_08096FA8: .4byte gCurGameState
 _08096FAC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -211926,7 +211926,7 @@ _08096FB4:
 	cmp r0, #0
 	beq _08096FDA
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0809728A
 _08096FDA:
 	ldr r0, _08097008 @ =0x00000103
@@ -212009,7 +212009,7 @@ _08097048:
 	cmp r0, #0x64
 	ble _0809707E
 _08097076:
-	ldr r0, _080971A8 @ =gUnk_030035D0
+	ldr r0, _080971A8 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _080971AC @ =sub_0809729C
 	str r0, [r1, #8]
@@ -212166,7 +212166,7 @@ _08097184:
 _0809719C: .4byte 0xFFFFF800
 _080971A0: .4byte gUnk_03000510
 _080971A4: .4byte 0x000003FF
-_080971A8: .4byte gUnk_030035D0
+_080971A8: .4byte gCurGameState
 _080971AC: .4byte sub_0809729C
 _080971B0: .4byte gUnk_02023530
 _080971B4: .4byte gUnk_0203AD3C
@@ -212281,7 +212281,7 @@ sub_0809729C: @ 0x0809729C
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #8
-	ldr r2, _080972C4 @ =gUnk_030035D0
+	ldr r2, _080972C4 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -212295,7 +212295,7 @@ sub_0809729C: @ 0x0809729C
 	adds r0, r0, r1
 	b _080972D0
 	.align 2, 0
-_080972C4: .4byte gUnk_030035D0
+_080972C4: .4byte gCurGameState
 _080972C8:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -212318,7 +212318,7 @@ _080972D0:
 	cmp r0, #0
 	beq _080972F6
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08097638
 _080972F6:
 	ldr r0, _08097324 @ =0x00000103
@@ -212656,7 +212656,7 @@ _0809757C:
 	mov r1, r8
 	adds r1, #0xd9
 	strb r0, [r1]
-	ldr r0, _0809764C @ =gUnk_030035D0
+	ldr r0, _0809764C @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08097650 @ =sub_08097668
 	str r0, [r1, #8]
@@ -212741,7 +212741,7 @@ _08097638:
 	bx r0
 	.align 2, 0
 _08097648: .4byte gUnk_0835100A
-_0809764C: .4byte gUnk_030035D0
+_0809764C: .4byte gCurGameState
 _08097650: .4byte sub_08097668
 _08097654: .4byte gUnk_02020EE0
 _08097658: .4byte gUnk_08D60FA4
@@ -212756,7 +212756,7 @@ sub_08097668: @ 0x08097668
 	mov r6, sb
 	mov r5, r8
 	push {r5, r6, r7}
-	ldr r2, _0809768C @ =gUnk_030035D0
+	ldr r2, _0809768C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -212770,7 +212770,7 @@ sub_08097668: @ 0x08097668
 	adds r0, r0, r1
 	b _08097698
 	.align 2, 0
-_0809768C: .4byte gUnk_030035D0
+_0809768C: .4byte gCurGameState
 _08097690:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -212787,7 +212787,7 @@ _08097698:
 	cmp r0, #0
 	beq _080976B2
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08097852
 _080976B2:
 	ldr r0, _080976E4 @ =0x00000103
@@ -213025,7 +213025,7 @@ sub_08097864: @ 0x08097864
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -213194,7 +213194,7 @@ _080979DC: .4byte 0x00000291
 	thumb_func_start sub_080979E0
 sub_080979E0: @ 0x080979E0
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08097A00 @ =gUnk_030035D0
+	ldr r2, _08097A00 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -213209,7 +213209,7 @@ sub_080979E0: @ 0x080979E0
 	adds r0, r0, r1
 	b _08097A0C
 	.align 2, 0
-_08097A00: .4byte gUnk_030035D0
+_08097A00: .4byte gCurGameState
 _08097A04:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -213227,7 +213227,7 @@ _08097A0C:
 	cmp r2, #0
 	beq _08097A28
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08097B94
 _08097A28:
 	ldr r1, [r3, #0x44]
@@ -213433,7 +213433,7 @@ sub_08097B9C: @ 0x08097B9C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -213534,7 +213534,7 @@ sub_08097C74: @ 0x08097C74
 	mov r6, sb
 	mov r5, r8
 	push {r5, r6, r7}
-	ldr r2, _08097C9C @ =gUnk_030035D0
+	ldr r2, _08097C9C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -213549,7 +213549,7 @@ sub_08097C74: @ 0x08097C74
 	adds r0, r0, r1
 	b _08097CA8
 	.align 2, 0
-_08097C9C: .4byte gUnk_030035D0
+_08097C9C: .4byte gCurGameState
 _08097CA0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -213568,7 +213568,7 @@ _08097CA8:
 	cmp r4, #0
 	beq _08097CC6
 	ldr r0, [r6]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08097E8C
 _08097CC6:
 	adds r1, r5, #0
@@ -213832,7 +213832,7 @@ sub_08097E9C: @ 0x08097E9C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -213943,7 +213943,7 @@ _08097F8C: .4byte 0x000002C1
 	thumb_func_start sub_08097F90
 sub_08097F90: @ 0x08097F90
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08097FB0 @ =gUnk_030035D0
+	ldr r2, _08097FB0 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -213958,7 +213958,7 @@ sub_08097F90: @ 0x08097F90
 	adds r0, r0, r1
 	b _08097FBC
 	.align 2, 0
-_08097FB0: .4byte gUnk_030035D0
+_08097FB0: .4byte gCurGameState
 _08097FB4:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -213976,7 +213976,7 @@ _08097FBC:
 	cmp r2, #0
 	beq _08097FD8
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0809817C
 _08097FD8:
 	ldr r1, [r3, #0x44]
@@ -214508,7 +214508,7 @@ sub_08098400: @ 0x08098400
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x10
-	ldr r2, _08098428 @ =gUnk_030035D0
+	ldr r2, _08098428 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -214522,7 +214522,7 @@ sub_08098400: @ 0x08098400
 	adds r0, r0, r1
 	b _08098434
 	.align 2, 0
-_08098428: .4byte gUnk_030035D0
+_08098428: .4byte gCurGameState
 _0809842C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -214539,7 +214539,7 @@ _08098434:
 	cmp r0, #0
 	beq _0809844E
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080986F0
 _0809844E:
 	movs r2, #0
@@ -214890,7 +214890,7 @@ _080986F0:
 	thumb_func_start sub_08098700
 sub_08098700: @ 0x08098700
 	push {r4, r5, r6, lr}
-	ldr r2, _08098720 @ =gUnk_030035D0
+	ldr r2, _08098720 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -214905,7 +214905,7 @@ sub_08098700: @ 0x08098700
 	adds r0, r0, r1
 	b _0809872C
 	.align 2, 0
-_08098720: .4byte gUnk_030035D0
+_08098720: .4byte gCurGameState
 _08098724:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -214922,7 +214922,7 @@ _0809872C:
 	cmp r0, #0
 	beq _08098746
 	ldr r0, [r4]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080988A8
 _08098746:
 	ldr r4, [r3, #8]
@@ -215120,7 +215120,7 @@ sub_080988B0: @ 0x080988B0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -215181,7 +215181,7 @@ _080988F0:
 sub_08098938: @ 0x08098938
 	push {r4, r5, lr}
 	sub sp, #0x28
-	ldr r2, _08098958 @ =gUnk_030035D0
+	ldr r2, _08098958 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -215195,7 +215195,7 @@ sub_08098938: @ 0x08098938
 	adds r0, r0, r1
 	b _08098964
 	.align 2, 0
-_08098958: .4byte gUnk_030035D0
+_08098958: .4byte gCurGameState
 _0809895C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -215211,7 +215211,7 @@ _08098964:
 	cmp r0, #0
 	beq _0809897C
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08098A70
 _0809897C:
 	ldr r0, [r5, #0x44]
@@ -215348,7 +215348,7 @@ sub_08098A78: @ 0x08098A78
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -215435,7 +215435,7 @@ sub_08098B34: @ 0x08098B34
 	mov r6, sb
 	mov r5, r8
 	push {r5, r6, r7}
-	ldr r2, _08098B58 @ =gUnk_030035D0
+	ldr r2, _08098B58 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -215449,7 +215449,7 @@ sub_08098B34: @ 0x08098B34
 	adds r0, r0, r1
 	b _08098B64
 	.align 2, 0
-_08098B58: .4byte gUnk_030035D0
+_08098B58: .4byte gCurGameState
 _08098B5C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -215469,7 +215469,7 @@ _08098B64:
 	cmp r0, #0
 	beq _08098B84
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08098E46
 _08098B84:
 	ldr r2, _08098BD0 @ =0x0000DBFA
@@ -215858,7 +215858,7 @@ sub_08098E54: @ 0x08098E54
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -215977,7 +215977,7 @@ _08098F68: .4byte 0x00000297
 	thumb_func_start sub_08098F6C
 sub_08098F6C: @ 0x08098F6C
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08098F8C @ =gUnk_030035D0
+	ldr r2, _08098F8C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -215992,7 +215992,7 @@ sub_08098F6C: @ 0x08098F6C
 	adds r0, r0, r1
 	b _08098F98
 	.align 2, 0
-_08098F8C: .4byte gUnk_030035D0
+_08098F8C: .4byte gCurGameState
 _08098F90:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -216010,7 +216010,7 @@ _08098F98:
 	cmp r2, #0
 	beq _08098FB4
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08099112
 _08098FB4:
 	ldr r1, [r3, #0x44]
@@ -216208,7 +216208,7 @@ sub_08099118: @ 0x08099118
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -216351,7 +216351,7 @@ sub_0809924C: @ 0x0809924C
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r2, _0809926C @ =gUnk_030035D0
+	ldr r2, _0809926C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -216365,7 +216365,7 @@ sub_0809924C: @ 0x0809924C
 	adds r0, r0, r1
 	b _08099278
 	.align 2, 0
-_0809926C: .4byte gUnk_030035D0
+_0809926C: .4byte gCurGameState
 _08099270:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -216384,7 +216384,7 @@ _08099278:
 	cmp r3, #0
 	beq _08099296
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0809959E
 _08099296:
 	adds r1, r6, #0
@@ -216797,7 +216797,7 @@ sub_080995AC: @ 0x080995AC
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -216884,7 +216884,7 @@ _08099664: .4byte 0x06012000
 	thumb_func_start sub_08099668
 sub_08099668: @ 0x08099668
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08099688 @ =gUnk_030035D0
+	ldr r2, _08099688 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -216899,7 +216899,7 @@ sub_08099668: @ 0x08099668
 	adds r0, r0, r1
 	b _08099694
 	.align 2, 0
-_08099688: .4byte gUnk_030035D0
+_08099688: .4byte gCurGameState
 _0809968C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -216917,7 +216917,7 @@ _08099694:
 	cmp r2, #0
 	beq _080996B0
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08099820
 _080996B0:
 	ldr r1, [r3, #0x44]
@@ -217125,7 +217125,7 @@ sub_08099828: @ 0x08099828
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -217189,7 +217189,7 @@ _080998B4: .4byte 0x06012000
 	thumb_func_start sub_080998B8
 sub_080998B8: @ 0x080998B8
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _080998D8 @ =gUnk_030035D0
+	ldr r2, _080998D8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -217204,7 +217204,7 @@ sub_080998B8: @ 0x080998B8
 	adds r0, r0, r1
 	b _080998E4
 	.align 2, 0
-_080998D8: .4byte gUnk_030035D0
+_080998D8: .4byte gCurGameState
 _080998DC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -217222,7 +217222,7 @@ _080998E4:
 	cmp r2, #0
 	beq _08099900
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08099A58
 _08099900:
 	ldr r1, [r3, #0x44]
@@ -217418,7 +217418,7 @@ sub_08099A60: @ 0x08099A60
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -217471,7 +217471,7 @@ sub_08099AC4: @ 0x08099AC4
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -217561,7 +217561,7 @@ _08099B7C: .4byte gUnk_0203AD3C
 	thumb_func_start sub_08099B80
 sub_08099B80: @ 0x08099B80
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08099BA0 @ =gUnk_030035D0
+	ldr r2, _08099BA0 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -217576,7 +217576,7 @@ sub_08099B80: @ 0x08099B80
 	adds r0, r0, r1
 	b _08099BAC
 	.align 2, 0
-_08099BA0: .4byte gUnk_030035D0
+_08099BA0: .4byte gCurGameState
 _08099BA4:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -217619,7 +217619,7 @@ _08099BAC:
 	str r0, [r2]
 _08099BF0:
 	ldr r0, [r6]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0809A1B6
 	.align 2, 0
 _08099BF8: .4byte gUnk_02020EE0
@@ -219037,7 +219037,7 @@ sub_0809A7A4: @ 0x0809A7A4
 	mov r7, sb
 	mov r6, r8
 	push {r6, r7}
-	ldr r0, _0809A7C8 @ =gUnk_030035D0
+	ldr r0, _0809A7C8 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -219051,7 +219051,7 @@ sub_0809A7A4: @ 0x0809A7A4
 	adds r0, r0, r1
 	b _0809A7D4
 	.align 2, 0
-_0809A7C8: .4byte gUnk_030035D0
+_0809A7C8: .4byte gCurGameState
 _0809A7CC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -219284,7 +219284,7 @@ _0809A982:
 	thumb_func_start sub_0809A990
 sub_0809A990: @ 0x0809A990
 	push {lr}
-	ldr r0, _0809A9AC @ =gUnk_030035D0
+	ldr r0, _0809A9AC @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -219298,7 +219298,7 @@ sub_0809A990: @ 0x0809A990
 	adds r2, r0, r1
 	b _0809A9B8
 	.align 2, 0
-_0809A9AC: .4byte gUnk_030035D0
+_0809A9AC: .4byte gCurGameState
 _0809A9B0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -226705,7 +226705,7 @@ sub_0809E424: @ 0x0809E424
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -226847,7 +226847,7 @@ sub_0809E55C: @ 0x0809E55C
 	mov r7, sb
 	mov r6, r8
 	push {r6, r7}
-	ldr r2, _0809E580 @ =gUnk_030035D0
+	ldr r2, _0809E580 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -226861,7 +226861,7 @@ sub_0809E55C: @ 0x0809E55C
 	adds r0, r0, r1
 	b _0809E58C
 	.align 2, 0
-_0809E580: .4byte gUnk_030035D0
+_0809E580: .4byte gCurGameState
 _0809E584:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -226879,7 +226879,7 @@ _0809E58C:
 	cmp r0, #0
 	beq _0809E5A8
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0809E78C
 _0809E5A8:
 	mov r2, ip
@@ -227152,7 +227152,7 @@ sub_0809E79C: @ 0x0809E79C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -227294,7 +227294,7 @@ sub_0809E8D4: @ 0x0809E8D4
 	mov r7, sb
 	mov r6, r8
 	push {r6, r7}
-	ldr r2, _0809E8F8 @ =gUnk_030035D0
+	ldr r2, _0809E8F8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -227308,7 +227308,7 @@ sub_0809E8D4: @ 0x0809E8D4
 	adds r0, r0, r1
 	b _0809E904
 	.align 2, 0
-_0809E8F8: .4byte gUnk_030035D0
+_0809E8F8: .4byte gCurGameState
 _0809E8FC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -227326,7 +227326,7 @@ _0809E904:
 	cmp r0, #0
 	beq _0809E920
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0809EB7E
 _0809E920:
 	mov r2, ip
@@ -227649,7 +227649,7 @@ sub_0809EB90: @ 0x0809EB90
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -227795,7 +227795,7 @@ sub_0809ECD0: @ 0x0809ECD0
 	mov r7, sb
 	mov r6, r8
 	push {r6, r7}
-	ldr r2, _0809ECF4 @ =gUnk_030035D0
+	ldr r2, _0809ECF4 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -227809,7 +227809,7 @@ sub_0809ECD0: @ 0x0809ECD0
 	adds r0, r0, r1
 	b _0809ED00
 	.align 2, 0
-_0809ECF4: .4byte gUnk_030035D0
+_0809ECF4: .4byte gCurGameState
 _0809ECF8:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -227827,7 +227827,7 @@ _0809ED00:
 	cmp r0, #0
 	beq _0809ED1C
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0809EF7C
 _0809ED1C:
 	mov r2, ip
@@ -228974,7 +228974,7 @@ sub_0809F5D8: @ 0x0809F5D8
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -229508,7 +229508,7 @@ sub_0809F9C0: @ 0x0809F9C0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -229996,7 +229996,7 @@ sub_0809FD40: @ 0x0809FD40
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -231607,7 +231607,7 @@ sub_080A09A4: @ 0x080A09A4
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -231706,7 +231706,7 @@ _080A0A74: .4byte gUnk_03000510
 	thumb_func_start sub_080A0A78
 sub_080A0A78: @ 0x080A0A78
 	push {r4, r5, r6, lr}
-	ldr r0, _080A0A94 @ =gUnk_030035D0
+	ldr r0, _080A0A94 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -231720,7 +231720,7 @@ sub_080A0A78: @ 0x080A0A78
 	adds r0, r0, r1
 	b _080A0AA0
 	.align 2, 0
-_080A0A94: .4byte gUnk_030035D0
+_080A0A94: .4byte gCurGameState
 _080A0A98:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -232174,7 +232174,7 @@ sub_080A0DBC: @ 0x080A0DBC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -232716,7 +232716,7 @@ sub_080A11AC: @ 0x080A11AC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -233925,7 +233925,7 @@ sub_080A1AE8: @ 0x080A1AE8
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -234543,7 +234543,7 @@ sub_080A1FB8: @ 0x080A1FB8
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -234637,7 +234637,7 @@ _080A207C: .4byte gUnk_03000510
 	thumb_func_start sub_080A2080
 sub_080A2080: @ 0x080A2080
 	push {r4, r5, r6, lr}
-	ldr r0, _080A209C @ =gUnk_030035D0
+	ldr r0, _080A209C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -234651,7 +234651,7 @@ sub_080A2080: @ 0x080A2080
 	adds r0, r0, r1
 	b _080A20A8
 	.align 2, 0
-_080A209C: .4byte gUnk_030035D0
+_080A209C: .4byte gCurGameState
 _080A20A0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -234910,7 +234910,7 @@ sub_080A2274: @ 0x080A2274
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -235958,7 +235958,7 @@ sub_080A2A10: @ 0x080A2A10
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -237677,7 +237677,7 @@ sub_080A3708: @ 0x080A3708
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -238327,7 +238327,7 @@ sub_080A3BDC: @ 0x080A3BDC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -239767,7 +239767,7 @@ sub_080A4654: @ 0x080A4654
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -240336,7 +240336,7 @@ sub_080A4A90: @ 0x080A4A90
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -241205,7 +241205,7 @@ sub_080A50C0: @ 0x080A50C0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -244833,7 +244833,7 @@ sub_080A6CBC: @ 0x080A6CBC
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -245023,7 +245023,7 @@ sub_080A6E44: @ 0x080A6E44
 	mov r6, r8
 	push {r6, r7}
 	sub sp, #0x28
-	ldr r2, _080A6E68 @ =gUnk_030035D0
+	ldr r2, _080A6E68 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -245037,7 +245037,7 @@ sub_080A6E44: @ 0x080A6E44
 	adds r0, r0, r1
 	b _080A6E74
 	.align 2, 0
-_080A6E68: .4byte gUnk_030035D0
+_080A6E68: .4byte gCurGameState
 _080A6E6C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -245052,7 +245052,7 @@ _080A6E74:
 	cmp r0, #0
 	beq _080A6E8A
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080A711C
 _080A6E8A:
 	ldr r2, _080A6EF0 @ =gUnk_02020EE0
@@ -245885,7 +245885,7 @@ sub_080A74D0: @ 0x080A74D0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -247677,7 +247677,7 @@ sub_080A821C: @ 0x080A821C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -248272,7 +248272,7 @@ sub_080A869C: @ 0x080A869C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -249250,7 +249250,7 @@ sub_080A8E20: @ 0x080A8E20
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -249674,7 +249674,7 @@ sub_080A9154: @ 0x080A9154
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -250912,7 +250912,7 @@ sub_080A9B0C: @ 0x080A9B0C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -251054,7 +251054,7 @@ sub_080A9C20: @ 0x080A9C20
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -251531,7 +251531,7 @@ sub_080A9FBC: @ 0x080A9FBC
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -251699,7 +251699,7 @@ sub_080AA108: @ 0x080AA108
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x28
-	ldr r2, _080AA130 @ =gUnk_030035D0
+	ldr r2, _080AA130 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -251714,7 +251714,7 @@ sub_080AA108: @ 0x080AA108
 	adds r0, r0, r1
 	b _080AA13C
 	.align 2, 0
-_080AA130: .4byte gUnk_030035D0
+_080AA130: .4byte gCurGameState
 _080AA134:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -251741,7 +251741,7 @@ _080AA13C:
 	cmp r0, #0
 	beq _080AA174
 	ldr r0, [r6]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080AA3E2
 	.align 2, 0
 _080AA16C: .4byte gUnk_0203AD3C
@@ -252084,7 +252084,7 @@ sub_080AA3F4: @ 0x080AA3F4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -252804,7 +252804,7 @@ sub_080AA98C: @ 0x080AA98C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -252951,7 +252951,7 @@ sub_080AAAA0: @ 0x080AAAA0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -254722,7 +254722,7 @@ sub_080AB804: @ 0x080AB804
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -255633,7 +255633,7 @@ sub_080ABEAC: @ 0x080ABEAC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -255869,7 +255869,7 @@ _080AC0A0: .4byte gUnk_0203AD10
 sub_080AC0A4: @ 0x080AC0A4
 	push {r4, r5, r6, lr}
 	sub sp, #0x28
-	ldr r0, _080AC0C4 @ =gUnk_030035D0
+	ldr r0, _080AC0C4 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -255883,7 +255883,7 @@ sub_080AC0A4: @ 0x080AC0A4
 	adds r0, r0, r1
 	b _080AC0D0
 	.align 2, 0
-_080AC0C4: .4byte gUnk_030035D0
+_080AC0C4: .4byte gCurGameState
 _080AC0C8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -256933,7 +256933,7 @@ sub_080AC8CC: @ 0x080AC8CC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -257035,7 +257035,7 @@ _080AC9A0: .4byte gUnk_03000510
 	thumb_func_start sub_080AC9A4
 sub_080AC9A4: @ 0x080AC9A4
 	push {r4, r5, r6, lr}
-	ldr r0, _080AC9C0 @ =gUnk_030035D0
+	ldr r0, _080AC9C0 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -257049,7 +257049,7 @@ sub_080AC9A4: @ 0x080AC9A4
 	adds r0, r0, r1
 	b _080AC9CC
 	.align 2, 0
-_080AC9C0: .4byte gUnk_030035D0
+_080AC9C0: .4byte gCurGameState
 _080AC9C4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -257203,7 +257203,7 @@ sub_080ACAD0: @ 0x080ACAD0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -257466,7 +257466,7 @@ sub_080ACCD0: @ 0x080ACCD0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -258795,7 +258795,7 @@ sub_080AD67C: @ 0x080AD67C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -262005,7 +262005,7 @@ sub_080AEDDC: @ 0x080AEDDC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -262249,7 +262249,7 @@ sub_080AEFBC: @ 0x080AEFBC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -262537,7 +262537,7 @@ sub_080AF204: @ 0x080AF204
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -262673,7 +262673,7 @@ _080AF322:
 sub_080AF330: @ 0x080AF330
 	push {r4, r5, r6, r7, lr}
 	sub sp, #0x28
-	ldr r2, _080AF350 @ =gUnk_030035D0
+	ldr r2, _080AF350 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -262687,7 +262687,7 @@ sub_080AF330: @ 0x080AF330
 	adds r0, r0, r1
 	b _080AF35C
 	.align 2, 0
-_080AF350: .4byte gUnk_030035D0
+_080AF350: .4byte gCurGameState
 _080AF354:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -262702,7 +262702,7 @@ _080AF35C:
 	cmp r0, #0
 	beq _080AF372
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080AF606
 _080AF372:
 	ldr r2, _080AF3D8 @ =gUnk_02020EE0
@@ -263109,7 +263109,7 @@ sub_080AF680: @ 0x080AF680
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -264594,7 +264594,7 @@ sub_080B0158: @ 0x080B0158
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -265536,7 +265536,7 @@ sub_080B0860: @ 0x080B0860
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -265636,7 +265636,7 @@ _080B0934: .4byte 0x10010000
 	thumb_func_start sub_080B0938
 sub_080B0938: @ 0x080B0938
 	push {r4, r5, r6, lr}
-	ldr r0, _080B0954 @ =gUnk_030035D0
+	ldr r0, _080B0954 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -265650,7 +265650,7 @@ sub_080B0938: @ 0x080B0938
 	adds r0, r0, r1
 	b _080B0960
 	.align 2, 0
-_080B0954: .4byte gUnk_030035D0
+_080B0954: .4byte gCurGameState
 _080B0958:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -265805,7 +265805,7 @@ sub_080B0A64: @ 0x080B0A64
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -266031,7 +266031,7 @@ sub_080B0C40: @ 0x080B0C40
 	mov r6, r8
 	push {r6, r7}
 	sub sp, #0x28
-	ldr r2, _080B0C64 @ =gUnk_030035D0
+	ldr r2, _080B0C64 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -266045,7 +266045,7 @@ sub_080B0C40: @ 0x080B0C40
 	adds r0, r0, r1
 	b _080B0C70
 	.align 2, 0
-_080B0C64: .4byte gUnk_030035D0
+_080B0C64: .4byte gCurGameState
 _080B0C68:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -266060,7 +266060,7 @@ _080B0C70:
 	cmp r0, #0
 	beq _080B0C86
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080B0F1A
 _080B0C86:
 	ldr r2, _080B0CEC @ =gUnk_02020EE0
@@ -266466,7 +266466,7 @@ sub_080B0F90: @ 0x080B0F90
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -266852,7 +266852,7 @@ sub_080B126C: @ 0x080B126C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -267459,7 +267459,7 @@ sub_080B16EC: @ 0x080B16EC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -267641,7 +267641,7 @@ sub_080B1850: @ 0x080B1850
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -267938,7 +267938,7 @@ sub_080B1AC4: @ 0x080B1AC4
 	mov r7, r8
 	push {r7}
 	sub sp, #0x28
-	ldr r0, _080B1AE8 @ =gUnk_030035D0
+	ldr r0, _080B1AE8 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -267952,7 +267952,7 @@ sub_080B1AC4: @ 0x080B1AC4
 	adds r0, r0, r1
 	b _080B1AF4
 	.align 2, 0
-_080B1AE8: .4byte gUnk_030035D0
+_080B1AE8: .4byte gCurGameState
 _080B1AEC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -268477,7 +268477,7 @@ sub_080B1EE4: @ 0x080B1EE4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -268931,7 +268931,7 @@ sub_080B224C: @ 0x080B224C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -269631,7 +269631,7 @@ sub_080B2780: @ 0x080B2780
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -270424,7 +270424,7 @@ sub_080B2DA4: @ 0x080B2DA4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -271399,7 +271399,7 @@ sub_080B351C: @ 0x080B351C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -271576,7 +271576,7 @@ _080B3690: .4byte 0x00000141
 	thumb_func_start sub_080B3694
 sub_080B3694: @ 0x080B3694
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _080B36B0 @ =gUnk_030035D0
+	ldr r2, _080B36B0 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -271590,7 +271590,7 @@ sub_080B3694: @ 0x080B3694
 	adds r0, r0, r1
 	b _080B36BC
 	.align 2, 0
-_080B36B0: .4byte gUnk_030035D0
+_080B36B0: .4byte gCurGameState
 _080B36B4:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -271609,7 +271609,7 @@ _080B36BC:
 	cmp r0, #0
 	beq _080B36DA
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080B37CE
 _080B36DA:
 	ldr r0, [r5, #8]
@@ -271758,7 +271758,7 @@ sub_080B37DC: @ 0x080B37DC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -271857,7 +271857,7 @@ _080B38AC: .4byte 0x42110400
 	thumb_func_start sub_080B38B0
 sub_080B38B0: @ 0x080B38B0
 	push {r4, r5, lr}
-	ldr r2, _080B38CC @ =gUnk_030035D0
+	ldr r2, _080B38CC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -271871,7 +271871,7 @@ sub_080B38B0: @ 0x080B38B0
 	adds r0, r0, r1
 	b _080B38D8
 	.align 2, 0
-_080B38CC: .4byte gUnk_030035D0
+_080B38CC: .4byte gCurGameState
 _080B38D0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -271889,7 +271889,7 @@ _080B38D8:
 	cmp r0, #0
 	beq _080B38F4
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080B3A0A
 _080B38F4:
 	mov r2, ip
@@ -272245,7 +272245,7 @@ sub_080B3B78: @ 0x080B3B78
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -272812,7 +272812,7 @@ sub_080B3FAC: @ 0x080B3FAC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -274704,7 +274704,7 @@ sub_080B4DF4: @ 0x080B4DF4
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -274883,7 +274883,7 @@ _080B4F68: .4byte gUnk_0203AD10
 	thumb_func_start sub_080B4F6C
 sub_080B4F6C: @ 0x080B4F6C
 	push {r4, r5, r6, lr}
-	ldr r0, _080B4F88 @ =gUnk_030035D0
+	ldr r0, _080B4F88 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -274897,7 +274897,7 @@ sub_080B4F6C: @ 0x080B4F6C
 	adds r0, r0, r1
 	b _080B4F94
 	.align 2, 0
-_080B4F88: .4byte gUnk_030035D0
+_080B4F88: .4byte gCurGameState
 _080B4F8C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -275057,7 +275057,7 @@ sub_080B50A8: @ 0x080B50A8
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -275236,7 +275236,7 @@ _080B521C: .4byte gUnk_0203AD10
 	thumb_func_start sub_080B5220
 sub_080B5220: @ 0x080B5220
 	push {r4, r5, r6, lr}
-	ldr r0, _080B523C @ =gUnk_030035D0
+	ldr r0, _080B523C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -275250,7 +275250,7 @@ sub_080B5220: @ 0x080B5220
 	adds r0, r0, r1
 	b _080B5248
 	.align 2, 0
-_080B523C: .4byte gUnk_030035D0
+_080B523C: .4byte gCurGameState
 _080B5240:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -275410,7 +275410,7 @@ sub_080B535C: @ 0x080B535C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -275589,7 +275589,7 @@ _080B54D4: .4byte 0x00000153
 	thumb_func_start sub_080B54D8
 sub_080B54D8: @ 0x080B54D8
 	push {r4, r5, r6, lr}
-	ldr r0, _080B54F4 @ =gUnk_030035D0
+	ldr r0, _080B54F4 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -275603,7 +275603,7 @@ sub_080B54D8: @ 0x080B54D8
 	adds r0, r0, r1
 	b _080B5500
 	.align 2, 0
-_080B54F4: .4byte gUnk_030035D0
+_080B54F4: .4byte gCurGameState
 _080B54F8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -275763,7 +275763,7 @@ sub_080B5614: @ 0x080B5614
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -275867,7 +275867,7 @@ _080B56D2:
 	thumb_func_start sub_080B56F0
 sub_080B56F0: @ 0x080B56F0
 	push {r4, r5, r6, lr}
-	ldr r0, _080B570C @ =gUnk_030035D0
+	ldr r0, _080B570C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -275881,7 +275881,7 @@ sub_080B56F0: @ 0x080B56F0
 	adds r0, r0, r1
 	b _080B5718
 	.align 2, 0
-_080B570C: .4byte gUnk_030035D0
+_080B570C: .4byte gCurGameState
 _080B5710:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -276439,7 +276439,7 @@ sub_080B5B18: @ 0x080B5B18
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -276957,7 +276957,7 @@ sub_080B5F18: @ 0x080B5F18
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -277837,7 +277837,7 @@ sub_080B65D8: @ 0x080B65D8
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -277935,7 +277935,7 @@ _080B66A4: .4byte gUnk_03000510
 sub_080B66A8: @ 0x080B66A8
 	push {r4, r5, lr}
 	sub sp, #4
-	ldr r2, _080B66C8 @ =gUnk_030035D0
+	ldr r2, _080B66C8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -277949,7 +277949,7 @@ sub_080B66A8: @ 0x080B66A8
 	adds r0, r0, r1
 	b _080B66D4
 	.align 2, 0
-_080B66C8: .4byte gUnk_030035D0
+_080B66C8: .4byte gCurGameState
 _080B66CC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -277966,7 +277966,7 @@ _080B66D4:
 	cmp r0, #0
 	beq _080B66EE
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080B680C
 _080B66EE:
 	ldr r0, [r5, #8]
@@ -278318,7 +278318,7 @@ sub_080B6968: @ 0x080B6968
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -278936,7 +278936,7 @@ sub_080B6DDC: @ 0x080B6DDC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -279245,7 +279245,7 @@ _080B7064: .4byte gUnk_0203AD10
 sub_080B7068: @ 0x080B7068
 	push {r4, r5, r6, r7, lr}
 	sub sp, #0x28
-	ldr r0, _080B7088 @ =gUnk_030035D0
+	ldr r0, _080B7088 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -279259,7 +279259,7 @@ sub_080B7068: @ 0x080B7068
 	adds r0, r0, r1
 	b _080B7094
 	.align 2, 0
-_080B7088: .4byte gUnk_030035D0
+_080B7088: .4byte gCurGameState
 _080B708C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -279845,7 +279845,7 @@ sub_080B74DC: @ 0x080B74DC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -285296,7 +285296,7 @@ sub_080B9DF0: @ 0x080B9DF0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -285540,7 +285540,7 @@ _080BA000: .4byte 0x0000013B
 sub_080BA004: @ 0x080BA004
 	push {r4, r5, r6, r7, lr}
 	sub sp, #0x28
-	ldr r2, _080BA024 @ =gUnk_030035D0
+	ldr r2, _080BA024 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -285554,7 +285554,7 @@ sub_080BA004: @ 0x080BA004
 	adds r0, r0, r1
 	b _080BA030
 	.align 2, 0
-_080BA024: .4byte gUnk_030035D0
+_080BA024: .4byte gCurGameState
 _080BA028:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -285570,7 +285570,7 @@ _080BA030:
 	cmp r0, #0
 	beq _080BA048
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080BA32C
 _080BA048:
 	ldr r2, _080BA0B0 @ =gUnk_02020EE0
@@ -287102,7 +287102,7 @@ sub_080BAB78: @ 0x080BAB78
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -287763,7 +287763,7 @@ sub_080BB080: @ 0x080BB080
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -288017,7 +288017,7 @@ _080BB28C: .4byte 0x0000013D
 sub_080BB290: @ 0x080BB290
 	push {r4, r5, r6, lr}
 	sub sp, #0x28
-	ldr r0, _080BB2B0 @ =gUnk_030035D0
+	ldr r0, _080BB2B0 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -288031,7 +288031,7 @@ sub_080BB290: @ 0x080BB290
 	adds r0, r0, r1
 	b _080BB2BC
 	.align 2, 0
-_080BB2B0: .4byte gUnk_030035D0
+_080BB2B0: .4byte gCurGameState
 _080BB2B4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -288262,7 +288262,7 @@ sub_080BB470: @ 0x080BB470
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -288381,7 +288381,7 @@ _080BB564: .4byte gUnk_03000510
 sub_080BB568: @ 0x080BB568
 	push {r4, r5, r6, r7, lr}
 	sub sp, #0x28
-	ldr r2, _080BB588 @ =gUnk_030035D0
+	ldr r2, _080BB588 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -288395,7 +288395,7 @@ sub_080BB568: @ 0x080BB568
 	adds r0, r0, r1
 	b _080BB594
 	.align 2, 0
-_080BB588: .4byte gUnk_030035D0
+_080BB588: .4byte gCurGameState
 _080BB58C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -288413,7 +288413,7 @@ _080BB594:
 	cmp r3, #0
 	beq _080BB5B0
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080BB7FA
 _080BB5B0:
 	ldr r1, [r5, #0x44]
@@ -288727,7 +288727,7 @@ sub_080BB804: @ 0x080BB804
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -288843,7 +288843,7 @@ _080BB8F8: .4byte gUnk_03000510
 sub_080BB8FC: @ 0x080BB8FC
 	push {r4, r5, r6, r7, lr}
 	sub sp, #0x28
-	ldr r2, _080BB91C @ =gUnk_030035D0
+	ldr r2, _080BB91C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -288857,7 +288857,7 @@ sub_080BB8FC: @ 0x080BB8FC
 	adds r0, r0, r1
 	b _080BB928
 	.align 2, 0
-_080BB91C: .4byte gUnk_030035D0
+_080BB91C: .4byte gCurGameState
 _080BB920:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -288875,7 +288875,7 @@ _080BB928:
 	cmp r3, #0
 	beq _080BB944
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080BBBEE
 _080BB944:
 	ldr r1, [r5, #0x44]
@@ -289409,7 +289409,7 @@ sub_080BBD38: @ 0x080BBD38
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -290412,7 +290412,7 @@ sub_080BC4C4: @ 0x080BC4C4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -291358,7 +291358,7 @@ sub_080BCBCC: @ 0x080BCBCC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -292628,7 +292628,7 @@ sub_080BD53C: @ 0x080BD53C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -293312,7 +293312,7 @@ sub_080BDA70: @ 0x080BDA70
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -293808,7 +293808,7 @@ sub_080BDE7C: @ 0x080BDE7C
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -294373,7 +294373,7 @@ sub_080BE2F8: @ 0x080BE2F8
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -295324,7 +295324,7 @@ sub_080BEA08: @ 0x080BEA08
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -296955,7 +296955,7 @@ sub_080BF654: @ 0x080BF654
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -297134,7 +297134,7 @@ _080BF7CC: .4byte 0x00000155
 	thumb_func_start sub_080BF7D0
 sub_080BF7D0: @ 0x080BF7D0
 	push {r4, r5, r6, lr}
-	ldr r2, _080BF7EC @ =gUnk_030035D0
+	ldr r2, _080BF7EC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -297148,7 +297148,7 @@ sub_080BF7D0: @ 0x080BF7D0
 	adds r0, r0, r1
 	b _080BF7F8
 	.align 2, 0
-_080BF7EC: .4byte gUnk_030035D0
+_080BF7EC: .4byte gCurGameState
 _080BF7F0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -297165,7 +297165,7 @@ _080BF7F8:
 	cmp r0, #0
 	beq _080BF812
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080BF90C
 _080BF812:
 	ldr r0, [r6, #8]
@@ -297314,7 +297314,7 @@ sub_080BF914: @ 0x080BF914
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -297415,7 +297415,7 @@ _080BF9E8: .4byte 0x42110400
 	thumb_func_start sub_080BF9EC
 sub_080BF9EC: @ 0x080BF9EC
 	push {r4, r5, r6, lr}
-	ldr r2, _080BFA08 @ =gUnk_030035D0
+	ldr r2, _080BFA08 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -297429,7 +297429,7 @@ sub_080BF9EC: @ 0x080BF9EC
 	adds r0, r0, r1
 	b _080BFA14
 	.align 2, 0
-_080BFA08: .4byte gUnk_030035D0
+_080BFA08: .4byte gCurGameState
 _080BFA0C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -297446,7 +297446,7 @@ _080BFA14:
 	cmp r0, #0
 	beq _080BFA2E
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080BFBD2
 _080BFA2E:
 	ldr r0, [r4, #8]
@@ -297929,7 +297929,7 @@ sub_080BFDA4: @ 0x080BFDA4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -298502,7 +298502,7 @@ sub_080C0218: @ 0x080C0218
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -298627,7 +298627,7 @@ _080C031C: .4byte 0xEFFFFFFF
 	thumb_func_start sub_080C0320
 sub_080C0320: @ 0x080C0320
 	push {r4, r5, r6, r7, lr}
-	ldr r0, _080C033C @ =gUnk_030035D0
+	ldr r0, _080C033C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -298641,7 +298641,7 @@ sub_080C0320: @ 0x080C0320
 	adds r0, r0, r1
 	b _080C0348
 	.align 2, 0
-_080C033C: .4byte gUnk_030035D0
+_080C033C: .4byte gCurGameState
 _080C0340:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -298993,7 +298993,7 @@ sub_080C05A8: @ 0x080C05A8
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -299647,7 +299647,7 @@ sub_080C0A9C: @ 0x080C0A9C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -300044,7 +300044,7 @@ sub_080C0D98: @ 0x080C0D98
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -301449,7 +301449,7 @@ sub_080C1818: @ 0x080C1818
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -301687,7 +301687,7 @@ _080C1A18: .4byte gUnk_0203AD10
 sub_080C1A1C: @ 0x080C1A1C
 	push {r4, r5, r6, lr}
 	sub sp, #0x28
-	ldr r0, _080C1A3C @ =gUnk_030035D0
+	ldr r0, _080C1A3C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -301701,7 +301701,7 @@ sub_080C1A1C: @ 0x080C1A1C
 	adds r0, r0, r1
 	b _080C1A48
 	.align 2, 0
-_080C1A3C: .4byte gUnk_030035D0
+_080C1A3C: .4byte gCurGameState
 _080C1A40:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -302110,7 +302110,7 @@ sub_080C1D54: @ 0x080C1D54
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -302745,7 +302745,7 @@ sub_080C2200: @ 0x080C2200
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -303043,7 +303043,7 @@ sub_080C2438: @ 0x080C2438
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -303234,7 +303234,7 @@ _080C25BE:
 sub_080C25CC: @ 0x080C25CC
 	push {r4, r5, r6, r7, lr}
 	sub sp, #0x28
-	ldr r2, _080C25EC @ =gUnk_030035D0
+	ldr r2, _080C25EC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -303248,7 +303248,7 @@ sub_080C25CC: @ 0x080C25CC
 	adds r0, r0, r1
 	b _080C25F8
 	.align 2, 0
-_080C25EC: .4byte gUnk_030035D0
+_080C25EC: .4byte gCurGameState
 _080C25F0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -303264,7 +303264,7 @@ _080C25F8:
 	cmp r0, #0
 	beq _080C2610
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080C28F6
 _080C2610:
 	ldr r2, _080C2678 @ =gUnk_02020EE0
@@ -303852,7 +303852,7 @@ sub_080C2A6C: @ 0x080C2A6C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -304703,7 +304703,7 @@ sub_080C30C0: @ 0x080C30C0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -305086,7 +305086,7 @@ sub_080C33B0: @ 0x080C33B0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -305220,7 +305220,7 @@ _080C34D0: .4byte 0x00000297
 	thumb_func_start sub_080C34D4
 sub_080C34D4: @ 0x080C34D4
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _080C34F4 @ =gUnk_030035D0
+	ldr r2, _080C34F4 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -305235,7 +305235,7 @@ sub_080C34D4: @ 0x080C34D4
 	adds r0, r0, r1
 	b _080C3500
 	.align 2, 0
-_080C34F4: .4byte gUnk_030035D0
+_080C34F4: .4byte gCurGameState
 _080C34F8:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -305253,7 +305253,7 @@ _080C3500:
 	cmp r4, #0
 	beq _080C351C
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080C3688
 _080C351C:
 	ldr r1, [r3, #0x44]
@@ -305462,7 +305462,7 @@ sub_080C3694: @ 0x080C3694
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -305694,7 +305694,7 @@ _080C387C: .4byte 0x0000013B
 sub_080C3880: @ 0x080C3880
 	push {r4, r5, lr}
 	sub sp, #0x28
-	ldr r0, _080C38A0 @ =gUnk_030035D0
+	ldr r0, _080C38A0 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -305708,7 +305708,7 @@ sub_080C3880: @ 0x080C3880
 	adds r0, r0, r1
 	b _080C38AC
 	.align 2, 0
-_080C38A0: .4byte gUnk_030035D0
+_080C38A0: .4byte gCurGameState
 _080C38A4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -305956,7 +305956,7 @@ sub_080C3A7C: @ 0x080C3A7C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -306251,7 +306251,7 @@ _080C3CEC: .4byte 0x0000013B
 sub_080C3CF0: @ 0x080C3CF0
 	push {r4, r5, r6, lr}
 	sub sp, #0x28
-	ldr r0, _080C3D10 @ =gUnk_030035D0
+	ldr r0, _080C3D10 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -306265,7 +306265,7 @@ sub_080C3CF0: @ 0x080C3CF0
 	adds r0, r0, r1
 	b _080C3D1C
 	.align 2, 0
-_080C3D10: .4byte gUnk_030035D0
+_080C3D10: .4byte gCurGameState
 _080C3D14:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -306750,7 +306750,7 @@ sub_080C40AC: @ 0x080C40AC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -307543,7 +307543,7 @@ sub_080C46B4: @ 0x080C46B4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -307945,7 +307945,7 @@ sub_080C49B8: @ 0x080C49B8
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -308628,7 +308628,7 @@ sub_080C4EDC: @ 0x080C4EDC
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -309289,7 +309289,7 @@ _080C5420:
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -311903,7 +311903,7 @@ sub_080C67B4: @ 0x080C67B4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -313279,7 +313279,7 @@ sub_080C71DC: @ 0x080C71DC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -316406,7 +316406,7 @@ sub_080C89E0: @ 0x080C89E0
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -316507,7 +316507,7 @@ _080C8AB4: .4byte 0x12010400
 	thumb_func_start sub_080C8AB8
 sub_080C8AB8: @ 0x080C8AB8
 	push {r4, lr}
-	ldr r2, _080C8AD4 @ =gUnk_030035D0
+	ldr r2, _080C8AD4 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -316521,7 +316521,7 @@ sub_080C8AB8: @ 0x080C8AB8
 	adds r0, r0, r1
 	b _080C8AE0
 	.align 2, 0
-_080C8AD4: .4byte gUnk_030035D0
+_080C8AD4: .4byte gCurGameState
 _080C8AD8:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -316539,7 +316539,7 @@ _080C8AE0:
 	cmp r0, #0
 	beq _080C8AFC
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080C8C2A
 _080C8AFC:
 	mov r2, ip
@@ -316825,7 +316825,7 @@ sub_080C8D00: @ 0x080C8D00
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -316910,7 +316910,7 @@ sub_080C8DB0: @ 0x080C8DB0
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -317026,7 +317026,7 @@ _080C8E88:
 	thumb_func_start sub_080C8EA4
 sub_080C8EA4: @ 0x080C8EA4
 	push {r4, r5, r6, lr}
-	ldr r0, _080C8EC0 @ =gUnk_030035D0
+	ldr r0, _080C8EC0 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -317040,7 +317040,7 @@ sub_080C8EA4: @ 0x080C8EA4
 	adds r0, r0, r1
 	b _080C8ECC
 	.align 2, 0
-_080C8EC0: .4byte gUnk_030035D0
+_080C8EC0: .4byte gCurGameState
 _080C8EC4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -317610,7 +317610,7 @@ sub_080C92B8: @ 0x080C92B8
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -320995,7 +320995,7 @@ sub_080CACB4: @ 0x080CACB4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -321343,7 +321343,7 @@ sub_080CAF60: @ 0x080CAF60
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -321439,7 +321439,7 @@ sub_080CB02C: @ 0x080CB02C
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x28
-	ldr r2, _080CB054 @ =gUnk_030035D0
+	ldr r2, _080CB054 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -321453,7 +321453,7 @@ sub_080CB02C: @ 0x080CB02C
 	adds r0, r0, r1
 	b _080CB060
 	.align 2, 0
-_080CB054: .4byte gUnk_030035D0
+_080CB054: .4byte gCurGameState
 _080CB058:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -321470,7 +321470,7 @@ _080CB060:
 	cmp r0, #0
 	beq _080CB07A
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080CB3CC
 _080CB07A:
 	ldr r0, [r7, #8]
@@ -322334,7 +322334,7 @@ sub_080CB6FC: @ 0x080CB6FC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -324944,7 +324944,7 @@ sub_080CCB38: @ 0x080CCB38
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -325610,7 +325610,7 @@ sub_080CD050: @ 0x080CD050
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -325711,7 +325711,7 @@ _080CD124: .4byte 0x12010400
 	thumb_func_start sub_080CD128
 sub_080CD128: @ 0x080CD128
 	push {r4, lr}
-	ldr r2, _080CD144 @ =gUnk_030035D0
+	ldr r2, _080CD144 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -325725,7 +325725,7 @@ sub_080CD128: @ 0x080CD128
 	adds r0, r0, r1
 	b _080CD150
 	.align 2, 0
-_080CD144: .4byte gUnk_030035D0
+_080CD144: .4byte gCurGameState
 _080CD148:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -325743,7 +325743,7 @@ _080CD150:
 	cmp r0, #0
 	beq _080CD16C
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080CD29A
 _080CD16C:
 	mov r2, ip
@@ -326351,7 +326351,7 @@ sub_080CD5CC: @ 0x080CD5CC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -329724,7 +329724,7 @@ sub_080CEF9C: @ 0x080CEF9C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -330040,7 +330040,7 @@ sub_080CF20C: @ 0x080CF20C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -330141,7 +330141,7 @@ _080CF2E0: .4byte 0x12010400
 	thumb_func_start sub_080CF2E4
 sub_080CF2E4: @ 0x080CF2E4
 	push {r4, r5, lr}
-	ldr r2, _080CF300 @ =gUnk_030035D0
+	ldr r2, _080CF300 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -330155,7 +330155,7 @@ sub_080CF2E4: @ 0x080CF2E4
 	adds r0, r0, r1
 	b _080CF30C
 	.align 2, 0
-_080CF300: .4byte gUnk_030035D0
+_080CF300: .4byte gCurGameState
 _080CF304:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -330171,7 +330171,7 @@ _080CF30C:
 	cmp r0, #0
 	beq _080CF324
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080CF446
 _080CF324:
 	ldr r0, [r5, #0x70]
@@ -330527,7 +330527,7 @@ sub_080CF5A4: @ 0x080CF5A4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -334202,7 +334202,7 @@ sub_080D122C: @ 0x080D122C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -334787,7 +334787,7 @@ sub_080D168C: @ 0x080D168C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -342298,7 +342298,7 @@ sub_080D4E78: @ 0x080D4E78
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -342466,7 +342466,7 @@ sub_080D4FCC: @ 0x080D4FCC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -342566,7 +342566,7 @@ _080D509C: .4byte 0x12010400
 	thumb_func_start sub_080D50A0
 sub_080D50A0: @ 0x080D50A0
 	push {r4, r5, lr}
-	ldr r2, _080D50BC @ =gUnk_030035D0
+	ldr r2, _080D50BC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -342580,7 +342580,7 @@ sub_080D50A0: @ 0x080D50A0
 	adds r0, r0, r1
 	b _080D50C8
 	.align 2, 0
-_080D50BC: .4byte gUnk_030035D0
+_080D50BC: .4byte gCurGameState
 _080D50C0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -342597,7 +342597,7 @@ _080D50C8:
 	cmp r0, #0
 	beq _080D50E2
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080D51DE
 _080D50E2:
 	ldr r0, [r5, #8]
@@ -343316,7 +343316,7 @@ sub_080D5624: @ 0x080D5624
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -346559,7 +346559,7 @@ sub_080D6EF0: @ 0x080D6EF0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -347958,7 +347958,7 @@ sub_080D7988: @ 0x080D7988
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -351816,7 +351816,7 @@ sub_080D965C: @ 0x080D965C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -352156,7 +352156,7 @@ sub_080D98F0: @ 0x080D98F0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -353247,7 +353247,7 @@ sub_080DA0F0: @ 0x080DA0F0
 	str r1, [sp]
 	movs r1, #0xc0
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -353950,7 +353950,7 @@ sub_080DA68C: @ 0x080DA68C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -354053,7 +354053,7 @@ sub_080DA768: @ 0x080DA768
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x28
-	ldr r2, _080DA790 @ =gUnk_030035D0
+	ldr r2, _080DA790 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -354067,7 +354067,7 @@ sub_080DA768: @ 0x080DA768
 	adds r0, r0, r1
 	b _080DA79C
 	.align 2, 0
-_080DA790: .4byte gUnk_030035D0
+_080DA790: .4byte gCurGameState
 _080DA794:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -354086,7 +354086,7 @@ _080DA79C:
 	cmp r0, #0
 	beq _080DA7BA
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080DAAD6
 _080DA7BA:
 	mov r2, sb
@@ -354461,7 +354461,7 @@ _080DAAAA:
 	adds r1, #0x26
 	movs r0, #8
 	strb r0, [r1]
-	ldr r0, _080DAAF8 @ =gUnk_030035D0
+	ldr r0, _080DAAF8 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _080DAAFC @ =sub_080DAB00
 	str r0, [r1, #8]
@@ -354492,7 +354492,7 @@ _080DAAE8: .4byte gUnk_030068D8
 _080DAAEC: .4byte 0x00196225
 _080DAAF0: .4byte 0x3C6EF35F
 _080DAAF4: .4byte 0x00000303
-_080DAAF8: .4byte gUnk_030035D0
+_080DAAF8: .4byte gCurGameState
 _080DAAFC: .4byte sub_080DAB00
 
 	thumb_func_start sub_080DAB00
@@ -354503,7 +354503,7 @@ sub_080DAB00: @ 0x080DAB00
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x2c
-	ldr r2, _080DAB28 @ =gUnk_030035D0
+	ldr r2, _080DAB28 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -354517,7 +354517,7 @@ sub_080DAB00: @ 0x080DAB00
 	adds r0, r0, r1
 	b _080DAB34
 	.align 2, 0
-_080DAB28: .4byte gUnk_030035D0
+_080DAB28: .4byte gCurGameState
 _080DAB2C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -354535,7 +354535,7 @@ _080DAB34:
 	cmp r0, #0
 	beq _080DAB50
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080DAFCC
 _080DAB50:
 	ldr r0, [r6, #8]
@@ -355065,7 +355065,7 @@ _080DAF6E:
 	adds r1, #0x26
 	movs r0, #7
 	strb r0, [r1]
-	ldr r0, _080DB000 @ =gUnk_030035D0
+	ldr r0, _080DB000 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _080DB004 @ =sub_080DA768
 	str r0, [r1, #8]
@@ -355121,7 +355121,7 @@ _080DAFF0: .4byte 0x00000C08
 _080DAFF4: .4byte gUnk_0203AD10
 _080DAFF8: .4byte 0x00000181
 _080DAFFC: .4byte 0x00000303
-_080DB000: .4byte gUnk_030035D0
+_080DB000: .4byte gCurGameState
 _080DB004: .4byte sub_080DA768
 _080DB008: .4byte 0x0000FFFD
 
@@ -355139,7 +355139,7 @@ sub_080DB00C: @ 0x080DB00C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -356290,7 +356290,7 @@ sub_080DB8A8: @ 0x080DB8A8
 	str r1, [sp]
 	movs r1, #0xc4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -359206,7 +359206,7 @@ sub_080DCF18: @ 0x080DCF18
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -359349,7 +359349,7 @@ sub_080DD044: @ 0x080DD044
 	sub sp, #0x38
 	movs r0, #0
 	mov r8, r0
-	ldr r2, _080DD070 @ =gUnk_030035D0
+	ldr r2, _080DD070 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -359363,7 +359363,7 @@ sub_080DD044: @ 0x080DD044
 	adds r0, r0, r1
 	b _080DD07C
 	.align 2, 0
-_080DD070: .4byte gUnk_030035D0
+_080DD070: .4byte gCurGameState
 _080DD074:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -359380,7 +359380,7 @@ _080DD07C:
 	cmp r0, #0
 	beq _080DD096
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080DD54A
 _080DD096:
 	ldr r0, [r7, #8]
@@ -359995,7 +359995,7 @@ sub_080DD55C: @ 0x080DD55C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -360091,7 +360091,7 @@ sub_080DD62C: @ 0x080DD62C
 	mov r7, r8
 	push {r7}
 	sub sp, #0x28
-	ldr r2, _080DD650 @ =gUnk_030035D0
+	ldr r2, _080DD650 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -360105,7 +360105,7 @@ sub_080DD62C: @ 0x080DD62C
 	adds r0, r0, r1
 	b _080DD65C
 	.align 2, 0
-_080DD650: .4byte gUnk_030035D0
+_080DD650: .4byte gCurGameState
 _080DD654:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -360123,7 +360123,7 @@ _080DD65C:
 	cmp r0, #0
 	beq _080DD678
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080DD8CA
 _080DD678:
 	mov r2, r8
@@ -360439,7 +360439,7 @@ sub_080DD8D8: @ 0x080DD8D8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -360540,7 +360540,7 @@ sub_080DD9B4: @ 0x080DD9B4
 	mov r7, r8
 	push {r7}
 	sub sp, #0x28
-	ldr r2, _080DD9D8 @ =gUnk_030035D0
+	ldr r2, _080DD9D8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -360554,7 +360554,7 @@ sub_080DD9B4: @ 0x080DD9B4
 	adds r0, r0, r1
 	b _080DD9E4
 	.align 2, 0
-_080DD9D8: .4byte gUnk_030035D0
+_080DD9D8: .4byte gCurGameState
 _080DD9DC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -360572,7 +360572,7 @@ _080DD9E4:
 	cmp r0, #0
 	beq _080DDA00
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080DDC38
 _080DDA00:
 	mov r2, r8
@@ -360870,7 +360870,7 @@ sub_080DDC44: @ 0x080DDC44
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -361000,7 +361000,7 @@ _080DDD56:
 sub_080DDD60: @ 0x080DDD60
 	push {r4, r5, r6, r7, lr}
 	sub sp, #0x28
-	ldr r2, _080DDD80 @ =gUnk_030035D0
+	ldr r2, _080DDD80 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -361014,7 +361014,7 @@ sub_080DDD60: @ 0x080DDD60
 	adds r0, r0, r1
 	b _080DDD8C
 	.align 2, 0
-_080DDD80: .4byte gUnk_030035D0
+_080DDD80: .4byte gCurGameState
 _080DDD84:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -361029,7 +361029,7 @@ _080DDD8C:
 	cmp r0, #0
 	beq _080DDDA2
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080DDFAC
 _080DDDA2:
 	ldr r2, _080DDE08 @ =gUnk_02020EE0
@@ -361702,7 +361702,7 @@ sub_080DE2B4: @ 0x080DE2B4
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -361867,7 +361867,7 @@ _080DE41C:
 sub_080DE42C: @ 0x080DE42C
 	push {r4, r5, r6, r7, lr}
 	sub sp, #0x28
-	ldr r0, _080DE44C @ =gUnk_030035D0
+	ldr r0, _080DE44C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -361881,7 +361881,7 @@ sub_080DE42C: @ 0x080DE42C
 	adds r0, r0, r1
 	b _080DE458
 	.align 2, 0
-_080DE44C: .4byte gUnk_030035D0
+_080DE44C: .4byte gCurGameState
 _080DE450:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -362157,7 +362157,7 @@ sub_080DE658: @ 0x080DE658
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -362352,7 +362352,7 @@ _080DE7FC:
 sub_080DE80C: @ 0x080DE80C
 	push {r4, r5, r6, r7, lr}
 	sub sp, #0x28
-	ldr r0, _080DE82C @ =gUnk_030035D0
+	ldr r0, _080DE82C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -362366,7 +362366,7 @@ sub_080DE80C: @ 0x080DE80C
 	adds r0, r0, r1
 	b _080DE838
 	.align 2, 0
-_080DE82C: .4byte gUnk_030035D0
+_080DE82C: .4byte gCurGameState
 _080DE830:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -362686,7 +362686,7 @@ sub_080DEA94: @ 0x080DEA94
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -362956,7 +362956,7 @@ _080DECE0: .4byte 0x00000145
 sub_080DECE4: @ 0x080DECE4
 	push {r4, r5, r6, r7, lr}
 	sub sp, #0x28
-	ldr r0, _080DED04 @ =gUnk_030035D0
+	ldr r0, _080DED04 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -362970,7 +362970,7 @@ sub_080DECE4: @ 0x080DECE4
 	adds r0, r0, r1
 	b _080DED10
 	.align 2, 0
-_080DED04: .4byte gUnk_030035D0
+_080DED04: .4byte gCurGameState
 _080DED08:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -363779,7 +363779,7 @@ _080DF32E:
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -372296,7 +372296,7 @@ sub_080E32A8: @ 0x080E32A8
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -372457,7 +372457,7 @@ sub_080E33E4: @ 0x080E33E4
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -372562,7 +372562,7 @@ _080E34C0: .4byte 0x12010400
 	thumb_func_start sub_080E34C4
 sub_080E34C4: @ 0x080E34C4
 	push {r4, r5, lr}
-	ldr r2, _080E34E0 @ =gUnk_030035D0
+	ldr r2, _080E34E0 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -372576,7 +372576,7 @@ sub_080E34C4: @ 0x080E34C4
 	adds r0, r0, r1
 	b _080E34EC
 	.align 2, 0
-_080E34E0: .4byte gUnk_030035D0
+_080E34E0: .4byte gCurGameState
 _080E34E4:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -372593,7 +372593,7 @@ _080E34EC:
 	cmp r0, #0
 	beq _080E3506
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080E3602
 _080E3506:
 	ldr r0, [r5, #8]
@@ -373869,7 +373869,7 @@ sub_080E3E78: @ 0x080E3E78
 	str r1, [sp]
 	movs r1, #0xc4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -378061,7 +378061,7 @@ sub_080E5E58: @ 0x080E5E58
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -378155,7 +378155,7 @@ sub_080E5F20: @ 0x080E5F20
 	mov r7, r8
 	push {r7}
 	sub sp, #0x28
-	ldr r2, _080E5F44 @ =gUnk_030035D0
+	ldr r2, _080E5F44 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -378169,7 +378169,7 @@ sub_080E5F20: @ 0x080E5F20
 	adds r0, r0, r1
 	b _080E5F50
 	.align 2, 0
-_080E5F44: .4byte gUnk_030035D0
+_080E5F44: .4byte gCurGameState
 _080E5F48:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -378187,7 +378187,7 @@ _080E5F50:
 	cmp r0, #0
 	beq _080E5F6C
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080E6242
 _080E5F6C:
 	mov r2, r8
@@ -378572,7 +378572,7 @@ sub_080E625C: @ 0x080E625C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -378660,7 +378660,7 @@ _080E631C: .4byte 0x06012000
 	thumb_func_start sub_080E6320
 sub_080E6320: @ 0x080E6320
 	push {r4, r5, r6, lr}
-	ldr r2, _080E6340 @ =gUnk_030035D0
+	ldr r2, _080E6340 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -378675,7 +378675,7 @@ sub_080E6320: @ 0x080E6320
 	adds r0, r0, r1
 	b _080E634C
 	.align 2, 0
-_080E6340: .4byte gUnk_030035D0
+_080E6340: .4byte gCurGameState
 _080E6344:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -378693,7 +378693,7 @@ _080E634C:
 	cmp r2, #0
 	beq _080E6368
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080E646A
 _080E6368:
 	ldr r1, [r3, #0x44]
@@ -378843,7 +378843,7 @@ sub_080E6470: @ 0x080E6470
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -378948,7 +378948,7 @@ _080E654C: .4byte 0x12010400
 	thumb_func_start sub_080E6550
 sub_080E6550: @ 0x080E6550
 	push {r4, r5, lr}
-	ldr r2, _080E656C @ =gUnk_030035D0
+	ldr r2, _080E656C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -378962,7 +378962,7 @@ sub_080E6550: @ 0x080E6550
 	adds r0, r0, r1
 	b _080E6578
 	.align 2, 0
-_080E656C: .4byte gUnk_030035D0
+_080E656C: .4byte gCurGameState
 _080E6570:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -378979,7 +378979,7 @@ _080E6578:
 	cmp r0, #0
 	beq _080E6592
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080E668E
 _080E6592:
 	ldr r0, [r5, #8]
@@ -379134,7 +379134,7 @@ sub_080E669C: @ 0x080E669C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -381225,7 +381225,7 @@ sub_080E761C: @ 0x080E761C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -381330,7 +381330,7 @@ _080E76F8: .4byte 0x12010400
 	thumb_func_start sub_080E76FC
 sub_080E76FC: @ 0x080E76FC
 	push {r4, r5, lr}
-	ldr r2, _080E7718 @ =gUnk_030035D0
+	ldr r2, _080E7718 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -381344,7 +381344,7 @@ sub_080E76FC: @ 0x080E76FC
 	adds r0, r0, r1
 	b _080E7724
 	.align 2, 0
-_080E7718: .4byte gUnk_030035D0
+_080E7718: .4byte gCurGameState
 _080E771C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -381361,7 +381361,7 @@ _080E7724:
 	cmp r0, #0
 	beq _080E773E
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080E783A
 _080E773E:
 	ldr r0, [r5, #8]
@@ -382225,7 +382225,7 @@ sub_080E7D74: @ 0x080E7D74
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -385732,7 +385732,7 @@ sub_080E9898: @ 0x080E9898
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -386346,7 +386346,7 @@ sub_080E9D1C: @ 0x080E9D1C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -387209,7 +387209,7 @@ sub_080EA3B8: @ 0x080EA3B8
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -387378,7 +387378,7 @@ _080EA518:
 sub_080EA528: @ 0x080EA528
 	push {r4, r5, r6, lr}
 	sub sp, #0x28
-	ldr r0, _080EA548 @ =gUnk_030035D0
+	ldr r0, _080EA548 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -387392,7 +387392,7 @@ sub_080EA528: @ 0x080EA528
 	adds r0, r0, r1
 	b _080EA554
 	.align 2, 0
-_080EA548: .4byte gUnk_030035D0
+_080EA548: .4byte gCurGameState
 _080EA54C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -387722,7 +387722,7 @@ sub_080EA7D0: @ 0x080EA7D0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -387844,7 +387844,7 @@ sub_080EA8C0: @ 0x080EA8C0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -387946,7 +387946,7 @@ sub_080EA98C: @ 0x080EA98C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -388070,7 +388070,7 @@ sub_080EAA80: @ 0x080EAA80
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -388150,7 +388150,7 @@ sub_080EAB24: @ 0x080EAB24
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -388978,7 +388978,7 @@ sub_080EB134: @ 0x080EB134
 	str r1, [sp]
 	movs r1, #0xb8
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -391866,7 +391866,7 @@ sub_080EC7A4: @ 0x080EC7A4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -392816,7 +392816,7 @@ sub_080ECEC0: @ 0x080ECEC0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -392894,7 +392894,7 @@ _080ECF68: .4byte 0x06012000
 	thumb_func_start sub_080ECF6C
 sub_080ECF6C: @ 0x080ECF6C
 	push {r4, r5, r6, lr}
-	ldr r2, _080ECF8C @ =gUnk_030035D0
+	ldr r2, _080ECF8C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -392909,7 +392909,7 @@ sub_080ECF6C: @ 0x080ECF6C
 	adds r0, r0, r1
 	b _080ECF98
 	.align 2, 0
-_080ECF8C: .4byte gUnk_030035D0
+_080ECF8C: .4byte gCurGameState
 _080ECF90:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -392925,7 +392925,7 @@ _080ECF98:
 	cmp r0, #0
 	beq _080ECFB0
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080ED072
 _080ECFB0:
 	ldr r1, [r3, #0x44]
@@ -393041,7 +393041,7 @@ sub_080ED078: @ 0x080ED078
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -393283,7 +393283,7 @@ _080ED266:
 sub_080ED270: @ 0x080ED270
 	push {r4, r5, r6, lr}
 	sub sp, #0x28
-	ldr r2, _080ED290 @ =gUnk_030035D0
+	ldr r2, _080ED290 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -393297,7 +393297,7 @@ sub_080ED270: @ 0x080ED270
 	adds r0, r0, r1
 	b _080ED29C
 	.align 2, 0
-_080ED290: .4byte gUnk_030035D0
+_080ED290: .4byte gCurGameState
 _080ED294:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -393313,7 +393313,7 @@ _080ED29C:
 	cmp r0, #0
 	beq _080ED2B4
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080ED514
 _080ED2B4:
 	ldr r0, [r5, #0x70]
@@ -394204,7 +394204,7 @@ sub_080ED950: @ 0x080ED950
 	str r1, [sp]
 	movs r1, #0xc8
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -397244,7 +397244,7 @@ sub_080EF0DC: @ 0x080EF0DC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -402029,7 +402029,7 @@ sub_080F14CC: @ 0x080F14CC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -403621,7 +403621,7 @@ sub_080F20A4: @ 0x080F20A4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -405234,7 +405234,7 @@ sub_080F2CA8: @ 0x080F2CA8
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -406716,7 +406716,7 @@ sub_080F37B0: @ 0x080F37B0
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -406820,7 +406820,7 @@ _080F3872:
 	thumb_func_start sub_080F388C
 sub_080F388C: @ 0x080F388C
 	push {r4, r5, r6, r7, lr}
-	ldr r0, _080F38A8 @ =gUnk_030035D0
+	ldr r0, _080F38A8 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -406834,7 +406834,7 @@ sub_080F388C: @ 0x080F388C
 	adds r0, r0, r1
 	b _080F38B4
 	.align 2, 0
-_080F38A8: .4byte gUnk_030035D0
+_080F38A8: .4byte gCurGameState
 _080F38AC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -406959,7 +406959,7 @@ sub_080F3974: @ 0x080F3974
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -407092,7 +407092,7 @@ sub_080F3A98: @ 0x080F3A98
 	mov r7, r8
 	push {r7}
 	sub sp, #0x28
-	ldr r2, _080F3ABC @ =gUnk_030035D0
+	ldr r2, _080F3ABC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -407106,7 +407106,7 @@ sub_080F3A98: @ 0x080F3A98
 	adds r0, r0, r1
 	b _080F3AC8
 	.align 2, 0
-_080F3ABC: .4byte gUnk_030035D0
+_080F3ABC: .4byte gCurGameState
 _080F3AC0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -407124,7 +407124,7 @@ _080F3AC8:
 	cmp r0, #0
 	beq _080F3AE4
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080F3D1A
 _080F3AE4:
 	mov r6, r8
@@ -407425,7 +407425,7 @@ sub_080F3D28: @ 0x080F3D28
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -407559,7 +407559,7 @@ sub_080F3E40: @ 0x080F3E40
 	mov r7, r8
 	push {r7}
 	sub sp, #0x28
-	ldr r2, _080F3E64 @ =gUnk_030035D0
+	ldr r2, _080F3E64 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -407573,7 +407573,7 @@ sub_080F3E40: @ 0x080F3E40
 	adds r0, r0, r1
 	b _080F3E70
 	.align 2, 0
-_080F3E64: .4byte gUnk_030035D0
+_080F3E64: .4byte gCurGameState
 _080F3E68:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -407591,7 +407591,7 @@ _080F3E70:
 	cmp r0, #0
 	beq _080F3E8C
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080F4184
 _080F3E8C:
 	mov r2, r8
@@ -408466,7 +408466,7 @@ sub_080F453C: @ 0x080F453C
 	str r1, [sp]
 	movs r1, #0xc8
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -410459,7 +410459,7 @@ sub_080F5474: @ 0x080F5474
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -410904,7 +410904,7 @@ sub_080F57DC: @ 0x080F57DC
 	str r1, [sp]
 	movs r1, #0xd0
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -424430,7 +424430,7 @@ sub_080FBFE8: @ 0x080FBFE8
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -424602,7 +424602,7 @@ sub_080FC150: @ 0x080FC150
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x2c
-	ldr r2, _080FC178 @ =gUnk_030035D0
+	ldr r2, _080FC178 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -424616,7 +424616,7 @@ sub_080FC150: @ 0x080FC150
 	adds r0, r0, r1
 	b _080FC184
 	.align 2, 0
-_080FC178: .4byte gUnk_030035D0
+_080FC178: .4byte gCurGameState
 _080FC17C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -424636,7 +424636,7 @@ _080FC184:
 	cmp r0, #0
 	beq _080FC1A4
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080FC5DE
 _080FC1A4:
 	mov r2, r8
@@ -425197,7 +425197,7 @@ sub_080FC5F8: @ 0x080FC5F8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -425296,7 +425296,7 @@ _080FC6CA:
 sub_080FC6D4: @ 0x080FC6D4
 	push {r4, r5, r6, r7, lr}
 	sub sp, #0x28
-	ldr r2, _080FC6F4 @ =gUnk_030035D0
+	ldr r2, _080FC6F4 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -425310,7 +425310,7 @@ sub_080FC6D4: @ 0x080FC6D4
 	adds r0, r0, r1
 	b _080FC700
 	.align 2, 0
-_080FC6F4: .4byte gUnk_030035D0
+_080FC6F4: .4byte gCurGameState
 _080FC6F8:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -425326,7 +425326,7 @@ _080FC700:
 	cmp r0, #0
 	beq _080FC718
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080FC9C0
 _080FC718:
 	ldr r0, [r5, #0x44]
@@ -425680,7 +425680,7 @@ sub_080FC9C8: @ 0x080FC9C8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -425775,7 +425775,7 @@ sub_080FCA94: @ 0x080FCA94
 	mov r7, r8
 	push {r7}
 	sub sp, #0x28
-	ldr r2, _080FCAB8 @ =gUnk_030035D0
+	ldr r2, _080FCAB8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -425789,7 +425789,7 @@ sub_080FCA94: @ 0x080FCA94
 	adds r0, r0, r1
 	b _080FCAC4
 	.align 2, 0
-_080FCAB8: .4byte gUnk_030035D0
+_080FCAB8: .4byte gCurGameState
 _080FCABC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -425807,7 +425807,7 @@ _080FCAC4:
 	cmp r0, #0
 	beq _080FCAE0
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080FCD8C
 _080FCAE0:
 	mov r2, r8
@@ -426164,7 +426164,7 @@ sub_080FCD98: @ 0x080FCD98
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -426266,7 +426266,7 @@ sub_080FCE70: @ 0x080FCE70
 	mov r6, r8
 	push {r6, r7}
 	sub sp, #0x28
-	ldr r2, _080FCE94 @ =gUnk_030035D0
+	ldr r2, _080FCE94 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -426280,7 +426280,7 @@ sub_080FCE70: @ 0x080FCE70
 	adds r0, r0, r1
 	b _080FCEA0
 	.align 2, 0
-_080FCE94: .4byte gUnk_030035D0
+_080FCE94: .4byte gCurGameState
 _080FCE98:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -426298,7 +426298,7 @@ _080FCEA0:
 	cmp r0, #0
 	beq _080FCEBC
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080FD184
 _080FCEBC:
 	mov r2, sb
@@ -426672,7 +426672,7 @@ sub_080FD194: @ 0x080FD194
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -426773,7 +426773,7 @@ sub_080FD26C: @ 0x080FD26C
 	mov r6, r8
 	push {r6, r7}
 	sub sp, #0x28
-	ldr r2, _080FD290 @ =gUnk_030035D0
+	ldr r2, _080FD290 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -426787,7 +426787,7 @@ sub_080FD26C: @ 0x080FD26C
 	adds r0, r0, r1
 	b _080FD29C
 	.align 2, 0
-_080FD290: .4byte gUnk_030035D0
+_080FD290: .4byte gCurGameState
 _080FD294:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -426805,7 +426805,7 @@ _080FD29C:
 	cmp r0, #0
 	beq _080FD2B8
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080FD580
 _080FD2B8:
 	mov r2, sb
@@ -427179,7 +427179,7 @@ sub_080FD590: @ 0x080FD590
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -427320,7 +427320,7 @@ sub_080FD6BC: @ 0x080FD6BC
 	mov r7, r8
 	push {r7}
 	sub sp, #0x28
-	ldr r0, _080FD6E0 @ =gUnk_030035D0
+	ldr r0, _080FD6E0 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -427334,7 +427334,7 @@ sub_080FD6BC: @ 0x080FD6BC
 	adds r0, r0, r1
 	b _080FD6EC
 	.align 2, 0
-_080FD6E0: .4byte gUnk_030035D0
+_080FD6E0: .4byte gCurGameState
 _080FD6E4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -427574,7 +427574,7 @@ sub_080FD8B4: @ 0x080FD8B4
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -427685,7 +427685,7 @@ _080FD99C:
 sub_080FD9AC: @ 0x080FD9AC
 	push {r4, r5, r6, r7, lr}
 	sub sp, #0x28
-	ldr r2, _080FD9CC @ =gUnk_030035D0
+	ldr r2, _080FD9CC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -427699,7 +427699,7 @@ sub_080FD9AC: @ 0x080FD9AC
 	adds r0, r0, r1
 	b _080FD9D8
 	.align 2, 0
-_080FD9CC: .4byte gUnk_030035D0
+_080FD9CC: .4byte gCurGameState
 _080FD9D0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -427714,7 +427714,7 @@ _080FD9D8:
 	cmp r0, #0
 	beq _080FD9EE
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080FDC5E
 _080FD9EE:
 	ldr r2, _080FDA54 @ =gUnk_02020EE0
@@ -428046,7 +428046,7 @@ sub_080FDC68: @ 0x080FDC68
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -428417,7 +428417,7 @@ _080FDF74: .4byte gUnk_0203AD10
 sub_080FDF78: @ 0x080FDF78
 	push {r4, r5, r6, lr}
 	sub sp, #0x28
-	ldr r0, _080FDF98 @ =gUnk_030035D0
+	ldr r0, _080FDF98 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -428431,7 +428431,7 @@ sub_080FDF78: @ 0x080FDF78
 	adds r0, r0, r1
 	b _080FDFA4
 	.align 2, 0
-_080FDF98: .4byte gUnk_030035D0
+_080FDF98: .4byte gCurGameState
 _080FDF9C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -428722,7 +428722,7 @@ sub_080FE1D0: @ 0x080FE1D0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -428824,7 +428824,7 @@ sub_080FE2AC: @ 0x080FE2AC
 	mov r7, r8
 	push {r7}
 	sub sp, #0x28
-	ldr r2, _080FE2D0 @ =gUnk_030035D0
+	ldr r2, _080FE2D0 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -428838,7 +428838,7 @@ sub_080FE2AC: @ 0x080FE2AC
 	adds r0, r0, r1
 	b _080FE2DC
 	.align 2, 0
-_080FE2D0: .4byte gUnk_030035D0
+_080FE2D0: .4byte gCurGameState
 _080FE2D4:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -428856,7 +428856,7 @@ _080FE2DC:
 	cmp r0, #0
 	beq _080FE2F8
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080FE5BE
 _080FE2F8:
 	mov r2, r8
@@ -429223,7 +429223,7 @@ sub_080FE5CC: @ 0x080FE5CC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -429414,7 +429414,7 @@ _080FE6EE:
 	thumb_func_start sub_080FE76C
 sub_080FE76C: @ 0x080FE76C
 	push {r4, r5, lr}
-	ldr r0, _080FE788 @ =gUnk_030035D0
+	ldr r0, _080FE788 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -429428,7 +429428,7 @@ sub_080FE76C: @ 0x080FE76C
 	adds r0, r0, r1
 	b _080FE794
 	.align 2, 0
-_080FE788: .4byte gUnk_030035D0
+_080FE788: .4byte gCurGameState
 _080FE78C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -429679,7 +429679,7 @@ sub_080FE954: @ 0x080FE954
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -429810,7 +429810,7 @@ sub_080FEA70: @ 0x080FEA70
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x30
-	ldr r2, _080FEA98 @ =gUnk_030035D0
+	ldr r2, _080FEA98 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -429824,7 +429824,7 @@ sub_080FEA70: @ 0x080FEA70
 	adds r0, r0, r1
 	b _080FEAA4
 	.align 2, 0
-_080FEA98: .4byte gUnk_030035D0
+_080FEA98: .4byte gCurGameState
 _080FEA9C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -429844,7 +429844,7 @@ _080FEAA4:
 	cmp r0, #0
 	beq _080FEAC4
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080FEEB0
 _080FEAC4:
 	ldr r0, [r5, #8]
@@ -430370,7 +430370,7 @@ sub_080FEEC0: @ 0x080FEEC0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -430481,7 +430481,7 @@ sub_080FEFB0: @ 0x080FEFB0
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x2c
-	ldr r2, _080FEFD8 @ =gUnk_030035D0
+	ldr r2, _080FEFD8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -430495,7 +430495,7 @@ sub_080FEFB0: @ 0x080FEFB0
 	adds r0, r0, r1
 	b _080FEFE4
 	.align 2, 0
-_080FEFD8: .4byte gUnk_030035D0
+_080FEFD8: .4byte gCurGameState
 _080FEFDC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -430512,7 +430512,7 @@ _080FEFE4:
 	cmp r0, #0
 	beq _080FEFFE
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080FF3E4
 _080FEFFE:
 	ldr r0, [r7, #8]
@@ -431036,7 +431036,7 @@ sub_080FF3F4: @ 0x080FF3F4
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -431245,7 +431245,7 @@ sub_080FF5B0: @ 0x080FF5B0
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x58
-	ldr r2, _080FF5D8 @ =gUnk_030035D0
+	ldr r2, _080FF5D8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -431259,7 +431259,7 @@ sub_080FF5B0: @ 0x080FF5B0
 	adds r0, r0, r1
 	b _080FF5E4
 	.align 2, 0
-_080FF5D8: .4byte gUnk_030035D0
+_080FF5D8: .4byte gCurGameState
 _080FF5DC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -431277,7 +431277,7 @@ _080FF5E4:
 	cmp r0, #0
 	beq _080FF600
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080FFBB0
 _080FF600:
 	ldr r2, _080FF668 @ =gUnk_02020EE0
@@ -432032,7 +432032,7 @@ sub_080FFBC0: @ 0x080FFBC0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -432111,7 +432111,7 @@ _080FFC64: .4byte 0x00000393
 sub_080FFC68: @ 0x080FFC68
 	push {r4, r5, r6, r7, lr}
 	sub sp, #0x28
-	ldr r2, _080FFC88 @ =gUnk_030035D0
+	ldr r2, _080FFC88 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -432125,7 +432125,7 @@ sub_080FFC68: @ 0x080FFC68
 	adds r0, r0, r1
 	b _080FFC94
 	.align 2, 0
-_080FFC88: .4byte gUnk_030035D0
+_080FFC88: .4byte gCurGameState
 _080FFC8C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -432142,7 +432142,7 @@ _080FFC94:
 	cmp r0, #0
 	beq _080FFCAE
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _080FFE9C
 _080FFCAE:
 	ldr r0, [r6, #8]
@@ -432879,7 +432879,7 @@ sub_0810020C: @ 0x0810020C
 	str r1, [sp]
 	movs r1, #0xe4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -443122,7 +443122,7 @@ sub_081050E8: @ 0x081050E8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -443309,7 +443309,7 @@ _08105274: .4byte gBldRegs
 sub_08105278: @ 0x08105278
 	push {r4, r5, r6, r7, lr}
 	sub sp, #0x28
-	ldr r2, _08105298 @ =gUnk_030035D0
+	ldr r2, _08105298 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -443323,7 +443323,7 @@ sub_08105278: @ 0x08105278
 	adds r0, r0, r1
 	b _081052A4
 	.align 2, 0
-_08105298: .4byte gUnk_030035D0
+_08105298: .4byte gCurGameState
 _0810529C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -443339,7 +443339,7 @@ _081052A4:
 	cmp r0, #0
 	beq _081052BC
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _081055B0
 _081052BC:
 	ldr r0, [r5, #0x44]
@@ -443735,7 +443735,7 @@ sub_081055B8: @ 0x081055B8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -443840,7 +443840,7 @@ sub_08105698: @ 0x08105698
 	mov r7, r8
 	push {r7}
 	sub sp, #0x28
-	ldr r2, _081056BC @ =gUnk_030035D0
+	ldr r2, _081056BC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -443854,7 +443854,7 @@ sub_08105698: @ 0x08105698
 	adds r0, r0, r1
 	b _081056C8
 	.align 2, 0
-_081056BC: .4byte gUnk_030035D0
+_081056BC: .4byte gCurGameState
 _081056C0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -443871,7 +443871,7 @@ _081056C8:
 	cmp r0, #0
 	beq _081056E2
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0810599A
 _081056E2:
 	ldr r0, [r7, #8]
@@ -444439,7 +444439,7 @@ sub_08105B30: @ 0x08105B30
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -445624,7 +445624,7 @@ sub_08106450: @ 0x08106450
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -446335,7 +446335,7 @@ sub_081069BC: @ 0x081069BC
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -446468,7 +446468,7 @@ sub_08106AD0: @ 0x08106AD0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -446595,7 +446595,7 @@ sub_08106BE0: @ 0x08106BE0
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x28
-	ldr r2, _08106C08 @ =gUnk_030035D0
+	ldr r2, _08106C08 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -446609,7 +446609,7 @@ sub_08106BE0: @ 0x08106BE0
 	adds r0, r0, r1
 	b _08106C14
 	.align 2, 0
-_08106C08: .4byte gUnk_030035D0
+_08106C08: .4byte gCurGameState
 _08106C0C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -446628,7 +446628,7 @@ _08106C14:
 	cmp r0, #0
 	beq _08106C32
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08107244
 _08106C32:
 	mov r2, r8
@@ -447540,7 +447540,7 @@ sub_08107338: @ 0x08107338
 	str r1, [sp]
 	movs r1, #0xb8
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -448082,7 +448082,7 @@ sub_08107780: @ 0x08107780
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -448175,7 +448175,7 @@ sub_08107844: @ 0x08107844
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -448282,7 +448282,7 @@ _08107928: .4byte 0x0000FFFF
 	thumb_func_start sub_0810792C
 sub_0810792C: @ 0x0810792C
 	push {r4, r5, r6, lr}
-	ldr r2, _08107948 @ =gUnk_030035D0
+	ldr r2, _08107948 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -448296,7 +448296,7 @@ sub_0810792C: @ 0x0810792C
 	adds r0, r0, r1
 	b _08107954
 	.align 2, 0
-_08107948: .4byte gUnk_030035D0
+_08107948: .4byte gCurGameState
 _0810794C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -448313,7 +448313,7 @@ _08107954:
 	cmp r0, #0
 	beq _0810796E
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08107A3A
 _0810796E:
 	ldr r0, [r6, #8]
@@ -448442,7 +448442,7 @@ sub_08107A48: @ 0x08107A48
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -448606,7 +448606,7 @@ sub_08107BA8: @ 0x08107BA8
 	mov r7, r8
 	push {r7}
 	sub sp, #0x28
-	ldr r0, _08107BCC @ =gUnk_030035D0
+	ldr r0, _08107BCC @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -448620,7 +448620,7 @@ sub_08107BA8: @ 0x08107BA8
 	adds r0, r0, r1
 	b _08107BD8
 	.align 2, 0
-_08107BCC: .4byte gUnk_030035D0
+_08107BCC: .4byte gCurGameState
 _08107BD0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -449007,7 +449007,7 @@ sub_08107ED4: @ 0x08107ED4
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -449114,7 +449114,7 @@ _08107FBA:
 sub_08107FC4: @ 0x08107FC4
 	push {r4, r5, r6, r7, lr}
 	sub sp, #0x28
-	ldr r2, _08107FE4 @ =gUnk_030035D0
+	ldr r2, _08107FE4 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -449128,7 +449128,7 @@ sub_08107FC4: @ 0x08107FC4
 	adds r0, r0, r1
 	b _08107FF0
 	.align 2, 0
-_08107FE4: .4byte gUnk_030035D0
+_08107FE4: .4byte gCurGameState
 _08107FE8:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -449150,7 +449150,7 @@ _08107FF0:
 	cmp r0, #0
 	beq _08108014
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0810826C
 _08108014:
 	ldr r0, [r5, #0x44]
@@ -449467,7 +449467,7 @@ sub_08108280: @ 0x08108280
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -449575,7 +449575,7 @@ sub_08108368: @ 0x08108368
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x28
-	ldr r2, _08108390 @ =gUnk_030035D0
+	ldr r2, _08108390 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -449589,7 +449589,7 @@ sub_08108368: @ 0x08108368
 	adds r0, r0, r1
 	b _0810839C
 	.align 2, 0
-_08108390: .4byte gUnk_030035D0
+_08108390: .4byte gCurGameState
 _08108394:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -449606,7 +449606,7 @@ _0810839C:
 	cmp r0, #0
 	beq _081083B6
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0810894E
 _081083B6:
 	ldr r0, [r7, #8]
@@ -450329,7 +450329,7 @@ sub_08108960: @ 0x08108960
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -450440,7 +450440,7 @@ sub_08108A50: @ 0x08108A50
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x28
-	ldr r2, _08108A78 @ =gUnk_030035D0
+	ldr r2, _08108A78 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -450454,7 +450454,7 @@ sub_08108A50: @ 0x08108A50
 	adds r0, r0, r1
 	b _08108A84
 	.align 2, 0
-_08108A78: .4byte gUnk_030035D0
+_08108A78: .4byte gCurGameState
 _08108A7C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -450471,7 +450471,7 @@ _08108A84:
 	cmp r0, #0
 	beq _08108AA0
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	bl _081092F2
 _08108AA0:
 	ldr r0, [r7, #8]
@@ -451527,7 +451527,7 @@ sub_08109304: @ 0x08109304
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	ldr r0, [sp, #0xc]
@@ -451735,7 +451735,7 @@ sub_081094C4: @ 0x081094C4
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x4c
-	ldr r2, _081094EC @ =gUnk_030035D0
+	ldr r2, _081094EC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -451749,7 +451749,7 @@ sub_081094C4: @ 0x081094C4
 	adds r0, r0, r1
 	b _081094F8
 	.align 2, 0
-_081094EC: .4byte gUnk_030035D0
+_081094EC: .4byte gCurGameState
 _081094F0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -451768,7 +451768,7 @@ _081094F8:
 	cmp r0, #0
 	beq _08109516
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08109950
 _08109516:
 	ldr r2, [sp, #0x28]
@@ -454868,7 +454868,7 @@ sub_0810AC70: @ 0x0810AC70
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x14
-	ldr r0, _0810AC98 @ =gUnk_030035D0
+	ldr r0, _0810AC98 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -454882,7 +454882,7 @@ sub_0810AC70: @ 0x0810AC70
 	adds r0, r0, r1
 	b _0810ACA4
 	.align 2, 0
-_0810AC98: .4byte gUnk_030035D0
+_0810AC98: .4byte gCurGameState
 _0810AC9C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -455594,7 +455594,7 @@ sub_0810B1F4: @ 0x0810B1F4
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x44
-	ldr r2, _0810B21C @ =gUnk_030035D0
+	ldr r2, _0810B21C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -455609,7 +455609,7 @@ sub_0810B1F4: @ 0x0810B1F4
 	adds r0, r0, r1
 	b _0810B228
 	.align 2, 0
-_0810B21C: .4byte gUnk_030035D0
+_0810B21C: .4byte gCurGameState
 _0810B220:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -455653,7 +455653,7 @@ _0810B228:
 	str r0, [r2]
 _0810B26E:
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0810B81E
 	.align 2, 0
 _0810B278: .4byte gUnk_02020EE0
@@ -456564,7 +456564,7 @@ sub_0810B970: @ 0x0810B970
 	ldr r3, _0810B9B4 @ =sub_0810B904
 	str r3, [sp]
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -464101,7 +464101,7 @@ sub_0810F320: @ 0x0810F320
 	str r1, [sp]
 	movs r1, #0xe8
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -468359,7 +468359,7 @@ sub_081113EC: @ 0x081113EC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -469073,7 +469073,7 @@ sub_08111984: @ 0x08111984
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -469326,7 +469326,7 @@ sub_08111B88: @ 0x08111B88
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -469422,7 +469422,7 @@ sub_08111C5C: @ 0x08111C5C
 	mov r7, r8
 	push {r7}
 	sub sp, #0x28
-	ldr r2, _08111C80 @ =gUnk_030035D0
+	ldr r2, _08111C80 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -469436,7 +469436,7 @@ sub_08111C5C: @ 0x08111C5C
 	adds r0, r0, r1
 	b _08111C8C
 	.align 2, 0
-_08111C80: .4byte gUnk_030035D0
+_08111C80: .4byte gCurGameState
 _08111C84:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -469453,7 +469453,7 @@ _08111C8C:
 	cmp r0, #0
 	beq _08111CA6
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08111EE6
 _08111CA6:
 	ldr r0, [r7, #8]
@@ -469756,7 +469756,7 @@ sub_08111EF4: @ 0x08111EF4
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -469897,7 +469897,7 @@ sub_08112024: @ 0x08112024
 	mov r7, r8
 	push {r7}
 	sub sp, #0x28
-	ldr r2, _08112048 @ =gUnk_030035D0
+	ldr r2, _08112048 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -469911,7 +469911,7 @@ sub_08112024: @ 0x08112024
 	adds r0, r0, r1
 	b _08112054
 	.align 2, 0
-_08112048: .4byte gUnk_030035D0
+_08112048: .4byte gCurGameState
 _0811204C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -469929,7 +469929,7 @@ _08112054:
 	cmp r0, #0
 	beq _08112070
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08112294
 _08112070:
 	mov r2, r8
@@ -470220,7 +470220,7 @@ sub_081122A0: @ 0x081122A0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -470358,7 +470358,7 @@ sub_081123CC: @ 0x081123CC
 	mov r7, r8
 	push {r7}
 	sub sp, #0x28
-	ldr r2, _081123F0 @ =gUnk_030035D0
+	ldr r2, _081123F0 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -470372,7 +470372,7 @@ sub_081123CC: @ 0x081123CC
 	adds r0, r0, r1
 	b _081123FC
 	.align 2, 0
-_081123F0: .4byte gUnk_030035D0
+_081123F0: .4byte gCurGameState
 _081123F4:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -470390,7 +470390,7 @@ _081123FC:
 	cmp r0, #0
 	beq _08112418
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _081126A6
 _08112418:
 	mov r2, r8
@@ -470744,7 +470744,7 @@ sub_081126C0: @ 0x081126C0
 	str r1, [sp]
 	movs r1, #0x70
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -470955,7 +470955,7 @@ sub_08112880: @ 0x08112880
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x3c
-	ldr r2, _081128A8 @ =gUnk_030035D0
+	ldr r2, _081128A8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -470969,7 +470969,7 @@ sub_08112880: @ 0x08112880
 	adds r0, r0, r1
 	b _081128B4
 	.align 2, 0
-_081128A8: .4byte gUnk_030035D0
+_081128A8: .4byte gCurGameState
 _081128AC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -470989,7 +470989,7 @@ _081128B4:
 	cmp r0, #0
 	beq _081128D4
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08112D48
 _081128D4:
 	ldr r2, [sp, #0x28]
@@ -472097,7 +472097,7 @@ sub_0811316C: @ 0x0811316C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -472577,7 +472577,7 @@ _08113522:
 	str r1, [sp]
 	movs r1, #0xc
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r4, r0, #0
 	ldrh r1, [r4, #0x12]
 	movs r0, #0x10
@@ -472643,7 +472643,7 @@ sub_081135A8: @ 0x081135A8
 	mov r6, sb
 	mov r5, r8
 	push {r5, r6, r7}
-	ldr r2, _081135D0 @ =gUnk_030035D0
+	ldr r2, _081135D0 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -472658,7 +472658,7 @@ sub_081135A8: @ 0x081135A8
 	adds r0, r0, r1
 	b _081135DC
 	.align 2, 0
-_081135D0: .4byte gUnk_030035D0
+_081135D0: .4byte gCurGameState
 _081135D4:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -472694,14 +472694,14 @@ _081135DC:
 	strh r1, [r0, #4]
 	ldr r1, _08113628 @ =0x00003FFF
 	strh r1, [r0, #6]
-	ldr r0, _0811362C @ =gUnk_030035D0
+	ldr r0, _0811362C @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	b _081136EC
 	.align 2, 0
 _08113624: .4byte 0x0000FFFF
 _08113628: .4byte 0x00003FFF
-_0811362C: .4byte gUnk_030035D0
+_0811362C: .4byte gCurGameState
 _08113630:
 	movs r5, #0
 	movs r3, #0
@@ -472752,7 +472752,7 @@ _08113684:
 	bne _081136A8
 	mov r1, sl
 	ldr r0, [r1]
-	bl sub_08152C3C
+	bl DestroyState
 	b _081136EC
 	.align 2, 0
 _08113694: .4byte gUnk_0203AD44
@@ -472790,7 +472790,7 @@ _081136A8:
 	strh r1, [r0, #6]
 	movs r1, #0xf
 	strb r1, [r0, #3]
-	ldr r0, _08113704 @ =gUnk_030035D0
+	ldr r0, _08113704 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08113708 @ =sub_0811370C
 	str r0, [r1, #8]
@@ -472805,7 +472805,7 @@ _081136EC:
 	.align 2, 0
 _081136FC: .4byte 0x0000FFFF
 _08113700: .4byte 0x00003FFF
-_08113704: .4byte gUnk_030035D0
+_08113704: .4byte gCurGameState
 _08113708: .4byte sub_0811370C
 
 	thumb_func_start sub_0811370C
@@ -472815,7 +472815,7 @@ sub_0811370C: @ 0x0811370C
 	mov r6, sb
 	mov r5, r8
 	push {r5, r6, r7}
-	ldr r2, _08113734 @ =gUnk_030035D0
+	ldr r2, _08113734 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -472830,7 +472830,7 @@ sub_0811370C: @ 0x0811370C
 	adds r0, r0, r1
 	b _08113740
 	.align 2, 0
-_08113734: .4byte gUnk_030035D0
+_08113734: .4byte gCurGameState
 _08113738:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -472930,7 +472930,7 @@ _081137EC:
 _081137F0:
 	mov r1, ip
 	ldr r0, [r1]
-	bl sub_08152C3C
+	bl DestroyState
 	b _081138B8
 	.align 2, 0
 _081137FC: .4byte gUnk_0203AD44
@@ -473016,7 +473016,7 @@ _081138A4:
 	lsls r0, r0, #0x10
 	cmp r0, #0
 	bne _081138B8
-	ldr r0, _081138CC @ =gUnk_030035D0
+	ldr r0, _081138CC @ =gCurGameState
 	ldr r0, [r0]
 	bl sub_081138D0
 _081138B8:
@@ -473029,7 +473029,7 @@ _081138B8:
 	bx r0
 	.align 2, 0
 _081138C8: .4byte gUnk_0203AD20
-_081138CC: .4byte gUnk_030035D0
+_081138CC: .4byte gCurGameState
 
 	thumb_func_start sub_081138D0
 sub_081138D0: @ 0x081138D0
@@ -473096,7 +473096,7 @@ sub_08113940: @ 0x08113940
 	mov r6, sb
 	mov r5, r8
 	push {r5, r6, r7}
-	ldr r2, _08113968 @ =gUnk_030035D0
+	ldr r2, _08113968 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -473111,7 +473111,7 @@ sub_08113940: @ 0x08113940
 	adds r0, r0, r1
 	b _08113974
 	.align 2, 0
-_08113968: .4byte gUnk_030035D0
+_08113968: .4byte gCurGameState
 _0811396C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -473169,7 +473169,7 @@ _081139CC:
 	bne _081139F0
 	mov r1, sl
 	ldr r0, [r1]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08113A7C
 	.align 2, 0
 _081139DC: .4byte gUnk_0203AD44
@@ -473207,14 +473207,14 @@ _081139F0:
 	strh r1, [r0, #6]
 	movs r1, #0xf
 	strb r1, [r0, #3]
-	ldr r0, _08113A40 @ =gUnk_030035D0
+	ldr r0, _08113A40 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08113A7C
 	.align 2, 0
 _08113A38: .4byte 0x0000FFFF
 _08113A3C: .4byte 0x00003FFF
-_08113A40: .4byte gUnk_030035D0
+_08113A40: .4byte gCurGameState
 _08113A44:
 	ldr r2, _08113A68 @ =gUnk_02020EE0
 	ldr r0, _08113A6C @ =gUnk_0203AD3C
@@ -475135,7 +475135,7 @@ sub_08114830: @ 0x08114830
 	str r1, [sp]
 	movs r1, #0xc4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -480421,7 +480421,7 @@ sub_081171BC: @ 0x081171BC
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -480522,7 +480522,7 @@ sub_08117298: @ 0x08117298
 	mov r7, r8
 	push {r7}
 	sub sp, #0x28
-	ldr r2, _081172BC @ =gUnk_030035D0
+	ldr r2, _081172BC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -480536,7 +480536,7 @@ sub_08117298: @ 0x08117298
 	adds r0, r0, r1
 	b _081172C8
 	.align 2, 0
-_081172BC: .4byte gUnk_030035D0
+_081172BC: .4byte gCurGameState
 _081172C0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -480553,7 +480553,7 @@ _081172C8:
 	cmp r0, #0
 	beq _081172E2
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08117522
 _081172E2:
 	ldr r0, [r7, #8]
@@ -480847,7 +480847,7 @@ sub_08117530: @ 0x08117530
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x1c
-	ldr r2, _08117558 @ =gUnk_030035D0
+	ldr r2, _08117558 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -480861,7 +480861,7 @@ sub_08117530: @ 0x08117530
 	adds r0, r0, r1
 	b _08117564
 	.align 2, 0
-_08117558: .4byte gUnk_030035D0
+_08117558: .4byte gCurGameState
 _0811755C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -480882,7 +480882,7 @@ _08117564:
 	cmp r0, #0
 	beq _08117586
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08117954
 _08117586:
 	mov r0, sl
@@ -481686,7 +481686,7 @@ sub_08117BBC: @ 0x08117BBC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -481785,7 +481785,7 @@ sub_08117C84: @ 0x08117C84
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -481917,7 +481917,7 @@ sub_08117DA0: @ 0x08117DA0
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r2, _08117DC4 @ =gUnk_030035D0
+	ldr r2, _08117DC4 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -481932,7 +481932,7 @@ sub_08117DA0: @ 0x08117DA0
 	adds r0, r0, r1
 	b _08117DD0
 	.align 2, 0
-_08117DC4: .4byte gUnk_030035D0
+_08117DC4: .4byte gCurGameState
 _08117DC8:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -481950,7 +481950,7 @@ _08117DD0:
 	cmp r2, #0
 	beq _08117DEC
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08117F60
 _08117DEC:
 	ldr r1, [r3, #0x44]
@@ -482164,7 +482164,7 @@ sub_08117F6C: @ 0x08117F6C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -482274,7 +482274,7 @@ _08118060: .4byte 0x000002A6
 	thumb_func_start sub_08118064
 sub_08118064: @ 0x08118064
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08118084 @ =gUnk_030035D0
+	ldr r2, _08118084 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -482289,7 +482289,7 @@ sub_08118064: @ 0x08118064
 	adds r0, r0, r1
 	b _08118090
 	.align 2, 0
-_08118084: .4byte gUnk_030035D0
+_08118084: .4byte gCurGameState
 _08118088:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -482307,7 +482307,7 @@ _08118090:
 	cmp r2, #0
 	beq _081180AC
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08118218
 _081180AC:
 	ldr r1, [r3, #0x44]
@@ -482516,7 +482516,7 @@ sub_08118220: @ 0x08118220
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -482627,7 +482627,7 @@ sub_08118310: @ 0x08118310
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x2c
-	ldr r2, _08118338 @ =gUnk_030035D0
+	ldr r2, _08118338 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -482641,7 +482641,7 @@ sub_08118310: @ 0x08118310
 	adds r0, r0, r1
 	b _08118344
 	.align 2, 0
-_08118338: .4byte gUnk_030035D0
+_08118338: .4byte gCurGameState
 _0811833C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -482660,7 +482660,7 @@ _08118344:
 	cmp r3, #0
 	beq _08118362
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _081185EE
 _08118362:
 	adds r1, r6, #0
@@ -483583,7 +483583,7 @@ sub_08118A60: @ 0x08118A60
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -483708,7 +483708,7 @@ sub_08118B50: @ 0x08118B50
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -484538,7 +484538,7 @@ sub_081191C4: @ 0x081191C4
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -484659,7 +484659,7 @@ sub_081192C4: @ 0x081192C4
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -485897,7 +485897,7 @@ sub_08119C18: @ 0x08119C18
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -486010,7 +486010,7 @@ sub_08119CE8: @ 0x08119CE8
 	str r1, [sp]
 	movs r1, #0xc4
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -487357,7 +487357,7 @@ sub_0811A740: @ 0x0811A740
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -488839,7 +488839,7 @@ sub_0811B1B8: @ 0x0811B1B8
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -489255,7 +489255,7 @@ sub_0811B4F0: @ 0x0811B4F0
 	str r1, [sp]
 	movs r1, #0xb8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -490377,7 +490377,7 @@ sub_0811BDD0: @ 0x0811BDD0
 	str r1, [sp]
 	movs r1, #0xe0
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -490861,7 +490861,7 @@ sub_0811C180: @ 0x0811C180
 	str r1, [sp]
 	movs r1, #0xb8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -491135,7 +491135,7 @@ sub_0811C394: @ 0x0811C394
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -491208,7 +491208,7 @@ sub_0811C428: @ 0x0811C428
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -494356,7 +494356,7 @@ sub_0811DC40: @ 0x0811DC40
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -494429,7 +494429,7 @@ sub_0811DCD8: @ 0x0811DCD8
 	str r1, [sp]
 	movs r1, #0xc4
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -496079,7 +496079,7 @@ sub_0811E960: @ 0x0811E960
 	str r1, [sp]
 	movs r1, #0xe4
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -497144,7 +497144,7 @@ sub_0811F128: @ 0x0811F128
 	str r1, [sp]
 	movs r1, #0xc8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -498277,7 +498277,7 @@ sub_0811F98C: @ 0x0811F98C
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -498711,7 +498711,7 @@ sub_0811FCF0: @ 0x0811FCF0
 	str r1, [sp]
 	movs r1, #0xc0
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -499169,7 +499169,7 @@ sub_0812004C: @ 0x0812004C
 	str r1, [sp]
 	movs r1, #0xe4
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -499347,7 +499347,7 @@ sub_081201A8: @ 0x081201A8
 	str r1, [sp]
 	movs r1, #0xec
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -500293,7 +500293,7 @@ sub_081208F4: @ 0x081208F4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -500805,7 +500805,7 @@ sub_08120CE4: @ 0x08120CE4
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -501170,7 +501170,7 @@ sub_08120F90: @ 0x08120F90
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -501305,7 +501305,7 @@ sub_0812109C: @ 0x0812109C
 	str r1, [sp]
 	movs r1, #0xec
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -501918,7 +501918,7 @@ sub_0812155C: @ 0x0812155C
 	str r1, [sp]
 	movs r1, #0xec
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -502531,7 +502531,7 @@ sub_08121A1C: @ 0x08121A1C
 	str r1, [sp]
 	movs r1, #0xc0
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -503793,7 +503793,7 @@ sub_081223F4: @ 0x081223F4
 	str r1, [sp]
 	movs r1, #0xc0
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -504768,7 +504768,7 @@ sub_08122B6C: @ 0x08122B6C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -506611,7 +506611,7 @@ sub_08123950: @ 0x08123950
 	movs r2, #0x80
 	lsls r2, r2, #1
 	str r3, [sp]
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -507259,9 +507259,9 @@ sub_08123EA8: @ 0x08123EA8
 	add r2, sp, #4
 	adds r3, r4, #0
 	bl sub_080332BC
-	ldr r0, _08123F14 @ =gUnk_030035D0
+	ldr r0, _08123F14 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _08123EFE:
 	add sp, #0x3c
 	pop {r4, r5, r6}
@@ -507271,7 +507271,7 @@ _08123EFE:
 _08123F08: .4byte gUnk_08357F54
 _08123F0C: .4byte gUnk_08357F5C
 _08123F10: .4byte gUnk_08357F6C
-_08123F14: .4byte gUnk_030035D0
+_08123F14: .4byte gCurGameState
 
 	thumb_func_start sub_08123F18
 sub_08123F18: @ 0x08123F18
@@ -507281,7 +507281,7 @@ sub_08123F18: @ 0x08123F18
 	mov r0, sp
 	movs r2, #0xe
 	bl memcpy
-	ldr r0, _08123F44 @ =gUnk_030035D0
+	ldr r0, _08123F44 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -507296,7 +507296,7 @@ sub_08123F18: @ 0x08123F18
 	b _08123F50
 	.align 2, 0
 _08123F40: .4byte gUnk_08357F8C
-_08123F44: .4byte gUnk_030035D0
+_08123F44: .4byte gCurGameState
 _08123F48:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -507340,7 +507340,7 @@ _08123F82:
 	beq _08123FA6
 	movs r0, #0
 	bl sub_0803C95C
-	ldr r0, _08123FC4 @ =gUnk_030035D0
+	ldr r0, _08123FC4 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08123FC8 @ =sub_08123EA8
 	str r0, [r1, #8]
@@ -507360,7 +507360,7 @@ _08123FAA:
 	bx r0
 	.align 2, 0
 _08123FC0: .4byte gPressedKeys
-_08123FC4: .4byte gUnk_030035D0
+_08123FC4: .4byte gCurGameState
 _08123FC8: .4byte sub_08123EA8
 _08123FCC: .4byte 0x06005000
 _08123FD0: .4byte 0x01000010
@@ -507689,7 +507689,7 @@ sub_0812424C: @ 0x0812424C
 	movs r2, #0xf0
 	lsls r2, r2, #4
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r5, r0, #0
 	ldr r2, _08124284 @ =gUnk_0203ACC0
 	str r5, [r2]
@@ -508043,7 +508043,7 @@ sub_08124430: @ 0x08124430
 	str r4, [sp]
 	movs r1, #0xd8
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -508560,7 +508560,7 @@ _08124974: .4byte gUnk_0203AD10
 	thumb_func_start sub_08124978
 sub_08124978: @ 0x08124978
 	push {r4, r5, r6, r7, lr}
-	ldr r0, _08124994 @ =gUnk_030035D0
+	ldr r0, _08124994 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -508574,7 +508574,7 @@ sub_08124978: @ 0x08124978
 	adds r0, r0, r1
 	b _081249A0
 	.align 2, 0
-_08124994: .4byte gUnk_030035D0
+_08124994: .4byte gCurGameState
 _08124998:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -508613,7 +508613,7 @@ _081249D6:
 	lsls r0, r0, #1
 	bl m4aSongNumStart
 	bl sub_08124EC8
-	ldr r0, _08124A1C @ =gUnk_030035D0
+	ldr r0, _08124A1C @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08124A20 @ =sub_08124B44
 	str r0, [r1, #8]
@@ -508638,7 +508638,7 @@ _081249D6:
 	b _08124AA6
 	.align 2, 0
 _08124A18: .4byte gUnk_0203ACC0
-_08124A1C: .4byte gUnk_030035D0
+_08124A1C: .4byte gCurGameState
 _08124A20: .4byte sub_08124B44
 _08124A24: .4byte gUnk_0203AD10
 _08124A28:
@@ -508684,7 +508684,7 @@ _08124A74:
 	movs r0, #0xd
 	ldrsb r0, [r2, r0]
 	str r0, [r1]
-	ldr r0, _08124A94 @ =gUnk_030035D0
+	ldr r0, _08124A94 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08124A98 @ =sub_08124AAC
 	str r0, [r1, #8]
@@ -508694,7 +508694,7 @@ _08124A74:
 	b _08124AA6
 	.align 2, 0
 _08124A90: .4byte gUnk_0203AD10
-_08124A94: .4byte gUnk_030035D0
+_08124A94: .4byte gCurGameState
 _08124A98: .4byte sub_08124AAC
 _08124A9C:
 	adds r0, r3, #1
@@ -508710,7 +508710,7 @@ _08124AA6:
 	thumb_func_start sub_08124AAC
 sub_08124AAC: @ 0x08124AAC
 	push {r4, r5, lr}
-	ldr r0, _08124AC8 @ =gUnk_030035D0
+	ldr r0, _08124AC8 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -508724,7 +508724,7 @@ sub_08124AAC: @ 0x08124AAC
 	adds r0, r0, r1
 	b _08124AD4
 	.align 2, 0
-_08124AC8: .4byte gUnk_030035D0
+_08124AC8: .4byte gCurGameState
 _08124ACC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -508752,9 +508752,9 @@ _08124AF8:
 	rsbs r0, r0, #0
 	movs r1, #1
 	bl sub_08128A2C
-	ldr r0, _08124B3C @ =gUnk_030035D0
+	ldr r0, _08124B3C @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _08124B0A:
 	ldr r0, _08124B40 @ =gUnk_0203AD10
 	ldr r0, [r0]
@@ -508778,13 +508778,13 @@ _08124B34:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08124B3C: .4byte gUnk_030035D0
+_08124B3C: .4byte gCurGameState
 _08124B40: .4byte gUnk_0203AD10
 
 	thumb_func_start sub_08124B44
 sub_08124B44: @ 0x08124B44
 	push {r4, r5, lr}
-	ldr r0, _08124B60 @ =gUnk_030035D0
+	ldr r0, _08124B60 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -508798,7 +508798,7 @@ sub_08124B44: @ 0x08124B44
 	adds r4, r0, r1
 	b _08124B6C
 	.align 2, 0
-_08124B60: .4byte gUnk_030035D0
+_08124B60: .4byte gCurGameState
 _08124B64:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -508822,16 +508822,16 @@ _08124B6C:
 	lsls r0, r0, #2
 	adds r0, r0, r2
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	bl sub_08039670
-	ldr r0, _08124BA8 @ =gUnk_030035D0
+	ldr r0, _08124BA8 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08124BD6
 	.align 2, 0
 _08124BA0: .4byte gUnk_0203ACC0
 _08124BA4: .4byte gUnk_0203AD3C
-_08124BA8: .4byte gUnk_030035D0
+_08124BA8: .4byte gCurGameState
 _08124BAC:
 	ldr r0, _08124BDC @ =gUnk_0203AD10
 	ldr r0, [r0]
@@ -509316,7 +509316,7 @@ sub_08124F44: @ 0x08124F44
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	add sp, #4
 	pop {r1}
 	bx r1
@@ -509721,7 +509721,7 @@ sub_08125258: @ 0x08125258
 	str r1, [sp]
 	movs r1, #0x28
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -509810,7 +509810,7 @@ sub_081252FC: @ 0x081252FC
 	str r1, [sp]
 	movs r1, #0x80
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	str r0, [sp, #0x14]
 	ldrh r1, [r0, #0x12]
 	movs r0, #0x10
@@ -510009,7 +510009,7 @@ sub_081254A8: @ 0x081254A8
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r0, _081254C8 @ =gUnk_030035D0
+	ldr r0, _081254C8 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -510023,7 +510023,7 @@ sub_081254A8: @ 0x081254A8
 	adds r0, r0, r1
 	b _081254D4
 	.align 2, 0
-_081254C8: .4byte gUnk_030035D0
+_081254C8: .4byte gCurGameState
 _081254CC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -510111,7 +510111,7 @@ _08125560:
 	bl sub_08125258
 	ldr r0, _081255FC @ =0x00000225
 	bl m4aSongNumStart
-	ldr r0, _08125600 @ =gUnk_030035D0
+	ldr r0, _08125600 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08125604 @ =sub_08125608
 	str r0, [r1, #8]
@@ -510174,13 +510174,13 @@ _081255D8:
 	bx r0
 	.align 2, 0
 _081255FC: .4byte 0x00000225
-_08125600: .4byte gUnk_030035D0
+_08125600: .4byte gCurGameState
 _08125604: .4byte sub_08125608
 
 	thumb_func_start sub_08125608
 sub_08125608: @ 0x08125608
 	push {r4, r5, lr}
-	ldr r0, _08125624 @ =gUnk_030035D0
+	ldr r0, _08125624 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -510194,7 +510194,7 @@ sub_08125608: @ 0x08125608
 	adds r0, r0, r1
 	b _08125630
 	.align 2, 0
-_08125624: .4byte gUnk_030035D0
+_08125624: .4byte gCurGameState
 _08125628:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -510717,7 +510717,7 @@ sub_08125A4C: @ 0x08125A4C
 	lsls r2, r2, #5
 	str r3, [sp]
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r5, r0, #0
 	ldrh r1, [r5, #0x12]
 	movs r0, #0x10
@@ -510802,7 +510802,7 @@ _08125B38: .4byte 0x00000211
 sub_08125B3C: @ 0x08125B3C
 	push {r4, r5, r6, lr}
 	sub sp, #8
-	ldr r0, _08125B5C @ =gUnk_030035D0
+	ldr r0, _08125B5C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -510816,7 +510816,7 @@ sub_08125B3C: @ 0x08125B3C
 	adds r0, r0, r1
 	b _08125B68
 	.align 2, 0
-_08125B5C: .4byte gUnk_030035D0
+_08125B5C: .4byte gCurGameState
 _08125B60:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -510825,7 +510825,7 @@ _08125B60:
 _08125B68:
 	adds r6, r0, #0
 	bl sub_08125690
-	ldr r0, _08125C50 @ =gUnk_030035D0
+	ldr r0, _08125C50 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08125C54 @ =sub_08125C80
 	str r0, [r1, #8]
@@ -510924,7 +510924,7 @@ _08125C38:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08125C50: .4byte gUnk_030035D0
+_08125C50: .4byte gCurGameState
 _08125C54: .4byte sub_08125C80
 _08125C58: .4byte 0x06004000
 _08125C5C: .4byte 0x05000800
@@ -510940,7 +510940,7 @@ _08125C7C: .4byte gUnk_08359C08
 	thumb_func_start sub_08125C80
 sub_08125C80: @ 0x08125C80
 	push {r4, r5, lr}
-	ldr r0, _08125C9C @ =gUnk_030035D0
+	ldr r0, _08125C9C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -510954,7 +510954,7 @@ sub_08125C80: @ 0x08125C80
 	adds r0, r0, r1
 	b _08125CA8
 	.align 2, 0
-_08125C9C: .4byte gUnk_030035D0
+_08125C9C: .4byte gCurGameState
 _08125CA0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -510992,7 +510992,7 @@ _08125CDC:
 	lsls r0, r0, #1
 	bl m4aSongNumStart
 	bl sub_08124EC8
-	ldr r0, _08125CFC @ =gUnk_030035D0
+	ldr r0, _08125CFC @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08125D00 @ =sub_08126AE0
 	str r0, [r1, #8]
@@ -511001,7 +511001,7 @@ _08125CDC:
 	b _08125D5A
 	.align 2, 0
 _08125CF8: .4byte gUnk_0203ACC0
-_08125CFC: .4byte gUnk_030035D0
+_08125CFC: .4byte gCurGameState
 _08125D00: .4byte sub_08126AE0
 _08125D04:
 	adds r0, r5, #0
@@ -511032,13 +511032,13 @@ _08125D2C:
 	movs r0, #0x20
 	movs r1, #1
 	bl sub_08128A2C
-	ldr r0, _08125D48 @ =gUnk_030035D0
+	ldr r0, _08125D48 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08125D4C @ =sub_08126558
 	str r0, [r1, #8]
 	b _08125D5A
 	.align 2, 0
-_08125D48: .4byte gUnk_030035D0
+_08125D48: .4byte gCurGameState
 _08125D4C: .4byte sub_08126558
 _08125D50:
 	adds r0, r3, #1
@@ -511057,7 +511057,7 @@ sub_08125D60: @ 0x08125D60
 	mov r7, r8
 	push {r7}
 	sub sp, #8
-	ldr r2, _08125D84 @ =gUnk_030035D0
+	ldr r2, _08125D84 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -511071,7 +511071,7 @@ sub_08125D60: @ 0x08125D60
 	adds r7, r0, r1
 	b _08125D90
 	.align 2, 0
-_08125D84: .4byte gUnk_030035D0
+_08125D84: .4byte gCurGameState
 _08125D88:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -511177,7 +511177,7 @@ _08125E70: .4byte 0x04000140
 	thumb_func_start sub_08125E74
 sub_08125E74: @ 0x08125E74
 	push {r4, r5, lr}
-	ldr r2, _08125E90 @ =gUnk_030035D0
+	ldr r2, _08125E90 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -511191,7 +511191,7 @@ sub_08125E74: @ 0x08125E74
 	adds r4, r0, r1
 	b _08125E9C
 	.align 2, 0
-_08125E90: .4byte gUnk_030035D0
+_08125E90: .4byte gCurGameState
 _08125E94:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -511257,7 +511257,7 @@ _08125F18: .4byte gUnk_08359C08
 	thumb_func_start sub_08125F1C
 sub_08125F1C: @ 0x08125F1C
 	push {r4, r5, r6, lr}
-	ldr r0, _08125F38 @ =gUnk_030035D0
+	ldr r0, _08125F38 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -511271,7 +511271,7 @@ sub_08125F1C: @ 0x08125F1C
 	adds r0, r0, r1
 	b _08125F44
 	.align 2, 0
-_08125F38: .4byte gUnk_030035D0
+_08125F38: .4byte gCurGameState
 _08125F3C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -511413,7 +511413,7 @@ _08126052:
 	adds r1, r5, r0
 	movs r0, #0
 	strh r0, [r1]
-	ldr r0, _08126078 @ =gUnk_030035D0
+	ldr r0, _08126078 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0812607C @ =sub_0812618C
 	str r0, [r1, #8]
@@ -511423,7 +511423,7 @@ _0812606E:
 	bx r0
 	.align 2, 0
 _08126074: .4byte 0x0000020E
-_08126078: .4byte gUnk_030035D0
+_08126078: .4byte gCurGameState
 _0812607C: .4byte sub_0812618C
 
 	thumb_func_start sub_08126080
@@ -511565,7 +511565,7 @@ _08126188: .4byte gUnk_0203AD48
 sub_0812618C: @ 0x0812618C
 	push {r4, r5, r6, lr}
 	sub sp, #4
-	ldr r0, _081261AC @ =gUnk_030035D0
+	ldr r0, _081261AC @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -511579,7 +511579,7 @@ sub_0812618C: @ 0x0812618C
 	adds r0, r0, r1
 	b _081261B8
 	.align 2, 0
-_081261AC: .4byte gUnk_030035D0
+_081261AC: .4byte gCurGameState
 _081261B0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -511707,7 +511707,7 @@ _081262B0:
 	lsls r1, r1, #2
 	adds r0, r5, r1
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	movs r0, #0
 	str r0, [sp]
 	movs r1, #0xc0
@@ -511797,23 +511797,23 @@ _0812637C:
 	movs r0, #1
 	bl sub_0800ACD4
 _08126382:
-	ldr r0, _08126398 @ =gUnk_030035D0
+	ldr r0, _08126398 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	movs r0, #0
 	bl sub_0801DA58
 	b _081263B4
 	.align 2, 0
 _08126394: .4byte gUnk_0203AD48
-_08126398: .4byte gUnk_030035D0
+_08126398: .4byte gCurGameState
 _0812639C:
-	ldr r0, _081263AC @ =gUnk_030035D0
+	ldr r0, _081263AC @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	bl sub_08039670
 	b _081263B4
 	.align 2, 0
-_081263AC: .4byte gUnk_030035D0
+_081263AC: .4byte gCurGameState
 _081263B0:
 	adds r0, r1, #1
 	strh r0, [r4]
@@ -511983,7 +511983,7 @@ sub_081264AC: @ 0x081264AC
 	thumb_func_start sub_081264B8
 sub_081264B8: @ 0x081264B8
 	push {r4, lr}
-	ldr r0, _081264D4 @ =gUnk_030035D0
+	ldr r0, _081264D4 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -511997,7 +511997,7 @@ sub_081264B8: @ 0x081264B8
 	adds r4, r0, r1
 	b _081264E0
 	.align 2, 0
-_081264D4: .4byte gUnk_030035D0
+_081264D4: .4byte gCurGameState
 _081264D8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -512008,12 +512008,12 @@ _081264E0:
 	bl sub_08155128
 	cmp r0, #0
 	bne _081264F8
-	ldr r0, _081264F4 @ =gUnk_030035D0
+	ldr r0, _081264F4 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	b _081264FE
 	.align 2, 0
-_081264F4: .4byte gUnk_030035D0
+_081264F4: .4byte gCurGameState
 _081264F8:
 	adds r0, r4, #0
 	bl sub_081564D8
@@ -512025,7 +512025,7 @@ _081264FE:
 	thumb_func_start sub_08126504
 sub_08126504: @ 0x08126504
 	push {r4, r5, lr}
-	ldr r2, _08126520 @ =gUnk_030035D0
+	ldr r2, _08126520 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -512039,7 +512039,7 @@ sub_08126504: @ 0x08126504
 	adds r5, r0, r1
 	b _0812652C
 	.align 2, 0
-_08126520: .4byte gUnk_030035D0
+_08126520: .4byte gCurGameState
 _08126524:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -512068,7 +512068,7 @@ _08126554: .4byte sub_081254A8
 	thumb_func_start sub_08126558
 sub_08126558: @ 0x08126558
 	push {r4, lr}
-	ldr r0, _08126574 @ =gUnk_030035D0
+	ldr r0, _08126574 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -512082,7 +512082,7 @@ sub_08126558: @ 0x08126558
 	adds r4, r0, r1
 	b _08126580
 	.align 2, 0
-_08126574: .4byte gUnk_030035D0
+_08126574: .4byte gCurGameState
 _08126578:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -512109,12 +512109,12 @@ _081265A2:
 	rsbs r0, r0, #0
 	movs r1, #1
 	bl sub_08128A2C
-	ldr r0, _081265B8 @ =gUnk_030035D0
+	ldr r0, _081265B8 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	b _081265C2
 	.align 2, 0
-_081265B8: .4byte gUnk_030035D0
+_081265B8: .4byte gCurGameState
 _081265BC:
 	adds r0, r4, #0
 	bl sub_0812595C
@@ -512791,7 +512791,7 @@ _08126ADC: .4byte 0x01000001
 	thumb_func_start sub_08126AE0
 sub_08126AE0: @ 0x08126AE0
 	push {r4, lr}
-	ldr r0, _08126AFC @ =gUnk_030035D0
+	ldr r0, _08126AFC @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -512805,7 +512805,7 @@ sub_08126AE0: @ 0x08126AE0
 	adds r4, r0, r1
 	b _08126B08
 	.align 2, 0
-_08126AFC: .4byte gUnk_030035D0
+_08126AFC: .4byte gCurGameState
 _08126B00:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -512829,10 +512829,10 @@ _08126B08:
 	lsls r0, r0, #2
 	adds r0, r0, r2
 	ldr r0, [r0]
-	bl sub_08152C3C
-	ldr r0, _08126B54 @ =gUnk_030035D0
+	bl DestroyState
+	ldr r0, _08126B54 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	bl sub_08039670
 _08126B3A:
 	adds r0, r4, #0
@@ -512844,7 +512844,7 @@ _08126B3A:
 _08126B48: .4byte 0x00000211
 _08126B4C: .4byte gUnk_0203ACC0
 _08126B50: .4byte gUnk_0203AD3C
-_08126B54: .4byte gUnk_030035D0
+_08126B54: .4byte gCurGameState
 
 	thumb_func_start sub_08126B58
 sub_08126B58: @ 0x08126B58
@@ -514605,7 +514605,7 @@ sub_081278D4: @ 0x081278D4
 	lsls r2, r2, #5
 	str r3, [sp]
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -515399,7 +515399,7 @@ _08127FC8: .4byte 0x0000FCFF
 	thumb_func_start sub_08127FCC
 sub_08127FCC: @ 0x08127FCC
 	push {r4, lr}
-	ldr r0, _08127FE8 @ =gUnk_030035D0
+	ldr r0, _08127FE8 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -515413,7 +515413,7 @@ sub_08127FCC: @ 0x08127FCC
 	adds r4, r0, r1
 	b _08127FF4
 	.align 2, 0
-_08127FE8: .4byte gUnk_030035D0
+_08127FE8: .4byte gCurGameState
 _08127FEC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -515450,14 +515450,14 @@ _08128026:
 	lsls r0, r0, #1
 	bl m4aSongNumStart
 	bl sub_08124EC8
-	ldr r0, _08128040 @ =gUnk_030035D0
+	ldr r0, _08128040 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08128044 @ =sub_081287F4
 	str r0, [r1, #8]
 	b _08128066
 	.align 2, 0
 _0812803C: .4byte gUnk_0203ACC0
-_08128040: .4byte gUnk_030035D0
+_08128040: .4byte gCurGameState
 _08128044: .4byte sub_081287F4
 _08128048:
 	movs r0, #0
@@ -515466,7 +515466,7 @@ _08128048:
 	movs r0, #0x80
 	movs r1, #0x7f
 	bl sub_0803D280
-	ldr r0, _0812806C @ =gUnk_030035D0
+	ldr r0, _0812806C @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08128070 @ =sub_0812824C
 	str r0, [r1, #8]
@@ -515477,7 +515477,7 @@ _08128066:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0812806C: .4byte gUnk_030035D0
+_0812806C: .4byte gCurGameState
 _08128070: .4byte sub_0812824C
 
 	thumb_func_start sub_08128074
@@ -515720,7 +515720,7 @@ sub_0812824C: @ 0x0812824C
 	mov r7, sb
 	mov r6, r8
 	push {r6, r7}
-	ldr r0, _08128270 @ =gUnk_030035D0
+	ldr r0, _08128270 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -515734,7 +515734,7 @@ sub_0812824C: @ 0x0812824C
 	adds r0, r0, r1
 	b _0812827C
 	.align 2, 0
-_08128270: .4byte gUnk_030035D0
+_08128270: .4byte gCurGameState
 _08128274:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -515775,14 +515775,14 @@ _081282B6:
 	lsls r0, r0, #1
 	bl m4aSongNumStart
 	bl sub_08124EC8
-	ldr r0, _081282D0 @ =gUnk_030035D0
+	ldr r0, _081282D0 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _081282D4 @ =sub_081287F4
 	str r0, [r1, #8]
 	b _08128428
 	.align 2, 0
 _081282CC: .4byte gUnk_0203ACC0
-_081282D0: .4byte gUnk_030035D0
+_081282D0: .4byte gCurGameState
 _081282D4: .4byte sub_081287F4
 _081282D8:
 	adds r0, r7, #0
@@ -516240,7 +516240,7 @@ _08128642:
 	movs r0, #0x20
 	movs r1, #1
 	bl sub_08128A2C
-	ldr r0, _0812868C @ =gUnk_030035D0
+	ldr r0, _0812868C @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08128690 @ =sub_08128788
 	str r0, [r1, #8]
@@ -516260,7 +516260,7 @@ _08128678:
 	.align 2, 0
 _08128684: .4byte gUnk_0203ACC0
 _08128688: .4byte 0x0000FCFF
-_0812868C: .4byte gUnk_030035D0
+_0812868C: .4byte gCurGameState
 _08128690: .4byte sub_08128788
 
 	thumb_func_start sub_08128694
@@ -516386,7 +516386,7 @@ _08128784: .4byte 0x06009000
 	thumb_func_start sub_08128788
 sub_08128788: @ 0x08128788
 	push {r4, lr}
-	ldr r0, _081287A4 @ =gUnk_030035D0
+	ldr r0, _081287A4 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -516400,7 +516400,7 @@ sub_08128788: @ 0x08128788
 	adds r0, r0, r1
 	b _081287B0
 	.align 2, 0
-_081287A4: .4byte gUnk_030035D0
+_081287A4: .4byte gCurGameState
 _081287A8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -516426,9 +516426,9 @@ _081287D0:
 	rsbs r0, r0, #0
 	movs r1, #1
 	bl sub_08128A2C
-	ldr r0, _081287F0 @ =gUnk_030035D0
+	ldr r0, _081287F0 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _081287E2:
 	adds r0, r4, #0
 	bl sub_08128074
@@ -516436,12 +516436,12 @@ _081287E2:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_081287F0: .4byte gUnk_030035D0
+_081287F0: .4byte gCurGameState
 
 	thumb_func_start sub_081287F4
 sub_081287F4: @ 0x081287F4
 	push {r4, lr}
-	ldr r0, _08128810 @ =gUnk_030035D0
+	ldr r0, _08128810 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -516455,7 +516455,7 @@ sub_081287F4: @ 0x081287F4
 	adds r4, r0, r1
 	b _0812881C
 	.align 2, 0
-_08128810: .4byte gUnk_030035D0
+_08128810: .4byte gCurGameState
 _08128814:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -516481,10 +516481,10 @@ _0812881C:
 	lsls r0, r0, #2
 	adds r0, r0, r2
 	ldr r0, [r0]
-	bl sub_08152C3C
-	ldr r0, _08128864 @ =gUnk_030035D0
+	bl DestroyState
+	ldr r0, _08128864 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	bl sub_08039670
 _08128854:
 	pop {r4}
@@ -516493,7 +516493,7 @@ _08128854:
 	.align 2, 0
 _0812885C: .4byte gUnk_0203ACC0
 _08128860: .4byte gUnk_0203AD3C
-_08128864: .4byte gUnk_030035D0
+_08128864: .4byte gCurGameState
 
 	thumb_func_start sub_08128868
 sub_08128868: @ 0x08128868
@@ -516648,7 +516648,7 @@ _0812897C: .4byte 0x0000FBFF
 	thumb_func_start sub_08128980
 sub_08128980: @ 0x08128980
 	push {r4, r5, lr}
-	ldr r0, _0812899C @ =gUnk_030035D0
+	ldr r0, _0812899C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -516662,7 +516662,7 @@ sub_08128980: @ 0x08128980
 	adds r4, r0, r1
 	b _081289A8
 	.align 2, 0
-_0812899C: .4byte gUnk_030035D0
+_0812899C: .4byte gCurGameState
 _081289A0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -516712,12 +516712,12 @@ _081289DC:
 	strh r0, [r1]
 	b _08128A20
 _081289FC:
-	ldr r0, _08128A08 @ =gUnk_030035D0
+	ldr r0, _08128A08 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08128A20
 	.align 2, 0
-_08128A08: .4byte gUnk_030035D0
+_08128A08: .4byte gCurGameState
 _08128A0C:
 	ldrh r1, [r4, #0x38]
 	movs r0, #0x80
@@ -516725,15 +516725,15 @@ _08128A0C:
 	ands r0, r1
 	cmp r0, #0
 	beq _08128A20
-	ldr r0, _08128A28 @ =gUnk_030035D0
+	ldr r0, _08128A28 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _08128A20:
 	pop {r4, r5}
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08128A28: .4byte gUnk_030035D0
+_08128A28: .4byte gCurGameState
 
 	thumb_func_start sub_08128A2C
 sub_08128A2C: @ 0x08128A2C
@@ -516749,7 +516749,7 @@ sub_08128A2C: @ 0x08128A2C
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -516831,7 +516831,7 @@ sub_08128AC4: @ 0x08128AC4
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -516903,7 +516903,7 @@ _08128B58: .4byte gBldRegs
 	thumb_func_start sub_08128B5C
 sub_08128B5C: @ 0x08128B5C
 	push {r4, lr}
-	ldr r2, _08128B7C @ =gUnk_030035D0
+	ldr r2, _08128B7C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -516918,7 +516918,7 @@ sub_08128B5C: @ 0x08128B5C
 	adds r3, r0, r1
 	b _08128B88
 	.align 2, 0
-_08128B7C: .4byte gUnk_030035D0
+_08128B7C: .4byte gCurGameState
 _08128B80:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -516974,7 +516974,7 @@ _08128BDC:
 	movs r0, #0
 	strh r0, [r2, #2]
 	ldr r0, [r4]
-	bl sub_08152C3C
+	bl DestroyState
 _08128BE6:
 	pop {r4}
 	pop {r0}
@@ -516996,7 +516996,7 @@ sub_08128BEC: @ 0x08128BEC
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #4
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -517046,7 +517046,7 @@ _08128C4A:
 	thumb_func_start sub_08128C5C
 sub_08128C5C: @ 0x08128C5C
 	push {r4, lr}
-	ldr r0, _08128C78 @ =gUnk_030035D0
+	ldr r0, _08128C78 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -517060,7 +517060,7 @@ sub_08128C5C: @ 0x08128C5C
 	adds r0, r0, r1
 	b _08128C84
 	.align 2, 0
-_08128C78: .4byte gUnk_030035D0
+_08128C78: .4byte gCurGameState
 _08128C7C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -517133,13 +517133,13 @@ _08128CEE:
 	movs r0, #0
 	strh r0, [r1, #4]
 	strh r0, [r1, #2]
-	ldr r0, _08128D18 @ =gUnk_030035D0
+	ldr r0, _08128D18 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08128D26
 	.align 2, 0
 _08128D14: .4byte gBldRegs
-_08128D18: .4byte gUnk_030035D0
+_08128D18: .4byte gCurGameState
 _08128D1C:
 	movs r0, #1
 	orrs r0, r1
@@ -517178,7 +517178,7 @@ sub_08128D48: @ 0x08128D48
 	str r1, [sp]
 	movs r1, #0x10
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r3, r0, #0
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -517225,7 +517225,7 @@ _08128D84:
 	thumb_func_start sub_08128DB0
 sub_08128DB0: @ 0x08128DB0
 	push {lr}
-	ldr r0, _08128DCC @ =gUnk_030035D0
+	ldr r0, _08128DCC @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -517239,7 +517239,7 @@ sub_08128DB0: @ 0x08128DB0
 	adds r2, r0, r1
 	b _08128DD8
 	.align 2, 0
-_08128DCC: .4byte gUnk_030035D0
+_08128DCC: .4byte gCurGameState
 _08128DD0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -517301,7 +517301,7 @@ sub_08128E28: @ 0x08128E28
 	str r1, [sp]
 	movs r1, #0xc
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r3, r0, #0
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -517346,7 +517346,7 @@ _08128E64:
 	thumb_func_start sub_08128E8C
 sub_08128E8C: @ 0x08128E8C
 	push {r4, r5, lr}
-	ldr r0, _08128EA8 @ =gUnk_030035D0
+	ldr r0, _08128EA8 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -517360,7 +517360,7 @@ sub_08128E8C: @ 0x08128E8C
 	adds r3, r0, r1
 	b _08128EB4
 	.align 2, 0
-_08128EA8: .4byte gUnk_030035D0
+_08128EA8: .4byte gCurGameState
 _08128EAC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -517474,7 +517474,7 @@ sub_08128F44: @ 0x08128F44
 	lsls r2, r2, #1
 	movs r3, #0
 	str r3, [sp]
-	bl sub_08152B00
+	bl CreateState
 	str r0, [sp, #0x30]
 	ldrh r1, [r0, #0x12]
 	movs r0, #0x10
@@ -518234,7 +518234,7 @@ _0812959C: .4byte 0x0000FFEF
 	thumb_func_start sub_081295A0
 sub_081295A0: @ 0x081295A0
 	push {r4, r5, r6, lr}
-	ldr r0, _081295BC @ =gUnk_030035D0
+	ldr r0, _081295BC @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -518248,7 +518248,7 @@ sub_081295A0: @ 0x081295A0
 	adds r0, r0, r1
 	b _081295C8
 	.align 2, 0
-_081295BC: .4byte gUnk_030035D0
+_081295BC: .4byte gCurGameState
 _081295C0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -518350,14 +518350,14 @@ _0812967A:
 	ldr r1, _0812968C @ =0x000002AE
 	adds r0, r4, r1
 	strh r6, [r0]
-	ldr r0, _08129690 @ =gUnk_030035D0
+	ldr r0, _08129690 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08129694 @ =sub_08129F28
 	b _08129794
 	.align 2, 0
 _08129688: .4byte 0x0000021D
 _0812968C: .4byte 0x000002AE
-_08129690: .4byte gUnk_030035D0
+_08129690: .4byte gCurGameState
 _08129694: .4byte sub_08129F28
 _08129698:
 	movs r0, #0x80
@@ -518375,14 +518375,14 @@ _081296AE:
 	ldr r1, _081296C0 @ =0x000002AE
 	adds r0, r4, r1
 	strh r5, [r0]
-	ldr r0, _081296C4 @ =gUnk_030035D0
+	ldr r0, _081296C4 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _081296C8 @ =sub_08129C34
 	b _08129794
 	.align 2, 0
 _081296BC: .4byte 0x0000021D
 _081296C0: .4byte 0x000002AE
-_081296C4: .4byte gUnk_030035D0
+_081296C4: .4byte gCurGameState
 _081296C8: .4byte sub_08129C34
 _081296CC:
 	movs r5, #1
@@ -518461,14 +518461,14 @@ _08129756:
 	ldr r1, _08129768 @ =0x000002AE
 	adds r0, r4, r1
 	strh r5, [r0]
-	ldr r0, _0812976C @ =gUnk_030035D0
+	ldr r0, _0812976C @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08129770 @ =sub_081298B4
 	b _08129794
 	.align 2, 0
 _08129764: .4byte 0x0000021D
 _08129768: .4byte 0x000002AE
-_0812976C: .4byte gUnk_030035D0
+_0812976C: .4byte gCurGameState
 _08129770: .4byte sub_081298B4
 _08129774:
 	movs r0, #0x80
@@ -518484,7 +518484,7 @@ _08129788:
 	ldr r1, _081297D8 @ =0x000002AE
 	adds r0, r4, r1
 	strh r6, [r0]
-	ldr r0, _081297DC @ =gUnk_030035D0
+	ldr r0, _081297DC @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _081297E0 @ =sub_08129A6C
 _08129794:
@@ -518520,7 +518520,7 @@ _08129796:
 	.align 2, 0
 _081297D4: .4byte 0x0000021D
 _081297D8: .4byte 0x000002AE
-_081297DC: .4byte gUnk_030035D0
+_081297DC: .4byte gCurGameState
 _081297E0: .4byte sub_08129A6C
 _081297E4:
 	adds r0, r4, #4
@@ -518629,7 +518629,7 @@ _081298B0: .4byte 0x80000010
 	thumb_func_start sub_081298B4
 sub_081298B4: @ 0x081298B4
 	push {r4, r5, r6, lr}
-	ldr r0, _081298D0 @ =gUnk_030035D0
+	ldr r0, _081298D0 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -518643,7 +518643,7 @@ sub_081298B4: @ 0x081298B4
 	adds r0, r0, r1
 	b _081298DC
 	.align 2, 0
-_081298D0: .4byte gUnk_030035D0
+_081298D0: .4byte gCurGameState
 _081298D4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -518827,7 +518827,7 @@ _08129A30:
 	lsrs r0, r0, #0x10
 	cmp r0, #9
 	bls _08129A56
-	ldr r0, _08129A64 @ =gUnk_030035D0
+	ldr r0, _08129A64 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08129A68 @ =sub_081295A0
 	str r0, [r1, #8]
@@ -518844,13 +518844,13 @@ _08129A56:
 	.align 2, 0
 _08129A5C: .4byte 0x000002B2
 _08129A60: .4byte 0x000002AE
-_08129A64: .4byte gUnk_030035D0
+_08129A64: .4byte gCurGameState
 _08129A68: .4byte sub_081295A0
 
 	thumb_func_start sub_08129A6C
 sub_08129A6C: @ 0x08129A6C
 	push {r4, r5, lr}
-	ldr r0, _08129A88 @ =gUnk_030035D0
+	ldr r0, _08129A88 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -518864,7 +518864,7 @@ sub_08129A6C: @ 0x08129A6C
 	adds r0, r0, r1
 	b _08129A94
 	.align 2, 0
-_08129A88: .4byte gUnk_030035D0
+_08129A88: .4byte gCurGameState
 _08129A8C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -519057,7 +519057,7 @@ _08129BF4:
 	ands r1, r0
 	orrs r1, r4
 	strh r1, [r2]
-	ldr r0, _08129C2C @ =gUnk_030035D0
+	ldr r0, _08129C2C @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08129C30 @ =sub_081295A0
 	str r0, [r1, #8]
@@ -519076,7 +519076,7 @@ _08129C20:
 	bx r0
 	.align 2, 0
 _08129C28: .4byte 0x0000F83F
-_08129C2C: .4byte gUnk_030035D0
+_08129C2C: .4byte gCurGameState
 _08129C30: .4byte sub_081295A0
 
 	thumb_func_start sub_08129C34
@@ -519087,7 +519087,7 @@ sub_08129C34: @ 0x08129C34
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #4
-	ldr r0, _08129C5C @ =gUnk_030035D0
+	ldr r0, _08129C5C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -519101,7 +519101,7 @@ sub_08129C34: @ 0x08129C34
 	adds r0, r0, r1
 	b _08129C68
 	.align 2, 0
-_08129C5C: .4byte gUnk_030035D0
+_08129C5C: .4byte gCurGameState
 _08129C60:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -519428,7 +519428,7 @@ _08129EE0:
 	lsrs r0, r0, #0x10
 	cmp r0, #9
 	bls _08129F02
-	ldr r0, _08129F1C @ =gUnk_030035D0
+	ldr r0, _08129F1C @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08129F20 @ =sub_081295A0
 	str r0, [r1, #8]
@@ -519448,7 +519448,7 @@ _08129F02:
 	.align 2, 0
 _08129F14: .4byte 0x000002B2
 _08129F18: .4byte 0x000002AE
-_08129F1C: .4byte gUnk_030035D0
+_08129F1C: .4byte gCurGameState
 _08129F20: .4byte sub_081295A0
 _08129F24: .4byte 0x000002AD
 
@@ -519460,7 +519460,7 @@ sub_08129F28: @ 0x08129F28
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #4
-	ldr r0, _08129F50 @ =gUnk_030035D0
+	ldr r0, _08129F50 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -519474,7 +519474,7 @@ sub_08129F28: @ 0x08129F28
 	adds r0, r0, r1
 	b _08129F5C
 	.align 2, 0
-_08129F50: .4byte gUnk_030035D0
+_08129F50: .4byte gCurGameState
 _08129F54:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -519799,7 +519799,7 @@ _0812A1D0:
 	lsrs r0, r0, #0x10
 	cmp r0, #9
 	bls _0812A1F2
-	ldr r0, _0812A20C @ =gUnk_030035D0
+	ldr r0, _0812A20C @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0812A210 @ =sub_081295A0
 	str r0, [r1, #8]
@@ -519819,7 +519819,7 @@ _0812A1F2:
 	.align 2, 0
 _0812A204: .4byte 0x000002B2
 _0812A208: .4byte 0x000002AE
-_0812A20C: .4byte gUnk_030035D0
+_0812A20C: .4byte gCurGameState
 _0812A210: .4byte sub_081295A0
 _0812A214: .4byte 0x000002AD
 
@@ -520052,7 +520052,7 @@ _0812A394:
 	thumb_func_start sub_0812A39C
 sub_0812A39C: @ 0x0812A39C
 	push {r4, lr}
-	ldr r2, _0812A3BC @ =gUnk_030035D0
+	ldr r2, _0812A3BC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -520067,7 +520067,7 @@ sub_0812A39C: @ 0x0812A39C
 	adds r2, r0, r1
 	b _0812A3C8
 	.align 2, 0
-_0812A3BC: .4byte gUnk_030035D0
+_0812A3BC: .4byte gCurGameState
 _0812A3C0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -520572,7 +520572,7 @@ sub_0812A77C: @ 0x0812A77C
 	ldr r3, _0812A804 @ =sub_0812E588
 	str r3, [sp]
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r1, r0, #0
 	ldrh r0, [r1, #0x12]
 	ands r4, r0
@@ -520700,7 +520700,7 @@ sub_0812A8F0: @ 0x0812A8F0
 	rsbs r0, r0, #0
 	movs r1, #1
 	bl sub_08128A2C
-	ldr r0, _0812A920 @ =gUnk_030035D0
+	ldr r0, _0812A920 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -520714,14 +520714,14 @@ sub_0812A8F0: @ 0x0812A8F0
 	adds r7, r0, r1
 	b _0812A92C
 	.align 2, 0
-_0812A920: .4byte gUnk_030035D0
+_0812A920: .4byte gCurGameState
 _0812A924:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
 	lsls r0, r0, #0x12
 	adds r7, r1, r0
 _0812A92C:
-	ldr r0, _0812AAB8 @ =gUnk_030035D0
+	ldr r0, _0812AAB8 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0812AABC @ =sub_0812B204
 	str r0, [r1, #8]
@@ -520905,7 +520905,7 @@ _0812A92C:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0812AAB8: .4byte gUnk_030035D0
+_0812AAB8: .4byte gCurGameState
 _0812AABC: .4byte sub_0812B204
 _0812AAC0: .4byte 0x000005EC
 _0812AAC4: .4byte 0x000005F4
@@ -521787,7 +521787,7 @@ _0812B200: .4byte 0x000005A4
 	thumb_func_start sub_0812B204
 sub_0812B204: @ 0x0812B204
 	push {r4, r5, r6, lr}
-	ldr r2, _0812B220 @ =gUnk_030035D0
+	ldr r2, _0812B220 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -521801,7 +521801,7 @@ sub_0812B204: @ 0x0812B204
 	adds r4, r0, r1
 	b _0812B22C
 	.align 2, 0
-_0812B220: .4byte gUnk_030035D0
+_0812B220: .4byte gCurGameState
 _0812B224:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -521901,7 +521901,7 @@ _0812B2F4: .4byte sub_0812B2F8
 	thumb_func_start sub_0812B2F8
 sub_0812B2F8: @ 0x0812B2F8
 	push {r4, r5, r6, lr}
-	ldr r2, _0812B314 @ =gUnk_030035D0
+	ldr r2, _0812B314 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -521915,7 +521915,7 @@ sub_0812B2F8: @ 0x0812B2F8
 	adds r4, r0, r1
 	b _0812B320
 	.align 2, 0
-_0812B314: .4byte gUnk_030035D0
+_0812B314: .4byte gCurGameState
 _0812B318:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -522041,7 +522041,7 @@ sub_0812B418: @ 0x0812B418
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0xc
-	ldr r0, _0812B440 @ =gUnk_030035D0
+	ldr r0, _0812B440 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -522055,7 +522055,7 @@ sub_0812B418: @ 0x0812B418
 	adds r0, r0, r1
 	b _0812B44C
 	.align 2, 0
-_0812B440: .4byte gUnk_030035D0
+_0812B440: .4byte gCurGameState
 _0812B444:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -522100,7 +522100,7 @@ _0812B48C:
 	bne _0812B494
 	b _0812B59E
 _0812B494:
-	bl sub_08152C3C
+	bl DestroyState
 	movs r2, #0
 	mov sb, r2
 	str r2, [r7]
@@ -522142,7 +522142,7 @@ _0812B494:
 	adds r0, r7, r2
 	movs r1, #1
 	bl sub_0812E764
-	ldr r0, _0812B634 @ =gUnk_030035D0
+	ldr r0, _0812B634 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0812B638 @ =sub_0812B63C
 	str r0, [r1, #8]
@@ -522150,23 +522150,23 @@ _0812B494:
 	adds r0, r0, r7
 	mov sl, r0
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	movs r1, #0xbc
 	lsls r1, r1, #1
 	adds r1, r1, r7
 	mov r8, r1
 	ldr r0, [r1]
-	bl sub_08152C3C
+	bl DestroyState
 	movs r2, #0x8a
 	lsls r2, r2, #2
 	adds r6, r7, r2
 	ldr r0, [r6]
-	bl sub_08152C3C
+	bl DestroyState
 	movs r0, #0xb6
 	lsls r0, r0, #2
 	adds r5, r7, r0
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 	mov r1, sb
 	mov r2, sl
 	str r1, [r2]
@@ -522285,7 +522285,7 @@ _0812B59E:
 	.align 2, 0
 _0812B62C: .4byte 0x00000564
 _0812B630: .4byte 0x0000FFEF
-_0812B634: .4byte gUnk_030035D0
+_0812B634: .4byte gCurGameState
 _0812B638: .4byte sub_0812B63C
 
 	thumb_func_start sub_0812B63C
@@ -522296,7 +522296,7 @@ sub_0812B63C: @ 0x0812B63C
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x2c
-	ldr r0, _0812B664 @ =gUnk_030035D0
+	ldr r0, _0812B664 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -522310,7 +522310,7 @@ sub_0812B63C: @ 0x0812B63C
 	adds r0, r0, r1
 	b _0812B670
 	.align 2, 0
-_0812B664: .4byte gUnk_030035D0
+_0812B664: .4byte gCurGameState
 _0812B668:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -523056,12 +523056,12 @@ _0812BC1C:
 	strh r0, [r4]
 	ldr r4, _0812BE50 @ =gBgScrollRegs
 	strh r5, [r4, #0xa]
-	ldr r0, _0812BE54 @ =gUnk_030035D0
+	ldr r0, _0812BE54 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0812BE58 @ =sub_0812BEE0
 	str r0, [r1, #8]
 	ldr r0, [r6]
-	bl sub_08152C3C
+	bl DestroyState
 	str r5, [r6]
 	movs r0, #0x10
 	rsbs r0, r0, #0
@@ -523289,7 +523289,7 @@ _0812BE44: .4byte 0x0600F000
 _0812BE48: .4byte 0x05000100
 _0812BE4C: .4byte 0x0000DFFF
 _0812BE50: .4byte gBgScrollRegs
-_0812BE54: .4byte gUnk_030035D0
+_0812BE54: .4byte gCurGameState
 _0812BE58: .4byte sub_0812BEE0
 _0812BE5C: .4byte gUnk_030068D8
 _0812BE60: .4byte 0x00196225
@@ -523372,7 +523372,7 @@ sub_0812BEE0: @ 0x0812BEE0
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #4
-	ldr r0, _0812BF08 @ =gUnk_030035D0
+	ldr r0, _0812BF08 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -523386,7 +523386,7 @@ sub_0812BEE0: @ 0x0812BEE0
 	adds r0, r0, r1
 	b _0812BF14
 	.align 2, 0
-_0812BF08: .4byte gUnk_030035D0
+_0812BF08: .4byte gCurGameState
 _0812BF0C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -523487,7 +523487,7 @@ _0812BFBA:
 	b _0812C13A
 _0812BFC6:
 	ldr r0, [r4]
-	bl sub_08152C3C
+	bl DestroyState
 	str r6, [r4]
 	movs r7, #0xbe
 	lsls r7, r7, #3
@@ -523565,7 +523565,7 @@ _0812C036:
 	ands r0, r1
 	cmp r0, #0
 	beq _0812C0C0
-	ldr r0, _0812C0B8 @ =gUnk_030035D0
+	ldr r0, _0812C0B8 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0812C0BC @ =sub_0812C29C
 	str r0, [r1, #8]
@@ -523602,18 +523602,18 @@ _0812C0A8: .4byte gDispCnt
 _0812C0AC: .4byte 0x000005F2
 _0812C0B0: .4byte 0x0000FBFF
 _0812C0B4: .4byte gUnk_0203AD10
-_0812C0B8: .4byte gUnk_030035D0
+_0812C0B8: .4byte gCurGameState
 _0812C0BC: .4byte sub_0812C29C
 _0812C0C0:
-	ldr r0, _0812C0C8 @ =gUnk_030035D0
+	ldr r0, _0812C0C8 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0812C0CC @ =sub_0812C29C
 	b _0812C138
 	.align 2, 0
-_0812C0C8: .4byte gUnk_030035D0
+_0812C0C8: .4byte gCurGameState
 _0812C0CC: .4byte sub_0812C29C
 _0812C0D0:
-	ldr r0, _0812C124 @ =gUnk_030035D0
+	ldr r0, _0812C124 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0812C128 @ =sub_0812C29C
 	str r0, [r1, #8]
@@ -523652,12 +523652,12 @@ _0812C112:
 	bl sub_0812E194
 	b _0812C13A
 	.align 2, 0
-_0812C124: .4byte gUnk_030035D0
+_0812C124: .4byte gCurGameState
 _0812C128: .4byte sub_0812C29C
 _0812C12C:
 	adds r0, r4, #0
 	bl sub_0812C490
-	ldr r0, _0812C15C @ =gUnk_030035D0
+	ldr r0, _0812C15C @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0812C160 @ =sub_0812C63C
 _0812C138:
@@ -523681,7 +523681,7 @@ _0812C14C:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0812C15C: .4byte gUnk_030035D0
+_0812C15C: .4byte gCurGameState
 _0812C160: .4byte sub_0812C63C
 _0812C164: .4byte 0x00001F3F
 
@@ -523827,7 +523827,7 @@ _0812C298: .4byte gUnk_08364FE4
 	thumb_func_start sub_0812C29C
 sub_0812C29C: @ 0x0812C29C
 	push {r4, r5, r6, lr}
-	ldr r0, _0812C2B8 @ =gUnk_030035D0
+	ldr r0, _0812C2B8 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -523841,7 +523841,7 @@ sub_0812C29C: @ 0x0812C29C
 	adds r0, r0, r1
 	b _0812C2C4
 	.align 2, 0
-_0812C2B8: .4byte gUnk_030035D0
+_0812C2B8: .4byte gCurGameState
 _0812C2BC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -523957,7 +523957,7 @@ _0812C370:
 	strh r0, [r1, #2]
 	adds r0, r5, #0
 	bl sub_0812C490
-	ldr r0, _0812C3D4 @ =gUnk_030035D0
+	ldr r0, _0812C3D4 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0812C3D8 @ =sub_0812C63C
 	str r0, [r1, #8]
@@ -523970,7 +523970,7 @@ _0812C3C4: .4byte 0x0000FBFF
 _0812C3C8: .4byte gBgCntRegs
 _0812C3CC: .4byte 0x00001C02
 _0812C3D0: .4byte 0x00001D02
-_0812C3D4: .4byte gUnk_030035D0
+_0812C3D4: .4byte gCurGameState
 _0812C3D8: .4byte sub_0812C63C
 _0812C3DC:
 	cmp r1, #0x78
@@ -524280,7 +524280,7 @@ sub_0812C63C: @ 0x0812C63C
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r0, _0812C65C @ =gUnk_030035D0
+	ldr r0, _0812C65C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -524294,7 +524294,7 @@ sub_0812C63C: @ 0x0812C63C
 	adds r0, r0, r1
 	b _0812C668
 	.align 2, 0
-_0812C65C: .4byte gUnk_030035D0
+_0812C65C: .4byte gCurGameState
 _0812C660:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -524309,7 +524309,7 @@ _0812C668:
 	rsbs r0, r0, #0
 	movs r1, #1
 	bl sub_08128A2C
-	ldr r0, _0812C6F8 @ =gUnk_030035D0
+	ldr r0, _0812C6F8 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0812C6FC @ =sub_0812C814
 	str r0, [r1, #8]
@@ -524368,7 +524368,7 @@ _0812C6D6:
 	bl m4aSongNumStart
 	b _0812C716
 	.align 2, 0
-_0812C6F8: .4byte gUnk_030035D0
+_0812C6F8: .4byte gCurGameState
 _0812C6FC: .4byte sub_0812C814
 _0812C700: .4byte 0x00001F3F
 _0812C704:
@@ -524503,7 +524503,7 @@ sub_0812C814: @ 0x0812C814
 	mov r7, r8
 	push {r7}
 	sub sp, #8
-	ldr r0, _0812C838 @ =gUnk_030035D0
+	ldr r0, _0812C838 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -524517,7 +524517,7 @@ sub_0812C814: @ 0x0812C814
 	adds r0, r0, r1
 	b _0812C844
 	.align 2, 0
-_0812C838: .4byte gUnk_030035D0
+_0812C838: .4byte gCurGameState
 _0812C83C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -524619,22 +524619,22 @@ _0812C8F6:
 	adds r0, r5, #0
 	adds r0, #0xcc
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	movs r1, #0xbe
 	lsls r1, r1, #1
 	adds r0, r5, r1
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	movs r2, #0x8b
 	lsls r2, r2, #2
 	adds r0, r5, r2
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	movs r1, #0xb7
 	lsls r1, r1, #2
 	adds r0, r5, r1
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	movs r0, #4
 	movs r1, #1
 	bl sub_08128A2C
@@ -524652,17 +524652,17 @@ _0812C8F6:
 	ands r0, r1
 	cmp r0, #0
 	beq _0812C96C
-	ldr r0, _0812C964 @ =gUnk_030035D0
+	ldr r0, _0812C964 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0812C968 @ =sub_0812CA84
 	b _0812C972
 	.align 2, 0
 _0812C95C: .4byte 0x000002AD
 _0812C960: .4byte 0x000005F4
-_0812C964: .4byte gUnk_030035D0
+_0812C964: .4byte gCurGameState
 _0812C968: .4byte sub_0812CA84
 _0812C96C:
-	ldr r0, _0812CA7C @ =gUnk_030035D0
+	ldr r0, _0812CA7C @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0812CA80 @ =sub_0812CBDC
 _0812C972:
@@ -524788,7 +524788,7 @@ _0812CA6E:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0812CA7C: .4byte gUnk_030035D0
+_0812CA7C: .4byte gCurGameState
 _0812CA80: .4byte sub_0812CBDC
 
 	thumb_func_start sub_0812CA84
@@ -524796,7 +524796,7 @@ sub_0812CA84: @ 0x0812CA84
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r0, _0812CAA4 @ =gUnk_030035D0
+	ldr r0, _0812CAA4 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -524810,7 +524810,7 @@ sub_0812CA84: @ 0x0812CA84
 	adds r5, r0, r1
 	b _0812CAB0
 	.align 2, 0
-_0812CAA4: .4byte gUnk_030035D0
+_0812CAA4: .4byte gCurGameState
 _0812CAA8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -524822,12 +524822,12 @@ _0812CAB0:
 	cmp r4, #0
 	bne _0812CACE
 	bl m4aMPlayAllStop
-	ldr r0, _0812CBD4 @ =gUnk_030035D0
+	ldr r0, _0812CBD4 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0812CBD8 @ =sub_0812A8F0
 	str r0, [r1, #8]
 	ldr r0, [r5, #4]
-	bl sub_08152C3C
+	bl DestroyState
 	str r4, [r5, #4]
 _0812CACE:
 	adds r0, r5, #0
@@ -524949,7 +524949,7 @@ _0812CBC8:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0812CBD4: .4byte gUnk_030035D0
+_0812CBD4: .4byte gCurGameState
 _0812CBD8: .4byte sub_0812A8F0
 
 	thumb_func_start sub_0812CBDC
@@ -524957,7 +524957,7 @@ sub_0812CBDC: @ 0x0812CBDC
 	push {r4, r5, r6, r7, lr}
 	mov r7, r8
 	push {r7}
-	ldr r0, _0812CBFC @ =gUnk_030035D0
+	ldr r0, _0812CBFC @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -524971,7 +524971,7 @@ sub_0812CBDC: @ 0x0812CBDC
 	adds r0, r0, r1
 	b _0812CC08
 	.align 2, 0
-_0812CBFC: .4byte gUnk_030035D0
+_0812CBFC: .4byte gCurGameState
 _0812CC00:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -524984,7 +524984,7 @@ _0812CC08:
 	cmp r4, #0
 	bne _0812CC40
 	ldr r0, [r5, #4]
-	bl sub_08152C3C
+	bl DestroyState
 	str r4, [r5, #4]
 	ldr r0, _0812CD44 @ =gUnk_0203AD10
 	ldr r0, [r0]
@@ -525001,7 +525001,7 @@ _0812CC32:
 	ldr r1, _0812CD50 @ =0x000005F6
 	adds r0, r5, r1
 	strh r4, [r0]
-	ldr r0, _0812CD54 @ =gUnk_030035D0
+	ldr r0, _0812CD54 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0812CD58 @ =sub_0812E51C
 	str r0, [r1, #8]
@@ -525129,7 +525129,7 @@ _0812CD44: .4byte gUnk_0203AD10
 _0812CD48: .4byte gUnk_020382D0
 _0812CD4C: .4byte 0x0000FFFD
 _0812CD50: .4byte 0x000005F6
-_0812CD54: .4byte gUnk_030035D0
+_0812CD54: .4byte gCurGameState
 _0812CD58: .4byte sub_0812E51C
 
 	thumb_func_start sub_0812CD5C
@@ -525722,7 +525722,7 @@ sub_0812D1EC: @ 0x0812D1EC
 	str r1, [sp]
 	movs r1, #0x5c
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r7, r0, #0
 	ldrh r1, [r7, #0x12]
 	movs r0, #0x10
@@ -525930,7 +525930,7 @@ _0812D3A8: .4byte gUnk_08D60A80
 	thumb_func_start sub_0812D3AC
 sub_0812D3AC: @ 0x0812D3AC
 	push {r4, r5, lr}
-	ldr r0, _0812D3C8 @ =gUnk_030035D0
+	ldr r0, _0812D3C8 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -525944,7 +525944,7 @@ sub_0812D3AC: @ 0x0812D3AC
 	adds r0, r0, r1
 	b _0812D3D4
 	.align 2, 0
-_0812D3C8: .4byte gUnk_030035D0
+_0812D3C8: .4byte gCurGameState
 _0812D3CC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -526110,7 +526110,7 @@ sub_0812D4F4: @ 0x0812D4F4
 	ldr r3, _0812D534 @ =nullsub_31
 	str r3, [sp]
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	str r0, [sp, #0x24]
 	ldrh r1, [r0, #0x12]
 	movs r0, #0x10
@@ -526672,7 +526672,7 @@ _0812D948:
 	thumb_func_start sub_0812D988
 sub_0812D988: @ 0x0812D988
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _0812D9A8 @ =gUnk_030035D0
+	ldr r2, _0812D9A8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -526687,7 +526687,7 @@ sub_0812D988: @ 0x0812D988
 	adds r0, r0, r1
 	b _0812D9B4
 	.align 2, 0
-_0812D9A8: .4byte gUnk_030035D0
+_0812D9A8: .4byte gCurGameState
 _0812D9AC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -526875,7 +526875,7 @@ _0812DB28: .4byte gUnk_08D60A80
 	thumb_func_start sub_0812DB2C
 sub_0812DB2C: @ 0x0812DB2C
 	push {r4, lr}
-	ldr r0, _0812DB48 @ =gUnk_030035D0
+	ldr r0, _0812DB48 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -526889,7 +526889,7 @@ sub_0812DB2C: @ 0x0812DB2C
 	adds r4, r0, r1
 	b _0812DB54
 	.align 2, 0
-_0812DB48: .4byte gUnk_030035D0
+_0812DB48: .4byte gCurGameState
 _0812DB4C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -526968,7 +526968,7 @@ sub_0812DBB4: @ 0x0812DBB4
 	str r1, [sp]
 	movs r1, #0x2c
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r5, r0, #0
 	ldrh r1, [r5, #0x12]
 	movs r0, #0x10
@@ -527058,7 +527058,7 @@ _0812DC7E:
 	thumb_func_start sub_0812DC90
 sub_0812DC90: @ 0x0812DC90
 	push {r4, r5, lr}
-	ldr r0, _0812DCAC @ =gUnk_030035D0
+	ldr r0, _0812DCAC @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -527072,7 +527072,7 @@ sub_0812DC90: @ 0x0812DC90
 	adds r0, r0, r1
 	b _0812DCB8
 	.align 2, 0
-_0812DCAC: .4byte gUnk_030035D0
+_0812DCAC: .4byte gCurGameState
 _0812DCB0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -527370,7 +527370,7 @@ _0812DE84:
 	ands r0, r1
 	cmp r0, #0
 	beq _0812DEF0
-	ldr r0, _0812DF0C @ =gUnk_030035D0
+	ldr r0, _0812DF0C @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0812DF10 @ =sub_0812DF14
 	str r0, [r1, #8]
@@ -527384,13 +527384,13 @@ _0812DEFC: .4byte gUnk_03002470
 _0812DF00: .4byte gUnk_03006070
 _0812DF04: .4byte sub_0812DFD4
 _0812DF08: .4byte gUnk_03002440
-_0812DF0C: .4byte gUnk_030035D0
+_0812DF0C: .4byte gCurGameState
 _0812DF10: .4byte sub_0812DF14
 
 	thumb_func_start sub_0812DF14
 sub_0812DF14: @ 0x0812DF14
 	push {r4, lr}
-	ldr r0, _0812DF30 @ =gUnk_030035D0
+	ldr r0, _0812DF30 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -527404,7 +527404,7 @@ sub_0812DF14: @ 0x0812DF14
 	adds r4, r0, r1
 	b _0812DF3C
 	.align 2, 0
-_0812DF30: .4byte gUnk_030035D0
+_0812DF30: .4byte gCurGameState
 _0812DF34:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -528152,7 +528152,7 @@ _0812E4F4:
 	thumb_func_start sub_0812E51C
 sub_0812E51C: @ 0x0812E51C
 	push {r4, lr}
-	ldr r2, _0812E53C @ =gUnk_030035D0
+	ldr r2, _0812E53C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -528167,7 +528167,7 @@ sub_0812E51C: @ 0x0812E51C
 	adds r0, r0, r1
 	b _0812E548
 	.align 2, 0
-_0812E53C: .4byte gUnk_030035D0
+_0812E53C: .4byte gCurGameState
 _0812E540:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -528184,7 +528184,7 @@ _0812E548:
 	cmp r1, #0x32
 	ble _0812E57A
 	ldr r0, [r4]
-	bl sub_08152C3C
+	bl DestroyState
 	ldr r0, _0812E584 @ =gUnk_0203AD10
 	ldr r0, [r0]
 	movs r1, #2
@@ -528226,35 +528226,35 @@ _0812E5A2:
 	adds r5, r1, r0
 _0812E5AA:
 	ldr r0, [r5, #0x14]
-	bl sub_08152C3C
+	bl DestroyState
 	movs r4, #0
 	str r4, [r5, #0x14]
 	ldr r0, [r5, #0x18]
-	bl sub_08152C3C
+	bl DestroyState
 	str r4, [r5, #0x18]
 	ldr r0, [r5, #0x1c]
-	bl sub_08152C3C
+	bl DestroyState
 	str r4, [r5, #0x1c]
 	ldr r0, [r5, #0x20]
-	bl sub_08152C3C
+	bl DestroyState
 	str r4, [r5, #0x20]
 	ldr r0, [r5, #0x24]
-	bl sub_08152C3C
+	bl DestroyState
 	str r4, [r5, #0x24]
 	ldr r0, [r5, #0x28]
-	bl sub_08152C3C
+	bl DestroyState
 	str r4, [r5, #0x28]
 	ldr r0, [r5, #0x2c]
-	bl sub_08152C3C
+	bl DestroyState
 	str r4, [r5, #0x2c]
 	ldr r0, [r5, #0x30]
-	bl sub_08152C3C
+	bl DestroyState
 	str r4, [r5, #0x30]
 	ldr r0, [r5, #0x34]
-	bl sub_08152C3C
+	bl DestroyState
 	str r4, [r5, #0x34]
 	ldr r0, [r5, #0x38]
-	bl sub_08152C3C
+	bl DestroyState
 	str r4, [r5, #0x38]
 	pop {r4, r5}
 	pop {r0}
@@ -528556,7 +528556,7 @@ sub_0812E818: @ 0x0812E818
 	str r1, [sp]
 	movs r1, #0x58
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -528754,7 +528754,7 @@ _0812E9C8: .4byte 0x06010000
 	thumb_func_start sub_0812E9CC
 sub_0812E9CC: @ 0x0812E9CC
 	push {r4, lr}
-	ldr r0, _0812E9E8 @ =gUnk_030035D0
+	ldr r0, _0812E9E8 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -528768,7 +528768,7 @@ sub_0812E9CC: @ 0x0812E9CC
 	adds r4, r0, r1
 	b _0812E9F4
 	.align 2, 0
-_0812E9E8: .4byte gUnk_030035D0
+_0812E9E8: .4byte gCurGameState
 _0812E9EC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -528809,15 +528809,15 @@ _0812EA14:
 	.align 2, 0
 _0812EA34: .4byte 0xFFFFFF00
 _0812EA38:
-	ldr r0, _0812EA48 @ =gUnk_030035D0
+	ldr r0, _0812EA48 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _0812EA40:
 	pop {r4}
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0812EA48: .4byte gUnk_030035D0
+_0812EA48: .4byte gCurGameState
 
 	thumb_func_start sub_0812EA4C
 sub_0812EA4C: @ 0x0812EA4C
@@ -528834,7 +528834,7 @@ sub_0812EA4C: @ 0x0812EA4C
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -529073,7 +529073,7 @@ _0812EC50: .4byte 0x3C6EF35F
 	thumb_func_start sub_0812EC54
 sub_0812EC54: @ 0x0812EC54
 	push {r4, r5, lr}
-	ldr r0, _0812EC70 @ =gUnk_030035D0
+	ldr r0, _0812EC70 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -529087,7 +529087,7 @@ sub_0812EC54: @ 0x0812EC54
 	adds r5, r0, r1
 	b _0812EC7C
 	.align 2, 0
-_0812EC70: .4byte gUnk_030035D0
+_0812EC70: .4byte gCurGameState
 _0812EC74:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -529124,31 +529124,31 @@ _0812ECA2:
 	cmp r1, r0
 	bge _0812ECC4
 _0812ECB6:
-	ldr r0, _0812ECC0 @ =gUnk_030035D0
+	ldr r0, _0812ECC0 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0812ECD4
 	.align 2, 0
-_0812ECC0: .4byte gUnk_030035D0
+_0812ECC0: .4byte gCurGameState
 _0812ECC4:
 	movs r0, #0xfa
 	lsls r0, r0, #2
 	cmp r1, r0
 	ble _0812ECD4
-	ldr r0, _0812ECDC @ =gUnk_030035D0
+	ldr r0, _0812ECDC @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _0812ECD4:
 	pop {r4, r5}
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0812ECDC: .4byte gUnk_030035D0
+_0812ECDC: .4byte gCurGameState
 
 	thumb_func_start sub_0812ECE0
 sub_0812ECE0: @ 0x0812ECE0
 	push {r4, r5, r6, r7, lr}
-	ldr r0, _0812ECFC @ =gUnk_030035D0
+	ldr r0, _0812ECFC @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -529162,7 +529162,7 @@ sub_0812ECE0: @ 0x0812ECE0
 	adds r7, r0, r1
 	b _0812ED08
 	.align 2, 0
-_0812ECFC: .4byte gUnk_030035D0
+_0812ECFC: .4byte gCurGameState
 _0812ED00:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -529236,7 +529236,7 @@ sub_0812ED78: @ 0x0812ED78
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -529444,7 +529444,7 @@ _0812EF38: .4byte 0x3C6EF35F
 	thumb_func_start sub_0812EF3C
 sub_0812EF3C: @ 0x0812EF3C
 	push {r4, lr}
-	ldr r0, _0812EF58 @ =gUnk_030035D0
+	ldr r0, _0812EF58 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -529458,7 +529458,7 @@ sub_0812EF3C: @ 0x0812EF3C
 	adds r4, r0, r1
 	b _0812EF64
 	.align 2, 0
-_0812EF58: .4byte gUnk_030035D0
+_0812EF58: .4byte gCurGameState
 _0812EF5C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -529483,27 +529483,27 @@ _0812EF64:
 	strh r0, [r1]
 	b _0812EFAA
 _0812EF88:
-	ldr r0, _0812EF94 @ =gUnk_030035D0
+	ldr r0, _0812EF94 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	b _0812EFAA
 	.align 2, 0
-_0812EF94: .4byte gUnk_030035D0
+_0812EF94: .4byte gCurGameState
 _0812EF98:
 	ldr r1, [r4, #0x4c]
 	movs r0, #0xaa
 	lsls r0, r0, #2
 	cmp r1, r0
 	ble _0812EFAA
-	ldr r0, _0812EFB0 @ =gUnk_030035D0
+	ldr r0, _0812EFB0 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _0812EFAA:
 	pop {r4}
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0812EFB0: .4byte gUnk_030035D0
+_0812EFB0: .4byte gCurGameState
 
 	thumb_func_start sub_0812EFB4
 sub_0812EFB4: @ 0x0812EFB4
@@ -529516,7 +529516,7 @@ sub_0812EFB4: @ 0x0812EFB4
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -529558,7 +529558,7 @@ sub_0812EFFC: @ 0x0812EFFC
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r4, r0, #0
 	ldrh r1, [r4, #0x12]
 	movs r0, #0x10
@@ -529607,7 +529607,7 @@ _0812F06C: .4byte 0x3C6EF35F
 	thumb_func_start sub_0812F070
 sub_0812F070: @ 0x0812F070
 	push {r4, r5, lr}
-	ldr r0, _0812F08C @ =gUnk_030035D0
+	ldr r0, _0812F08C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -529621,7 +529621,7 @@ sub_0812F070: @ 0x0812F070
 	adds r2, r0, r1
 	b _0812F098
 	.align 2, 0
-_0812F08C: .4byte gUnk_030035D0
+_0812F08C: .4byte gCurGameState
 _0812F090:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -530729,7 +530729,7 @@ sub_0812F91C: @ 0x0812F91C
 	ldr r3, _0812F9A0 @ =sub_08133118
 	str r3, [sp]
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r1, r0, #0
 	ldrh r0, [r1, #0x12]
 	ands r4, r0
@@ -530819,7 +530819,7 @@ sub_0812FA28: @ 0x0812FA28
 	rsbs r0, r0, #0
 	movs r1, #1
 	bl sub_08128A2C
-	ldr r0, _0812FA60 @ =gUnk_030035D0
+	ldr r0, _0812FA60 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -530834,7 +530834,7 @@ sub_0812FA28: @ 0x0812FA28
 	b _0812FA6C
 	.align 2, 0
 _0812FA5C: .4byte 0xFFFFF964
-_0812FA60: .4byte gUnk_030035D0
+_0812FA60: .4byte gCurGameState
 _0812FA64:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -530844,7 +530844,7 @@ _0812FA6C:
 	ldr r1, _0812FA90 @ =0x00000694
 	add r1, sp
 	str r0, [r1]
-	ldr r0, _0812FA94 @ =gUnk_030035D0
+	ldr r0, _0812FA94 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0812FA98 @ =sub_08130534
 	str r0, [r1, #8]
@@ -530861,7 +530861,7 @@ _0812FA84:
 	mov pc, r0
 	.align 2, 0
 _0812FA90: .4byte 0x00000694
-_0812FA94: .4byte gUnk_030035D0
+_0812FA94: .4byte gCurGameState
 _0812FA98: .4byte sub_08130534
 _0812FA9C: .4byte gUnk_08D60A80
 _0812FAA0: .4byte _0812FAA4
@@ -532133,7 +532133,7 @@ sub_08130534: @ 0x08130534
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #4
-	ldr r0, _0813055C @ =gUnk_030035D0
+	ldr r0, _0813055C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -532147,7 +532147,7 @@ sub_08130534: @ 0x08130534
 	adds r0, r0, r1
 	b _08130568
 	.align 2, 0
-_0813055C: .4byte gUnk_030035D0
+_0813055C: .4byte gCurGameState
 _08130560:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -532601,7 +532601,7 @@ _081308F8:
 	ands r1, r0
 	strh r1, [r2]
 	bl sub_081343EC
-	ldr r0, _08130994 @ =gUnk_030035D0
+	ldr r0, _08130994 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08130998 @ =sub_081309B0
 	str r0, [r1, #8]
@@ -532629,7 +532629,7 @@ _08130984: .4byte gUnk_03002440
 _08130988: .4byte 0x0000052A
 _0813098C: .4byte 0x0000EFFF
 _08130990: .4byte 0x0000FFEF
-_08130994: .4byte gUnk_030035D0
+_08130994: .4byte gCurGameState
 _08130998: .4byte sub_081309B0
 _0813099C:
 	bl m4aSongNumStart
@@ -532651,7 +532651,7 @@ sub_081309B0: @ 0x081309B0
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0xc
-	ldr r0, _081309D8 @ =gUnk_030035D0
+	ldr r0, _081309D8 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -532665,7 +532665,7 @@ sub_081309B0: @ 0x081309B0
 	adds r0, r0, r1
 	b _081309E4
 	.align 2, 0
-_081309D8: .4byte gUnk_030035D0
+_081309D8: .4byte gCurGameState
 _081309DC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -533484,7 +533484,7 @@ _08131006:
 	cmp r0, r2
 	ble _0813114C
 	ldr r0, [r7]
-	bl sub_08152C3C
+	bl DestroyState
 	movs r0, #0
 	mov sl, r0
 	str r0, [r7]
@@ -533499,7 +533499,7 @@ _08131006:
 	mov r8, r2
 	add r0, r8
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	mov r3, sb
 	ldrb r0, [r3]
 	muls r0, r6, r0
@@ -533507,7 +533507,7 @@ _08131006:
 	adds r5, #0xac
 	adds r0, r5, r0
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	mov r4, sb
 	ldrb r0, [r4]
 	muls r0, r6, r0
@@ -533515,7 +533515,7 @@ _08131006:
 	adds r4, #0xb0
 	adds r0, r4, r0
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	mov r1, sb
 	ldrb r0, [r1]
 	muls r0, r6, r0
@@ -533534,7 +533534,7 @@ _08131006:
 	movs r0, #0x10
 	movs r1, #1
 	bl sub_08128A2C
-	ldr r0, _08131190 @ =gUnk_030035D0
+	ldr r0, _08131190 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08131194 @ =sub_0813119C
 	str r0, [r1, #8]
@@ -533564,7 +533564,7 @@ _08131180: .4byte gUnk_03006070
 _08131184: .4byte sub_08132AC8
 _08131188: .4byte gUnk_03002440
 _0813118C: .4byte 0x0000056C
-_08131190: .4byte gUnk_030035D0
+_08131190: .4byte gCurGameState
 _08131194: .4byte sub_0813119C
 _08131198: .4byte 0x0000057A
 
@@ -533574,7 +533574,7 @@ sub_0813119C: @ 0x0813119C
 	mov r7, r8
 	push {r7}
 	sub sp, #4
-	ldr r0, _081311C0 @ =gUnk_030035D0
+	ldr r0, _081311C0 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -533588,7 +533588,7 @@ sub_0813119C: @ 0x0813119C
 	adds r0, r0, r1
 	b _081311CC
 	.align 2, 0
-_081311C0: .4byte gUnk_030035D0
+_081311C0: .4byte gCurGameState
 _081311C4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -533610,7 +533610,7 @@ _081311DA:
 	subs r0, #0x60
 	movs r1, #1
 	bl sub_08128A2C
-	ldr r0, _081312DC @ =gUnk_030035D0
+	ldr r0, _081312DC @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _081312E0 @ =sub_0813134C
 	str r0, [r1, #8]
@@ -533712,7 +533712,7 @@ _081311DA:
 	str r6, [sp]
 	mov r2, r8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r1, r0, #0
 	str r1, [r7]
 	ldrh r0, [r1, #0x12]
@@ -533727,7 +533727,7 @@ _081311DA:
 	b _08131310
 	.align 2, 0
 _081312D8: .4byte gBgScrollRegs
-_081312DC: .4byte gUnk_030035D0
+_081312DC: .4byte gCurGameState
 _081312E0: .4byte sub_0813134C
 _081312E4: .4byte gUnk_0837EA54
 _081312E8: .4byte 0x00000579
@@ -533778,7 +533778,7 @@ _0813133E:
 sub_0813134C: @ 0x0813134C
 	push {r4, r5, lr}
 	sub sp, #8
-	ldr r0, _0813136C @ =gUnk_030035D0
+	ldr r0, _0813136C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -533792,7 +533792,7 @@ sub_0813134C: @ 0x0813134C
 	adds r0, r0, r1
 	b _08131378
 	.align 2, 0
-_0813136C: .4byte gUnk_030035D0
+_0813136C: .4byte gCurGameState
 _08131370:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -533942,17 +533942,17 @@ _0813146A:
 	ands r0, r1
 	cmp r0, #0
 	beq _081314B0
-	ldr r0, _081314A8 @ =gUnk_030035D0
+	ldr r0, _081314A8 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _081314AC @ =sub_081314C8
 	b _081314B6
 	.align 2, 0
 _081314A0: .4byte 0x000002AD
 _081314A4: .4byte 0x0000057C
-_081314A8: .4byte gUnk_030035D0
+_081314A8: .4byte gCurGameState
 _081314AC: .4byte sub_081314C8
 _081314B0:
-	ldr r0, _081314C0 @ =gUnk_030035D0
+	ldr r0, _081314C0 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _081314C4 @ =sub_08131524
 _081314B6:
@@ -533963,13 +533963,13 @@ _081314B8:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_081314C0: .4byte gUnk_030035D0
+_081314C0: .4byte gCurGameState
 _081314C4: .4byte sub_08131524
 
 	thumb_func_start sub_081314C8
 sub_081314C8: @ 0x081314C8
 	push {r4, r5, lr}
-	ldr r0, _081314E4 @ =gUnk_030035D0
+	ldr r0, _081314E4 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -533983,7 +533983,7 @@ sub_081314C8: @ 0x081314C8
 	adds r4, r0, r1
 	b _081314F0
 	.align 2, 0
-_081314E4: .4byte gUnk_030035D0
+_081314E4: .4byte gCurGameState
 _081314E8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -533995,28 +533995,28 @@ _081314F0:
 	cmp r5, #0
 	bne _08131516
 	bl m4aMPlayAllStop
-	ldr r0, _0813151C @ =gUnk_030035D0
+	ldr r0, _0813151C @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08131520 @ =sub_0812FA28
 	str r0, [r1, #8]
 	ldr r0, [r4]
-	bl sub_08152C3C
+	bl DestroyState
 	str r5, [r4]
 	ldr r0, [r4, #4]
-	bl sub_08152C3C
+	bl DestroyState
 	str r5, [r4, #4]
 _08131516:
 	pop {r4, r5}
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0813151C: .4byte gUnk_030035D0
+_0813151C: .4byte gCurGameState
 _08131520: .4byte sub_0812FA28
 
 	thumb_func_start sub_08131524
 sub_08131524: @ 0x08131524
 	push {r4, r5, r6, lr}
-	ldr r0, _08131540 @ =gUnk_030035D0
+	ldr r0, _08131540 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -534030,7 +534030,7 @@ sub_08131524: @ 0x08131524
 	adds r6, r0, r1
 	b _0813154C
 	.align 2, 0
-_08131540: .4byte gUnk_030035D0
+_08131540: .4byte gCurGameState
 _08131544:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -534043,10 +534043,10 @@ _0813154C:
 	cmp r5, #0
 	bne _0813158C
 	ldr r0, [r4]
-	bl sub_08152C3C
+	bl DestroyState
 	str r5, [r4]
 	ldr r0, [r4, #4]
-	bl sub_08152C3C
+	bl DestroyState
 	str r5, [r4, #4]
 	ldr r0, _08131594 @ =gUnk_0203AD10
 	ldr r0, [r0]
@@ -534063,7 +534063,7 @@ _0813157E:
 	ldr r1, _081315A0 @ =0x0000057E
 	adds r0, r6, r1
 	strh r5, [r0]
-	ldr r0, _081315A4 @ =gUnk_030035D0
+	ldr r0, _081315A4 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _081315A8 @ =sub_081330AC
 	str r0, [r1, #8]
@@ -534076,7 +534076,7 @@ _08131594: .4byte gUnk_0203AD10
 _08131598: .4byte gUnk_020382D0
 _0813159C: .4byte 0x0000FFFD
 _081315A0: .4byte 0x0000057E
-_081315A4: .4byte gUnk_030035D0
+_081315A4: .4byte gCurGameState
 _081315A8: .4byte sub_081330AC
 
 	thumb_func_start sub_081315AC
@@ -536975,7 +536975,7 @@ sub_08132B84: @ 0x08132B84
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0x14
-	ldr r2, _08132BAC @ =gUnk_030035D0
+	ldr r2, _08132BAC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -536989,7 +536989,7 @@ sub_08132B84: @ 0x08132B84
 	adds r0, r0, r1
 	b _08132BB8
 	.align 2, 0
-_08132BAC: .4byte gUnk_030035D0
+_08132BAC: .4byte gCurGameState
 _08132BB0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -537372,7 +537372,7 @@ _08132ED4: .4byte 0x06010000
 	thumb_func_start sub_08132ED8
 sub_08132ED8: @ 0x08132ED8
 	push {r4, lr}
-	ldr r0, _08132EF4 @ =gUnk_030035D0
+	ldr r0, _08132EF4 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -537386,7 +537386,7 @@ sub_08132ED8: @ 0x08132ED8
 	adds r4, r0, r1
 	b _08132F00
 	.align 2, 0
-_08132EF4: .4byte gUnk_030035D0
+_08132EF4: .4byte gCurGameState
 _08132EF8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -537572,7 +537572,7 @@ _081330A8: .4byte 0x0000176F
 	thumb_func_start sub_081330AC
 sub_081330AC: @ 0x081330AC
 	push {r4, lr}
-	ldr r2, _081330CC @ =gUnk_030035D0
+	ldr r2, _081330CC @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -537587,7 +537587,7 @@ sub_081330AC: @ 0x081330AC
 	adds r0, r0, r1
 	b _081330D8
 	.align 2, 0
-_081330CC: .4byte gUnk_030035D0
+_081330CC: .4byte gCurGameState
 _081330D0:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -537604,7 +537604,7 @@ _081330D8:
 	cmp r1, #0x32
 	ble _0813310A
 	ldr r0, [r4]
-	bl sub_08152C3C
+	bl DestroyState
 	ldr r0, _08133114 @ =gUnk_0203AD10
 	ldr r0, [r0]
 	movs r1, #2
@@ -537646,17 +537646,17 @@ _08133132:
 	adds r5, r1, r0
 _0813313A:
 	ldr r0, [r5, #0x10]
-	bl sub_08152C3C
+	bl DestroyState
 	movs r4, #0
 	str r4, [r5, #0x10]
 	ldr r0, [r5, #0x14]
-	bl sub_08152C3C
+	bl DestroyState
 	str r4, [r5, #0x14]
 	ldr r0, [r5, #0x18]
-	bl sub_08152C3C
+	bl DestroyState
 	str r4, [r5, #0x18]
 	ldr r0, [r5, #0x1c]
-	bl sub_08152C3C
+	bl DestroyState
 	str r4, [r5, #0x1c]
 	pop {r4, r5}
 	pop {r0}
@@ -537946,7 +537946,7 @@ sub_08133344: @ 0x08133344
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -538147,7 +538147,7 @@ sub_081334DC: @ 0x081334DC
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	mov r8, r0
 	ldrh r1, [r0, #0x12]
 	movs r0, #0x10
@@ -538541,7 +538541,7 @@ sub_08133804: @ 0x08133804
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -538740,7 +538740,7 @@ sub_0813399C: @ 0x0813399C
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -538971,7 +538971,7 @@ sub_08133B74: @ 0x08133B74
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -539193,7 +539193,7 @@ sub_08133D44: @ 0x08133D44
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	mov r8, r0
 	ldrh r1, [r0, #0x12]
 	movs r0, #0x10
@@ -539402,7 +539402,7 @@ sub_08133EEC: @ 0x08133EEC
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -539752,7 +539752,7 @@ sub_081341B0: @ 0x081341B0
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -539949,7 +539949,7 @@ _08134368: .4byte 0x06010000
 	thumb_func_start sub_0813436C
 sub_0813436C: @ 0x0813436C
 	push {r4, lr}
-	ldr r0, _08134388 @ =gUnk_030035D0
+	ldr r0, _08134388 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -539963,7 +539963,7 @@ sub_0813436C: @ 0x0813436C
 	adds r4, r0, r1
 	b _08134394
 	.align 2, 0
-_08134388: .4byte gUnk_030035D0
+_08134388: .4byte gCurGameState
 _0813438C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -539991,12 +539991,12 @@ _08134394:
 	strh r0, [r1]
 	b _081343E0
 _081343BE:
-	ldr r0, _081343C8 @ =gUnk_030035D0
+	ldr r0, _081343C8 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	b _081343E0
 	.align 2, 0
-_081343C8: .4byte gUnk_030035D0
+_081343C8: .4byte gCurGameState
 _081343CC:
 	ldrh r1, [r4, #0x38]
 	movs r0, #0x80
@@ -540004,15 +540004,15 @@ _081343CC:
 	ands r0, r1
 	cmp r0, #0
 	beq _081343E0
-	ldr r0, _081343E8 @ =gUnk_030035D0
+	ldr r0, _081343E8 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _081343E0:
 	pop {r4}
 	pop {r0}
 	bx r0
 	.align 2, 0
-_081343E8: .4byte gUnk_030035D0
+_081343E8: .4byte gCurGameState
 
 	thumb_func_start sub_081343EC
 sub_081343EC: @ 0x081343EC
@@ -540025,7 +540025,7 @@ sub_081343EC: @ 0x081343EC
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -540220,7 +540220,7 @@ sub_0813457C: @ 0x0813457C
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	mov r8, r0
 	ldrh r1, [r0, #0x12]
 	movs r0, #0x10
@@ -540482,7 +540482,7 @@ sub_08134788: @ 0x08134788
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r3, r0, #0
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -540529,7 +540529,7 @@ sub_081347D8: @ 0x081347D8
 	str r1, [sp]
 	movs r1, #0xc
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -540570,7 +540570,7 @@ _08134838: .4byte gUnk_0837EEE3
 	thumb_func_start sub_0813483C
 sub_0813483C: @ 0x0813483C
 	push {r4, lr}
-	ldr r0, _08134858 @ =gUnk_030035D0
+	ldr r0, _08134858 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -540584,7 +540584,7 @@ sub_0813483C: @ 0x0813483C
 	adds r4, r0, r1
 	b _08134864
 	.align 2, 0
-_08134858: .4byte gUnk_030035D0
+_08134858: .4byte gCurGameState
 _0813485C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -540611,7 +540611,7 @@ _0813487C:
 	thumb_func_start sub_08134884
 sub_08134884: @ 0x08134884
 	push {lr}
-	ldr r0, _081348A0 @ =gUnk_030035D0
+	ldr r0, _081348A0 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -540625,7 +540625,7 @@ sub_08134884: @ 0x08134884
 	adds r0, r0, r1
 	b _081348AC
 	.align 2, 0
-_081348A0: .4byte gUnk_030035D0
+_081348A0: .4byte gCurGameState
 _081348A4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -540639,7 +540639,7 @@ _081348AC:
 	thumb_func_start sub_081348B4
 sub_081348B4: @ 0x081348B4
 	push {r4, lr}
-	ldr r0, _081348D0 @ =gUnk_030035D0
+	ldr r0, _081348D0 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -540653,7 +540653,7 @@ sub_081348B4: @ 0x081348B4
 	adds r4, r0, r1
 	b _081348DC
 	.align 2, 0
-_081348D0: .4byte gUnk_030035D0
+_081348D0: .4byte gCurGameState
 _081348D4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -540687,14 +540687,14 @@ _081348DC:
 	movs r2, #4
 	movs r3, #4
 	bl sub_08133B74
-	ldr r0, _0813492C @ =gUnk_030035D0
+	ldr r0, _0813492C @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	pop {r4}
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0813492C: .4byte gUnk_030035D0
+_0813492C: .4byte gCurGameState
 
 	thumb_func_start sub_08134930
 sub_08134930: @ 0x08134930
@@ -541071,7 +541071,7 @@ _08134C12:
 	ldr r0, [r5]
 	cmp r0, #0
 	beq _08134C2A
-	bl sub_08152C3C
+	bl DestroyState
 	str r6, [r5]
 _08134C2A:
 	adds r0, r4, #0
@@ -541256,7 +541256,7 @@ sub_08134D64: @ 0x08134D64
 	ldr r3, _08134DE8 @ =nullsub_128
 	str r3, [sp]
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r1, r0, #0
 	ldrh r0, [r1, #0x12]
 	ands r4, r0
@@ -541333,7 +541333,7 @@ sub_08134E54: @ 0x08134E54
 	push {r5, r6, r7}
 	ldr r4, _08134E7C @ =0xFFFFF878
 	add sp, r4
-	ldr r2, _08134E80 @ =gUnk_030035D0
+	ldr r2, _08134E80 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -541348,7 +541348,7 @@ sub_08134E54: @ 0x08134E54
 	b _08134E8C
 	.align 2, 0
 _08134E7C: .4byte 0xFFFFF878
-_08134E80: .4byte gUnk_030035D0
+_08134E80: .4byte gCurGameState
 _08134E84:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -542603,7 +542603,7 @@ _081358E8: .4byte 0x00000417
 	thumb_func_start sub_081358EC
 sub_081358EC: @ 0x081358EC
 	push {r4, r5, lr}
-	ldr r2, _08135908 @ =gUnk_030035D0
+	ldr r2, _08135908 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -542617,7 +542617,7 @@ sub_081358EC: @ 0x081358EC
 	adds r0, r0, r1
 	b _08135914
 	.align 2, 0
-_08135908: .4byte gUnk_030035D0
+_08135908: .4byte gCurGameState
 _0813590C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -542729,7 +542729,7 @@ sub_081359EC: @ 0x081359EC
 	mov r6, sb
 	mov r5, r8
 	push {r5, r6, r7}
-	ldr r2, _08135A10 @ =gUnk_030035D0
+	ldr r2, _08135A10 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -542743,7 +542743,7 @@ sub_081359EC: @ 0x081359EC
 	adds r6, r0, r1
 	b _08135A1C
 	.align 2, 0
-_08135A10: .4byte gUnk_030035D0
+_08135A10: .4byte gCurGameState
 _08135A14:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -542889,7 +542889,7 @@ sub_08135B38: @ 0x08135B38
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0xc
-	ldr r0, _08135B60 @ =gUnk_030035D0
+	ldr r0, _08135B60 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -542903,7 +542903,7 @@ sub_08135B38: @ 0x08135B38
 	adds r0, r0, r1
 	b _08135B6C
 	.align 2, 0
-_08135B60: .4byte gUnk_030035D0
+_08135B60: .4byte gCurGameState
 _08135B64:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -543106,7 +543106,7 @@ _08135CD4:
 	cmp r0, #4
 	bls _08135DC6
 	movs r6, #0
-	ldr r3, _08135D40 @ =gUnk_030035D0
+	ldr r3, _08135D40 @ =gCurGameState
 	mov sb, r3
 	ldr r4, _08135D44 @ =sub_08135E9C
 	mov sl, r4
@@ -543141,7 +543141,7 @@ _08135D10:
 _08135D34: .4byte gUnk_0837F1F0
 _08135D38: .4byte 0x0000040D
 _08135D3C: .4byte 0x00000414
-_08135D40: .4byte gUnk_030035D0
+_08135D40: .4byte gCurGameState
 _08135D44: .4byte sub_08135E9C
 _08135D48: .4byte 0x0000040C
 _08135D4C:
@@ -543236,7 +543236,7 @@ _08135DC6:
 	movs r0, #0x80
 	orrs r0, r2
 	strh r0, [r3]
-	ldr r0, _08135E94 @ =gUnk_030035D0
+	ldr r0, _08135E94 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08135E98 @ =sub_081366B8
 	str r0, [r1, #8]
@@ -543283,7 +543283,7 @@ _08135E0A:
 	movs r0, #0x80
 	orrs r0, r1
 	strh r0, [r2]
-	ldr r0, _08135E94 @ =gUnk_030035D0
+	ldr r0, _08135E94 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08135E98 @ =sub_081366B8
 	str r0, [r1, #8]
@@ -543309,7 +543309,7 @@ _08135E68:
 _08135E88: .4byte gUnk_08D61B6C
 _08135E8C: .4byte 0x0000040C
 _08135E90: .4byte 0x00000412
-_08135E94: .4byte gUnk_030035D0
+_08135E94: .4byte gCurGameState
 _08135E98: .4byte sub_081366B8
 
 	thumb_func_start sub_08135E9C
@@ -543319,7 +543319,7 @@ sub_08135E9C: @ 0x08135E9C
 	mov r6, sb
 	mov r5, r8
 	push {r5, r6, r7}
-	ldr r0, _08135EC0 @ =gUnk_030035D0
+	ldr r0, _08135EC0 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -543333,7 +543333,7 @@ sub_08135E9C: @ 0x08135E9C
 	adds r0, r0, r1
 	b _08135ECC
 	.align 2, 0
-_08135EC0: .4byte gUnk_030035D0
+_08135EC0: .4byte gCurGameState
 _08135EC4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -543515,7 +543515,7 @@ _08135FE8:
 	ands r0, r1
 	cmp r0, #0
 	beq _08136030
-	ldr r0, _08136070 @ =gUnk_030035D0
+	ldr r0, _08136070 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08136074 @ =sub_08136078
 	str r0, [r1, #8]
@@ -543542,7 +543542,7 @@ _08136060: .4byte 0x0000023A
 _08136064: .4byte 0x0000FFEF
 _08136068: .4byte 0x0000F7FF
 _0813606C: .4byte 0x0000FFDF
-_08136070: .4byte gUnk_030035D0
+_08136070: .4byte gCurGameState
 _08136074: .4byte sub_08136078
 
 	thumb_func_start sub_08136078
@@ -543552,7 +543552,7 @@ sub_08136078: @ 0x08136078
 	mov r6, sb
 	mov r5, r8
 	push {r5, r6, r7}
-	ldr r0, _0813609C @ =gUnk_030035D0
+	ldr r0, _0813609C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -543566,7 +543566,7 @@ sub_08136078: @ 0x08136078
 	adds r0, r0, r1
 	b _081360A8
 	.align 2, 0
-_0813609C: .4byte gUnk_030035D0
+_0813609C: .4byte gCurGameState
 _081360A0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -543672,7 +543672,7 @@ _08136136:
 	ldrb r0, [r0]
 	cmp r0, #0
 	bne _0813617C
-	ldr r0, _081361AC @ =gUnk_030035D0
+	ldr r0, _081361AC @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _081361B0 @ =sub_081366B8
 	str r0, [r1, #8]
@@ -543698,7 +543698,7 @@ _0813619C: .4byte gUnk_0837F078
 _081361A0: .4byte gUnk_08D60A80
 _081361A4: .4byte 0x0000023B
 _081361A8: .4byte 0x000001DB
-_081361AC: .4byte gUnk_030035D0
+_081361AC: .4byte gCurGameState
 _081361B0: .4byte sub_081366B8
 
 	thumb_func_start sub_081361B4
@@ -543709,7 +543709,7 @@ sub_081361B4: @ 0x081361B4
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #0xc
-	ldr r0, _081361DC @ =gUnk_030035D0
+	ldr r0, _081361DC @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -543723,7 +543723,7 @@ sub_081361B4: @ 0x081361B4
 	adds r0, r0, r1
 	b _081361E8
 	.align 2, 0
-_081361DC: .4byte gUnk_030035D0
+_081361DC: .4byte gCurGameState
 _081361E0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -543926,7 +543926,7 @@ _08136350:
 	cmp r0, #2
 	bls _08136442
 	movs r6, #0
-	ldr r3, _081363BC @ =gUnk_030035D0
+	ldr r3, _081363BC @ =gCurGameState
 	mov sl, r3
 	ldr r4, _081363C0 @ =sub_08136518
 	mov sb, r4
@@ -543961,7 +543961,7 @@ _0813638C:
 _081363B0: .4byte gUnk_0837F1F0
 _081363B4: .4byte 0x0000040D
 _081363B8: .4byte 0x00000414
-_081363BC: .4byte gUnk_030035D0
+_081363BC: .4byte gCurGameState
 _081363C0: .4byte sub_08136518
 _081363C4: .4byte 0x0000040C
 _081363C8:
@@ -544056,7 +544056,7 @@ _08136442:
 	movs r0, #0x80
 	orrs r0, r2
 	strh r0, [r3]
-	ldr r0, _08136510 @ =gUnk_030035D0
+	ldr r0, _08136510 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08136514 @ =sub_081366B8
 	str r0, [r1, #8]
@@ -544103,7 +544103,7 @@ _08136486:
 	movs r0, #0x80
 	orrs r0, r1
 	strh r0, [r2]
-	ldr r0, _08136510 @ =gUnk_030035D0
+	ldr r0, _08136510 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08136514 @ =sub_081366B8
 	str r0, [r1, #8]
@@ -544129,7 +544129,7 @@ _081364E4:
 _08136504: .4byte gUnk_08D61B6C
 _08136508: .4byte 0x0000040C
 _0813650C: .4byte 0x00000412
-_08136510: .4byte gUnk_030035D0
+_08136510: .4byte gCurGameState
 _08136514: .4byte sub_081366B8
 
 	thumb_func_start sub_08136518
@@ -544140,7 +544140,7 @@ sub_08136518: @ 0x08136518
 	mov r5, r8
 	push {r5, r6, r7}
 	sub sp, #4
-	ldr r0, _08136540 @ =gUnk_030035D0
+	ldr r0, _08136540 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -544154,7 +544154,7 @@ sub_08136518: @ 0x08136518
 	adds r0, r0, r1
 	b _0813654C
 	.align 2, 0
-_08136540: .4byte gUnk_030035D0
+_08136540: .4byte gCurGameState
 _08136544:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -544302,7 +544302,7 @@ _0813661C:
 	ands r0, r1
 	cmp r0, #0
 	beq _08136672
-	ldr r0, _081366B0 @ =gUnk_030035D0
+	ldr r0, _081366B0 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _081366B4 @ =sub_08137498
 	str r0, [r1, #8]
@@ -544329,7 +544329,7 @@ _081366A0: .4byte 0x00000239
 _081366A4: .4byte 0x0000FFEF
 _081366A8: .4byte 0x0000023A
 _081366AC: .4byte 0x0000FFDF
-_081366B0: .4byte gUnk_030035D0
+_081366B0: .4byte gCurGameState
 _081366B4: .4byte sub_08137498
 
 	thumb_func_start sub_081366B8
@@ -544339,7 +544339,7 @@ sub_081366B8: @ 0x081366B8
 	mov r6, sb
 	mov r5, r8
 	push {r5, r6, r7}
-	ldr r0, _081366DC @ =gUnk_030035D0
+	ldr r0, _081366DC @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -544353,7 +544353,7 @@ sub_081366B8: @ 0x081366B8
 	adds r0, r0, r1
 	b _081366E8
 	.align 2, 0
-_081366DC: .4byte gUnk_030035D0
+_081366DC: .4byte gCurGameState
 _081366E0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -544379,7 +544379,7 @@ _08136700:
 	ldr r0, [r4]
 	cmp r0, #0
 	beq _08136714
-	bl sub_08152C3C
+	bl DestroyState
 	movs r0, #0
 	str r0, [r4]
 _08136714:
@@ -544409,13 +544409,13 @@ _08136714:
 	cmp r0, #7
 	bls _08136758
 _08136746:
-	ldr r0, _08136750 @ =gUnk_030035D0
+	ldr r0, _08136750 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08136754 @ =sub_0813683C
 	str r0, [r1, #8]
 	b _08136806
 	.align 2, 0
-_08136750: .4byte gUnk_030035D0
+_08136750: .4byte gCurGameState
 _08136754: .4byte sub_0813683C
 _08136758:
 	ldr r0, _08136824 @ =0x0000041A
@@ -544430,7 +544430,7 @@ _08136758:
 	movs r0, #7
 	strb r0, [r2]
 _0813676E:
-	ldr r0, _08136828 @ =gUnk_030035D0
+	ldr r0, _08136828 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0813682C @ =sub_081358EC
 	str r0, [r1, #8]
@@ -544525,7 +544525,7 @@ _08136806:
 	bx r0
 	.align 2, 0
 _08136824: .4byte 0x0000041A
-_08136828: .4byte gUnk_030035D0
+_08136828: .4byte gCurGameState
 _0813682C: .4byte sub_081358EC
 _08136830: .4byte gUnk_0837EFC8
 _08136834: .4byte gUnk_08D60A80
@@ -544538,7 +544538,7 @@ sub_0813683C: @ 0x0813683C
 	mov r6, sb
 	mov r5, r8
 	push {r5, r6, r7}
-	ldr r0, _08136860 @ =gUnk_030035D0
+	ldr r0, _08136860 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -544552,7 +544552,7 @@ sub_0813683C: @ 0x0813683C
 	adds r0, r0, r1
 	b _0813686C
 	.align 2, 0
-_08136860: .4byte gUnk_030035D0
+_08136860: .4byte gCurGameState
 _08136864:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -544768,7 +544768,7 @@ _08136A0C:
 	movs r0, #0x24
 	bl m4aSongNumStart
 _08136A12:
-	ldr r0, _08136A38 @ =gUnk_030035D0
+	ldr r0, _08136A38 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08136A3C @ =sub_08136A40
 	str r0, [r1, #8]
@@ -544787,14 +544787,14 @@ _08136A1A:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08136A38: .4byte gUnk_030035D0
+_08136A38: .4byte gCurGameState
 _08136A3C: .4byte sub_08136A40
 
 	thumb_func_start sub_08136A40
 sub_08136A40: @ 0x08136A40
 	push {r4, r5, lr}
 	sub sp, #8
-	ldr r0, _08136A60 @ =gUnk_030035D0
+	ldr r0, _08136A60 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -544808,7 +544808,7 @@ sub_08136A40: @ 0x08136A40
 	adds r0, r0, r1
 	b _08136A6C
 	.align 2, 0
-_08136A60: .4byte gUnk_030035D0
+_08136A60: .4byte gCurGameState
 _08136A64:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -544959,7 +544959,7 @@ _08136B62:
 	ands r0, r1
 	cmp r0, #0
 	beq _08136BAC
-	ldr r0, _08136BA4 @ =gUnk_030035D0
+	ldr r0, _08136BA4 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08136BA8 @ =sub_081374E8
 	str r0, [r1, #8]
@@ -544967,10 +544967,10 @@ _08136B62:
 	.align 2, 0
 _08136B9C: .4byte 0x000002AD
 _08136BA0: .4byte 0x0000041C
-_08136BA4: .4byte gUnk_030035D0
+_08136BA4: .4byte gCurGameState
 _08136BA8: .4byte sub_081374E8
 _08136BAC:
-	ldr r0, _08136BD4 @ =gUnk_030035D0
+	ldr r0, _08136BD4 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08136BD8 @ =sub_08136BE4
 	str r0, [r1, #8]
@@ -544989,7 +544989,7 @@ _08136BBC:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08136BD4: .4byte gUnk_030035D0
+_08136BD4: .4byte gCurGameState
 _08136BD8: .4byte sub_08136BE4
 _08136BDC: .4byte gUnk_0838518C
 _08136BE0: .4byte 0x0600F000
@@ -544997,7 +544997,7 @@ _08136BE0: .4byte 0x0600F000
 	thumb_func_start sub_08136BE4
 sub_08136BE4: @ 0x08136BE4
 	push {r4, r5, lr}
-	ldr r0, _08136C00 @ =gUnk_030035D0
+	ldr r0, _08136C00 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -545011,7 +545011,7 @@ sub_08136BE4: @ 0x08136BE4
 	adds r4, r0, r1
 	b _08136C0C
 	.align 2, 0
-_08136C00: .4byte gUnk_030035D0
+_08136C00: .4byte gCurGameState
 _08136C04:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -545023,10 +545023,10 @@ _08136C0C:
 	cmp r5, #0
 	bne _08136C4A
 	ldr r0, [r4]
-	bl sub_08152C3C
+	bl DestroyState
 	str r5, [r4]
 	ldr r0, [r4, #0xc]
-	bl sub_08152C3C
+	bl DestroyState
 	str r5, [r4, #0xc]
 	ldr r0, _08136C50 @ =gUnk_0203AD10
 	ldr r0, [r0]
@@ -545043,7 +545043,7 @@ _08136C3C:
 	ldr r1, _08136C5C @ =0x0000041E
 	adds r0, r4, r1
 	strh r5, [r0]
-	ldr r0, _08136C60 @ =gUnk_030035D0
+	ldr r0, _08136C60 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08136C64 @ =sub_0813754C
 	str r0, [r1, #8]
@@ -545056,7 +545056,7 @@ _08136C50: .4byte gUnk_0203AD10
 _08136C54: .4byte gUnk_020382D0
 _08136C58: .4byte 0x0000FFFD
 _08136C5C: .4byte 0x0000041E
-_08136C60: .4byte gUnk_030035D0
+_08136C60: .4byte gCurGameState
 _08136C64: .4byte sub_0813754C
 
 	thumb_func_start sub_08136C68
@@ -545294,7 +545294,7 @@ _08136E38: .4byte gUnk_08D60A80
 	thumb_func_start sub_08136E3C
 sub_08136E3C: @ 0x08136E3C
 	push {r4, r5, r6, r7, lr}
-	ldr r2, _08136E5C @ =gUnk_030035D0
+	ldr r2, _08136E5C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -545309,7 +545309,7 @@ sub_08136E3C: @ 0x08136E3C
 	adds r6, r0, r1
 	b _08136E68
 	.align 2, 0
-_08136E5C: .4byte gUnk_030035D0
+_08136E5C: .4byte gCurGameState
 _08136E60:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -545370,7 +545370,7 @@ _08136ECC: .4byte sub_08136ED0
 	thumb_func_start sub_08136ED0
 sub_08136ED0: @ 0x08136ED0
 	push {r4, r5, lr}
-	ldr r2, _08136EF0 @ =gUnk_030035D0
+	ldr r2, _08136EF0 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -545385,7 +545385,7 @@ sub_08136ED0: @ 0x08136ED0
 	adds r0, r0, r1
 	b _08136EFC
 	.align 2, 0
-_08136EF0: .4byte gUnk_030035D0
+_08136EF0: .4byte gCurGameState
 _08136EF4:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -545416,7 +545416,7 @@ _08136F1C:
 	orrs r0, r2
 	strh r0, [r1]
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 _08136F2E:
 	ldrb r0, [r4, #4]
 	adds r0, #1
@@ -545448,7 +545448,7 @@ sub_08136F3C: @ 0x08136F3C
 	str r1, [sp]
 	movs r1, #0x58
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -545724,7 +545724,7 @@ _0813718C: .4byte gUnk_0837F338
 	thumb_func_start sub_08137190
 sub_08137190: @ 0x08137190
 	push {r4, lr}
-	ldr r0, _081371AC @ =gUnk_030035D0
+	ldr r0, _081371AC @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -545738,7 +545738,7 @@ sub_08137190: @ 0x08137190
 	adds r4, r0, r1
 	b _081371B8
 	.align 2, 0
-_081371AC: .4byte gUnk_030035D0
+_081371AC: .4byte gCurGameState
 _081371B0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -545774,15 +545774,15 @@ _081371D2:
 	movs r0, #0x10
 	orrs r0, r2
 	strh r0, [r1]
-	ldr r0, _08137200 @ =gUnk_030035D0
+	ldr r0, _08137200 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _081371F8:
 	pop {r4}
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08137200: .4byte gUnk_030035D0
+_08137200: .4byte gCurGameState
 
 	thumb_func_start sub_08137204
 sub_08137204: @ 0x08137204
@@ -545933,7 +545933,7 @@ _081372DC:
 	thumb_func_start sub_08137304
 sub_08137304: @ 0x08137304
 	push {r4, r5, r6, lr}
-	ldr r2, _08137324 @ =gUnk_030035D0
+	ldr r2, _08137324 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -545948,7 +545948,7 @@ sub_08137304: @ 0x08137304
 	adds r3, r0, r1
 	b _08137330
 	.align 2, 0
-_08137324: .4byte gUnk_030035D0
+_08137324: .4byte gCurGameState
 _08137328:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -546003,7 +546003,7 @@ _08137330:
 	strh r0, [r4, #4]
 	strh r0, [r4, #6]
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 _08137394:
 	pop {r4, r5, r6}
 	pop {r0}
@@ -546016,7 +546016,7 @@ _081373A4: .4byte gUnk_0837F497
 	thumb_func_start sub_081373A8
 sub_081373A8: @ 0x081373A8
 	push {r4, r5, lr}
-	ldr r2, _081373C8 @ =gUnk_030035D0
+	ldr r2, _081373C8 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -546031,7 +546031,7 @@ sub_081373A8: @ 0x081373A8
 	adds r2, r0, r1
 	b _081373D4
 	.align 2, 0
-_081373C8: .4byte gUnk_030035D0
+_081373C8: .4byte gCurGameState
 _081373CC:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -546064,7 +546064,7 @@ _081373D4:
 	strh r4, [r3, #8]
 	strh r4, [r3, #0xa]
 	ldr r0, [r5]
-	bl sub_08152C3C
+	bl DestroyState
 _0813740C:
 	pop {r4, r5}
 	pop {r0}
@@ -546077,7 +546077,7 @@ _0813741C: .4byte gUnk_0837F4B5
 	thumb_func_start sub_08137420
 sub_08137420: @ 0x08137420
 	push {r4, lr}
-	ldr r0, _0813743C @ =gUnk_030035D0
+	ldr r0, _0813743C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -546091,7 +546091,7 @@ sub_08137420: @ 0x08137420
 	adds r0, r0, r1
 	b _08137448
 	.align 2, 0
-_0813743C: .4byte gUnk_030035D0
+_0813743C: .4byte gCurGameState
 _08137440:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -546109,15 +546109,15 @@ _08137448:
 	ands r0, r1
 	cmp r0, #0
 	beq _08137470
-	ldr r0, _08137468 @ =gUnk_030035D0
+	ldr r0, _08137468 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _0813746C @ =sub_08135B38
 	b _08137476
 	.align 2, 0
-_08137468: .4byte gUnk_030035D0
+_08137468: .4byte gCurGameState
 _0813746C: .4byte sub_08135B38
 _08137470:
-	ldr r0, _08137490 @ =gUnk_030035D0
+	ldr r0, _08137490 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08137494 @ =sub_081361B4
 _08137476:
@@ -546132,13 +546132,13 @@ _08137476:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08137490: .4byte gUnk_030035D0
+_08137490: .4byte gCurGameState
 _08137494: .4byte sub_081361B4
 
 	thumb_func_start sub_08137498
 sub_08137498: @ 0x08137498
 	push {r4, lr}
-	ldr r2, _081374B4 @ =gUnk_030035D0
+	ldr r2, _081374B4 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -546152,7 +546152,7 @@ sub_08137498: @ 0x08137498
 	adds r4, r0, r1
 	b _081374C0
 	.align 2, 0
-_081374B4: .4byte gUnk_030035D0
+_081374B4: .4byte gCurGameState
 _081374B8:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -546180,7 +546180,7 @@ _081374E4: .4byte sub_081366B8
 	thumb_func_start sub_081374E8
 sub_081374E8: @ 0x081374E8
 	push {r4, r5, lr}
-	ldr r0, _08137504 @ =gUnk_030035D0
+	ldr r0, _08137504 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -546194,7 +546194,7 @@ sub_081374E8: @ 0x081374E8
 	adds r4, r0, r1
 	b _08137510
 	.align 2, 0
-_08137504: .4byte gUnk_030035D0
+_08137504: .4byte gCurGameState
 _08137508:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -546206,12 +546206,12 @@ _08137510:
 	cmp r5, #0
 	bne _0813752E
 	bl m4aMPlayAllStop
-	ldr r0, _08137544 @ =gUnk_030035D0
+	ldr r0, _08137544 @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08137548 @ =sub_08134E54
 	str r0, [r1, #8]
 	ldr r0, [r4]
-	bl sub_08152C3C
+	bl DestroyState
 	str r5, [r4]
 _0813752E:
 	movs r1, #0xf0
@@ -546224,13 +546224,13 @@ _0813752E:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08137544: .4byte gUnk_030035D0
+_08137544: .4byte gCurGameState
 _08137548: .4byte sub_08134E54
 
 	thumb_func_start sub_0813754C
 sub_0813754C: @ 0x0813754C
 	push {r4, lr}
-	ldr r2, _0813756C @ =gUnk_030035D0
+	ldr r2, _0813756C @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -546245,7 +546245,7 @@ sub_0813754C: @ 0x0813754C
 	adds r0, r0, r1
 	b _08137578
 	.align 2, 0
-_0813756C: .4byte gUnk_030035D0
+_0813756C: .4byte gCurGameState
 _08137570:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -546262,7 +546262,7 @@ _08137578:
 	cmp r1, #0x32
 	ble _081375AA
 	ldr r0, [r4]
-	bl sub_08152C3C
+	bl DestroyState
 	ldr r0, _081375B4 @ =gUnk_0203AD10
 	ldr r0, [r0]
 	movs r1, #2
@@ -546383,7 +546383,7 @@ sub_08137668: @ 0x08137668
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -546436,7 +546436,7 @@ _081376E0: .4byte gUnk_03002440
 	thumb_func_start sub_081376E4
 sub_081376E4: @ 0x081376E4
 	push {r4, lr}
-	ldr r2, _08137704 @ =gUnk_030035D0
+	ldr r2, _08137704 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -546451,7 +546451,7 @@ sub_081376E4: @ 0x081376E4
 	adds r1, r0, r1
 	b _08137710
 	.align 2, 0
-_08137704: .4byte gUnk_030035D0
+_08137704: .4byte gCurGameState
 _08137708:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -546471,7 +546471,7 @@ _08137710:
 	ands r0, r1
 	strh r0, [r2]
 	ldr r0, [r4]
-	bl sub_08152C3C
+	bl DestroyState
 _0813772E:
 	pop {r4}
 	pop {r0}
@@ -546492,7 +546492,7 @@ sub_0813773C: @ 0x0813773C
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -546574,7 +546574,7 @@ sub_081377D4: @ 0x081377D4
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -546605,7 +546605,7 @@ _08137810:
 	thumb_func_start sub_0813781C
 sub_0813781C: @ 0x0813781C
 	push {r4, lr}
-	ldr r0, _08137838 @ =gUnk_030035D0
+	ldr r0, _08137838 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -546619,7 +546619,7 @@ sub_0813781C: @ 0x0813781C
 	adds r4, r0, r1
 	b _08137844
 	.align 2, 0
-_08137838: .4byte gUnk_030035D0
+_08137838: .4byte gCurGameState
 _0813783C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -546634,7 +546634,7 @@ _08137844:
 	movs r0, #0x8f
 	lsls r0, r0, #2
 	bl m4aSongNumStart
-	ldr r0, _0813786C @ =gUnk_030035D0
+	ldr r0, _0813786C @ =gCurGameState
 	ldr r1, [r0]
 	ldr r0, _08137870 @ =sub_08137304
 	str r0, [r1, #8]
@@ -546646,7 +546646,7 @@ _0813785E:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0813786C: .4byte gUnk_030035D0
+_0813786C: .4byte gCurGameState
 _08137870: .4byte sub_08137304
 
 	thumb_func_start sub_08137874
@@ -546660,7 +546660,7 @@ sub_08137874: @ 0x08137874
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -546714,7 +546714,7 @@ sub_081378D4: @ 0x081378D4
 	str r1, [sp]
 	movs r1, #0x58
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -546911,7 +546911,7 @@ _08137A7C: .4byte 0x06010000
 	thumb_func_start sub_08137A80
 sub_08137A80: @ 0x08137A80
 	push {r4, lr}
-	ldr r0, _08137A9C @ =gUnk_030035D0
+	ldr r0, _08137A9C @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -546925,7 +546925,7 @@ sub_08137A80: @ 0x08137A80
 	adds r4, r0, r1
 	b _08137AA8
 	.align 2, 0
-_08137A9C: .4byte gUnk_030035D0
+_08137A9C: .4byte gCurGameState
 _08137AA0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -546964,15 +546964,15 @@ _08137AC8:
 	strh r0, [r1]
 	b _08137AEE
 _08137AE6:
-	ldr r0, _08137AF4 @ =gUnk_030035D0
+	ldr r0, _08137AF4 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _08137AEE:
 	pop {r4}
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08137AF4: .4byte gUnk_030035D0
+_08137AF4: .4byte gCurGameState
 
 	thumb_func_start sub_08137AF8
 sub_08137AF8: @ 0x08137AF8
@@ -546988,7 +546988,7 @@ sub_08137AF8: @ 0x08137AF8
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -547188,7 +547188,7 @@ sub_08137C98: @ 0x08137C98
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -547384,7 +547384,7 @@ sub_08137E24: @ 0x08137E24
 	str r1, [sp]
 	movs r1, #0x5c
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -547577,7 +547577,7 @@ _08137FC4: .4byte 0x06010000
 	thumb_func_start sub_08137FC8
 sub_08137FC8: @ 0x08137FC8
 	push {r4, r5, lr}
-	ldr r0, _08137FE4 @ =gUnk_030035D0
+	ldr r0, _08137FE4 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -547591,7 +547591,7 @@ sub_08137FC8: @ 0x08137FC8
 	adds r4, r0, r1
 	b _08137FF0
 	.align 2, 0
-_08137FE4: .4byte gUnk_030035D0
+_08137FE4: .4byte gCurGameState
 _08137FE8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -547687,15 +547687,15 @@ _0813809C:
 	ands r0, r1
 	cmp r0, #0
 	beq _081380B4
-	ldr r0, _081380BC @ =gUnk_030035D0
+	ldr r0, _081380BC @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 _081380B4:
 	pop {r4, r5}
 	pop {r0}
 	bx r0
 	.align 2, 0
-_081380BC: .4byte gUnk_030035D0
+_081380BC: .4byte gCurGameState
 
 	thumb_func_start sub_081380C0
 sub_081380C0: @ 0x081380C0
@@ -547715,7 +547715,7 @@ sub_081380C0: @ 0x081380C0
 	str r1, [sp]
 	movs r1, #0x58
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	mov r8, r0
 	ldrh r1, [r0, #0x12]
 	movs r0, #0x10
@@ -547943,7 +547943,7 @@ sub_081382A0: @ 0x081382A0
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -548127,7 +548127,7 @@ _08138434: .4byte 0x06010000
 	thumb_func_start sub_08138438
 sub_08138438: @ 0x08138438
 	push {r4, r5, lr}
-	ldr r0, _08138454 @ =gUnk_030035D0
+	ldr r0, _08138454 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -548141,7 +548141,7 @@ sub_08138438: @ 0x08138438
 	adds r0, r0, r1
 	b _08138460
 	.align 2, 0
-_08138454: .4byte gUnk_030035D0
+_08138454: .4byte gCurGameState
 _08138458:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -548226,12 +548226,12 @@ _081384DE:
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0813850C
-	ldr r0, _08138508 @ =gUnk_030035D0
+	ldr r0, _08138508 @ =gCurGameState
 	ldr r0, [r0]
-	bl sub_08152C3C
+	bl DestroyState
 	b _08138512
 	.align 2, 0
-_08138508: .4byte gUnk_030035D0
+_08138508: .4byte gCurGameState
 _0813850C:
 	ldrb r0, [r4, #3]
 	subs r0, #1
@@ -548245,7 +548245,7 @@ _08138512:
 sub_08138518: @ 0x08138518
 	push {r4, lr}
 	sub sp, #4
-	ldr r2, _08138538 @ =gUnk_030035D0
+	ldr r2, _08138538 @ =gCurGameState
 	ldr r3, [r2]
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -548259,7 +548259,7 @@ sub_08138518: @ 0x08138518
 	adds r0, r0, r1
 	b _08138544
 	.align 2, 0
-_08138538: .4byte gUnk_030035D0
+_08138538: .4byte gCurGameState
 _0813853C:
 	ldrh r1, [r3, #6]
 	movs r0, #0xc0
@@ -548273,7 +548273,7 @@ _08138544:
 	cmp r0, #0
 	beq _08138558
 	ldr r0, [r2]
-	bl sub_08152C3C
+	bl DestroyState
 	b _081385C6
 _08138558:
 	movs r0, #2
@@ -548295,7 +548295,7 @@ _08138558:
 	movs r2, #0x80
 	lsls r2, r2, #1
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -548353,7 +548353,7 @@ sub_081385DC: @ 0x081385DC
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -548396,7 +548396,7 @@ sub_0813862C: @ 0x0813862C
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #0
-	bl sub_08152B00
+	bl CreateState
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -548517,7 +548517,7 @@ _081386FE:
 	thumb_func_start sub_0813870C
 sub_0813870C: @ 0x0813870C
 	push {lr}
-	ldr r0, _08138728 @ =gUnk_030035D0
+	ldr r0, _08138728 @ =gCurGameState
 	ldr r2, [r0]
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -548531,7 +548531,7 @@ sub_0813870C: @ 0x0813870C
 	adds r1, r0, r1
 	b _08138734
 	.align 2, 0
-_08138728: .4byte gUnk_030035D0
+_08138728: .4byte gCurGameState
 _0813872C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
