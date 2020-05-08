@@ -36,7 +36,7 @@ sub_08030C94: @ 0x08030C94
 	movs r1, #0x20
 	movs r2, #1
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	str r2, [r4]
 	ldrh r1, [r2, #0x12]
@@ -2042,7 +2042,7 @@ sub_08031C3C: @ 0x08031C3C
 	push {r4, lr}
 	ldr r4, _08031C50 @ =gUnk_020382A0
 	ldr r0, [r4]
-	bl DestroyState
+	bl GameStateDestroy
 	movs r0, #0
 	str r0, [r4]
 	pop {r4}
@@ -2653,7 +2653,7 @@ _08032108:
 	ldr r0, _0803211C @ =gCurGameState
 	ldr r0, [r0]
 _0803210C:
-	bl DestroyState
+	bl GameStateDestroy
 	ldr r0, _08032120 @ =gUnk_02038580
 	str r6, [r0]
 	bl sub_08032E98
@@ -3301,7 +3301,7 @@ _080325E0:
 	cmp r0, #0x10
 	bls _08032604
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	ldr r1, _08032600 @ =gUnk_02038580
 	movs r0, #0
 	str r0, [r1]
@@ -3450,7 +3450,7 @@ _080326F4:
 	cmp r0, #0x40
 	bls _08032802
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	ldr r0, _0803272C @ =gUnk_02038580
 	str r5, [r0]
 	bl sub_08032E98
@@ -3471,7 +3471,7 @@ _08032730:
 	cmp r0, #0x10
 	bls _08032802
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	ldr r1, _08032758 @ =gUnk_02038580
 	movs r0, #0
 	str r0, [r1]
@@ -3719,7 +3719,7 @@ _0803292A:
 	beq _08032954
 	ldr r0, _0803294C @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	ldr r1, _08032950 @ =gUnk_02038580
 	movs r0, #0
 	str r0, [r1]
@@ -3743,7 +3743,7 @@ _08032968:
 	ldr r0, _0803297C @ =gCurGameState
 	ldr r0, [r0]
 _0803296C:
-	bl DestroyState
+	bl GameStateDestroy
 	ldr r0, _08032980 @ =gUnk_02038580
 	mov r1, r8
 	str r1, [r0]
@@ -3925,7 +3925,7 @@ _08032AA8:
 	bne _08032AF8
 	ldr r0, _08032AF4 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	bl sub_08032E98
 	b _08032B00
 	.align 2, 0
@@ -3935,7 +3935,7 @@ _08032AF4: .4byte gCurGameState
 _08032AF8:
 	ldr r0, _08032B08 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _08032B00:
 	pop {r4}
 	pop {r0}
@@ -3953,7 +3953,7 @@ sub_08032B0C: @ 0x08032B0C
 	str r1, [sp]
 	movs r1, #0x5c
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r5, r0, #0
 	ldrh r1, [r5, #0x12]
 	movs r0, #0x10
@@ -4015,7 +4015,7 @@ sub_08032B84: @ 0x08032B84
 	b _08032BA0
 _08032B98:
 	ldr r0, [r1]
-	bl DestroyState
+	bl GameStateDestroy
 	movs r0, #1
 _08032BA0:
 	pop {r1}
@@ -4474,7 +4474,7 @@ sub_08032E98: @ 0x08032E98
 	movs r1, #0x48
 	movs r2, #1
 	movs r3, #0xc
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -5729,7 +5729,7 @@ sub_080338B4: @ 0x080338B4
 	ldr r3, _08033940 @ =nullsub_30
 	str r3, [sp]
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r5, r0, #0
 	ldr r0, _08033944 @ =gUnk_03000010
 	str r5, [r0]
@@ -11177,7 +11177,7 @@ sub_0803641C: @ 0x0803641C
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	ldr r0, _08036464 @ =gUnk_0203AD40
 	movs r1, #0
 	str r1, [r0]
@@ -17966,7 +17966,7 @@ sub_08039600: @ 0x08039600
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldr r0, _0803963C @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18060,7 +18060,7 @@ sub_080396BC: @ 0x080396BC
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldr r0, _080396F4 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18113,7 +18113,7 @@ sub_08039728: @ 0x08039728
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldr r0, _08039760 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18166,7 +18166,7 @@ sub_08039794: @ 0x08039794
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldr r0, _080397CC @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18219,7 +18219,7 @@ sub_08039800: @ 0x08039800
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldr r0, _08039838 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18272,7 +18272,7 @@ sub_0803986C: @ 0x0803986C
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldr r0, _080398A4 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18325,7 +18325,7 @@ sub_080398D8: @ 0x080398D8
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldr r0, _08039910 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18378,7 +18378,7 @@ sub_08039944: @ 0x08039944
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldr r0, _0803997C @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18432,7 +18432,7 @@ sub_080399B0: @ 0x080399B0
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldr r0, _080399E8 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18485,7 +18485,7 @@ sub_08039A1C: @ 0x08039A1C
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldr r0, _08039A54 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18538,7 +18538,7 @@ sub_08039A88: @ 0x08039A88
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldr r0, _08039AC0 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18591,7 +18591,7 @@ sub_08039AF4: @ 0x08039AF4
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldr r0, _08039B2C @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18644,7 +18644,7 @@ sub_08039B60: @ 0x08039B60
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldr r0, _08039B98 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18697,7 +18697,7 @@ sub_08039BCC: @ 0x08039BCC
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldr r0, _08039C04 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18750,7 +18750,7 @@ sub_08039C38: @ 0x08039C38
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldr r0, _08039C70 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18803,7 +18803,7 @@ sub_08039CA4: @ 0x08039CA4
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldr r0, _08039CDC @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -18856,7 +18856,7 @@ sub_08039D10: @ 0x08039D10
 	movs r1, #0xc
 	movs r2, #1
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldr r0, _08039D48 @ =gUnk_0203AD4C
 	str r2, [r0]
@@ -19200,7 +19200,7 @@ sub_08039FE4: @ 0x08039FE4
 	push {lr}
 	ldr r0, _08039FF4 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -19222,7 +19222,7 @@ sub_08039FF8: @ 0x08039FF8
 	str r1, [sp]
 	movs r1, #0
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	str r0, [r4]
 	movs r1, #0
 	adds r3, r6, #0
@@ -25801,7 +25801,7 @@ sub_0803D208: @ 0x0803D208
 	push {lr}
 	ldr r0, _0803D218 @ =gUnk_02022920
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -28852,7 +28852,7 @@ sub_0803E920: @ 0x0803E920
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	adds r0, r7, #0
 	adds r0, #0xcc
@@ -129938,7 +129938,7 @@ sub_0806F780: @ 0x0806F780
 	beq _0806F7A0
 	ldr r0, _0806F79C @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	movs r0, #1
 	b _0806F8B6
 	.align 2, 0
@@ -130782,7 +130782,7 @@ sub_0806FDF4: @ 0x0806FDF4
 	str r1, [sp]
 	movs r1, #0x20
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldr r0, _0806FE30 @ =gUnk_03000518
 	str r2, [r0]
@@ -131976,7 +131976,7 @@ sub_080706A0: @ 0x080706A0
 	str r1, [sp]
 	movs r1, #0x50
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -132169,7 +132169,7 @@ _08070830:
 	cmp r0, #0
 	beq _08070848
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080708D6
 _08070848:
 	ldr r1, [r4, #0x4c]
@@ -133483,7 +133483,7 @@ sub_080711A8: @ 0x080711A8
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -134134,7 +134134,7 @@ sub_080716BC: @ 0x080716BC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -134505,7 +134505,7 @@ sub_08071994: @ 0x08071994
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -134903,7 +134903,7 @@ sub_08071C9C: @ 0x08071C9C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -135307,7 +135307,7 @@ sub_08071FC0: @ 0x08071FC0
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -135736,7 +135736,7 @@ sub_08072314: @ 0x08072314
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -136098,7 +136098,7 @@ sub_080725E0: @ 0x080725E0
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -136931,7 +136931,7 @@ sub_08072C5C: @ 0x08072C5C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -138065,7 +138065,7 @@ sub_080734F8: @ 0x080734F8
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -138436,7 +138436,7 @@ _08073808:
 	cmp r0, #0
 	beq _08073822
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08073A68
 _08073822:
 	adds r0, r4, #0
@@ -138749,7 +138749,7 @@ sub_08073A74: @ 0x08073A74
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -138891,7 +138891,7 @@ _08073B8C:
 	cmp r0, #0
 	beq _08073BA2
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08073C8A
 _08073BA2:
 	ldr r0, _08073BCC @ =gUnk_03000510
@@ -139115,7 +139115,7 @@ sub_08073D2C: @ 0x08073D2C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -139314,7 +139314,7 @@ sub_08073ECC: @ 0x08073ECC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -139530,7 +139530,7 @@ sub_08074088: @ 0x08074088
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -139741,7 +139741,7 @@ sub_08074240: @ 0x08074240
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -139979,7 +139979,7 @@ sub_08074420: @ 0x08074420
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -140523,7 +140523,7 @@ sub_08074860: @ 0x08074860
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -140828,7 +140828,7 @@ sub_08074AB0: @ 0x08074AB0
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -141031,7 +141031,7 @@ _08074C50:
 	cmp r3, #0
 	beq _08074C6A
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0807528A
 _08074C6A:
 	adds r0, r7, #0
@@ -141835,7 +141835,7 @@ sub_0807529C: @ 0x0807529C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -142013,7 +142013,7 @@ _08075404:
 	cmp r0, #0
 	beq _08075422
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	bl _08075D96
 _08075422:
 	ldr r1, _08075468 @ =0xFFFFDBFE
@@ -143179,7 +143179,7 @@ sub_08075DB0: @ 0x08075DB0
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -143353,7 +143353,7 @@ _08075F10:
 	cmp r0, #0
 	beq _08075F30
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	bl _08076A46
 _08075F30:
 	ldr r1, _08075F70 @ =0xFFFFDBFE
@@ -144722,7 +144722,7 @@ sub_08076A60: @ 0x08076A60
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -144895,7 +144895,7 @@ _08076BBC:
 	cmp r0, #0
 	beq _08076BDC
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	bl _0807743A
 _08076BDC:
 	ldr r1, _08076C1C @ =0xFFFFDBFE
@@ -146001,7 +146001,7 @@ sub_08077454: @ 0x08077454
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -146171,7 +146171,7 @@ _080775AC:
 	cmp r0, #0
 	beq _080775CA
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08077CB6
 _080775CA:
 	ldr r1, _08077608 @ =0xFFFFDBFE
@@ -147102,7 +147102,7 @@ sub_08077CD0: @ 0x08077CD0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -147222,7 +147222,7 @@ _08077DB8:
 	cmp r0, #0
 	beq _08077DD6
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0807824E
 _08077DD6:
 	ldr r2, _08077DE8 @ =0x00000103
@@ -147832,7 +147832,7 @@ sub_08078260: @ 0x08078260
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -147952,7 +147952,7 @@ _08078348:
 	cmp r0, #0
 	beq _08078366
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080787DE
 _08078366:
 	ldr r2, _08078378 @ =0x00000103
@@ -148561,7 +148561,7 @@ sub_080787F0: @ 0x080787F0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -148684,7 +148684,7 @@ _080788E0:
 	cmp r0, #0
 	beq _080788FC
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08078EEA
 _080788FC:
 	ldr r2, _08078944 @ =0x0000DBFE
@@ -149484,7 +149484,7 @@ sub_08078EFC: @ 0x08078EFC
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -150338,7 +150338,7 @@ sub_0807958C: @ 0x0807958C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -150727,7 +150727,7 @@ sub_0807988C: @ 0x0807988C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -151192,7 +151192,7 @@ sub_08079C28: @ 0x08079C28
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -151370,7 +151370,7 @@ _08079D98:
 	cmp r0, #0
 	beq _08079DB2
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0807A0FC
 _08079DB2:
 	movs r5, #0
@@ -151832,7 +151832,7 @@ sub_0807A10C: @ 0x0807A10C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -152205,7 +152205,7 @@ sub_0807A3E4: @ 0x0807A3E4
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -152723,7 +152723,7 @@ sub_0807A7E8: @ 0x0807A7E8
 	str r1, [sp]
 	movs r1, #0x7c
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -155142,7 +155142,7 @@ sub_0807BAE0: @ 0x0807BAE0
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -155290,7 +155290,7 @@ _0807BC04:
 	cmp r0, #0
 	beq _0807BC1C
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0807BCD2
 _0807BC1C:
 	ldr r6, [r5, #0x70]
@@ -155408,7 +155408,7 @@ sub_0807BCE0: @ 0x0807BCE0
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -155694,7 +155694,7 @@ sub_0807BF2C: @ 0x0807BF2C
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -156393,7 +156393,7 @@ sub_0807C48C: @ 0x0807C48C
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -156665,7 +156665,7 @@ sub_0807C6C0: @ 0x0807C6C0
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -156990,7 +156990,7 @@ sub_0807C954: @ 0x0807C954
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -157337,7 +157337,7 @@ sub_0807CC14: @ 0x0807CC14
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -157586,7 +157586,7 @@ sub_0807CDFC: @ 0x0807CDFC
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -157837,7 +157837,7 @@ sub_0807CFE4: @ 0x0807CFE4
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -158208,7 +158208,7 @@ sub_0807D2D0: @ 0x0807D2D0
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -158454,7 +158454,7 @@ sub_0807D4B0: @ 0x0807D4B0
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -158702,7 +158702,7 @@ sub_0807D690: @ 0x0807D690
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -159358,7 +159358,7 @@ sub_0807DBCC: @ 0x0807DBCC
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -160079,7 +160079,7 @@ sub_0807E190: @ 0x0807E190
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -160424,7 +160424,7 @@ sub_0807E430: @ 0x0807E430
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -160726,7 +160726,7 @@ sub_0807E66C: @ 0x0807E66C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -160957,7 +160957,7 @@ _0807E84C:
 	cmp r3, #0
 	beq _0807E866
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0807EA6E
 _0807E866:
 	mov r1, ip
@@ -161243,7 +161243,7 @@ sub_0807EA78: @ 0x0807EA78
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -161394,7 +161394,7 @@ sub_0807EBAC: @ 0x0807EBAC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -161545,7 +161545,7 @@ sub_0807ECE0: @ 0x0807ECE0
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -161812,7 +161812,7 @@ sub_0807EF0C: @ 0x0807EF0C
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -162074,7 +162074,7 @@ sub_0807F128: @ 0x0807F128
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -162331,7 +162331,7 @@ sub_0807F344: @ 0x0807F344
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -162496,7 +162496,7 @@ _0807F498:
 	cmp r3, #0
 	beq _0807F4B0
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0807F718
 _0807F4B0:
 	ldr r0, [r6, #0x40]
@@ -162826,7 +162826,7 @@ sub_0807F720: @ 0x0807F720
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -162991,7 +162991,7 @@ _0807F868:
 	cmp r0, #0
 	beq _0807F882
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0807F9DE
 _0807F882:
 	ldr r0, _0807F8AC @ =gUnk_03000510
@@ -163190,7 +163190,7 @@ sub_0807F9EC: @ 0x0807F9EC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -163408,7 +163408,7 @@ _0807FBAC:
 	cmp r3, #0
 	beq _0807FBC4
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0807FCCA
 _0807FBC4:
 	ldr r0, [r2, #0x40]
@@ -163566,7 +163566,7 @@ sub_0807FCD4: @ 0x0807FCD4
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -163976,7 +163976,7 @@ sub_08080004: @ 0x08080004
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -164146,7 +164146,7 @@ _0808015C:
 	cmp r0, #0
 	beq _08080174
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080802C2
 _08080174:
 	ldr r1, _080801A0 @ =0x00000103
@@ -164349,7 +164349,7 @@ sub_080802CC: @ 0x080802CC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -164587,7 +164587,7 @@ _080804C8:
 	cmp r0, #0
 	beq _080804E2
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080806F2
 _080804E2:
 	ldr r0, [r3, #0x40]
@@ -164882,7 +164882,7 @@ sub_080806FC: @ 0x080806FC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -165087,7 +165087,7 @@ _080808A4:
 	cmp r0, #0
 	beq _080808BC
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08080E82
 _080808BC:
 	ldr r1, _080808F8 @ =0xFFFFDBFE
@@ -165865,7 +165865,7 @@ sub_08080E9C: @ 0x08080E9C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -166034,7 +166034,7 @@ _08080FF0:
 	cmp r0, #0
 	beq _0808100E
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08081596
 _0808100E:
 	ldr r1, _08081048 @ =0xFFFFDBFE
@@ -166785,7 +166785,7 @@ sub_080815B0: @ 0x080815B0
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -167146,7 +167146,7 @@ sub_08081864: @ 0x08081864
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -168607,7 +168607,7 @@ sub_08082380: @ 0x08082380
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r6, r0, #0
 	ldrh r1, [r6, #0x12]
 	movs r0, #0x10
@@ -169611,7 +169611,7 @@ sub_08082B5C: @ 0x08082B5C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -169913,7 +169913,7 @@ sub_08082DB4: @ 0x08082DB4
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -170254,7 +170254,7 @@ sub_08083040: @ 0x08083040
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -170587,7 +170587,7 @@ _080832CE:
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0xc
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -171365,7 +171365,7 @@ sub_080838DC: @ 0x080838DC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -172222,7 +172222,7 @@ sub_08083FC0: @ 0x08083FC0
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -172457,7 +172457,7 @@ sub_08084188: @ 0x08084188
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -172728,7 +172728,7 @@ sub_08084398: @ 0x08084398
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -173103,7 +173103,7 @@ sub_0808466C: @ 0x0808466C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -173476,7 +173476,7 @@ sub_08084968: @ 0x08084968
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -174589,7 +174589,7 @@ _08085164:
 	bne _08085174
 	ldr r0, _0808517C @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _08085174:
 	pop {r4, r5}
 	pop {r0}
@@ -174659,7 +174659,7 @@ _080851E6:
 	cmp r0, r1
 	beq _08085200
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08085204
 	.align 2, 0
 _080851FC: .4byte gUnk_03000510
@@ -174690,7 +174690,7 @@ sub_0808520C: @ 0x0808520C
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -174783,7 +174783,7 @@ _080852D0:
 	cmp r0, #0
 	beq _080852E8
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808531E
 _080852E8:
 	cmp r1, #0
@@ -174812,7 +174812,7 @@ _0808530C:
 	cmp r0, #0
 	bne _0808531E
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 _0808531E:
 	pop {r4, r5}
 	pop {r0}
@@ -174863,7 +174863,7 @@ sub_08085328: @ 0x08085328
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -174947,7 +174947,7 @@ sub_080853C8: @ 0x080853C8
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -175046,7 +175046,7 @@ _080854C0:
 	bne _080854DC
 _080854D6:
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 _080854DC:
 	pop {r4, r5}
 	pop {r0}
@@ -175112,7 +175112,7 @@ _08085546:
 	cmp r0, #0x78
 	ble _0808555C
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080856BE
 	.align 2, 0
 _08085558: .4byte gUnk_03000510
@@ -175349,7 +175349,7 @@ _08085720:
 	cmp r0, #0
 	beq _08085738
 	ldr r0, [r6]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808579A
 _08085738:
 	cmp r4, #0
@@ -175402,7 +175402,7 @@ _0808578C:
 	cmp r0, #0
 	bne _0808579A
 	ldr r0, [r6]
-	bl DestroyState
+	bl GameStateDestroy
 _0808579A:
 	pop {r4, r5, r6}
 	pop {r0}
@@ -175420,7 +175420,7 @@ sub_080857A0: @ 0x080857A0
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -175591,7 +175591,7 @@ _080858F0:
 	bne _08085902
 _080858FA:
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08085906
 _08085902:
 	subs r0, r1, #1
@@ -175740,7 +175740,7 @@ _080859DC:
 	beq _08085A30
 	ldr r0, _08085A2C @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08085A48
 	.align 2, 0
 _08085A20: .4byte gUnk_03000510
@@ -175758,7 +175758,7 @@ _08085A30:
 	bne _08085A48
 	ldr r0, _08085A50 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _08085A48:
 	pop {r4}
 	pop {r0}
@@ -175964,7 +175964,7 @@ _08085BAC:
 	strh r1, [r0]
 	ldr r0, _08085BE0 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08085C24
 	.align 2, 0
 _08085BDC: .4byte 0x00000664
@@ -176000,7 +176000,7 @@ _08085BE4:
 	strh r1, [r0]
 	ldr r0, _08085C34 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _08085C24:
 	pop {r3}
 	mov r8, r3
@@ -176100,7 +176100,7 @@ _08085CC8:
 	b _08085CE2
 _08085CDC:
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 _08085CE2:
 	pop {r4, r5}
 	pop {r0}
@@ -176134,7 +176134,7 @@ _08085D0C:
 	str r1, [sp]
 	movs r1, #0xc
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -176393,7 +176393,7 @@ _08085EFE:
 	bl sub_08085D74
 	ldr r0, _08085F24 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08086096
 	.align 2, 0
 _08085F10: .4byte gUnk_0203AD44
@@ -176473,7 +176473,7 @@ _08085F78:
 _08085FA8:
 	mov r1, sb
 	ldr r0, [r1]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08086096
 	.align 2, 0
 _08085FB4: .4byte gUnk_03000524
@@ -176613,7 +176613,7 @@ sub_080860A8: @ 0x080860A8
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -176778,7 +176778,7 @@ _08086200:
 	bne _0808620E
 	ldr r0, _08086264 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _0808620E:
 	ldr r2, _08086258 @ =gUnk_02020EE0
 	ldr r0, _0808625C @ =gUnk_0203AD3C
@@ -177126,7 +177126,7 @@ _080864AE:
 _080864CE:
 	ldr r0, _080864E4 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _080864D6:
 	add sp, #0x28
 	pop {r4, r5}
@@ -177257,7 +177257,7 @@ _080865CC:
 _080865D6:
 	ldr r0, _080865E4 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _080865DE:
 	pop {r4}
 	pop {r0}
@@ -177303,7 +177303,7 @@ _08086614:
 	ands r3, r0
 	str r3, [r4, #8]
 	ldr r0, [r6]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808667C
 	.align 2, 0
 _08086634: .4byte 0x01001000
@@ -177340,7 +177340,7 @@ _08086662:
 	ands r0, r1
 	str r0, [r4, #8]
 	ldr r0, [r6]
-	bl DestroyState
+	bl GameStateDestroy
 _0808667C:
 	pop {r4, r5, r6}
 	pop {r0}
@@ -177382,7 +177382,7 @@ _080866B8:
 	cmp r0, #0
 	beq _080866CE
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808670E
 _080866CE:
 	cmp r4, #0
@@ -177416,7 +177416,7 @@ _080866F4:
 	ands r0, r1
 	str r0, [r4, #0x5c]
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 _0808670E:
 	pop {r4, r5}
 	pop {r0}
@@ -177437,7 +177437,7 @@ sub_0808671C: @ 0x0808671C
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -177560,7 +177560,7 @@ _0808680C:
 	cmp r0, #0
 	beq _08086824
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080868BC
 _08086824:
 	movs r0, #5
@@ -177637,7 +177637,7 @@ _08086886:
 	strh r0, [r6]
 	ldr r0, _080868D0 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _080868BC:
 	pop {r4, r5, r6}
 	pop {r0}
@@ -177716,7 +177716,7 @@ sub_08086938: @ 0x08086938
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -177932,7 +177932,7 @@ _08086AEC:
 	cmp r0, #0
 	beq _08086B02
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08086B36
 _08086B02:
 	ldr r0, _08086B3C @ =gUnk_03000510
@@ -177959,7 +177959,7 @@ _08086B02:
 	movs r0, #2
 	strh r0, [r3]
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 _08086B36:
 	pop {r4, r5}
 	pop {r0}
@@ -178123,7 +178123,7 @@ sub_08086C48: @ 0x08086C48
 	str r1, [sp]
 	movs r1, #0xc
 	movs r3, #0xc
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -178345,7 +178345,7 @@ _08086DD4:
 _08086E2A:
 	ldr r0, _08086E4C @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _08086E32:
 	pop {r4}
 	pop {r0}
@@ -178498,7 +178498,7 @@ _08086F36:
 _08086F5E:
 	ldr r0, _08086F94 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _08086F66:
 	pop {r4, r5, r6}
 	pop {r0}
@@ -179595,7 +179595,7 @@ _080877F0:
 	bne _080877FC
 	mov r4, r8
 	ldr r0, [r4]
-	bl DestroyState
+	bl GameStateDestroy
 _080877FC:
 	pop {r3}
 	mov r8, r3
@@ -179690,7 +179690,7 @@ _080878AA:
 	bne _080878D0
 	ldr r2, _080878CC @ =gCurGameState
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08087A68
 	.align 2, 0
 _080878B8: .4byte gUnk_0203AD44
@@ -179998,7 +179998,7 @@ _08087AFC:
 	bne _08087B20
 	mov r1, sb
 	ldr r0, [r1]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08087B42
 	.align 2, 0
 _08087B0C: .4byte gUnk_0203AD44
@@ -180113,7 +180113,7 @@ _08087BE2:
 	bne _08087C04
 	mov r1, sl
 	ldr r0, [r1]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08087CD2
 	.align 2, 0
 _08087BF0: .4byte gUnk_0203AD44
@@ -180320,7 +180320,7 @@ _08087D78:
 	bne _08087DA0
 	ldr r1, _08087D9C @ =gCurGameState
 	ldr r0, [r1]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08087EA4
 	.align 2, 0
 _08087D88: .4byte gUnk_0203AD44
@@ -180346,7 +180346,7 @@ _08087DA0:
 	strh r1, [r0, #6]
 	ldr r0, _08087DCC @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08087EA4
 	.align 2, 0
 _08087DC8: .4byte 0x0000FFFF
@@ -180580,7 +180580,7 @@ _08087F74:
 _08087F80:
 	mov r1, ip
 	ldr r0, [r1]
-	bl DestroyState
+	bl GameStateDestroy
 _08087F88:
 	pop {r4, r5, r6, r7}
 	pop {r0}
@@ -180642,7 +180642,7 @@ _08087FC4:
 _08087FF6:
 	ldr r0, _0808800C @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808804E
 	.align 2, 0
 _08088000: .4byte gUnk_03000510
@@ -180678,7 +180678,7 @@ _0808802E:
 _08088046:
 	ldr r0, _0808805C @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _0808804E:
 	pop {r3}
 	mov r8, r3
@@ -180701,7 +180701,7 @@ sub_08088060: @ 0x08088060
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -180746,7 +180746,7 @@ sub_080880AC: @ 0x080880AC
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -180797,7 +180797,7 @@ sub_08088118: @ 0x08088118
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -180846,7 +180846,7 @@ sub_08088178: @ 0x08088178
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -180901,7 +180901,7 @@ sub_080881E0: @ 0x080881E0
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -180948,7 +180948,7 @@ sub_08088234: @ 0x08088234
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181010,7 +181010,7 @@ sub_080882B4: @ 0x080882B4
 	str r1, [sp]
 	movs r1, #0xc
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181070,7 +181070,7 @@ sub_08088324: @ 0x08088324
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181134,7 +181134,7 @@ sub_08088398: @ 0x08088398
 	str r1, [sp]
 	movs r1, #0xc
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181196,7 +181196,7 @@ sub_0808840C: @ 0x0808840C
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181246,7 +181246,7 @@ sub_0808845C: @ 0x0808845C
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181300,7 +181300,7 @@ sub_080884C4: @ 0x080884C4
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181348,7 +181348,7 @@ sub_08088528: @ 0x08088528
 	str r1, [sp]
 	movs r1, #0xc
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181410,7 +181410,7 @@ sub_0808859C: @ 0x0808859C
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181503,7 +181503,7 @@ sub_08088640: @ 0x08088640
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181546,7 +181546,7 @@ sub_080886A8: @ 0x080886A8
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181595,7 +181595,7 @@ sub_08088700: @ 0x08088700
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -181862,7 +181862,7 @@ _080888E4:
 	cmp r0, #0
 	beq _080888FA
 	ldr r0, [r4]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08088914
 _080888FA:
 	movs r0, #0x80
@@ -181876,7 +181876,7 @@ _080888FA:
 	cmp r0, #0
 	bne _08088914
 	ldr r0, [r4]
-	bl DestroyState
+	bl GameStateDestroy
 _08088914:
 	pop {r4}
 	pop {r0}
@@ -182059,7 +182059,7 @@ sub_08088A38: @ 0x08088A38
 	str r1, [sp]
 	movs r1, #0xc
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -182123,7 +182123,7 @@ sub_08088AC8: @ 0x08088AC8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -182301,7 +182301,7 @@ _08088C34:
 	cmp r0, #0
 	beq _08088C4A
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08088F78
 _08088C4A:
 	ldr r0, _08088CD8 @ =gUnk_0203AD44
@@ -182739,7 +182739,7 @@ sub_08088F84: @ 0x08088F84
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -182862,7 +182862,7 @@ _0808907C:
 	cmp r2, #0
 	beq _0808909A
 	ldr r0, [r6]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08089256
 _0808909A:
 	adds r1, r3, #0
@@ -183110,7 +183110,7 @@ sub_0808925C: @ 0x0808925C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -183251,7 +183251,7 @@ _0808937C:
 	cmp r3, #0
 	beq _08089398
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08089530
 _08089398:
 	ldr r1, [r4, #0x44]
@@ -183480,7 +183480,7 @@ sub_08089538: @ 0x08089538
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -183611,7 +183611,7 @@ _08089644:
 	cmp r2, #0
 	beq _08089660
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808979A
 _08089660:
 	ldr r1, [r3, #0x44]
@@ -183790,7 +183790,7 @@ sub_080897A0: @ 0x080897A0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -183896,7 +183896,7 @@ sub_08089864: @ 0x08089864
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -184029,7 +184029,7 @@ _08089978:
 	cmp r3, #0
 	beq _08089994
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08089B0C
 _08089994:
 	ldr r1, [r4, #0x44]
@@ -184241,7 +184241,7 @@ sub_08089B14: @ 0x08089B14
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -184359,7 +184359,7 @@ _08089BF8:
 	cmp r3, #0
 	beq _08089C14
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08089D90
 _08089C14:
 	ldr r1, [r4, #0x44]
@@ -184573,7 +184573,7 @@ sub_08089D98: @ 0x08089D98
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -184693,7 +184693,7 @@ _08089E80:
 	cmp r3, #0
 	beq _08089E9C
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808A0EE
 _08089E9C:
 	ldr r1, [r4, #0x44]
@@ -185030,7 +185030,7 @@ sub_0808A0F8: @ 0x0808A0F8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -185189,7 +185189,7 @@ _0808A238:
 	cmp r3, #0
 	beq _0808A254
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808A3D6
 _0808A254:
 	ldr r1, [r4, #0x44]
@@ -185409,7 +185409,7 @@ sub_0808A3E0: @ 0x0808A3E0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -185521,7 +185521,7 @@ _0808A4C0:
 	cmp r0, #0
 	beq _0808A4DE
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808A8FA
 _0808A4DE:
 	ldr r0, _0808A584 @ =gUnk_03000510
@@ -186069,7 +186069,7 @@ sub_0808A90C: @ 0x0808A90C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -186184,7 +186184,7 @@ _0808A9F4:
 	cmp r0, #0
 	beq _0808AA0E
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808AE1E
 _0808AA0E:
 	ldr r0, _0808AAA4 @ =gUnk_03000510
@@ -186735,7 +186735,7 @@ sub_0808AE30: @ 0x0808AE30
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -186896,7 +186896,7 @@ _0808AF80:
 	cmp r0, #0
 	beq _0808AF96
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808B236
 _0808AF96:
 	adds r1, r5, #0
@@ -187263,7 +187263,7 @@ sub_0808B248: @ 0x0808B248
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -187419,7 +187419,7 @@ _0808B38C:
 	cmp r0, #0
 	beq _0808B3A2
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808B622
 _0808B3A2:
 	adds r1, r5, #0
@@ -187772,7 +187772,7 @@ sub_0808B62C: @ 0x0808B62C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -187937,7 +187937,7 @@ _0808B78C:
 	cmp r0, #0
 	beq _0808B7A4
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808BA5A
 _0808B7A4:
 	ldr r0, [r5, #0x44]
@@ -188318,7 +188318,7 @@ sub_0808BA6C: @ 0x0808BA6C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -188493,7 +188493,7 @@ _0808BBD0:
 	cmp r0, #0
 	beq _0808BBEC
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808BE94
 _0808BBEC:
 	mov r2, sb
@@ -188865,7 +188865,7 @@ sub_0808BEA4: @ 0x0808BEA4
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -188999,7 +188999,7 @@ _0808BFBC:
 	cmp r0, #0
 	beq _0808BFD6
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808C452
 _0808BFD6:
 	ldr r0, _0808C0C0 @ =gUnk_0203AD44
@@ -189611,7 +189611,7 @@ sub_0808C464: @ 0x0808C464
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -189743,7 +189743,7 @@ _0808C564:
 	cmp r3, #0
 	beq _0808C580
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808C6EE
 _0808C580:
 	ldr r1, [r4, #0x44]
@@ -189948,7 +189948,7 @@ sub_0808C6F4: @ 0x0808C6F4
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -190119,7 +190119,7 @@ _0808C850:
 	cmp r3, #0
 	beq _0808C86C
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808CBC4
 _0808C86C:
 	ldr r1, [r4, #0x44]
@@ -190570,7 +190570,7 @@ sub_0808CBCC: @ 0x0808CBCC
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -190683,7 +190683,7 @@ _0808CCA8:
 	cmp r4, #0
 	beq _0808CCC6
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808CFB2
 _0808CCC6:
 	adds r1, r3, #0
@@ -191092,7 +191092,7 @@ sub_0808CFC0: @ 0x0808CFC0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -191275,7 +191275,7 @@ _0808D12C:
 	cmp r0, #0
 	beq _0808D150
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808D5C4
 _0808D150:
 	movs r0, #0x80
@@ -191873,7 +191873,7 @@ sub_0808D5E0: @ 0x0808D5E0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -192060,7 +192060,7 @@ _0808D758:
 	cmp r3, #0
 	beq _0808D778
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808D94A
 _0808D778:
 	mov r1, ip
@@ -192326,7 +192326,7 @@ sub_0808D95C: @ 0x0808D95C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -192524,7 +192524,7 @@ _0808DAF4:
 	cmp r2, #0
 	beq _0808DB10
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808DC76
 _0808DB10:
 	ldr r1, [r3, #0x44]
@@ -192732,7 +192732,7 @@ sub_0808DC80: @ 0x0808DC80
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -192922,7 +192922,7 @@ _0808DE00:
 	cmp r3, #0
 	beq _0808DE20
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808E012
 _0808DE20:
 	mov r1, ip
@@ -193198,7 +193198,7 @@ sub_0808E024: @ 0x0808E024
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -193345,7 +193345,7 @@ _0808E148:
 	cmp r2, #0
 	beq _0808E166
 	ldr r0, [r6]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808E2E4
 _0808E166:
 	adds r1, r5, #0
@@ -193565,7 +193565,7 @@ sub_0808E2EC: @ 0x0808E2EC
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -193726,7 +193726,7 @@ _0808E434:
 	cmp r3, #0
 	beq _0808E454
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808E652
 _0808E454:
 	mov r1, ip
@@ -194017,7 +194017,7 @@ sub_0808E66C: @ 0x0808E66C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -194193,7 +194193,7 @@ _0808E7D4:
 	cmp r3, #0
 	beq _0808E7F4
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808E9B0
 _0808E7F4:
 	mov r1, ip
@@ -194449,7 +194449,7 @@ sub_0808E9C8: @ 0x0808E9C8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -194628,7 +194628,7 @@ _0808EB38:
 	cmp r0, #0
 	beq _0808EB54
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808EDA8
 _0808EB54:
 	mov r2, sl
@@ -194954,7 +194954,7 @@ sub_0808EDB8: @ 0x0808EDB8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -195135,7 +195135,7 @@ _0808EF20:
 	cmp r2, #0
 	beq _0808EF3E
 	ldr r0, [r6]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808F0DE
 _0808EF3E:
 	adds r1, r3, #0
@@ -195363,7 +195363,7 @@ sub_0808F0E8: @ 0x0808F0E8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -195503,7 +195503,7 @@ _0808F1FC:
 	cmp r0, #0
 	beq _0808F216
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808F762
 _0808F216:
 	ldr r0, _0808F288 @ =gUnk_0203AD44
@@ -196198,7 +196198,7 @@ sub_0808F774: @ 0x0808F774
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -196389,7 +196389,7 @@ _0808F8F0:
 	cmp r0, #0
 	beq _0808F914
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808FB24
 _0808F914:
 	movs r0, #0x80
@@ -196692,7 +196692,7 @@ sub_0808FB44: @ 0x0808FB44
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -196826,7 +196826,7 @@ _0808FC44:
 	cmp r0, #0
 	beq _0808FC68
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0808FE06
 _0808FC68:
 	ldr r0, _0808FCD0 @ =gUnk_0203AD44
@@ -197057,7 +197057,7 @@ sub_0808FE0C: @ 0x0808FE0C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -197273,7 +197273,7 @@ _0808FFB4:
 	cmp r0, #0
 	beq _0808FFD8
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08090192
 _0808FFD8:
 	ldr r0, _08090040 @ =gUnk_0203AD44
@@ -197521,7 +197521,7 @@ sub_08090198: @ 0x08090198
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -197732,7 +197732,7 @@ _08090334:
 	cmp r0, #0
 	beq _08090358
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08090512
 _08090358:
 	ldr r0, _080903C0 @ =gUnk_0203AD44
@@ -197980,7 +197980,7 @@ sub_08090518: @ 0x08090518
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -198196,7 +198196,7 @@ _080906C0:
 	cmp r0, #0
 	beq _080906E4
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0809089E
 _080906E4:
 	ldr r0, _0809074C @ =gUnk_0203AD44
@@ -198444,7 +198444,7 @@ sub_080908A4: @ 0x080908A4
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -198576,7 +198576,7 @@ _08090998:
 	cmp r0, #0
 	beq _080909BE
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08090B96
 _080909BE:
 	movs r0, #2
@@ -198846,7 +198846,7 @@ sub_08090BAC: @ 0x08090BAC
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -199011,7 +199011,7 @@ _08090CE4:
 	cmp r0, #0
 	beq _08090D0A
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08090F5C
 _08090D0A:
 	movs r0, #2
@@ -199340,7 +199340,7 @@ sub_08090F68: @ 0x08090F68
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -199480,7 +199480,7 @@ _08091074:
 	cmp r0, #0
 	beq _08091098
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08091252
 _08091098:
 	ldr r0, _08091104 @ =gUnk_0203AD44
@@ -199738,7 +199738,7 @@ sub_08091258: @ 0x08091258
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -200000,7 +200000,7 @@ _08091464:
 	cmp r0, #0
 	beq _08091488
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0809160A
 _08091488:
 	ldr r0, _08091520 @ =gUnk_0203AD44
@@ -200224,7 +200224,7 @@ sub_08091614: @ 0x08091614
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -200380,7 +200380,7 @@ _08091740:
 	cmp r2, #0
 	beq _08091768
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080918C6
 _08091768:
 	ldr r1, [r3, #0x44]
@@ -200578,7 +200578,7 @@ sub_080918CC: @ 0x080918CC
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -200706,7 +200706,7 @@ _080919BC:
 	cmp r2, #0
 	beq _080919E4
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08091B50
 _080919E4:
 	ldr r1, [r3, #0x44]
@@ -200915,7 +200915,7 @@ sub_08091B5C: @ 0x08091B5C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -201085,7 +201085,7 @@ _08091CA8:
 	cmp r0, #0
 	beq _08091CCC
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08091F2C
 _08091CCC:
 	ldr r0, _08091D6C @ =gUnk_0203AD44
@@ -201421,7 +201421,7 @@ sub_08091F38: @ 0x08091F38
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -201623,7 +201623,7 @@ _080920CC:
 	cmp r0, #0
 	beq _080920F0
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08092374
 _080920F0:
 	ldr r0, _08092190 @ =gUnk_0203AD44
@@ -201977,7 +201977,7 @@ sub_08092380: @ 0x08092380
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -202095,7 +202095,7 @@ sub_08092474: @ 0x08092474
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -202212,7 +202212,7 @@ sub_08092568: @ 0x08092568
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -202327,7 +202327,7 @@ sub_08092654: @ 0x08092654
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -202468,7 +202468,7 @@ _08092770:
 	cmp r0, #0
 	beq _08092794
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0809293E
 _08092794:
 	ldr r0, _0809283C @ =gUnk_0203AD44
@@ -202716,7 +202716,7 @@ sub_08092944: @ 0x08092944
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -202872,7 +202872,7 @@ _08092A80:
 	cmp r0, #0
 	beq _08092A9A
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08092BF0
 _08092A9A:
 	ldr r0, [r5, #8]
@@ -203078,7 +203078,7 @@ sub_08092C10: @ 0x08092C10
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -203271,7 +203271,7 @@ _08092D7C:
 	cmp r2, #0
 	beq _08092DA6
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08092F3E
 _08092DA6:
 	ldr r1, [r3, #0x44]
@@ -203506,7 +203506,7 @@ sub_08092F44: @ 0x08092F44
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -203663,7 +203663,7 @@ _0809306C:
 	cmp r0, #0
 	beq _08093090
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0809325E
 _08093090:
 	ldr r0, _080930FC @ =gUnk_0203AD44
@@ -203927,7 +203927,7 @@ sub_08093264: @ 0x08093264
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -204078,7 +204078,7 @@ sub_08093390: @ 0x08093390
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -204209,7 +204209,7 @@ _08093494:
 	cmp r2, #0
 	beq _080934B0
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08093616
 _080934B0:
 	ldr r1, [r3, #0x44]
@@ -204411,7 +204411,7 @@ sub_0809361C: @ 0x0809361C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -204551,7 +204551,7 @@ _08093720:
 	cmp r2, #0
 	beq _0809374A
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08093912
 _0809374A:
 	ldr r1, [r3, #0x44]
@@ -204813,7 +204813,7 @@ sub_08093918: @ 0x08093918
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -204997,7 +204997,7 @@ _08093A74:
 	cmp r0, #0
 	beq _08093A98
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08093C6E
 _08093A98:
 	ldr r0, _08093B04 @ =gUnk_0203AD44
@@ -205261,7 +205261,7 @@ sub_08093C74: @ 0x08093C74
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -205361,7 +205361,7 @@ _08093D38:
 	cmp r3, #0
 	beq _08093D54
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08093EF0
 _08093D54:
 	ldr r1, [r4, #0x44]
@@ -205592,7 +205592,7 @@ sub_08093F00: @ 0x08093F00
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -205688,7 +205688,7 @@ _08093FBC:
 	cmp r2, #0
 	beq _08093FD8
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0809411E
 _08093FD8:
 	ldr r1, [r3, #0x44]
@@ -205872,7 +205872,7 @@ sub_08094124: @ 0x08094124
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -206000,7 +206000,7 @@ _08094218:
 	cmp r0, #0
 	beq _0809423C
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08094474
 _0809423C:
 	ldr r0, _080942E8 @ =gUnk_0203AD44
@@ -206308,7 +206308,7 @@ sub_0809447C: @ 0x0809447C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -206438,7 +206438,7 @@ _0809456C:
 	cmp r2, #0
 	beq _08094596
 	ldr r0, [r6]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08094910
 _08094596:
 	ldr r1, [r4, #0x44]
@@ -206918,7 +206918,7 @@ sub_08094930: @ 0x08094930
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -207027,7 +207027,7 @@ _080949F8:
 	cmp r3, #0
 	beq _08094A22
 	ldr r0, [r6]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08094C24
 _08094A22:
 	adds r1, r5, #0
@@ -207318,7 +207318,7 @@ sub_08094C50: @ 0x08094C50
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -207456,7 +207456,7 @@ _08094D5C:
 	cmp r3, #0
 	beq _08094D84
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08094ED4
 _08094D84:
 	ldr r1, [r4, #0x44]
@@ -207647,7 +207647,7 @@ sub_08094EDC: @ 0x08094EDC
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -207756,7 +207756,7 @@ _08094FA8:
 	cmp r2, #0
 	beq _08094FD0
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08095130
 _08094FD0:
 	ldr r1, [r3, #0x44]
@@ -207961,7 +207961,7 @@ sub_0809513C: @ 0x0809513C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -208065,7 +208065,7 @@ _08095214:
 	cmp r0, #0
 	beq _0809522C
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080953C6
 _0809522C:
 	ldr r0, _080952C8 @ =gUnk_0203AD44
@@ -208303,7 +208303,7 @@ sub_080953D4: @ 0x080953D4
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -208399,7 +208399,7 @@ _08095498:
 	cmp r0, #0
 	beq _080954B0
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08095706
 _080954B0:
 	ldr r0, _0809554C @ =gUnk_0203AD44
@@ -208716,7 +208716,7 @@ sub_08095714: @ 0x08095714
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -208858,7 +208858,7 @@ _08095820:
 	cmp r0, #0
 	beq _08095844
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080959E8
 _08095844:
 	ldr r0, _080958DC @ =gUnk_0203AD44
@@ -209099,7 +209099,7 @@ sub_080959F4: @ 0x080959F4
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -209241,7 +209241,7 @@ _08095B08:
 	cmp r0, #0
 	beq _08095B28
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08095F56
 _08095B28:
 	ldr r2, _08095B6C @ =0x0000DBFA
@@ -209811,7 +209811,7 @@ sub_08095F68: @ 0x08095F68
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -209946,7 +209946,7 @@ _0809606C:
 	cmp r0, #0
 	beq _0809608A
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08096456
 _0809608A:
 	ldr r2, _080960D0 @ =0x0000FBFE
@@ -210453,7 +210453,7 @@ sub_08096464: @ 0x08096464
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -210655,7 +210655,7 @@ _080965F4:
 	cmp r2, #0
 	beq _08096610
 	ldr r0, [r6]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080967B0
 _08096610:
 	ldr r1, [r3, #0x44]
@@ -210888,7 +210888,7 @@ sub_080967B8: @ 0x080967B8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -211024,7 +211024,7 @@ _080968C4:
 	cmp r0, #0
 	beq _080968DE
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08096AB4
 _080968DE:
 	ldr r0, _08096948 @ =gUnk_0203AD44
@@ -211296,7 +211296,7 @@ sub_08096AC4: @ 0x08096AC4
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -211499,7 +211499,7 @@ _08096C50:
 	cmp r0, #0
 	beq _08096C82
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08096E1C
 _08096C82:
 	ldr r0, _08096CEC @ =gUnk_0203AD44
@@ -211743,7 +211743,7 @@ _08096E44:
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -211926,7 +211926,7 @@ _08096FB4:
 	cmp r0, #0
 	beq _08096FDA
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0809728A
 _08096FDA:
 	ldr r0, _08097008 @ =0x00000103
@@ -212318,7 +212318,7 @@ _080972D0:
 	cmp r0, #0
 	beq _080972F6
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08097638
 _080972F6:
 	ldr r0, _08097324 @ =0x00000103
@@ -212787,7 +212787,7 @@ _08097698:
 	cmp r0, #0
 	beq _080976B2
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08097852
 _080976B2:
 	ldr r0, _080976E4 @ =0x00000103
@@ -213025,7 +213025,7 @@ sub_08097864: @ 0x08097864
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -213227,7 +213227,7 @@ _08097A0C:
 	cmp r2, #0
 	beq _08097A28
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08097B94
 _08097A28:
 	ldr r1, [r3, #0x44]
@@ -213433,7 +213433,7 @@ sub_08097B9C: @ 0x08097B9C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -213568,7 +213568,7 @@ _08097CA8:
 	cmp r4, #0
 	beq _08097CC6
 	ldr r0, [r6]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08097E8C
 _08097CC6:
 	adds r1, r5, #0
@@ -213832,7 +213832,7 @@ sub_08097E9C: @ 0x08097E9C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -213976,7 +213976,7 @@ _08097FBC:
 	cmp r2, #0
 	beq _08097FD8
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0809817C
 _08097FD8:
 	ldr r1, [r3, #0x44]
@@ -214539,7 +214539,7 @@ _08098434:
 	cmp r0, #0
 	beq _0809844E
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080986F0
 _0809844E:
 	movs r2, #0
@@ -214922,7 +214922,7 @@ _0809872C:
 	cmp r0, #0
 	beq _08098746
 	ldr r0, [r4]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080988A8
 _08098746:
 	ldr r4, [r3, #8]
@@ -215120,7 +215120,7 @@ sub_080988B0: @ 0x080988B0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -215211,7 +215211,7 @@ _08098964:
 	cmp r0, #0
 	beq _0809897C
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08098A70
 _0809897C:
 	ldr r0, [r5, #0x44]
@@ -215348,7 +215348,7 @@ sub_08098A78: @ 0x08098A78
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -215469,7 +215469,7 @@ _08098B64:
 	cmp r0, #0
 	beq _08098B84
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08098E46
 _08098B84:
 	ldr r2, _08098BD0 @ =0x0000DBFA
@@ -215858,7 +215858,7 @@ sub_08098E54: @ 0x08098E54
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -216010,7 +216010,7 @@ _08098F98:
 	cmp r2, #0
 	beq _08098FB4
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08099112
 _08098FB4:
 	ldr r1, [r3, #0x44]
@@ -216208,7 +216208,7 @@ sub_08099118: @ 0x08099118
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -216384,7 +216384,7 @@ _08099278:
 	cmp r3, #0
 	beq _08099296
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0809959E
 _08099296:
 	adds r1, r6, #0
@@ -216797,7 +216797,7 @@ sub_080995AC: @ 0x080995AC
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -216917,7 +216917,7 @@ _08099694:
 	cmp r2, #0
 	beq _080996B0
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08099820
 _080996B0:
 	ldr r1, [r3, #0x44]
@@ -217125,7 +217125,7 @@ sub_08099828: @ 0x08099828
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -217222,7 +217222,7 @@ _080998E4:
 	cmp r2, #0
 	beq _08099900
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08099A58
 _08099900:
 	ldr r1, [r3, #0x44]
@@ -217418,7 +217418,7 @@ sub_08099A60: @ 0x08099A60
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -217471,7 +217471,7 @@ sub_08099AC4: @ 0x08099AC4
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -217619,7 +217619,7 @@ _08099BAC:
 	str r0, [r2]
 _08099BF0:
 	ldr r0, [r6]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0809A1B6
 	.align 2, 0
 _08099BF8: .4byte gUnk_02020EE0
@@ -226705,7 +226705,7 @@ sub_0809E424: @ 0x0809E424
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -226879,7 +226879,7 @@ _0809E58C:
 	cmp r0, #0
 	beq _0809E5A8
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0809E78C
 _0809E5A8:
 	mov r2, ip
@@ -227152,7 +227152,7 @@ sub_0809E79C: @ 0x0809E79C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -227326,7 +227326,7 @@ _0809E904:
 	cmp r0, #0
 	beq _0809E920
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0809EB7E
 _0809E920:
 	mov r2, ip
@@ -227649,7 +227649,7 @@ sub_0809EB90: @ 0x0809EB90
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -227827,7 +227827,7 @@ _0809ED00:
 	cmp r0, #0
 	beq _0809ED1C
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0809EF7C
 _0809ED1C:
 	mov r2, ip
@@ -228974,7 +228974,7 @@ sub_0809F5D8: @ 0x0809F5D8
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -229508,7 +229508,7 @@ sub_0809F9C0: @ 0x0809F9C0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -229996,7 +229996,7 @@ sub_0809FD40: @ 0x0809FD40
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -231607,7 +231607,7 @@ sub_080A09A4: @ 0x080A09A4
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -232174,7 +232174,7 @@ sub_080A0DBC: @ 0x080A0DBC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -232716,7 +232716,7 @@ sub_080A11AC: @ 0x080A11AC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -233925,7 +233925,7 @@ sub_080A1AE8: @ 0x080A1AE8
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -234543,7 +234543,7 @@ sub_080A1FB8: @ 0x080A1FB8
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -234910,7 +234910,7 @@ sub_080A2274: @ 0x080A2274
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -235958,7 +235958,7 @@ sub_080A2A10: @ 0x080A2A10
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -237677,7 +237677,7 @@ sub_080A3708: @ 0x080A3708
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -238327,7 +238327,7 @@ sub_080A3BDC: @ 0x080A3BDC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -239767,7 +239767,7 @@ sub_080A4654: @ 0x080A4654
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -240336,7 +240336,7 @@ sub_080A4A90: @ 0x080A4A90
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -241205,7 +241205,7 @@ sub_080A50C0: @ 0x080A50C0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -244833,7 +244833,7 @@ sub_080A6CBC: @ 0x080A6CBC
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -245052,7 +245052,7 @@ _080A6E74:
 	cmp r0, #0
 	beq _080A6E8A
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080A711C
 _080A6E8A:
 	ldr r2, _080A6EF0 @ =gUnk_02020EE0
@@ -245885,7 +245885,7 @@ sub_080A74D0: @ 0x080A74D0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -247677,7 +247677,7 @@ sub_080A821C: @ 0x080A821C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -248272,7 +248272,7 @@ sub_080A869C: @ 0x080A869C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -249250,7 +249250,7 @@ sub_080A8E20: @ 0x080A8E20
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -249674,7 +249674,7 @@ sub_080A9154: @ 0x080A9154
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -250912,7 +250912,7 @@ sub_080A9B0C: @ 0x080A9B0C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -251054,7 +251054,7 @@ sub_080A9C20: @ 0x080A9C20
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -251531,7 +251531,7 @@ sub_080A9FBC: @ 0x080A9FBC
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -251741,7 +251741,7 @@ _080AA13C:
 	cmp r0, #0
 	beq _080AA174
 	ldr r0, [r6]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080AA3E2
 	.align 2, 0
 _080AA16C: .4byte gUnk_0203AD3C
@@ -252084,7 +252084,7 @@ sub_080AA3F4: @ 0x080AA3F4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -252804,7 +252804,7 @@ sub_080AA98C: @ 0x080AA98C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -252951,7 +252951,7 @@ sub_080AAAA0: @ 0x080AAAA0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -254722,7 +254722,7 @@ sub_080AB804: @ 0x080AB804
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -255633,7 +255633,7 @@ sub_080ABEAC: @ 0x080ABEAC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -256933,7 +256933,7 @@ sub_080AC8CC: @ 0x080AC8CC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -257203,7 +257203,7 @@ sub_080ACAD0: @ 0x080ACAD0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -257466,7 +257466,7 @@ sub_080ACCD0: @ 0x080ACCD0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -258795,7 +258795,7 @@ sub_080AD67C: @ 0x080AD67C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -262005,7 +262005,7 @@ sub_080AEDDC: @ 0x080AEDDC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -262249,7 +262249,7 @@ sub_080AEFBC: @ 0x080AEFBC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -262537,7 +262537,7 @@ sub_080AF204: @ 0x080AF204
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -262702,7 +262702,7 @@ _080AF35C:
 	cmp r0, #0
 	beq _080AF372
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080AF606
 _080AF372:
 	ldr r2, _080AF3D8 @ =gUnk_02020EE0
@@ -263109,7 +263109,7 @@ sub_080AF680: @ 0x080AF680
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -264594,7 +264594,7 @@ sub_080B0158: @ 0x080B0158
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -265536,7 +265536,7 @@ sub_080B0860: @ 0x080B0860
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -265805,7 +265805,7 @@ sub_080B0A64: @ 0x080B0A64
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -266060,7 +266060,7 @@ _080B0C70:
 	cmp r0, #0
 	beq _080B0C86
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080B0F1A
 _080B0C86:
 	ldr r2, _080B0CEC @ =gUnk_02020EE0
@@ -266466,7 +266466,7 @@ sub_080B0F90: @ 0x080B0F90
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -266852,7 +266852,7 @@ sub_080B126C: @ 0x080B126C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -267459,7 +267459,7 @@ sub_080B16EC: @ 0x080B16EC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -267641,7 +267641,7 @@ sub_080B1850: @ 0x080B1850
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -268477,7 +268477,7 @@ sub_080B1EE4: @ 0x080B1EE4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -268931,7 +268931,7 @@ sub_080B224C: @ 0x080B224C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -269631,7 +269631,7 @@ sub_080B2780: @ 0x080B2780
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -270424,7 +270424,7 @@ sub_080B2DA4: @ 0x080B2DA4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -271399,7 +271399,7 @@ sub_080B351C: @ 0x080B351C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -271609,7 +271609,7 @@ _080B36BC:
 	cmp r0, #0
 	beq _080B36DA
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080B37CE
 _080B36DA:
 	ldr r0, [r5, #8]
@@ -271758,7 +271758,7 @@ sub_080B37DC: @ 0x080B37DC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -271889,7 +271889,7 @@ _080B38D8:
 	cmp r0, #0
 	beq _080B38F4
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080B3A0A
 _080B38F4:
 	mov r2, ip
@@ -272245,7 +272245,7 @@ sub_080B3B78: @ 0x080B3B78
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -272812,7 +272812,7 @@ sub_080B3FAC: @ 0x080B3FAC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -274704,7 +274704,7 @@ sub_080B4DF4: @ 0x080B4DF4
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -275057,7 +275057,7 @@ sub_080B50A8: @ 0x080B50A8
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -275410,7 +275410,7 @@ sub_080B535C: @ 0x080B535C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -275763,7 +275763,7 @@ sub_080B5614: @ 0x080B5614
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -276439,7 +276439,7 @@ sub_080B5B18: @ 0x080B5B18
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -276957,7 +276957,7 @@ sub_080B5F18: @ 0x080B5F18
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -277837,7 +277837,7 @@ sub_080B65D8: @ 0x080B65D8
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -277966,7 +277966,7 @@ _080B66D4:
 	cmp r0, #0
 	beq _080B66EE
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080B680C
 _080B66EE:
 	ldr r0, [r5, #8]
@@ -278318,7 +278318,7 @@ sub_080B6968: @ 0x080B6968
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -278936,7 +278936,7 @@ sub_080B6DDC: @ 0x080B6DDC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -279845,7 +279845,7 @@ sub_080B74DC: @ 0x080B74DC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -285296,7 +285296,7 @@ sub_080B9DF0: @ 0x080B9DF0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -285570,7 +285570,7 @@ _080BA030:
 	cmp r0, #0
 	beq _080BA048
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080BA32C
 _080BA048:
 	ldr r2, _080BA0B0 @ =gUnk_02020EE0
@@ -287102,7 +287102,7 @@ sub_080BAB78: @ 0x080BAB78
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -287763,7 +287763,7 @@ sub_080BB080: @ 0x080BB080
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -288262,7 +288262,7 @@ sub_080BB470: @ 0x080BB470
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -288413,7 +288413,7 @@ _080BB594:
 	cmp r3, #0
 	beq _080BB5B0
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080BB7FA
 _080BB5B0:
 	ldr r1, [r5, #0x44]
@@ -288727,7 +288727,7 @@ sub_080BB804: @ 0x080BB804
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -288875,7 +288875,7 @@ _080BB928:
 	cmp r3, #0
 	beq _080BB944
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080BBBEE
 _080BB944:
 	ldr r1, [r5, #0x44]
@@ -289409,7 +289409,7 @@ sub_080BBD38: @ 0x080BBD38
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -290412,7 +290412,7 @@ sub_080BC4C4: @ 0x080BC4C4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -291358,7 +291358,7 @@ sub_080BCBCC: @ 0x080BCBCC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -292628,7 +292628,7 @@ sub_080BD53C: @ 0x080BD53C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -293312,7 +293312,7 @@ sub_080BDA70: @ 0x080BDA70
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -293808,7 +293808,7 @@ sub_080BDE7C: @ 0x080BDE7C
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -294373,7 +294373,7 @@ sub_080BE2F8: @ 0x080BE2F8
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -295324,7 +295324,7 @@ sub_080BEA08: @ 0x080BEA08
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -296955,7 +296955,7 @@ sub_080BF654: @ 0x080BF654
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -297165,7 +297165,7 @@ _080BF7F8:
 	cmp r0, #0
 	beq _080BF812
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080BF90C
 _080BF812:
 	ldr r0, [r6, #8]
@@ -297314,7 +297314,7 @@ sub_080BF914: @ 0x080BF914
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -297446,7 +297446,7 @@ _080BFA14:
 	cmp r0, #0
 	beq _080BFA2E
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080BFBD2
 _080BFA2E:
 	ldr r0, [r4, #8]
@@ -297929,7 +297929,7 @@ sub_080BFDA4: @ 0x080BFDA4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -298502,7 +298502,7 @@ sub_080C0218: @ 0x080C0218
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -298993,7 +298993,7 @@ sub_080C05A8: @ 0x080C05A8
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -299647,7 +299647,7 @@ sub_080C0A9C: @ 0x080C0A9C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -300044,7 +300044,7 @@ sub_080C0D98: @ 0x080C0D98
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -301449,7 +301449,7 @@ sub_080C1818: @ 0x080C1818
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -302110,7 +302110,7 @@ sub_080C1D54: @ 0x080C1D54
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -302745,7 +302745,7 @@ sub_080C2200: @ 0x080C2200
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -303043,7 +303043,7 @@ sub_080C2438: @ 0x080C2438
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -303264,7 +303264,7 @@ _080C25F8:
 	cmp r0, #0
 	beq _080C2610
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080C28F6
 _080C2610:
 	ldr r2, _080C2678 @ =gUnk_02020EE0
@@ -303852,7 +303852,7 @@ sub_080C2A6C: @ 0x080C2A6C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -304703,7 +304703,7 @@ sub_080C30C0: @ 0x080C30C0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -305086,7 +305086,7 @@ sub_080C33B0: @ 0x080C33B0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -305253,7 +305253,7 @@ _080C3500:
 	cmp r4, #0
 	beq _080C351C
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080C3688
 _080C351C:
 	ldr r1, [r3, #0x44]
@@ -305462,7 +305462,7 @@ sub_080C3694: @ 0x080C3694
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -305956,7 +305956,7 @@ sub_080C3A7C: @ 0x080C3A7C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -306750,7 +306750,7 @@ sub_080C40AC: @ 0x080C40AC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -307543,7 +307543,7 @@ sub_080C46B4: @ 0x080C46B4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -307945,7 +307945,7 @@ sub_080C49B8: @ 0x080C49B8
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -308628,7 +308628,7 @@ sub_080C4EDC: @ 0x080C4EDC
 	str r1, [sp]
 	movs r1, #0x8c
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -309289,7 +309289,7 @@ _080C5420:
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -311903,7 +311903,7 @@ sub_080C67B4: @ 0x080C67B4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -313279,7 +313279,7 @@ sub_080C71DC: @ 0x080C71DC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -316406,7 +316406,7 @@ sub_080C89E0: @ 0x080C89E0
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -316539,7 +316539,7 @@ _080C8AE0:
 	cmp r0, #0
 	beq _080C8AFC
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080C8C2A
 _080C8AFC:
 	mov r2, ip
@@ -316825,7 +316825,7 @@ sub_080C8D00: @ 0x080C8D00
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -316910,7 +316910,7 @@ sub_080C8DB0: @ 0x080C8DB0
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -317610,7 +317610,7 @@ sub_080C92B8: @ 0x080C92B8
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -320995,7 +320995,7 @@ sub_080CACB4: @ 0x080CACB4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -321343,7 +321343,7 @@ sub_080CAF60: @ 0x080CAF60
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -321470,7 +321470,7 @@ _080CB060:
 	cmp r0, #0
 	beq _080CB07A
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080CB3CC
 _080CB07A:
 	ldr r0, [r7, #8]
@@ -322334,7 +322334,7 @@ sub_080CB6FC: @ 0x080CB6FC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -324944,7 +324944,7 @@ sub_080CCB38: @ 0x080CCB38
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -325610,7 +325610,7 @@ sub_080CD050: @ 0x080CD050
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -325743,7 +325743,7 @@ _080CD150:
 	cmp r0, #0
 	beq _080CD16C
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080CD29A
 _080CD16C:
 	mov r2, ip
@@ -326351,7 +326351,7 @@ sub_080CD5CC: @ 0x080CD5CC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -329724,7 +329724,7 @@ sub_080CEF9C: @ 0x080CEF9C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -330040,7 +330040,7 @@ sub_080CF20C: @ 0x080CF20C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -330171,7 +330171,7 @@ _080CF30C:
 	cmp r0, #0
 	beq _080CF324
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080CF446
 _080CF324:
 	ldr r0, [r5, #0x70]
@@ -330527,7 +330527,7 @@ sub_080CF5A4: @ 0x080CF5A4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -334202,7 +334202,7 @@ sub_080D122C: @ 0x080D122C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -334787,7 +334787,7 @@ sub_080D168C: @ 0x080D168C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -342298,7 +342298,7 @@ sub_080D4E78: @ 0x080D4E78
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -342466,7 +342466,7 @@ sub_080D4FCC: @ 0x080D4FCC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -342597,7 +342597,7 @@ _080D50C8:
 	cmp r0, #0
 	beq _080D50E2
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080D51DE
 _080D50E2:
 	ldr r0, [r5, #8]
@@ -343316,7 +343316,7 @@ sub_080D5624: @ 0x080D5624
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -346559,7 +346559,7 @@ sub_080D6EF0: @ 0x080D6EF0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -347958,7 +347958,7 @@ sub_080D7988: @ 0x080D7988
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -351816,7 +351816,7 @@ sub_080D965C: @ 0x080D965C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -352156,7 +352156,7 @@ sub_080D98F0: @ 0x080D98F0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -353247,7 +353247,7 @@ sub_080DA0F0: @ 0x080DA0F0
 	str r1, [sp]
 	movs r1, #0xc0
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -353950,7 +353950,7 @@ sub_080DA68C: @ 0x080DA68C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -354086,7 +354086,7 @@ _080DA79C:
 	cmp r0, #0
 	beq _080DA7BA
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080DAAD6
 _080DA7BA:
 	mov r2, sb
@@ -354535,7 +354535,7 @@ _080DAB34:
 	cmp r0, #0
 	beq _080DAB50
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080DAFCC
 _080DAB50:
 	ldr r0, [r6, #8]
@@ -355139,7 +355139,7 @@ sub_080DB00C: @ 0x080DB00C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -356290,7 +356290,7 @@ sub_080DB8A8: @ 0x080DB8A8
 	str r1, [sp]
 	movs r1, #0xc4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -359206,7 +359206,7 @@ sub_080DCF18: @ 0x080DCF18
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -359380,7 +359380,7 @@ _080DD07C:
 	cmp r0, #0
 	beq _080DD096
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080DD54A
 _080DD096:
 	ldr r0, [r7, #8]
@@ -359995,7 +359995,7 @@ sub_080DD55C: @ 0x080DD55C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -360123,7 +360123,7 @@ _080DD65C:
 	cmp r0, #0
 	beq _080DD678
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080DD8CA
 _080DD678:
 	mov r2, r8
@@ -360439,7 +360439,7 @@ sub_080DD8D8: @ 0x080DD8D8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -360572,7 +360572,7 @@ _080DD9E4:
 	cmp r0, #0
 	beq _080DDA00
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080DDC38
 _080DDA00:
 	mov r2, r8
@@ -360870,7 +360870,7 @@ sub_080DDC44: @ 0x080DDC44
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -361029,7 +361029,7 @@ _080DDD8C:
 	cmp r0, #0
 	beq _080DDDA2
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080DDFAC
 _080DDDA2:
 	ldr r2, _080DDE08 @ =gUnk_02020EE0
@@ -361702,7 +361702,7 @@ sub_080DE2B4: @ 0x080DE2B4
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -362157,7 +362157,7 @@ sub_080DE658: @ 0x080DE658
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -362686,7 +362686,7 @@ sub_080DEA94: @ 0x080DEA94
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -363779,7 +363779,7 @@ _080DF32E:
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -372296,7 +372296,7 @@ sub_080E32A8: @ 0x080E32A8
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -372457,7 +372457,7 @@ sub_080E33E4: @ 0x080E33E4
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -372593,7 +372593,7 @@ _080E34EC:
 	cmp r0, #0
 	beq _080E3506
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080E3602
 _080E3506:
 	ldr r0, [r5, #8]
@@ -373869,7 +373869,7 @@ sub_080E3E78: @ 0x080E3E78
 	str r1, [sp]
 	movs r1, #0xc4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -378061,7 +378061,7 @@ sub_080E5E58: @ 0x080E5E58
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -378187,7 +378187,7 @@ _080E5F50:
 	cmp r0, #0
 	beq _080E5F6C
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080E6242
 _080E5F6C:
 	mov r2, r8
@@ -378572,7 +378572,7 @@ sub_080E625C: @ 0x080E625C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -378693,7 +378693,7 @@ _080E634C:
 	cmp r2, #0
 	beq _080E6368
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080E646A
 _080E6368:
 	ldr r1, [r3, #0x44]
@@ -378843,7 +378843,7 @@ sub_080E6470: @ 0x080E6470
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -378979,7 +378979,7 @@ _080E6578:
 	cmp r0, #0
 	beq _080E6592
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080E668E
 _080E6592:
 	ldr r0, [r5, #8]
@@ -379134,7 +379134,7 @@ sub_080E669C: @ 0x080E669C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -381225,7 +381225,7 @@ sub_080E761C: @ 0x080E761C
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -381361,7 +381361,7 @@ _080E7724:
 	cmp r0, #0
 	beq _080E773E
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080E783A
 _080E773E:
 	ldr r0, [r5, #8]
@@ -382225,7 +382225,7 @@ sub_080E7D74: @ 0x080E7D74
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -385732,7 +385732,7 @@ sub_080E9898: @ 0x080E9898
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -386346,7 +386346,7 @@ sub_080E9D1C: @ 0x080E9D1C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -387209,7 +387209,7 @@ sub_080EA3B8: @ 0x080EA3B8
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -387722,7 +387722,7 @@ sub_080EA7D0: @ 0x080EA7D0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -387844,7 +387844,7 @@ sub_080EA8C0: @ 0x080EA8C0
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -387946,7 +387946,7 @@ sub_080EA98C: @ 0x080EA98C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -388070,7 +388070,7 @@ sub_080EAA80: @ 0x080EAA80
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -388150,7 +388150,7 @@ sub_080EAB24: @ 0x080EAB24
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -388978,7 +388978,7 @@ sub_080EB134: @ 0x080EB134
 	str r1, [sp]
 	movs r1, #0xb8
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -391866,7 +391866,7 @@ sub_080EC7A4: @ 0x080EC7A4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -392816,7 +392816,7 @@ sub_080ECEC0: @ 0x080ECEC0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -392925,7 +392925,7 @@ _080ECF98:
 	cmp r0, #0
 	beq _080ECFB0
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080ED072
 _080ECFB0:
 	ldr r1, [r3, #0x44]
@@ -393041,7 +393041,7 @@ sub_080ED078: @ 0x080ED078
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -393313,7 +393313,7 @@ _080ED29C:
 	cmp r0, #0
 	beq _080ED2B4
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080ED514
 _080ED2B4:
 	ldr r0, [r5, #0x70]
@@ -394204,7 +394204,7 @@ sub_080ED950: @ 0x080ED950
 	str r1, [sp]
 	movs r1, #0xc8
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -397244,7 +397244,7 @@ sub_080EF0DC: @ 0x080EF0DC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -402029,7 +402029,7 @@ sub_080F14CC: @ 0x080F14CC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -403621,7 +403621,7 @@ sub_080F20A4: @ 0x080F20A4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -405234,7 +405234,7 @@ sub_080F2CA8: @ 0x080F2CA8
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -406716,7 +406716,7 @@ sub_080F37B0: @ 0x080F37B0
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -406959,7 +406959,7 @@ sub_080F3974: @ 0x080F3974
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -407124,7 +407124,7 @@ _080F3AC8:
 	cmp r0, #0
 	beq _080F3AE4
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080F3D1A
 _080F3AE4:
 	mov r6, r8
@@ -407425,7 +407425,7 @@ sub_080F3D28: @ 0x080F3D28
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -407591,7 +407591,7 @@ _080F3E70:
 	cmp r0, #0
 	beq _080F3E8C
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080F4184
 _080F3E8C:
 	mov r2, r8
@@ -408466,7 +408466,7 @@ sub_080F453C: @ 0x080F453C
 	str r1, [sp]
 	movs r1, #0xc8
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -410459,7 +410459,7 @@ sub_080F5474: @ 0x080F5474
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -410904,7 +410904,7 @@ sub_080F57DC: @ 0x080F57DC
 	str r1, [sp]
 	movs r1, #0xd0
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -424430,7 +424430,7 @@ sub_080FBFE8: @ 0x080FBFE8
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -424636,7 +424636,7 @@ _080FC184:
 	cmp r0, #0
 	beq _080FC1A4
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080FC5DE
 _080FC1A4:
 	mov r2, r8
@@ -425197,7 +425197,7 @@ sub_080FC5F8: @ 0x080FC5F8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -425326,7 +425326,7 @@ _080FC700:
 	cmp r0, #0
 	beq _080FC718
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080FC9C0
 _080FC718:
 	ldr r0, [r5, #0x44]
@@ -425680,7 +425680,7 @@ sub_080FC9C8: @ 0x080FC9C8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -425807,7 +425807,7 @@ _080FCAC4:
 	cmp r0, #0
 	beq _080FCAE0
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080FCD8C
 _080FCAE0:
 	mov r2, r8
@@ -426164,7 +426164,7 @@ sub_080FCD98: @ 0x080FCD98
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -426298,7 +426298,7 @@ _080FCEA0:
 	cmp r0, #0
 	beq _080FCEBC
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080FD184
 _080FCEBC:
 	mov r2, sb
@@ -426672,7 +426672,7 @@ sub_080FD194: @ 0x080FD194
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -426805,7 +426805,7 @@ _080FD29C:
 	cmp r0, #0
 	beq _080FD2B8
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080FD580
 _080FD2B8:
 	mov r2, sb
@@ -427179,7 +427179,7 @@ sub_080FD590: @ 0x080FD590
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -427574,7 +427574,7 @@ sub_080FD8B4: @ 0x080FD8B4
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -427714,7 +427714,7 @@ _080FD9D8:
 	cmp r0, #0
 	beq _080FD9EE
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080FDC5E
 _080FD9EE:
 	ldr r2, _080FDA54 @ =gUnk_02020EE0
@@ -428046,7 +428046,7 @@ sub_080FDC68: @ 0x080FDC68
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -428722,7 +428722,7 @@ sub_080FE1D0: @ 0x080FE1D0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -428856,7 +428856,7 @@ _080FE2DC:
 	cmp r0, #0
 	beq _080FE2F8
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080FE5BE
 _080FE2F8:
 	mov r2, r8
@@ -429223,7 +429223,7 @@ sub_080FE5CC: @ 0x080FE5CC
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -429679,7 +429679,7 @@ sub_080FE954: @ 0x080FE954
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -429844,7 +429844,7 @@ _080FEAA4:
 	cmp r0, #0
 	beq _080FEAC4
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080FEEB0
 _080FEAC4:
 	ldr r0, [r5, #8]
@@ -430370,7 +430370,7 @@ sub_080FEEC0: @ 0x080FEEC0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -430512,7 +430512,7 @@ _080FEFE4:
 	cmp r0, #0
 	beq _080FEFFE
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080FF3E4
 _080FEFFE:
 	ldr r0, [r7, #8]
@@ -431036,7 +431036,7 @@ sub_080FF3F4: @ 0x080FF3F4
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -431277,7 +431277,7 @@ _080FF5E4:
 	cmp r0, #0
 	beq _080FF600
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080FFBB0
 _080FF600:
 	ldr r2, _080FF668 @ =gUnk_02020EE0
@@ -432032,7 +432032,7 @@ sub_080FFBC0: @ 0x080FFBC0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -432142,7 +432142,7 @@ _080FFC94:
 	cmp r0, #0
 	beq _080FFCAE
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _080FFE9C
 _080FFCAE:
 	ldr r0, [r6, #8]
@@ -432879,7 +432879,7 @@ sub_0810020C: @ 0x0810020C
 	str r1, [sp]
 	movs r1, #0xe4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -443122,7 +443122,7 @@ sub_081050E8: @ 0x081050E8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -443339,7 +443339,7 @@ _081052A4:
 	cmp r0, #0
 	beq _081052BC
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _081055B0
 _081052BC:
 	ldr r0, [r5, #0x44]
@@ -443735,7 +443735,7 @@ sub_081055B8: @ 0x081055B8
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -443871,7 +443871,7 @@ _081056C8:
 	cmp r0, #0
 	beq _081056E2
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0810599A
 _081056E2:
 	ldr r0, [r7, #8]
@@ -444439,7 +444439,7 @@ sub_08105B30: @ 0x08105B30
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -445624,7 +445624,7 @@ sub_08106450: @ 0x08106450
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -446335,7 +446335,7 @@ sub_081069BC: @ 0x081069BC
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -446468,7 +446468,7 @@ sub_08106AD0: @ 0x08106AD0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -446628,7 +446628,7 @@ _08106C14:
 	cmp r0, #0
 	beq _08106C32
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08107244
 _08106C32:
 	mov r2, r8
@@ -447540,7 +447540,7 @@ sub_08107338: @ 0x08107338
 	str r1, [sp]
 	movs r1, #0xb8
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -448082,7 +448082,7 @@ sub_08107780: @ 0x08107780
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -448175,7 +448175,7 @@ sub_08107844: @ 0x08107844
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -448313,7 +448313,7 @@ _08107954:
 	cmp r0, #0
 	beq _0810796E
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08107A3A
 _0810796E:
 	ldr r0, [r6, #8]
@@ -448442,7 +448442,7 @@ sub_08107A48: @ 0x08107A48
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -449007,7 +449007,7 @@ sub_08107ED4: @ 0x08107ED4
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -449150,7 +449150,7 @@ _08107FF0:
 	cmp r0, #0
 	beq _08108014
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0810826C
 _08108014:
 	ldr r0, [r5, #0x44]
@@ -449467,7 +449467,7 @@ sub_08108280: @ 0x08108280
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -449606,7 +449606,7 @@ _0810839C:
 	cmp r0, #0
 	beq _081083B6
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0810894E
 _081083B6:
 	ldr r0, [r7, #8]
@@ -450329,7 +450329,7 @@ sub_08108960: @ 0x08108960
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -450471,7 +450471,7 @@ _08108A84:
 	cmp r0, #0
 	beq _08108AA0
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	bl _081092F2
 _08108AA0:
 	ldr r0, [r7, #8]
@@ -451527,7 +451527,7 @@ sub_08109304: @ 0x08109304
 	str r1, [sp]
 	movs r1, #0x78
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	ldr r0, [sp, #0xc]
@@ -451768,7 +451768,7 @@ _081094F8:
 	cmp r0, #0
 	beq _08109516
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08109950
 _08109516:
 	ldr r2, [sp, #0x28]
@@ -455653,7 +455653,7 @@ _0810B228:
 	str r0, [r2]
 _0810B26E:
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0810B81E
 	.align 2, 0
 _0810B278: .4byte gUnk_02020EE0
@@ -456564,7 +456564,7 @@ sub_0810B970: @ 0x0810B970
 	ldr r3, _0810B9B4 @ =sub_0810B904
 	str r3, [sp]
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -464101,7 +464101,7 @@ sub_0810F320: @ 0x0810F320
 	str r1, [sp]
 	movs r1, #0xe8
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -468359,7 +468359,7 @@ sub_081113EC: @ 0x081113EC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -469073,7 +469073,7 @@ sub_08111984: @ 0x08111984
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -469326,7 +469326,7 @@ sub_08111B88: @ 0x08111B88
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -469453,7 +469453,7 @@ _08111C8C:
 	cmp r0, #0
 	beq _08111CA6
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08111EE6
 _08111CA6:
 	ldr r0, [r7, #8]
@@ -469756,7 +469756,7 @@ sub_08111EF4: @ 0x08111EF4
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -469929,7 +469929,7 @@ _08112054:
 	cmp r0, #0
 	beq _08112070
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08112294
 _08112070:
 	mov r2, r8
@@ -470220,7 +470220,7 @@ sub_081122A0: @ 0x081122A0
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -470390,7 +470390,7 @@ _081123FC:
 	cmp r0, #0
 	beq _08112418
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _081126A6
 _08112418:
 	mov r2, r8
@@ -470744,7 +470744,7 @@ sub_081126C0: @ 0x081126C0
 	str r1, [sp]
 	movs r1, #0x70
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -470989,7 +470989,7 @@ _081128B4:
 	cmp r0, #0
 	beq _081128D4
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08112D48
 _081128D4:
 	ldr r2, [sp, #0x28]
@@ -472097,7 +472097,7 @@ sub_0811316C: @ 0x0811316C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -472577,7 +472577,7 @@ _08113522:
 	str r1, [sp]
 	movs r1, #0xc
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r4, r0, #0
 	ldrh r1, [r4, #0x12]
 	movs r0, #0x10
@@ -472696,7 +472696,7 @@ _081135DC:
 	strh r1, [r0, #6]
 	ldr r0, _0811362C @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	b _081136EC
 	.align 2, 0
 _08113624: .4byte 0x0000FFFF
@@ -472752,7 +472752,7 @@ _08113684:
 	bne _081136A8
 	mov r1, sl
 	ldr r0, [r1]
-	bl DestroyState
+	bl GameStateDestroy
 	b _081136EC
 	.align 2, 0
 _08113694: .4byte gUnk_0203AD44
@@ -472930,7 +472930,7 @@ _081137EC:
 _081137F0:
 	mov r1, ip
 	ldr r0, [r1]
-	bl DestroyState
+	bl GameStateDestroy
 	b _081138B8
 	.align 2, 0
 _081137FC: .4byte gUnk_0203AD44
@@ -473169,7 +473169,7 @@ _081139CC:
 	bne _081139F0
 	mov r1, sl
 	ldr r0, [r1]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08113A7C
 	.align 2, 0
 _081139DC: .4byte gUnk_0203AD44
@@ -473209,7 +473209,7 @@ _081139F0:
 	strb r1, [r0, #3]
 	ldr r0, _08113A40 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08113A7C
 	.align 2, 0
 _08113A38: .4byte 0x0000FFFF
@@ -475135,7 +475135,7 @@ sub_08114830: @ 0x08114830
 	str r1, [sp]
 	movs r1, #0xc4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -480421,7 +480421,7 @@ sub_081171BC: @ 0x081171BC
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -480553,7 +480553,7 @@ _081172C8:
 	cmp r0, #0
 	beq _081172E2
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08117522
 _081172E2:
 	ldr r0, [r7, #8]
@@ -480882,7 +480882,7 @@ _08117564:
 	cmp r0, #0
 	beq _08117586
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08117954
 _08117586:
 	mov r0, sl
@@ -481686,7 +481686,7 @@ sub_08117BBC: @ 0x08117BBC
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -481785,7 +481785,7 @@ sub_08117C84: @ 0x08117C84
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -481950,7 +481950,7 @@ _08117DD0:
 	cmp r2, #0
 	beq _08117DEC
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08117F60
 _08117DEC:
 	ldr r1, [r3, #0x44]
@@ -482164,7 +482164,7 @@ sub_08117F6C: @ 0x08117F6C
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -482307,7 +482307,7 @@ _08118090:
 	cmp r2, #0
 	beq _081180AC
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08118218
 _081180AC:
 	ldr r1, [r3, #0x44]
@@ -482516,7 +482516,7 @@ sub_08118220: @ 0x08118220
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -482660,7 +482660,7 @@ _08118344:
 	cmp r3, #0
 	beq _08118362
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _081185EE
 _08118362:
 	adds r1, r6, #0
@@ -483583,7 +483583,7 @@ sub_08118A60: @ 0x08118A60
 	str r1, [sp]
 	movs r1, #0x48
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -483708,7 +483708,7 @@ sub_08118B50: @ 0x08118B50
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -484538,7 +484538,7 @@ sub_081191C4: @ 0x081191C4
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -484659,7 +484659,7 @@ sub_081192C4: @ 0x081192C4
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -485897,7 +485897,7 @@ sub_08119C18: @ 0x08119C18
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -486010,7 +486010,7 @@ sub_08119CE8: @ 0x08119CE8
 	str r1, [sp]
 	movs r1, #0xc4
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -487357,7 +487357,7 @@ sub_0811A740: @ 0x0811A740
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -488839,7 +488839,7 @@ sub_0811B1B8: @ 0x0811B1B8
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -489255,7 +489255,7 @@ sub_0811B4F0: @ 0x0811B4F0
 	str r1, [sp]
 	movs r1, #0xb8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -490377,7 +490377,7 @@ sub_0811BDD0: @ 0x0811BDD0
 	str r1, [sp]
 	movs r1, #0xe0
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -490861,7 +490861,7 @@ sub_0811C180: @ 0x0811C180
 	str r1, [sp]
 	movs r1, #0xb8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -491135,7 +491135,7 @@ sub_0811C394: @ 0x0811C394
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -491208,7 +491208,7 @@ sub_0811C428: @ 0x0811C428
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -494356,7 +494356,7 @@ sub_0811DC40: @ 0x0811DC40
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -494429,7 +494429,7 @@ sub_0811DCD8: @ 0x0811DCD8
 	str r1, [sp]
 	movs r1, #0xc4
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -496079,7 +496079,7 @@ sub_0811E960: @ 0x0811E960
 	str r1, [sp]
 	movs r1, #0xe4
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -497144,7 +497144,7 @@ sub_0811F128: @ 0x0811F128
 	str r1, [sp]
 	movs r1, #0xc8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -498277,7 +498277,7 @@ sub_0811F98C: @ 0x0811F98C
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -498711,7 +498711,7 @@ sub_0811FCF0: @ 0x0811FCF0
 	str r1, [sp]
 	movs r1, #0xc0
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -499169,7 +499169,7 @@ sub_0812004C: @ 0x0812004C
 	str r1, [sp]
 	movs r1, #0xe4
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -499347,7 +499347,7 @@ sub_081201A8: @ 0x081201A8
 	str r1, [sp]
 	movs r1, #0xec
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -500293,7 +500293,7 @@ sub_081208F4: @ 0x081208F4
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -500805,7 +500805,7 @@ sub_08120CE4: @ 0x08120CE4
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -501170,7 +501170,7 @@ sub_08120F90: @ 0x08120F90
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -501305,7 +501305,7 @@ sub_0812109C: @ 0x0812109C
 	str r1, [sp]
 	movs r1, #0xec
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -501918,7 +501918,7 @@ sub_0812155C: @ 0x0812155C
 	str r1, [sp]
 	movs r1, #0xec
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -502531,7 +502531,7 @@ sub_08121A1C: @ 0x08121A1C
 	str r1, [sp]
 	movs r1, #0xc0
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -503793,7 +503793,7 @@ sub_081223F4: @ 0x081223F4
 	str r1, [sp]
 	movs r1, #0xc0
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -504768,7 +504768,7 @@ sub_08122B6C: @ 0x08122B6C
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -506611,7 +506611,7 @@ sub_08123950: @ 0x08123950
 	movs r2, #0x80
 	lsls r2, r2, #1
 	str r3, [sp]
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -507261,7 +507261,7 @@ sub_08123EA8: @ 0x08123EA8
 	bl sub_080332BC
 	ldr r0, _08123F14 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _08123EFE:
 	add sp, #0x3c
 	pop {r4, r5, r6}
@@ -507689,7 +507689,7 @@ sub_0812424C: @ 0x0812424C
 	movs r2, #0xf0
 	lsls r2, r2, #4
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r5, r0, #0
 	ldr r2, _08124284 @ =gUnk_0203ACC0
 	str r5, [r2]
@@ -508043,7 +508043,7 @@ sub_08124430: @ 0x08124430
 	str r4, [sp]
 	movs r1, #0xd8
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -508754,7 +508754,7 @@ _08124AF8:
 	bl sub_08128A2C
 	ldr r0, _08124B3C @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _08124B0A:
 	ldr r0, _08124B40 @ =gUnk_0203AD10
 	ldr r0, [r0]
@@ -508822,11 +508822,11 @@ _08124B6C:
 	lsls r0, r0, #2
 	adds r0, r0, r2
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	bl sub_08039670
 	ldr r0, _08124BA8 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08124BD6
 	.align 2, 0
 _08124BA0: .4byte gUnk_0203ACC0
@@ -509316,7 +509316,7 @@ sub_08124F44: @ 0x08124F44
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	add sp, #4
 	pop {r1}
 	bx r1
@@ -509721,7 +509721,7 @@ sub_08125258: @ 0x08125258
 	str r1, [sp]
 	movs r1, #0x28
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -509810,7 +509810,7 @@ sub_081252FC: @ 0x081252FC
 	str r1, [sp]
 	movs r1, #0x80
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	str r0, [sp, #0x14]
 	ldrh r1, [r0, #0x12]
 	movs r0, #0x10
@@ -510717,7 +510717,7 @@ sub_08125A4C: @ 0x08125A4C
 	lsls r2, r2, #5
 	str r3, [sp]
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r5, r0, #0
 	ldrh r1, [r5, #0x12]
 	movs r0, #0x10
@@ -511707,7 +511707,7 @@ _081262B0:
 	lsls r1, r1, #2
 	adds r0, r5, r1
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	movs r0, #0
 	str r0, [sp]
 	movs r1, #0xc0
@@ -511799,7 +511799,7 @@ _0812637C:
 _08126382:
 	ldr r0, _08126398 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	movs r0, #0
 	bl sub_0801DA58
 	b _081263B4
@@ -511809,7 +511809,7 @@ _08126398: .4byte gCurGameState
 _0812639C:
 	ldr r0, _081263AC @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	bl sub_08039670
 	b _081263B4
 	.align 2, 0
@@ -512010,7 +512010,7 @@ _081264E0:
 	bne _081264F8
 	ldr r0, _081264F4 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	b _081264FE
 	.align 2, 0
 _081264F4: .4byte gCurGameState
@@ -512111,7 +512111,7 @@ _081265A2:
 	bl sub_08128A2C
 	ldr r0, _081265B8 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	b _081265C2
 	.align 2, 0
 _081265B8: .4byte gCurGameState
@@ -512829,10 +512829,10 @@ _08126B08:
 	lsls r0, r0, #2
 	adds r0, r0, r2
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	ldr r0, _08126B54 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	bl sub_08039670
 _08126B3A:
 	adds r0, r4, #0
@@ -514605,7 +514605,7 @@ sub_081278D4: @ 0x081278D4
 	lsls r2, r2, #5
 	str r3, [sp]
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -516428,7 +516428,7 @@ _081287D0:
 	bl sub_08128A2C
 	ldr r0, _081287F0 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _081287E2:
 	adds r0, r4, #0
 	bl sub_08128074
@@ -516481,10 +516481,10 @@ _0812881C:
 	lsls r0, r0, #2
 	adds r0, r0, r2
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	ldr r0, _08128864 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	bl sub_08039670
 _08128854:
 	pop {r4}
@@ -516714,7 +516714,7 @@ _081289DC:
 _081289FC:
 	ldr r0, _08128A08 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08128A20
 	.align 2, 0
 _08128A08: .4byte gCurGameState
@@ -516727,7 +516727,7 @@ _08128A0C:
 	beq _08128A20
 	ldr r0, _08128A28 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _08128A20:
 	pop {r4, r5}
 	pop {r0}
@@ -516749,7 +516749,7 @@ sub_08128A2C: @ 0x08128A2C
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -516831,7 +516831,7 @@ sub_08128AC4: @ 0x08128AC4
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -516974,7 +516974,7 @@ _08128BDC:
 	movs r0, #0
 	strh r0, [r2, #2]
 	ldr r0, [r4]
-	bl DestroyState
+	bl GameStateDestroy
 _08128BE6:
 	pop {r4}
 	pop {r0}
@@ -516996,7 +516996,7 @@ sub_08128BEC: @ 0x08128BEC
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #4
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -517135,7 +517135,7 @@ _08128CEE:
 	strh r0, [r1, #2]
 	ldr r0, _08128D18 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08128D26
 	.align 2, 0
 _08128D14: .4byte gBldRegs
@@ -517178,7 +517178,7 @@ sub_08128D48: @ 0x08128D48
 	str r1, [sp]
 	movs r1, #0x10
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r3, r0, #0
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -517301,7 +517301,7 @@ sub_08128E28: @ 0x08128E28
 	str r1, [sp]
 	movs r1, #0xc
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r3, r0, #0
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -517474,7 +517474,7 @@ sub_08128F44: @ 0x08128F44
 	lsls r2, r2, #1
 	movs r3, #0
 	str r3, [sp]
-	bl CreateState
+	bl GameStateCreate
 	str r0, [sp, #0x30]
 	ldrh r1, [r0, #0x12]
 	movs r0, #0x10
@@ -520572,7 +520572,7 @@ sub_0812A77C: @ 0x0812A77C
 	ldr r3, _0812A804 @ =sub_0812E588
 	str r3, [sp]
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r1, r0, #0
 	ldrh r0, [r1, #0x12]
 	ands r4, r0
@@ -522100,7 +522100,7 @@ _0812B48C:
 	bne _0812B494
 	b _0812B59E
 _0812B494:
-	bl DestroyState
+	bl GameStateDestroy
 	movs r2, #0
 	mov sb, r2
 	str r2, [r7]
@@ -522150,23 +522150,23 @@ _0812B494:
 	adds r0, r0, r7
 	mov sl, r0
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	movs r1, #0xbc
 	lsls r1, r1, #1
 	adds r1, r1, r7
 	mov r8, r1
 	ldr r0, [r1]
-	bl DestroyState
+	bl GameStateDestroy
 	movs r2, #0x8a
 	lsls r2, r2, #2
 	adds r6, r7, r2
 	ldr r0, [r6]
-	bl DestroyState
+	bl GameStateDestroy
 	movs r0, #0xb6
 	lsls r0, r0, #2
 	adds r5, r7, r0
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 	mov r1, sb
 	mov r2, sl
 	str r1, [r2]
@@ -523061,7 +523061,7 @@ _0812BC1C:
 	ldr r0, _0812BE58 @ =sub_0812BEE0
 	str r0, [r1, #8]
 	ldr r0, [r6]
-	bl DestroyState
+	bl GameStateDestroy
 	str r5, [r6]
 	movs r0, #0x10
 	rsbs r0, r0, #0
@@ -523487,7 +523487,7 @@ _0812BFBA:
 	b _0812C13A
 _0812BFC6:
 	ldr r0, [r4]
-	bl DestroyState
+	bl GameStateDestroy
 	str r6, [r4]
 	movs r7, #0xbe
 	lsls r7, r7, #3
@@ -524619,22 +524619,22 @@ _0812C8F6:
 	adds r0, r5, #0
 	adds r0, #0xcc
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	movs r1, #0xbe
 	lsls r1, r1, #1
 	adds r0, r5, r1
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	movs r2, #0x8b
 	lsls r2, r2, #2
 	adds r0, r5, r2
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	movs r1, #0xb7
 	lsls r1, r1, #2
 	adds r0, r5, r1
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	movs r0, #4
 	movs r1, #1
 	bl sub_08128A2C
@@ -524827,7 +524827,7 @@ _0812CAB0:
 	ldr r0, _0812CBD8 @ =sub_0812A8F0
 	str r0, [r1, #8]
 	ldr r0, [r5, #4]
-	bl DestroyState
+	bl GameStateDestroy
 	str r4, [r5, #4]
 _0812CACE:
 	adds r0, r5, #0
@@ -524984,7 +524984,7 @@ _0812CC08:
 	cmp r4, #0
 	bne _0812CC40
 	ldr r0, [r5, #4]
-	bl DestroyState
+	bl GameStateDestroy
 	str r4, [r5, #4]
 	ldr r0, _0812CD44 @ =gUnk_0203AD10
 	ldr r0, [r0]
@@ -525722,7 +525722,7 @@ sub_0812D1EC: @ 0x0812D1EC
 	str r1, [sp]
 	movs r1, #0x5c
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r7, r0, #0
 	ldrh r1, [r7, #0x12]
 	movs r0, #0x10
@@ -526110,7 +526110,7 @@ sub_0812D4F4: @ 0x0812D4F4
 	ldr r3, _0812D534 @ =nullsub_31
 	str r3, [sp]
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	str r0, [sp, #0x24]
 	ldrh r1, [r0, #0x12]
 	movs r0, #0x10
@@ -526968,7 +526968,7 @@ sub_0812DBB4: @ 0x0812DBB4
 	str r1, [sp]
 	movs r1, #0x2c
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r5, r0, #0
 	ldrh r1, [r5, #0x12]
 	movs r0, #0x10
@@ -528184,7 +528184,7 @@ _0812E548:
 	cmp r1, #0x32
 	ble _0812E57A
 	ldr r0, [r4]
-	bl DestroyState
+	bl GameStateDestroy
 	ldr r0, _0812E584 @ =gUnk_0203AD10
 	ldr r0, [r0]
 	movs r1, #2
@@ -528226,35 +528226,35 @@ _0812E5A2:
 	adds r5, r1, r0
 _0812E5AA:
 	ldr r0, [r5, #0x14]
-	bl DestroyState
+	bl GameStateDestroy
 	movs r4, #0
 	str r4, [r5, #0x14]
 	ldr r0, [r5, #0x18]
-	bl DestroyState
+	bl GameStateDestroy
 	str r4, [r5, #0x18]
 	ldr r0, [r5, #0x1c]
-	bl DestroyState
+	bl GameStateDestroy
 	str r4, [r5, #0x1c]
 	ldr r0, [r5, #0x20]
-	bl DestroyState
+	bl GameStateDestroy
 	str r4, [r5, #0x20]
 	ldr r0, [r5, #0x24]
-	bl DestroyState
+	bl GameStateDestroy
 	str r4, [r5, #0x24]
 	ldr r0, [r5, #0x28]
-	bl DestroyState
+	bl GameStateDestroy
 	str r4, [r5, #0x28]
 	ldr r0, [r5, #0x2c]
-	bl DestroyState
+	bl GameStateDestroy
 	str r4, [r5, #0x2c]
 	ldr r0, [r5, #0x30]
-	bl DestroyState
+	bl GameStateDestroy
 	str r4, [r5, #0x30]
 	ldr r0, [r5, #0x34]
-	bl DestroyState
+	bl GameStateDestroy
 	str r4, [r5, #0x34]
 	ldr r0, [r5, #0x38]
-	bl DestroyState
+	bl GameStateDestroy
 	str r4, [r5, #0x38]
 	pop {r4, r5}
 	pop {r0}
@@ -528556,7 +528556,7 @@ sub_0812E818: @ 0x0812E818
 	str r1, [sp]
 	movs r1, #0x58
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -528811,7 +528811,7 @@ _0812EA34: .4byte 0xFFFFFF00
 _0812EA38:
 	ldr r0, _0812EA48 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _0812EA40:
 	pop {r4}
 	pop {r0}
@@ -528834,7 +528834,7 @@ sub_0812EA4C: @ 0x0812EA4C
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -529126,7 +529126,7 @@ _0812ECA2:
 _0812ECB6:
 	ldr r0, _0812ECC0 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0812ECD4
 	.align 2, 0
 _0812ECC0: .4byte gCurGameState
@@ -529137,7 +529137,7 @@ _0812ECC4:
 	ble _0812ECD4
 	ldr r0, _0812ECDC @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _0812ECD4:
 	pop {r4, r5}
 	pop {r0}
@@ -529236,7 +529236,7 @@ sub_0812ED78: @ 0x0812ED78
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -529485,7 +529485,7 @@ _0812EF64:
 _0812EF88:
 	ldr r0, _0812EF94 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	b _0812EFAA
 	.align 2, 0
 _0812EF94: .4byte gCurGameState
@@ -529497,7 +529497,7 @@ _0812EF98:
 	ble _0812EFAA
 	ldr r0, _0812EFB0 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _0812EFAA:
 	pop {r4}
 	pop {r0}
@@ -529516,7 +529516,7 @@ sub_0812EFB4: @ 0x0812EFB4
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -529558,7 +529558,7 @@ sub_0812EFFC: @ 0x0812EFFC
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r4, r0, #0
 	ldrh r1, [r4, #0x12]
 	movs r0, #0x10
@@ -530729,7 +530729,7 @@ sub_0812F91C: @ 0x0812F91C
 	ldr r3, _0812F9A0 @ =sub_08133118
 	str r3, [sp]
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r1, r0, #0
 	ldrh r0, [r1, #0x12]
 	ands r4, r0
@@ -533484,7 +533484,7 @@ _08131006:
 	cmp r0, r2
 	ble _0813114C
 	ldr r0, [r7]
-	bl DestroyState
+	bl GameStateDestroy
 	movs r0, #0
 	mov sl, r0
 	str r0, [r7]
@@ -533499,7 +533499,7 @@ _08131006:
 	mov r8, r2
 	add r0, r8
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	mov r3, sb
 	ldrb r0, [r3]
 	muls r0, r6, r0
@@ -533507,7 +533507,7 @@ _08131006:
 	adds r5, #0xac
 	adds r0, r5, r0
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	mov r4, sb
 	ldrb r0, [r4]
 	muls r0, r6, r0
@@ -533515,7 +533515,7 @@ _08131006:
 	adds r4, #0xb0
 	adds r0, r4, r0
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	mov r1, sb
 	ldrb r0, [r1]
 	muls r0, r6, r0
@@ -533712,7 +533712,7 @@ _081311DA:
 	str r6, [sp]
 	mov r2, r8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r1, r0, #0
 	str r1, [r7]
 	ldrh r0, [r1, #0x12]
@@ -534000,10 +534000,10 @@ _081314F0:
 	ldr r0, _08131520 @ =sub_0812FA28
 	str r0, [r1, #8]
 	ldr r0, [r4]
-	bl DestroyState
+	bl GameStateDestroy
 	str r5, [r4]
 	ldr r0, [r4, #4]
-	bl DestroyState
+	bl GameStateDestroy
 	str r5, [r4, #4]
 _08131516:
 	pop {r4, r5}
@@ -534043,10 +534043,10 @@ _0813154C:
 	cmp r5, #0
 	bne _0813158C
 	ldr r0, [r4]
-	bl DestroyState
+	bl GameStateDestroy
 	str r5, [r4]
 	ldr r0, [r4, #4]
-	bl DestroyState
+	bl GameStateDestroy
 	str r5, [r4, #4]
 	ldr r0, _08131594 @ =gUnk_0203AD10
 	ldr r0, [r0]
@@ -537604,7 +537604,7 @@ _081330D8:
 	cmp r1, #0x32
 	ble _0813310A
 	ldr r0, [r4]
-	bl DestroyState
+	bl GameStateDestroy
 	ldr r0, _08133114 @ =gUnk_0203AD10
 	ldr r0, [r0]
 	movs r1, #2
@@ -537646,17 +537646,17 @@ _08133132:
 	adds r5, r1, r0
 _0813313A:
 	ldr r0, [r5, #0x10]
-	bl DestroyState
+	bl GameStateDestroy
 	movs r4, #0
 	str r4, [r5, #0x10]
 	ldr r0, [r5, #0x14]
-	bl DestroyState
+	bl GameStateDestroy
 	str r4, [r5, #0x14]
 	ldr r0, [r5, #0x18]
-	bl DestroyState
+	bl GameStateDestroy
 	str r4, [r5, #0x18]
 	ldr r0, [r5, #0x1c]
-	bl DestroyState
+	bl GameStateDestroy
 	str r4, [r5, #0x1c]
 	pop {r4, r5}
 	pop {r0}
@@ -537946,7 +537946,7 @@ sub_08133344: @ 0x08133344
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -538147,7 +538147,7 @@ sub_081334DC: @ 0x081334DC
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	mov r8, r0
 	ldrh r1, [r0, #0x12]
 	movs r0, #0x10
@@ -538541,7 +538541,7 @@ sub_08133804: @ 0x08133804
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -538740,7 +538740,7 @@ sub_0813399C: @ 0x0813399C
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -538971,7 +538971,7 @@ sub_08133B74: @ 0x08133B74
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -539193,7 +539193,7 @@ sub_08133D44: @ 0x08133D44
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	mov r8, r0
 	ldrh r1, [r0, #0x12]
 	movs r0, #0x10
@@ -539402,7 +539402,7 @@ sub_08133EEC: @ 0x08133EEC
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -539752,7 +539752,7 @@ sub_081341B0: @ 0x081341B0
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -539993,7 +539993,7 @@ _08134394:
 _081343BE:
 	ldr r0, _081343C8 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	b _081343E0
 	.align 2, 0
 _081343C8: .4byte gCurGameState
@@ -540006,7 +540006,7 @@ _081343CC:
 	beq _081343E0
 	ldr r0, _081343E8 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _081343E0:
 	pop {r4}
 	pop {r0}
@@ -540025,7 +540025,7 @@ sub_081343EC: @ 0x081343EC
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -540220,7 +540220,7 @@ sub_0813457C: @ 0x0813457C
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	mov r8, r0
 	ldrh r1, [r0, #0x12]
 	movs r0, #0x10
@@ -540482,7 +540482,7 @@ sub_08134788: @ 0x08134788
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r3, r0, #0
 	ldrh r1, [r3, #0x12]
 	movs r0, #0x10
@@ -540529,7 +540529,7 @@ sub_081347D8: @ 0x081347D8
 	str r1, [sp]
 	movs r1, #0xc
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -540689,7 +540689,7 @@ _081348DC:
 	bl sub_08133B74
 	ldr r0, _0813492C @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	pop {r4}
 	pop {r0}
 	bx r0
@@ -541071,7 +541071,7 @@ _08134C12:
 	ldr r0, [r5]
 	cmp r0, #0
 	beq _08134C2A
-	bl DestroyState
+	bl GameStateDestroy
 	str r6, [r5]
 _08134C2A:
 	adds r0, r4, #0
@@ -541256,7 +541256,7 @@ sub_08134D64: @ 0x08134D64
 	ldr r3, _08134DE8 @ =nullsub_128
 	str r3, [sp]
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r1, r0, #0
 	ldrh r0, [r1, #0x12]
 	ands r4, r0
@@ -544379,7 +544379,7 @@ _08136700:
 	ldr r0, [r4]
 	cmp r0, #0
 	beq _08136714
-	bl DestroyState
+	bl GameStateDestroy
 	movs r0, #0
 	str r0, [r4]
 _08136714:
@@ -545023,10 +545023,10 @@ _08136C0C:
 	cmp r5, #0
 	bne _08136C4A
 	ldr r0, [r4]
-	bl DestroyState
+	bl GameStateDestroy
 	str r5, [r4]
 	ldr r0, [r4, #0xc]
-	bl DestroyState
+	bl GameStateDestroy
 	str r5, [r4, #0xc]
 	ldr r0, _08136C50 @ =gUnk_0203AD10
 	ldr r0, [r0]
@@ -545416,7 +545416,7 @@ _08136F1C:
 	orrs r0, r2
 	strh r0, [r1]
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 _08136F2E:
 	ldrb r0, [r4, #4]
 	adds r0, #1
@@ -545448,7 +545448,7 @@ sub_08136F3C: @ 0x08136F3C
 	str r1, [sp]
 	movs r1, #0x58
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -545776,7 +545776,7 @@ _081371D2:
 	strh r0, [r1]
 	ldr r0, _08137200 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _081371F8:
 	pop {r4}
 	pop {r0}
@@ -546003,7 +546003,7 @@ _08137330:
 	strh r0, [r4, #4]
 	strh r0, [r4, #6]
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 _08137394:
 	pop {r4, r5, r6}
 	pop {r0}
@@ -546064,7 +546064,7 @@ _081373D4:
 	strh r4, [r3, #8]
 	strh r4, [r3, #0xa]
 	ldr r0, [r5]
-	bl DestroyState
+	bl GameStateDestroy
 _0813740C:
 	pop {r4, r5}
 	pop {r0}
@@ -546211,7 +546211,7 @@ _08137510:
 	ldr r0, _08137548 @ =sub_08134E54
 	str r0, [r1, #8]
 	ldr r0, [r4]
-	bl DestroyState
+	bl GameStateDestroy
 	str r5, [r4]
 _0813752E:
 	movs r1, #0xf0
@@ -546262,7 +546262,7 @@ _08137578:
 	cmp r1, #0x32
 	ble _081375AA
 	ldr r0, [r4]
-	bl DestroyState
+	bl GameStateDestroy
 	ldr r0, _081375B4 @ =gUnk_0203AD10
 	ldr r0, [r0]
 	movs r1, #2
@@ -546383,7 +546383,7 @@ sub_08137668: @ 0x08137668
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -546471,7 +546471,7 @@ _08137710:
 	ands r0, r1
 	strh r0, [r2]
 	ldr r0, [r4]
-	bl DestroyState
+	bl GameStateDestroy
 _0813772E:
 	pop {r4}
 	pop {r0}
@@ -546492,7 +546492,7 @@ sub_0813773C: @ 0x0813773C
 	str r1, [sp]
 	movs r1, #8
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -546574,7 +546574,7 @@ sub_081377D4: @ 0x081377D4
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -546660,7 +546660,7 @@ sub_08137874: @ 0x08137874
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -546714,7 +546714,7 @@ sub_081378D4: @ 0x081378D4
 	str r1, [sp]
 	movs r1, #0x58
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -546966,7 +546966,7 @@ _08137AC8:
 _08137AE6:
 	ldr r0, _08137AF4 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _08137AEE:
 	pop {r4}
 	pop {r0}
@@ -546988,7 +546988,7 @@ sub_08137AF8: @ 0x08137AF8
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -547188,7 +547188,7 @@ sub_08137C98: @ 0x08137C98
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -547384,7 +547384,7 @@ sub_08137E24: @ 0x08137E24
 	str r1, [sp]
 	movs r1, #0x5c
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -547689,7 +547689,7 @@ _0813809C:
 	beq _081380B4
 	ldr r0, _081380BC @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 _081380B4:
 	pop {r4, r5}
 	pop {r0}
@@ -547715,7 +547715,7 @@ sub_081380C0: @ 0x081380C0
 	str r1, [sp]
 	movs r1, #0x58
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	mov r8, r0
 	ldrh r1, [r0, #0x12]
 	movs r0, #0x10
@@ -547943,7 +547943,7 @@ sub_081382A0: @ 0x081382A0
 	str r1, [sp]
 	movs r1, #0x54
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -548228,7 +548228,7 @@ _081384DE:
 	bne _0813850C
 	ldr r0, _08138508 @ =gCurGameState
 	ldr r0, [r0]
-	bl DestroyState
+	bl GameStateDestroy
 	b _08138512
 	.align 2, 0
 _08138508: .4byte gCurGameState
@@ -548273,7 +548273,7 @@ _08138544:
 	cmp r0, #0
 	beq _08138558
 	ldr r0, [r2]
-	bl DestroyState
+	bl GameStateDestroy
 	b _081385C6
 _08138558:
 	movs r0, #2
@@ -548295,7 +548295,7 @@ _08138558:
 	movs r2, #0x80
 	lsls r2, r2, #1
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -548353,7 +548353,7 @@ sub_081385DC: @ 0x081385DC
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
@@ -548396,7 +548396,7 @@ sub_0813862C: @ 0x0813862C
 	str r1, [sp]
 	movs r1, #4
 	movs r3, #0
-	bl CreateState
+	bl GameStateCreate
 	adds r2, r0, #0
 	ldrh r1, [r2, #0x12]
 	movs r0, #0x10
