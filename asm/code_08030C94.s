@@ -4897,7 +4897,7 @@ sub_08033234: @ 0x08033234
 	ldr r1, _08033298 @ =0xFFFFFBFF
 	ands r0, r1
 	str r0, [r2]
-	bl sub_08149CE4
+	bl CreateTitleScreen
 	pop {r0}
 	bx r0
 	.align 2, 0
