@@ -1,18 +1,18 @@
 #include "global.h"
 #include "functions.h"
-#include "game_state.h"
+#include "task.h"
 #include "gba/m4a.h"
 
 static void nullsub_143(void);
 static void nullsub_144(void);
 static void nullsub_145(void);
 static void sub_08152E40(struct Unk_03003A20* arg0);
-static struct GameState* sub_08152F88(void);
+static struct Task* sub_08152F88(void);
 
-u32 GameStateInit(void) {
-    struct GameState *r2, *r4;
-    struct GameState **i, **r1;
-    gCurGameState = NULL;
+u32 TaskInit(void) {
+    struct Task *r2, *r4;
+    struct Task **i, **r1;
+    gCurTask = NULL;
     gUnk_03002EBC = NULL;
     gUnk_03002E7C = 0;
     gUnk_03002E98 = NULL;
@@ -43,8 +43,8 @@ u32 GameStateInit(void) {
         return 0;
     }
 
-    ((struct GameState*)(r4->unk4 + IWRAM_START))->unk2 = (u32)r4;
-    r4 = (struct GameState*)(r4->unk4 + IWRAM_START);
+    ((struct Task*)(r4->unk4 + IWRAM_START))->unk2 = (u32)r4;
+    r4 = (struct Task*)(r4->unk4 + IWRAM_START);
     r4->unk8 = nullsub_144;
     r4->unk10 = 0xffff;
     r4->unk12 = 0;
@@ -59,19 +59,19 @@ u32 GameStateInit(void) {
     return 1;
 }
 
-struct GameState* GameStateCreate(GameStateMain arg0, u16 arg1, u16 arg2, u16 arg3, GameStateDestructor arg4) {
-    struct GameState* r3;
-    struct GameState* r4;
+struct Task* TaskCreate(TaskMain arg0, u16 arg1, u16 arg2, u16 arg3, TaskDestructor arg4) {
+    struct Task* r3;
+    struct Task* r4;
     u16 i;
-    struct GameState* r1;
-    struct GameState** r3_2;
+    struct Task* r1;
+    struct Task** r3_2;
 
     do ; while (0);
     r4 = NULL;
     r3 = NULL;
 
     if (gUnk_03002E7C <= 0x7f) {
-        struct GameState* r1 = gUnk_03002560[gUnk_03002E7C++];
+        struct Task* r1 = gUnk_03002560[gUnk_03002E7C++];
         r4 = r1;
     }
 
@@ -113,13 +113,13 @@ struct GameState* GameStateCreate(GameStateMain arg0, u16 arg1, u16 arg2, u16 ar
         }
     }
 
-    r4->unk0 = (uintptr_t)gCurGameState;
+    r4->unk0 = (uintptr_t)gCurTask;
     r3 = gUnk_03002560[0];
     i = r3->unk4;
 
     while ((i + IWRAM_START) != IWRAM_START) {
-        if (((struct GameState*)(i + IWRAM_START))->unk10 > arg2) {
-            ((struct GameState*)(i + IWRAM_START))->unk2 = (uintptr_t)r4;
+        if (((struct Task*)(i + IWRAM_START))->unk10 > arg2) {
+            ((struct Task*)(i + IWRAM_START))->unk2 = (uintptr_t)r4;
             r4->unk4 = r3->unk4;
             r4->unk2 = (uintptr_t)r3;
             r3->unk4 = (uintptr_t)r4;
@@ -128,13 +128,13 @@ struct GameState* GameStateCreate(GameStateMain arg0, u16 arg1, u16 arg2, u16 ar
             }
             break;
         }
-        r3 = (struct GameState*)(i + IWRAM_START);
-        i = ((struct GameState*)(i + IWRAM_START))->unk4;
+        r3 = (struct Task*)(i + IWRAM_START);
+        i = ((struct Task*)(i + IWRAM_START))->unk4;
     }
     return r4;
 }
 
-void GameStateDestroy(struct GameState* arg0) {
+void TaskDestroy(struct Task* arg0) {
     u32 r0, r1;
     if (!(arg0->unk12 & 2)) {
         r1 = arg0->unk2 + IWRAM_START;
@@ -146,17 +146,17 @@ void GameStateDestroy(struct GameState* arg0) {
                 }
 
                 if (arg0 == gUnk_03002EBC) {
-                    gUnk_03002EBC = (struct GameState*)(arg0->unk4 + IWRAM_START);
+                    gUnk_03002EBC = (struct Task*)(arg0->unk4 + IWRAM_START);
                 }
 
                 if (arg0 == gUnk_03002E98) {
-                    gUnk_03002E98 = (struct GameState*)(arg0->unk4 + IWRAM_START);
+                    gUnk_03002E98 = (struct Task*)(arg0->unk4 + IWRAM_START);
                 }
 
                 r1 = arg0->unk2 + IWRAM_START;
                 r0 = arg0->unk4 + IWRAM_START;
-                ((struct GameState*)r1)->unk4 = r0;
-                ((struct GameState*)r0)->unk2 = r1;
+                ((struct Task*)r1)->unk4 = r0;
+                ((struct Task*)r0)->unk2 = r1;
 
                 if (arg0->unk6 != 0) {
                     if (arg0->unk12 & 0x10) {
@@ -179,17 +179,17 @@ void GameStateDestroy(struct GameState* arg0) {
     }
 }
 
-void GameStateExecute(void) {
-    gCurGameState = gUnk_03002560[0];
-    if (!(gUnk_03002440 & 0x800) && (gUnk_03002560[0] != (struct GameState*)IWRAM_START)) {
-        while (gCurGameState != (struct GameState*)IWRAM_START) {
-            gUnk_03002EBC = (struct GameState*)(IWRAM_START + gCurGameState->unk4);
+void TaskExecute(void) {
+    gCurTask = gUnk_03002560[0];
+    if (!(gUnk_03002440 & 0x800) && (gUnk_03002560[0] != (struct Task*)IWRAM_START)) {
+        while (gCurTask != (struct Task*)IWRAM_START) {
+            gUnk_03002EBC = (struct Task*)(IWRAM_START + gCurTask->unk4);
 
-            if (!(gCurGameState->unk12 & 1)) {
-                gCurGameState->unk8();
+            if (!(gCurTask->unk12 & 1)) {
+                gCurTask->unk8();
             }
 
-            gCurGameState = gUnk_03002EBC;
+            gCurTask = gUnk_03002EBC;
             if ((gUnk_030068D4 != 0)) {
                 if (gUnk_03002558 == 1) {
                     m4aSoundMain();
@@ -198,22 +198,22 @@ void GameStateExecute(void) {
             }
         }
     }
-    else if (gUnk_03002560[0] != (struct GameState*)IWRAM_START) {
-        while (gCurGameState != (struct GameState*)IWRAM_START) {
-            gUnk_03002EBC = (struct GameState*)(IWRAM_START + gCurGameState->unk4);
+    else if (gUnk_03002560[0] != (struct Task*)IWRAM_START) {
+        while (gCurTask != (struct Task*)IWRAM_START) {
+            gUnk_03002EBC = (struct Task*)(IWRAM_START + gCurTask->unk4);
 
-            if ((gCurGameState->unk12 & 5) == 4) {
-                gCurGameState->unk8();
+            if ((gCurTask->unk12 & 5) == 4) {
+                gCurTask->unk8();
             }
 
-            gCurGameState = gUnk_03002EBC;
+            gCurTask = gUnk_03002EBC;
             if (gUnk_030068D4 != 0) {
                 m4aSoundMain();
                 gUnk_030068D4 = 0;
             }
         }
     }
-    gCurGameState = NULL;
+    gCurTask = NULL;
     gUnk_03002EBC = NULL;
 }
 
@@ -337,7 +337,7 @@ static void sub_08152EBC(void) {
     }
 }
 
-static struct GameState* sub_08152F88(void) {
+static struct Task* sub_08152F88(void) {
     if (gUnk_03002E7C > 0x7f) {
         return NULL;
     }
@@ -347,7 +347,7 @@ static struct GameState* sub_08152F88(void) {
 }
 
 void sub_08152FB0(u16 arg0, u16 arg1) {
-    struct GameState* r2;
+    struct Task* r2;
     u32 r0;
     r2 = gUnk_03002560[0];
     r0 = (u16)r2;
@@ -358,13 +358,13 @@ void sub_08152FB0(u16 arg0, u16 arg1) {
         if (r2->unk10 >= arg0) {
             arg0 = 0;
             while (r2->unk10 < arg1) {
-                gUnk_03002E98 = (struct GameState*)(r2->unk4 + (IWRAM_START));
+                gUnk_03002E98 = (struct Task*)(r2->unk4 + (IWRAM_START));
                 if (r2 != gUnk_03002560[0] && r2 != gUnk_03002560[1]) {
-                    GameStateDestroy(r2);
+                    TaskDestroy(r2);
                 }
                 r2 = gUnk_03002E98;
                 
-                if (r2 == (struct GameState*)(IWRAM_START)) {
+                if (r2 == (struct Task*)(IWRAM_START)) {
                     break;
                 }
                 ++r2; --r2;
@@ -374,7 +374,7 @@ void sub_08152FB0(u16 arg0, u16 arg1) {
             return;
         }
         r0 = r2->unk4;
-        r2 = (struct GameState*)(r0 + IWRAM_START);
+        r2 = (struct Task*)(r0 + IWRAM_START);
     }
     gUnk_03002E98 = NULL;
 }
