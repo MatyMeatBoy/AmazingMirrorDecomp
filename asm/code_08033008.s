@@ -21579,7 +21579,7 @@ _0803D4CE:
 _0803D4D8:
 	cmp r6, #0
 	beq _0803D528
-	ldr r2, _0803D500 @ =gUnk_030068D8
+	ldr r2, _0803D500 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0803D504 @ =0x00196225
 	muls r0, r1, r0
@@ -21595,7 +21595,7 @@ _0803D4D8:
 	.align 2, 0
 _0803D4F8: .4byte gUnk_0203AD44
 _0803D4FC: .4byte gUnk_02020EE0
-_0803D500: .4byte gUnk_030068D8
+_0803D500: .4byte gRngVal
 _0803D504: .4byte 0x00196225
 _0803D508: .4byte 0x3C6EF35F
 _0803D50C:
@@ -21619,7 +21619,7 @@ _0803D528:
 	ldrb r1, [r0]
 	ldr r3, _0803D588 @ =gUnk_02020EE0
 	mov r8, r3
-	ldr r7, _0803D58C @ =gUnk_030068D8
+	ldr r7, _0803D58C @ =gRngVal
 	mov ip, r7
 	cmp r1, #0
 	beq _0803D56A
@@ -21665,7 +21665,7 @@ _0803D56A:
 	.align 2, 0
 _0803D584: .4byte gUnk_0203AD44
 _0803D588: .4byte gUnk_02020EE0
-_0803D58C: .4byte gUnk_030068D8
+_0803D58C: .4byte gRngVal
 _0803D590: .4byte 0x00196225
 _0803D594: .4byte 0x3C6EF35F
 _0803D598:
@@ -48303,7 +48303,7 @@ sub_0804A328: @ 0x0804A328
 	strh r0, [r1]
 	adds r0, r4, #0
 	bl sub_0808E2EC
-	ldr r2, _0804A424 @ =gUnk_030068D8
+	ldr r2, _0804A424 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0804A428 @ =0x00196225
 	muls r0, r1, r0
@@ -48374,7 +48374,7 @@ _0804A416:
 	b _0804A4B0
 	.align 2, 0
 _0804A420: .4byte sub_0804CAF0
-_0804A424: .4byte gUnk_030068D8
+_0804A424: .4byte gRngVal
 _0804A428: .4byte 0x00196225
 _0804A42C: .4byte 0x3C6EF35F
 _0804A430: .4byte gUnk_02020EE0
@@ -49311,7 +49311,7 @@ _0804ABAA:
 	strh r0, [r1]
 	ldr r0, _0804AC38 @ =sub_0804ACFC
 	str r0, [r6, #0x78]
-	ldr r2, _0804AC3C @ =gUnk_030068D8
+	ldr r2, _0804AC3C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0804AC40 @ =0x00196225
 	muls r0, r1, r0
@@ -49380,7 +49380,7 @@ _0804AC30:
 	b _0804ACC4
 	.align 2, 0
 _0804AC38: .4byte sub_0804ACFC
-_0804AC3C: .4byte gUnk_030068D8
+_0804AC3C: .4byte gRngVal
 _0804AC40: .4byte 0x00196225
 _0804AC44: .4byte 0x3C6EF35F
 _0804AC48: .4byte gUnk_02020EE0
@@ -51961,7 +51961,7 @@ _0804C0D8:
 	beq _0804C144
 	ldr r1, _0804C130 @ =gUnk_0834C394
 	mov sl, r1
-	ldr r2, _0804C134 @ =gUnk_030068D8
+	ldr r2, _0804C134 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0804C138 @ =0x00196225
 	muls r0, r1, r0
@@ -52004,14 +52004,14 @@ _0804C12A:
 	b _0804C194
 	.align 2, 0
 _0804C130: .4byte gUnk_0834C394
-_0804C134: .4byte gUnk_030068D8
+_0804C134: .4byte gRngVal
 _0804C138: .4byte 0x00196225
 _0804C13C: .4byte 0x3C6EF35F
 _0804C140: .4byte 0x00005555
 _0804C144:
 	ldr r2, _0804C1B4 @ =gUnk_0834C394
 	mov sl, r2
-	ldr r2, _0804C1B8 @ =gUnk_030068D8
+	ldr r2, _0804C1B8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0804C1BC @ =0x00196225
 	muls r0, r1, r0
@@ -52070,7 +52070,7 @@ _0804C194:
 	b _0804C2A6
 	.align 2, 0
 _0804C1B4: .4byte gUnk_0834C394
-_0804C1B8: .4byte gUnk_030068D8
+_0804C1B8: .4byte gRngVal
 _0804C1BC: .4byte 0x00196225
 _0804C1C0: .4byte 0x3C6EF35F
 _0804C1C4: .4byte 0x00005555
@@ -54911,7 +54911,7 @@ _0804D7B6:
 	movs r0, #2
 	adds r1, r4, #0
 	bl sub_0806FE64
-	ldr r2, _0804D870 @ =gUnk_030068D8
+	ldr r2, _0804D870 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0804D874 @ =0x00196225
 	muls r0, r1, r0
@@ -54986,7 +54986,7 @@ _0804D860: .4byte gUnk_08D60FA4
 _0804D864: .4byte gSongTable
 _0804D868: .4byte 0x0000040C
 _0804D86C: .4byte gUnk_0203AD10
-_0804D870: .4byte gUnk_030068D8
+_0804D870: .4byte gRngVal
 _0804D874: .4byte 0x00196225
 _0804D878: .4byte 0x3C6EF35F
 _0804D87C:
@@ -55674,7 +55674,7 @@ _0804DDF0:
 	movs r1, #0x1c
 	movs r2, #0x20
 	bl sub_08088640
-	ldr r2, _0804DE7C @ =gUnk_030068D8
+	ldr r2, _0804DE7C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0804DE80 @ =0x00196225
 	muls r0, r1, r0
@@ -55742,7 +55742,7 @@ _0804DE74:
 	bl m4aSongNumStart
 	b _0804DF04
 	.align 2, 0
-_0804DE7C: .4byte gUnk_030068D8
+_0804DE7C: .4byte gRngVal
 _0804DE80: .4byte 0x00196225
 _0804DE84: .4byte 0x3C6EF35F
 _0804DE88: .4byte gUnk_02020EE0
@@ -57416,7 +57416,7 @@ _0804EB72:
 	movs r1, #0x1c
 	movs r2, #0x20
 	bl sub_08088640
-	ldr r2, _0804EC1C @ =gUnk_030068D8
+	ldr r2, _0804EC1C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0804EC20 @ =0x00196225
 	muls r0, r1, r0
@@ -57491,7 +57491,7 @@ _0804EC0C: .4byte gUnk_08D60FA4
 _0804EC10: .4byte gSongTable
 _0804EC14: .4byte 0x0000040C
 _0804EC18: .4byte gUnk_0203AD10
-_0804EC1C: .4byte gUnk_030068D8
+_0804EC1C: .4byte gRngVal
 _0804EC20: .4byte 0x00196225
 _0804EC24: .4byte 0x3C6EF35F
 _0804EC28:
@@ -57885,7 +57885,7 @@ _0804EF24:
 	movs r1, #0x1c
 	movs r2, #0x20
 	bl sub_08088640
-	ldr r2, _0804EFC8 @ =gUnk_030068D8
+	ldr r2, _0804EFC8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0804EFCC @ =0x00196225
 	muls r0, r1, r0
@@ -57958,7 +57958,7 @@ _0804EFB8: .4byte gUnk_08D60FA4
 _0804EFBC: .4byte gSongTable
 _0804EFC0: .4byte 0x0000040C
 _0804EFC4: .4byte gUnk_0203AD10
-_0804EFC8: .4byte gUnk_030068D8
+_0804EFC8: .4byte gRngVal
 _0804EFCC: .4byte 0x00196225
 _0804EFD0: .4byte 0x3C6EF35F
 _0804EFD4:
@@ -58780,7 +58780,7 @@ _0804F5F6:
 	beq _0804F618
 	b _0804F754
 _0804F618:
-	ldr r2, _0804F6C0 @ =gUnk_030068D8
+	ldr r2, _0804F6C0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0804F6C4 @ =0x00196225
 	muls r0, r1, r0
@@ -58860,7 +58860,7 @@ _0804F6B0: .4byte gUnk_08D60FA4
 _0804F6B4: .4byte gSongTable
 _0804F6B8: .4byte 0x0000040C
 _0804F6BC: .4byte gUnk_0203AD10
-_0804F6C0: .4byte gUnk_030068D8
+_0804F6C0: .4byte gRngVal
 _0804F6C4: .4byte 0x00196225
 _0804F6C8: .4byte 0x3C6EF35F
 _0804F6CC:
@@ -80775,7 +80775,7 @@ _0805A28C:
 	bne _0805A292
 	b _0805A3A4
 _0805A292:
-	ldr r2, _0805A318 @ =gUnk_030068D8
+	ldr r2, _0805A318 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0805A31C @ =0x00196225
 	muls r0, r1, r0
@@ -80845,7 +80845,7 @@ _0805A310:
 	bl m4aSongNumStart
 	b _0805A3A4
 	.align 2, 0
-_0805A318: .4byte gUnk_030068D8
+_0805A318: .4byte gRngVal
 _0805A31C: .4byte 0x00196225
 _0805A320: .4byte 0x3C6EF35F
 _0805A324: .4byte gUnk_02020EE0
@@ -80921,7 +80921,7 @@ _0805A3A4:
 	bne _0805A3B6
 	b _0805A4C8
 _0805A3B6:
-	ldr r2, _0805A450 @ =gUnk_030068D8
+	ldr r2, _0805A450 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0805A454 @ =0x00196225
 	muls r0, r1, r0
@@ -80996,7 +80996,7 @@ _0805A440: .4byte gUnk_0203AD3C
 _0805A444: .4byte gUnk_08D60FA4
 _0805A448: .4byte gSongTable
 _0805A44C: .4byte gUnk_0203AD10
-_0805A450: .4byte gUnk_030068D8
+_0805A450: .4byte gRngVal
 _0805A454: .4byte 0x00196225
 _0805A458: .4byte 0x3C6EF35F
 _0805A45C:
@@ -96645,7 +96645,7 @@ _08061BA0: @ jump table
 	.4byte _08061CCC @ case 7
 	.4byte _08061D34 @ case 8
 _08061BC4:
-	ldr r0, _08061C14 @ =gUnk_030068D8
+	ldr r0, _08061C14 @ =gRngVal
 	mov sb, r0
 	ldr r0, [r0]
 	ldr r6, _08061C18 @ =0x00196225
@@ -96685,11 +96685,11 @@ _08061BC4:
 	ands r0, r4
 	b _08061D1A
 	.align 2, 0
-_08061C14: .4byte gUnk_030068D8
+_08061C14: .4byte gRngVal
 _08061C18: .4byte 0x00196225
 _08061C1C: .4byte 0x3C6EF35F
 _08061C20:
-	ldr r0, _08061C68 @ =gUnk_030068D8
+	ldr r0, _08061C68 @ =gRngVal
 	mov r8, r0
 	ldr r0, [r0]
 	ldr r6, _08061C6C @ =0x00196225
@@ -96726,11 +96726,11 @@ _08061C20:
 	ands r0, r4
 	b _08061D1A
 	.align 2, 0
-_08061C68: .4byte gUnk_030068D8
+_08061C68: .4byte gRngVal
 _08061C6C: .4byte 0x00196225
 _08061C70: .4byte 0x3C6EF35F
 _08061C74:
-	ldr r0, _08061CC0 @ =gUnk_030068D8
+	ldr r0, _08061CC0 @ =gRngVal
 	mov r8, r0
 	ldr r0, [r0]
 	ldr r6, _08061CC4 @ =0x00196225
@@ -96769,11 +96769,11 @@ _08061C74:
 	subs r0, #0xa0
 	b _08061D16
 	.align 2, 0
-_08061CC0: .4byte gUnk_030068D8
+_08061CC0: .4byte gRngVal
 _08061CC4: .4byte 0x00196225
 _08061CC8: .4byte 0x3C6EF35F
 _08061CCC:
-	ldr r0, _08061D24 @ =gUnk_030068D8
+	ldr r0, _08061D24 @ =gRngVal
 	mov r8, r0
 	ldr r0, [r0]
 	ldr r4, _08061D28 @ =0x00196225
@@ -96819,12 +96819,12 @@ _08061D1A:
 	bl sub_08098E54
 	b _08061D8E
 	.align 2, 0
-_08061D24: .4byte gUnk_030068D8
+_08061D24: .4byte gRngVal
 _08061D28: .4byte 0x00196225
 _08061D2C: .4byte 0x3C6EF35F
 _08061D30: .4byte 0xFFFFFF00
 _08061D34:
-	ldr r1, _08061DB4 @ =gUnk_030068D8
+	ldr r1, _08061DB4 @ =gRngVal
 	mov r8, r1
 	ldr r0, [r1]
 	ldr r4, _08061DB8 @ =0x00196225
@@ -96888,7 +96888,7 @@ _08061D8E:
 	bl sub_080641FC
 	b _08061E90
 	.align 2, 0
-_08061DB4: .4byte gUnk_030068D8
+_08061DB4: .4byte gRngVal
 _08061DB8: .4byte 0x00196225
 _08061DBC: .4byte 0x3C6EF35F
 _08061DC0: .4byte 0x00000103
@@ -111195,7 +111195,7 @@ _08068A1A:
 	cmp r0, #0
 	beq _08068A80
 	ldr r3, _08068A70 @ =gUnk_0834C49C
-	ldr r2, _08068A74 @ =gUnk_030068D8
+	ldr r2, _08068A74 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08068A78 @ =0x00196225
 	muls r0, r1, r0
@@ -111216,12 +111216,12 @@ _08068A64: .4byte 0x000002B6
 _08068A68: .4byte sub_0806A774
 _08068A6C: .4byte gUnk_0203AD10
 _08068A70: .4byte gUnk_0834C49C
-_08068A74: .4byte gUnk_030068D8
+_08068A74: .4byte gRngVal
 _08068A78: .4byte 0x00196225
 _08068A7C: .4byte 0x3C6EF35F
 _08068A80:
 	ldr r3, _08068AA8 @ =gUnk_0834C49C
-	ldr r2, _08068AAC @ =gUnk_030068D8
+	ldr r2, _08068AAC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08068AB0 @ =0x00196225
 	muls r0, r1, r0
@@ -111241,7 +111241,7 @@ _08068AA0:
 	bx r0
 	.align 2, 0
 _08068AA8: .4byte gUnk_0834C49C
-_08068AAC: .4byte gUnk_030068D8
+_08068AAC: .4byte gRngVal
 _08068AB0: .4byte 0x00196225
 _08068AB4: .4byte 0x3C6EF35F
 
@@ -111284,7 +111284,7 @@ _08068AF8:
 _08068AFE:
 	adds r0, r0, r1
 	str r0, [r2, #0x34]
-	ldr r2, _08068B98 @ =gUnk_030068D8
+	ldr r2, _08068B98 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08068B9C @ =0x00196225
 	muls r0, r1, r0
@@ -111360,7 +111360,7 @@ _08068B8E:
 	bl m4aSongNumStart
 	b _08068BE6
 	.align 2, 0
-_08068B98: .4byte gUnk_030068D8
+_08068B98: .4byte gRngVal
 _08068B9C: .4byte 0x00196225
 _08068BA0: .4byte 0x3C6EF35F
 _08068BA4: .4byte gUnk_0834C490
@@ -111515,7 +111515,7 @@ sub_08068CA4: @ 0x08068CA4
 _08068CE8:
 	adds r0, r5, #0
 	bl sub_0806F260
-	ldr r4, _08068DD0 @ =gUnk_030068D8
+	ldr r4, _08068DD0 @ =gRngVal
 	ldr r1, [r4]
 	ldr r0, _08068DD4 @ =0x00196225
 	muls r0, r1, r0
@@ -111625,7 +111625,7 @@ _08068DC0: .4byte 0xFFFFFEFF
 _08068DC4: .4byte 0xFFFFFDFF
 _08068DC8: .4byte 0x00000103
 _08068DCC: .4byte gUnk_0203AD3C
-_08068DD0: .4byte gUnk_030068D8
+_08068DD0: .4byte gRngVal
 _08068DD4: .4byte 0x00196225
 _08068DD8: .4byte 0x3C6EF35F
 _08068DDC: .4byte gUnk_0203AD44
@@ -130564,7 +130564,7 @@ _08071EA0:
 	movs r1, #0
 	movs r3, #1
 	bl sub_0808AE30
-	ldr r4, _08071F38 @ =gUnk_030068D8
+	ldr r4, _08071F38 @ =gRngVal
 	ldr r1, [r4]
 	ldr r6, _08071F3C @ =0x00196225
 	adds r3, r1, #0
@@ -130628,7 +130628,7 @@ _08071F0A:
 	b _08071F52
 	.align 2, 0
 _08071F34: .4byte 0x000002B1
-_08071F38: .4byte gUnk_030068D8
+_08071F38: .4byte gRngVal
 _08071F3C: .4byte 0x00196225
 _08071F40: .4byte 0x3C6EF35F
 _08071F44: .4byte 0x0000FFC0
@@ -132972,7 +132972,7 @@ sub_080730E0: @ 0x080730E0
 	mov sl, r0
 	mov r1, sl
 	strh r1, [r4, #4]
-	ldr r0, _080731A0 @ =gUnk_030068D8
+	ldr r0, _080731A0 @ =gRngVal
 	mov ip, r0
 	ldr r0, [r0]
 	ldr r7, _080731A4 @ =0x00196225
@@ -133022,7 +133022,7 @@ sub_080730E0: @ 0x080730E0
 	b _080731D8
 	.align 2, 0
 _0807319C: .4byte 0x0000FFFE
-_080731A0: .4byte gUnk_030068D8
+_080731A0: .4byte gRngVal
 _080731A4: .4byte 0x00196225
 _080731A8: .4byte 0x3C6EF35F
 _080731AC:
@@ -133105,7 +133105,7 @@ sub_080731EC: @ 0x080731EC
 	ands r1, r2
 	cmp r1, #0
 	beq _08073298
-	ldr r5, _0807328C @ =gUnk_030068D8
+	ldr r5, _0807328C @ =gRngVal
 	ldr r0, [r5]
 	ldr r4, _08073290 @ =0x00196225
 	adds r2, r0, #0
@@ -133140,11 +133140,11 @@ sub_080731EC: @ 0x080731EC
 	.align 2, 0
 _08073284: .4byte 0x0000FFFE
 _08073288: .4byte 0x0000FFF8
-_0807328C: .4byte gUnk_030068D8
+_0807328C: .4byte gRngVal
 _08073290: .4byte 0x00196225
 _08073294: .4byte 0x3C6EF35F
 _08073298:
-	ldr r5, _080732D8 @ =gUnk_030068D8
+	ldr r5, _080732D8 @ =gRngVal
 	ldr r0, [r5]
 	ldr r4, _080732DC @ =0x00196225
 	adds r2, r0, #0
@@ -133178,7 +133178,7 @@ _080732CA:
 	pop {r1}
 	bx r1
 	.align 2, 0
-_080732D8: .4byte gUnk_030068D8
+_080732D8: .4byte gRngVal
 _080732DC: .4byte 0x00196225
 _080732E0: .4byte 0x3C6EF35F
 
@@ -133228,7 +133228,7 @@ sub_080732E4: @ 0x080732E4
 	ands r2, r3
 	cmp r2, #0
 	beq _0807338C
-	ldr r5, _08073380 @ =gUnk_030068D8
+	ldr r5, _08073380 @ =gRngVal
 	ldr r0, [r5]
 	ldr r4, _08073384 @ =0x00196225
 	adds r2, r0, #0
@@ -133262,11 +133262,11 @@ sub_080732E4: @ 0x080732E4
 	b _080733BE
 	.align 2, 0
 _0807337C: .4byte 0x0000FFFE
-_08073380: .4byte gUnk_030068D8
+_08073380: .4byte gRngVal
 _08073384: .4byte 0x00196225
 _08073388: .4byte 0x3C6EF35F
 _0807338C:
-	ldr r5, _080733CC @ =gUnk_030068D8
+	ldr r5, _080733CC @ =gRngVal
 	ldr r0, [r5]
 	ldr r4, _080733D0 @ =0x00196225
 	adds r2, r0, #0
@@ -133300,7 +133300,7 @@ _080733BE:
 	pop {r1}
 	bx r1
 	.align 2, 0
-_080733CC: .4byte gUnk_030068D8
+_080733CC: .4byte gRngVal
 _080733D0: .4byte 0x00196225
 _080733D4: .4byte 0x3C6EF35F
 
@@ -133347,7 +133347,7 @@ sub_080733D8: @ 0x080733D8
 	mov sl, r0
 	mov r1, sl
 	strh r1, [r5, #4]
-	ldr r0, _0807349C @ =gUnk_030068D8
+	ldr r0, _0807349C @ =gRngVal
 	mov r8, r0
 	ldr r0, [r0]
 	ldr r6, _080734A0 @ =0x00196225
@@ -133404,7 +133404,7 @@ sub_080733D8: @ 0x080733D8
 	b _080734E4
 	.align 2, 0
 _08073498: .4byte 0x0000FFFE
-_0807349C: .4byte gUnk_030068D8
+_0807349C: .4byte gRngVal
 _080734A0: .4byte 0x00196225
 _080734A4: .4byte 0x3C6EF35F
 _080734A8:
@@ -133603,7 +133603,7 @@ _08073616:
 	adds r0, r7, #0
 	adds r0, #0x52
 	strh r5, [r0]
-	ldr r4, _08073680 @ =gUnk_030068D8
+	ldr r4, _08073680 @ =gRngVal
 	ldr r0, [r4]
 	ldr r5, _08073684 @ =0x00196225
 	adds r3, r0, #0
@@ -133645,7 +133645,7 @@ _08073616:
 _08073674: .4byte gUnk_03000510
 _08073678: .4byte 0xA0000100
 _0807367C: .4byte 0x20000103
-_08073680: .4byte gUnk_030068D8
+_08073680: .4byte gRngVal
 _08073684: .4byte 0x00196225
 _08073688: .4byte 0x3C6EF35F
 _0807368C: .4byte 0xFFFFE800
@@ -134048,7 +134048,7 @@ _08073978:
 	ldrh r0, [r4, #4]
 	mov r2, sb
 	strh r0, [r2]
-	ldr r4, _08073A14 @ =gUnk_030068D8
+	ldr r4, _08073A14 @ =gRngVal
 	ldr r0, [r4]
 	ldr r6, _08073A18 @ =0x00196225
 	adds r3, r0, #0
@@ -134087,7 +134087,7 @@ _08073978:
 	str r0, [r7, #0x48]
 	b _08073A2E
 	.align 2, 0
-_08073A14: .4byte gUnk_030068D8
+_08073A14: .4byte gRngVal
 _08073A18: .4byte 0x00196225
 _08073A1C: .4byte 0x3C6EF35F
 _08073A20: .4byte 0xFFFFE800
@@ -150239,7 +150239,7 @@ _0807B87A:
 	bgt _0807B88A
 	b _0807BA7A
 _0807B88A:
-	ldr r2, _0807B8A4 @ =gUnk_030068D8
+	ldr r2, _0807B8A4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0807B8A8 @ =0x00196225
 	muls r0, r1, r0
@@ -150253,7 +150253,7 @@ _0807B88A:
 	movs r1, #0
 	b _0807B8BE
 	.align 2, 0
-_0807B8A4: .4byte gUnk_030068D8
+_0807B8A4: .4byte gRngVal
 _0807B8A8: .4byte 0x00196225
 _0807B8AC: .4byte 0x3C6EF35F
 _0807B8B0: .4byte 0x00005554
@@ -154244,7 +154244,7 @@ _0807D7B6:
 	adds r0, r7, #0
 	adds r0, #0x52
 	strh r5, [r0]
-	ldr r4, _0807D820 @ =gUnk_030068D8
+	ldr r4, _0807D820 @ =gRngVal
 	ldr r0, [r4]
 	ldr r5, _0807D824 @ =0x00196225
 	adds r3, r0, #0
@@ -154286,7 +154286,7 @@ _0807D7B6:
 _0807D814: .4byte gUnk_03000510
 _0807D818: .4byte 0xA0100100
 _0807D81C: .4byte 0x20000203
-_0807D820: .4byte gUnk_030068D8
+_0807D820: .4byte gRngVal
 _0807D824: .4byte 0x00196225
 _0807D828: .4byte 0x3C6EF35F
 _0807D82C: .4byte 0xFFFFE800
@@ -154572,7 +154572,7 @@ _0807DA5C: @ jump table
 	.4byte _0807DB10 @ case 3
 	.4byte _0807DB48 @ case 4
 _0807DA70:
-	ldr r5, _0807DA98 @ =gUnk_030068D8
+	ldr r5, _0807DA98 @ =gRngVal
 	ldr r0, [r5]
 	ldr r4, _0807DA9C @ =0x00196225
 	adds r2, r0, #0
@@ -154592,11 +154592,11 @@ _0807DA70:
 	movs r1, #7
 	b _0807DB6C
 	.align 2, 0
-_0807DA98: .4byte gUnk_030068D8
+_0807DA98: .4byte gRngVal
 _0807DA9C: .4byte 0x00196225
 _0807DAA0: .4byte 0x3C6EF35F
 _0807DAA4:
-	ldr r5, _0807DAD0 @ =gUnk_030068D8
+	ldr r5, _0807DAD0 @ =gRngVal
 	ldr r0, [r5]
 	ldr r4, _0807DAD4 @ =0x00196225
 	adds r2, r0, #0
@@ -154618,11 +154618,11 @@ _0807DAA4:
 	subs r0, #4
 	b _0807DB70
 	.align 2, 0
-_0807DAD0: .4byte gUnk_030068D8
+_0807DAD0: .4byte gRngVal
 _0807DAD4: .4byte 0x00196225
 _0807DAD8: .4byte 0x3C6EF35F
 _0807DADC:
-	ldr r5, _0807DB04 @ =gUnk_030068D8
+	ldr r5, _0807DB04 @ =gRngVal
 	ldr r0, [r5]
 	ldr r4, _0807DB08 @ =0x00196225
 	adds r2, r0, #0
@@ -154642,11 +154642,11 @@ _0807DADC:
 	movs r1, #7
 	b _0807DB34
 	.align 2, 0
-_0807DB04: .4byte gUnk_030068D8
+_0807DB04: .4byte gRngVal
 _0807DB08: .4byte 0x00196225
 _0807DB0C: .4byte 0x3C6EF35F
 _0807DB10:
-	ldr r5, _0807DB3C @ =gUnk_030068D8
+	ldr r5, _0807DB3C @ =gRngVal
 	ldr r0, [r5]
 	ldr r4, _0807DB40 @ =0x00196225
 	adds r2, r0, #0
@@ -154669,11 +154669,11 @@ _0807DB34:
 	adds r2, r0, #4
 	b _0807DB74
 	.align 2, 0
-_0807DB3C: .4byte gUnk_030068D8
+_0807DB3C: .4byte gRngVal
 _0807DB40: .4byte 0x00196225
 _0807DB44: .4byte 0x3C6EF35F
 _0807DB48:
-	ldr r5, _0807DBA4 @ =gUnk_030068D8
+	ldr r5, _0807DBA4 @ =gRngVal
 	ldr r0, [r5]
 	ldr r4, _0807DBA8 @ =0x00196225
 	adds r2, r0, #0
@@ -154723,7 +154723,7 @@ _0807DB74:
 	strh r0, [r6, #4]
 	b _0807DBC2
 	.align 2, 0
-_0807DBA4: .4byte gUnk_030068D8
+_0807DBA4: .4byte gRngVal
 _0807DBA8: .4byte 0x00196225
 _0807DBAC: .4byte 0x3C6EF35F
 _0807DBB0:
@@ -158461,7 +158461,7 @@ _0807F8E0:
 	lsls r0, r0, #2
 	cmp r1, r0
 	bne _0807F91E
-	ldr r2, _0807F948 @ =gUnk_030068D8
+	ldr r2, _0807F948 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0807F94C @ =0x00196225
 	muls r0, r1, r0
@@ -158496,7 +158496,7 @@ _0807F91E:
 	strh r2, [r4, #4]
 	b _0807F970
 	.align 2, 0
-_0807F948: .4byte gUnk_030068D8
+_0807F948: .4byte gRngVal
 _0807F94C: .4byte 0x00196225
 _0807F950: .4byte 0x3C6EF35F
 _0807F954: .4byte 0xFFFBFFFF
@@ -170654,7 +170654,7 @@ _08085634:
 	orrs r0, r1
 	strh r0, [r7, #6]
 	ldr r4, _080856E4 @ =gUnk_08350EE0
-	ldr r3, _080856E8 @ =gUnk_030068D8
+	ldr r3, _080856E8 @ =gRngVal
 	ldr r0, [r3]
 	ldr r6, _080856EC @ =0x00196225
 	adds r2, r0, #0
@@ -170712,7 +170712,7 @@ _080856D8: .4byte gUnk_08D60FA4
 _080856DC: .4byte gSongTable
 _080856E0: .4byte gUnk_0203AD10
 _080856E4: .4byte gUnk_08350EE0
-_080856E8: .4byte gUnk_030068D8
+_080856E8: .4byte gRngVal
 _080856EC: .4byte 0x00196225
 _080856F0: .4byte 0x3C6EF35F
 
@@ -175796,7 +175796,7 @@ _08087E10:
 _08087E1C: .4byte gUnk_0203AD44
 _08087E20: .4byte gUnk_02020EE0
 _08087E24:
-	ldr r2, _08087EB4 @ =gUnk_030068D8
+	ldr r2, _08087EB4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08087EB8 @ =0x00196225
 	muls r0, r1, r0
@@ -175872,7 +175872,7 @@ _08087EA4:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08087EB4: .4byte gUnk_030068D8
+_08087EB4: .4byte gRngVal
 _08087EB8: .4byte 0x00196225
 _08087EBC: .4byte 0x3C6EF35F
 _08087EC0: .4byte gUnk_0203AD44
@@ -177579,7 +177579,7 @@ _08088B08:
 	orrs r2, r0
 	strh r2, [r5, #6]
 	ldr r3, _08088B70 @ =gUnk_08350EA0
-	ldr r2, _08088B74 @ =gUnk_030068D8
+	ldr r2, _08088B74 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08088B78 @ =0x00196225
 	muls r0, r1, r0
@@ -177599,12 +177599,12 @@ _08088B08:
 	b _08088BA4
 	.align 2, 0
 _08088B70: .4byte gUnk_08350EA0
-_08088B74: .4byte gUnk_030068D8
+_08088B74: .4byte gRngVal
 _08088B78: .4byte 0x00196225
 _08088B7C: .4byte 0x3C6EF35F
 _08088B80:
 	ldr r3, _08088BF8 @ =gUnk_08350EA0
-	ldr r2, _08088BFC @ =gUnk_030068D8
+	ldr r2, _08088BFC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08088C00 @ =0x00196225
 	muls r0, r1, r0
@@ -177665,7 +177665,7 @@ _08088BA4:
 	bx r0
 	.align 2, 0
 _08088BF8: .4byte gUnk_08350EA0
-_08088BFC: .4byte gUnk_030068D8
+_08088BFC: .4byte gRngVal
 _08088C00: .4byte 0x00196225
 _08088C04: .4byte 0x3C6EF35F
 _08088C08: .4byte 0x06010200
@@ -177923,7 +177923,7 @@ _08088DDC:
 	cmp r0, #0
 	beq _08088E30
 	ldr r3, _08088E20 @ =gUnk_08350EC0
-	ldr r2, _08088E24 @ =gUnk_030068D8
+	ldr r2, _08088E24 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08088E28 @ =0x00196225
 	muls r0, r1, r0
@@ -177944,7 +177944,7 @@ _08088DDC:
 	.align 2, 0
 _08088E1C: .4byte 0xFFFFF000
 _08088E20: .4byte gUnk_08350EC0
-_08088E24: .4byte gUnk_030068D8
+_08088E24: .4byte gRngVal
 _08088E28: .4byte 0x00196225
 _08088E2C: .4byte 0x3C6EF35F
 _08088E30:
@@ -177960,7 +177960,7 @@ _08088E38:
 	cmp r0, #0
 	beq _08088E7C
 	ldr r3, _08088E6C @ =gUnk_08350EA0
-	ldr r2, _08088E70 @ =gUnk_030068D8
+	ldr r2, _08088E70 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08088E74 @ =0x00196225
 	muls r0, r1, r0
@@ -177980,13 +177980,13 @@ _08088E38:
 	b _08088EA0
 	.align 2, 0
 _08088E6C: .4byte gUnk_08350EA0
-_08088E70: .4byte gUnk_030068D8
+_08088E70: .4byte gRngVal
 _08088E74: .4byte 0x00196225
 _08088E78: .4byte 0x3C6EF35F
 _08088E7C:
 	ldr r3, _08088EF4 @ =gUnk_08350EA0
 _08088E7E:
-	ldr r2, _08088EF8 @ =gUnk_030068D8
+	ldr r2, _08088EF8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08088EFC @ =0x00196225
 	muls r0, r1, r0
@@ -178049,7 +178049,7 @@ _08088ED4:
 	b _08088F16
 	.align 2, 0
 _08088EF4: .4byte gUnk_08350EA0
-_08088EF8: .4byte gUnk_030068D8
+_08088EF8: .4byte gRngVal
 _08088EFC: .4byte 0x00196225
 _08088F00: .4byte 0x3C6EF35F
 _08088F04:
@@ -178549,7 +178549,7 @@ _0808929C:
 	adds r1, r6, #0
 	adds r1, #0x42
 	strh r0, [r1]
-	ldr r3, _08089334 @ =gUnk_030068D8
+	ldr r3, _08089334 @ =gRngVal
 	ldr r1, [r3]
 	ldr r0, _08089338 @ =0x00196225
 	adds r2, r1, #0
@@ -178608,7 +178608,7 @@ _0808929C:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08089334: .4byte gUnk_030068D8
+_08089334: .4byte gRngVal
 _08089338: .4byte 0x00196225
 _0808933C: .4byte 0x3C6EF35F
 _08089340: .4byte gUnk_08350EE0
@@ -178919,7 +178919,7 @@ _08089578:
 	adds r1, r5, #0
 	adds r1, #0x42
 	strh r0, [r1]
-	ldr r3, _08089600 @ =gUnk_030068D8
+	ldr r3, _08089600 @ =gRngVal
 	ldr r1, [r3]
 	ldr r0, _08089604 @ =0x00196225
 	adds r2, r1, #0
@@ -178969,7 +178969,7 @@ _08089578:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08089600: .4byte gUnk_030068D8
+_08089600: .4byte gRngVal
 _08089604: .4byte 0x00196225
 _08089608: .4byte 0x3C6EF35F
 _0808960C: .4byte gUnk_08350EE0
@@ -180479,7 +180479,7 @@ _0808A138:
 	movs r1, #1
 	orrs r0, r1
 	strh r0, [r7, #6]
-	ldr r3, _0808A18C @ =gUnk_030068D8
+	ldr r3, _0808A18C @ =gRngVal
 	ldr r0, [r3]
 	ldr r6, _0808A190 @ =0x00196225
 	adds r2, r0, #0
@@ -180495,11 +180495,11 @@ _0808A138:
 	adds r1, r1, r0
 	b _0808A1B4
 	.align 2, 0
-_0808A18C: .4byte gUnk_030068D8
+_0808A18C: .4byte gRngVal
 _0808A190: .4byte 0x00196225
 _0808A194: .4byte 0x3C6EF35F
 _0808A198:
-	ldr r3, _0808A1F4 @ =gUnk_030068D8
+	ldr r3, _0808A1F4 @ =gRngVal
 	ldr r0, [r3]
 	ldr r6, _0808A1F8 @ =0x00196225
 	adds r2, r0, #0
@@ -180546,7 +180546,7 @@ _0808A1B4:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0808A1F4: .4byte gUnk_030068D8
+_0808A1F4: .4byte gRngVal
 _0808A1F8: .4byte 0x00196225
 _0808A1FC: .4byte 0x3C6EF35F
 _0808A200: .4byte 0x06012000
@@ -185395,7 +185395,7 @@ _0808C734:
 	orrs r0, r1
 	strh r0, [r5, #6]
 	ldr r3, _0808C78C @ =gUnk_08350EA0
-	ldr r2, _0808C790 @ =gUnk_030068D8
+	ldr r2, _0808C790 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0808C794 @ =0x00196225
 	muls r0, r1, r0
@@ -185415,12 +185415,12 @@ _0808C734:
 	b _0808C7C0
 	.align 2, 0
 _0808C78C: .4byte gUnk_08350EA0
-_0808C790: .4byte gUnk_030068D8
+_0808C790: .4byte gRngVal
 _0808C794: .4byte 0x00196225
 _0808C798: .4byte 0x3C6EF35F
 _0808C79C:
 	ldr r3, _0808C810 @ =gUnk_08350EA0
-	ldr r2, _0808C814 @ =gUnk_030068D8
+	ldr r2, _0808C814 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0808C818 @ =0x00196225
 	muls r0, r1, r0
@@ -185479,7 +185479,7 @@ _0808C7C0:
 	bx r0
 	.align 2, 0
 _0808C810: .4byte gUnk_08350EA0
-_0808C814: .4byte gUnk_030068D8
+_0808C814: .4byte gRngVal
 _0808C818: .4byte 0x00196225
 _0808C81C: .4byte 0x3C6EF35F
 _0808C820: .4byte 0x06012000
@@ -185729,7 +185729,7 @@ _0808C9E4:
 	cmp r0, #0
 	beq _0808CA38
 	ldr r3, _0808CA28 @ =gUnk_08350EC0
-	ldr r2, _0808CA2C @ =gUnk_030068D8
+	ldr r2, _0808CA2C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0808CA30 @ =0x00196225
 	muls r0, r1, r0
@@ -185750,12 +185750,12 @@ _0808C9E4:
 	.align 2, 0
 _0808CA24: .4byte 0xFFFFF000
 _0808CA28: .4byte gUnk_08350EC0
-_0808CA2C: .4byte gUnk_030068D8
+_0808CA2C: .4byte gRngVal
 _0808CA30: .4byte 0x00196225
 _0808CA34: .4byte 0x3C6EF35F
 _0808CA38:
 	ldr r3, _0808CA64 @ =gUnk_08350EC0
-	ldr r2, _0808CA68 @ =gUnk_030068D8
+	ldr r2, _0808CA68 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0808CA6C @ =0x00196225
 	muls r0, r1, r0
@@ -185778,7 +185778,7 @@ _0808CA5C:
 	b _0808CAE2
 	.align 2, 0
 _0808CA64: .4byte gUnk_08350EC0
-_0808CA68: .4byte gUnk_030068D8
+_0808CA68: .4byte gRngVal
 _0808CA6C: .4byte 0x00196225
 _0808CA70: .4byte 0x3C6EF35F
 _0808CA74: .4byte gUnk_08350EA0
@@ -185790,7 +185790,7 @@ _0808CA78:
 	cmp r0, #0
 	beq _0808CABC
 	ldr r3, _0808CAAC @ =gUnk_08350EA0
-	ldr r2, _0808CAB0 @ =gUnk_030068D8
+	ldr r2, _0808CAB0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0808CAB4 @ =0x00196225
 	muls r0, r1, r0
@@ -185810,12 +185810,12 @@ _0808CA78:
 	b _0808CAE0
 	.align 2, 0
 _0808CAAC: .4byte gUnk_08350EA0
-_0808CAB0: .4byte gUnk_030068D8
+_0808CAB0: .4byte gRngVal
 _0808CAB4: .4byte 0x00196225
 _0808CAB8: .4byte 0x3C6EF35F
 _0808CABC:
 	ldr r3, _0808CB34 @ =gUnk_08350EA0
-	ldr r2, _0808CB38 @ =gUnk_030068D8
+	ldr r2, _0808CB38 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0808CB3C @ =0x00196225
 	muls r0, r1, r0
@@ -185878,7 +185878,7 @@ _0808CB12:
 	b _0808CB56
 	.align 2, 0
 _0808CB34: .4byte gUnk_08350EA0
-_0808CB38: .4byte gUnk_030068D8
+_0808CB38: .4byte gRngVal
 _0808CB3C: .4byte 0x00196225
 _0808CB40: .4byte 0x3C6EF35F
 _0808CB44:
@@ -186554,7 +186554,7 @@ _0808D008:
 	movs r0, #0
 	strh r0, [r7, #0x3c]
 _0808D056:
-	ldr r3, _0808D0E8 @ =gUnk_030068D8
+	ldr r3, _0808D0E8 @ =gRngVal
 	ldr r0, [r3]
 	ldr r6, _0808D0EC @ =0x00196225
 	adds r2, r0, #0
@@ -186628,7 +186628,7 @@ _0808D0B0:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0808D0E8: .4byte gUnk_030068D8
+_0808D0E8: .4byte gRngVal
 _0808D0EC: .4byte 0x00196225
 _0808D0F0: .4byte 0x3C6EF35F
 _0808D0F4: .4byte gUnk_03000510
@@ -187181,7 +187181,7 @@ _0808D542:
 _0808D544:
 	str r0, [r7, #0x34]
 _0808D546:
-	ldr r3, _0808D5D4 @ =gUnk_030068D8
+	ldr r3, _0808D5D4 @ =gRngVal
 	ldr r0, [r3]
 	ldr r6, _0808D5D8 @ =0x00196225
 	adds r2, r0, #0
@@ -187254,7 +187254,7 @@ _0808D5C4:
 	bx r0
 	.align 2, 0
 _0808D5D0: .4byte 0xFFFFF800
-_0808D5D4: .4byte gUnk_030068D8
+_0808D5D4: .4byte gRngVal
 _0808D5D8: .4byte 0x00196225
 _0808D5DC: .4byte 0x3C6EF35F
 
@@ -187341,7 +187341,7 @@ _0808D66C:
 	rsbs r0, r2, #0
 	strh r0, [r7, #0x3c]
 _0808D680:
-	ldr r3, _0808D710 @ =gUnk_030068D8
+	ldr r3, _0808D710 @ =gRngVal
 	ldr r0, [r3]
 	ldr r1, _0808D714 @ =0x00196225
 	mov r8, r1
@@ -187414,7 +187414,7 @@ _0808D6E2:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0808D710: .4byte gUnk_030068D8
+_0808D710: .4byte gRngVal
 _0808D714: .4byte 0x00196225
 _0808D718: .4byte 0x3C6EF35F
 _0808D71C: .4byte gUnk_03000510
@@ -187631,7 +187631,7 @@ _0808D8B8:
 	lsrs r0, r1, #0x18
 	cmp r0, #0xb
 	bls _0808D918
-	ldr r4, _0808D90C @ =gUnk_030068D8
+	ldr r4, _0808D90C @ =gRngVal
 	ldr r0, [r4]
 	ldr r6, _0808D910 @ =0x00196225
 	mov r8, r6
@@ -187668,7 +187668,7 @@ _0808D8B8:
 	strh r0, [r7, #6]
 	b _0808D924
 	.align 2, 0
-_0808D90C: .4byte gUnk_030068D8
+_0808D90C: .4byte gRngVal
 _0808D910: .4byte 0x00196225
 _0808D914: .4byte 0x3C6EF35F
 _0808D918:
@@ -187810,7 +187810,7 @@ _0808DA18:
 	adds r0, r0, r1
 _0808DA20:
 	str r0, [r7, #0x34]
-	ldr r4, _0808DAB0 @ =gUnk_030068D8
+	ldr r4, _0808DAB0 @ =gRngVal
 	ldr r0, [r4]
 	ldr r1, _0808DAB4 @ =0x00196225
 	mov r8, r1
@@ -187882,7 +187882,7 @@ _0808DA82:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0808DAB0: .4byte gUnk_030068D8
+_0808DAB0: .4byte gRngVal
 _0808DAB4: .4byte 0x00196225
 _0808DAB8: .4byte 0x3C6EF35F
 _0808DABC: .4byte gUnk_03000510
@@ -188189,7 +188189,7 @@ _0808DCC8:
 	orrs r1, r0
 	strh r1, [r7, #6]
 _0808DD0C:
-	ldr r1, _0808DDB8 @ =gUnk_030068D8
+	ldr r1, _0808DDB8 @ =gRngVal
 	ldr r0, [r1]
 	ldr r4, _0808DDBC @ =0x00196225
 	muls r0, r4, r0
@@ -188219,7 +188219,7 @@ _0808DD0C:
 	adds r0, r0, r3
 	muls r0, r4, r0
 	adds r0, r0, r3
-	ldr r1, _0808DDB8 @ =gUnk_030068D8
+	ldr r1, _0808DDB8 @ =gRngVal
 	str r0, [r1]
 	lsrs r0, r0, #0x10
 	adds r1, r0, #0
@@ -188275,7 +188275,7 @@ _0808DD88:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0808DDB8: .4byte gUnk_030068D8
+_0808DDB8: .4byte gRngVal
 _0808DDBC: .4byte 0x00196225
 _0808DDC0: .4byte 0x3C6EF35F
 _0808DDC4: .4byte gUnk_03000510
@@ -188493,7 +188493,7 @@ _0808DF60:
 	lsrs r0, r1, #0x18
 	cmp r0, #0xa
 	bls _0808DFE0
-	ldr r6, _0808DFD4 @ =gUnk_030068D8
+	ldr r6, _0808DFD4 @ =gRngVal
 	ldr r0, [r6]
 	ldr r5, _0808DFD8 @ =0x00196225
 	muls r0, r5, r0
@@ -188546,7 +188546,7 @@ _0808DF60:
 	strh r0, [r7, #6]
 	b _0808DFEC
 	.align 2, 0
-_0808DFD4: .4byte gUnk_030068D8
+_0808DFD4: .4byte gRngVal
 _0808DFD8: .4byte 0x00196225
 _0808DFDC: .4byte 0x3C6EF35F
 _0808DFE0:
@@ -188647,7 +188647,7 @@ _0808E064:
 	mov r2, ip
 	orrs r3, r2
 	strh r3, [r4, #6]
-	ldr r2, _0808E104 @ =gUnk_030068D8
+	ldr r2, _0808E104 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0808E108 @ =0x00196225
 	muls r0, r1, r0
@@ -188702,7 +188702,7 @@ _0808E0E0:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0808E104: .4byte gUnk_030068D8
+_0808E104: .4byte gRngVal
 _0808E108: .4byte 0x00196225
 _0808E10C: .4byte 0x3C6EF35F
 _0808E110: .4byte gUnk_03000510
@@ -189015,7 +189015,7 @@ _0808E334:
 	mov r2, sl
 	orrs r6, r2
 	strh r6, [r7, #6]
-	ldr r2, _0808E3EC @ =gUnk_030068D8
+	ldr r2, _0808E3EC @ =gRngVal
 	ldr r0, [r2]
 	ldr r1, _0808E3F0 @ =0x00196225
 	mov ip, r1
@@ -189080,7 +189080,7 @@ _0808E3C0:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0808E3EC: .4byte gUnk_030068D8
+_0808E3EC: .4byte gRngVal
 _0808E3F0: .4byte 0x00196225
 _0808E3F4: .4byte 0x3C6EF35F
 _0808E3F8: .4byte gUnk_03000510
@@ -189305,7 +189305,7 @@ _0808E594:
 	cmp r0, #0x15
 	bne _0808E5FC
 _0808E5AC:
-	ldr r6, _0808E660 @ =gUnk_030068D8
+	ldr r6, _0808E660 @ =gRngVal
 	ldr r0, [r6]
 	ldr r5, _0808E664 @ =0x00196225
 	muls r0, r5, r0
@@ -189352,7 +189352,7 @@ _0808E5FC:
 	cmp r0, #0xd
 	bne _0808E636
 _0808E606:
-	ldr r3, _0808E660 @ =gUnk_030068D8
+	ldr r3, _0808E660 @ =gRngVal
 	ldr r0, [r3]
 	ldr r6, _0808E664 @ =0x00196225
 	adds r2, r0, #0
@@ -189398,7 +189398,7 @@ _0808E652:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0808E660: .4byte gUnk_030068D8
+_0808E660: .4byte gRngVal
 _0808E664: .4byte 0x00196225
 _0808E668: .4byte 0x3C6EF35F
 
@@ -189465,7 +189465,7 @@ _0808E6B4:
 	movs r5, #0
 	orrs r6, r5
 	strh r6, [r7, #6]
-	ldr r1, _0808E78C @ =gUnk_030068D8
+	ldr r1, _0808E78C @ =gRngVal
 	ldr r0, [r1]
 	ldr r4, _0808E790 @ =0x00196225
 	muls r0, r4, r0
@@ -189494,7 +189494,7 @@ _0808E6B4:
 	adds r1, r0, #0
 	muls r1, r4, r1
 	adds r1, r1, r3
-	ldr r2, _0808E78C @ =gUnk_030068D8
+	ldr r2, _0808E78C @ =gRngVal
 	str r1, [r2]
 	lsrs r1, r1, #0x10
 	adds r0, r1, #0
@@ -189547,7 +189547,7 @@ _0808E75C:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0808E78C: .4byte gUnk_030068D8
+_0808E78C: .4byte gRngVal
 _0808E790: .4byte 0x00196225
 _0808E794: .4byte 0x3C6EF35F
 _0808E798: .4byte gUnk_03000510
@@ -189768,7 +189768,7 @@ _0808E934:
 	cmp r0, #6
 	bne _0808E994
 _0808E944:
-	ldr r6, _0808E9BC @ =gUnk_030068D8
+	ldr r6, _0808E9BC @ =gRngVal
 	ldr r0, [r6]
 	ldr r5, _0808E9C0 @ =0x00196225
 	muls r0, r5, r0
@@ -189830,7 +189830,7 @@ _0808E9B0:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0808E9BC: .4byte gUnk_030068D8
+_0808E9BC: .4byte gRngVal
 _0808E9C0: .4byte 0x00196225
 _0808E9C4: .4byte 0x3C6EF35F
 
@@ -189901,7 +189901,7 @@ _0808EA10:
 	strh r6, [r7, #6]
 	movs r0, #0x40
 	strh r0, [r7, #4]
-	ldr r1, _0808EAF0 @ =gUnk_030068D8
+	ldr r1, _0808EAF0 @ =gRngVal
 	ldr r0, [r1]
 	ldr r4, _0808EAF4 @ =0x00196225
 	muls r0, r4, r0
@@ -189930,7 +189930,7 @@ _0808EA10:
 	adds r1, r0, #0
 	muls r1, r4, r1
 	adds r1, r1, r3
-	ldr r2, _0808EAF0 @ =gUnk_030068D8
+	ldr r2, _0808EAF0 @ =gRngVal
 	str r1, [r2]
 	lsrs r1, r1, #0x10
 	adds r0, r1, #0
@@ -189983,7 +189983,7 @@ _0808EAC0:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0808EAF0: .4byte gUnk_030068D8
+_0808EAF0: .4byte gRngVal
 _0808EAF4: .4byte 0x00196225
 _0808EAF8: .4byte 0x3C6EF35F
 _0808EAFC: .4byte gUnk_03000510
@@ -190192,7 +190192,7 @@ _0808EC88:
 	ldrb r0, [r7, #1]
 	cmp r0, #0x12
 	bne _0808ECF2
-	ldr r6, _0808ED64 @ =gUnk_030068D8
+	ldr r6, _0808ED64 @ =gRngVal
 	ldr r0, [r6]
 	ldr r5, _0808ED68 @ =0x00196225
 	muls r0, r5, r0
@@ -190246,7 +190246,7 @@ _0808ECF2:
 	ldrb r0, [r7, #1]
 	cmp r0, #0x24
 	bne _0808ED4A
-	ldr r6, _0808ED64 @ =gUnk_030068D8
+	ldr r6, _0808ED64 @ =gRngVal
 	ldr r0, [r6]
 	ldr r5, _0808ED68 @ =0x00196225
 	muls r0, r5, r0
@@ -190302,7 +190302,7 @@ _0808ED4A:
 	adds r0, #7
 	b _0808ED8A
 	.align 2, 0
-_0808ED64: .4byte gUnk_030068D8
+_0808ED64: .4byte gRngVal
 _0808ED68: .4byte 0x00196225
 _0808ED6C: .4byte 0x3C6EF35F
 _0808ED70: .4byte 0x0000FFC0
@@ -191254,7 +191254,7 @@ _0808F45C:
 	strb r5, [r3]
 	strb r5, [r2]
 _0808F4B8:
-	ldr r4, _0808F580 @ =gUnk_030068D8
+	ldr r4, _0808F580 @ =gRngVal
 	ldr r0, [r4]
 	ldr r3, _0808F584 @ =0x00196225
 	mov r8, r3
@@ -191349,7 +191349,7 @@ _0808F570: .4byte 0x0000FFFD
 _0808F574: .4byte gUnk_0203AD3C
 _0808F578: .4byte gUnk_0202353C
 _0808F57C: .4byte gUnk_02023540
-_0808F580: .4byte gUnk_030068D8
+_0808F580: .4byte gRngVal
 _0808F584: .4byte 0x00196225
 _0808F588: .4byte 0x3C6EF35F
 _0808F58C: .4byte gUnk_02020EE0
@@ -191358,7 +191358,7 @@ _0808F594:
 	mov r0, sb
 	bl sub_0815604C
 _0808F59A:
-	ldr r6, _0808F658 @ =gUnk_030068D8
+	ldr r6, _0808F658 @ =gRngVal
 	ldr r0, [r6]
 	ldr r4, _0808F65C @ =0x00196225
 	adds r2, r0, #0
@@ -191453,7 +191453,7 @@ _0808F59A:
 	bl sub_081564D8
 	b _0808F67A
 	.align 2, 0
-_0808F658: .4byte gUnk_030068D8
+_0808F658: .4byte gRngVal
 _0808F65C: .4byte 0x00196225
 _0808F660: .4byte 0x3C6EF35F
 _0808F664: .4byte gUnk_02023530
@@ -191464,7 +191464,7 @@ _0808F674:
 	mov r0, sb
 	bl sub_0815604C
 _0808F67A:
-	ldr r3, _0808F740 @ =gUnk_030068D8
+	ldr r3, _0808F740 @ =gRngVal
 	mov r8, r3
 	ldr r0, [r3]
 	ldr r6, _0808F744 @ =0x00196225
@@ -191562,7 +191562,7 @@ _0808F67A:
 	bl sub_081564D8
 	b _0808F762
 	.align 2, 0
-_0808F740: .4byte gUnk_030068D8
+_0808F740: .4byte gRngVal
 _0808F744: .4byte 0x00196225
 _0808F748: .4byte 0x3C6EF35F
 _0808F74C: .4byte gUnk_02023530
@@ -191661,7 +191661,7 @@ _0808F7BC:
 	mov r4, sl
 	strh r4, [r7, #0x3c]
 _0808F80C:
-	ldr r3, _0808F8AC @ =gUnk_030068D8
+	ldr r3, _0808F8AC @ =gRngVal
 	ldr r0, [r3]
 	ldr r6, _0808F8B0 @ =0x00196225
 	adds r2, r0, #0
@@ -191742,7 +191742,7 @@ _0808F866:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0808F8AC: .4byte gUnk_030068D8
+_0808F8AC: .4byte gRngVal
 _0808F8B0: .4byte 0x00196225
 _0808F8B4: .4byte 0x3C6EF35F
 _0808F8B8: .4byte gUnk_03000510
@@ -191889,7 +191889,7 @@ _0808F9A8:
 	cmp r0, #4
 	bne _0808FA38
 _0808F9C8:
-	ldr r6, _0808FB34 @ =gUnk_030068D8
+	ldr r6, _0808FB34 @ =gRngVal
 	ldr r0, [r6]
 	ldr r4, _0808FB38 @ =0x00196225
 	muls r0, r4, r0
@@ -191957,7 +191957,7 @@ _0808FA38:
 	cmp r0, #0x20
 	bne _0808FABE
 _0808FA4C:
-	ldr r6, _0808FB34 @ =gUnk_030068D8
+	ldr r6, _0808FB34 @ =gRngVal
 	ldr r0, [r6]
 	ldr r4, _0808FB38 @ =0x00196225
 	muls r0, r4, r0
@@ -192076,7 +192076,7 @@ _0808FB24:
 	bx r0
 	.align 2, 0
 _0808FB30: .4byte 0xFFF7FFFF
-_0808FB34: .4byte gUnk_030068D8
+_0808FB34: .4byte gRngVal
 _0808FB38: .4byte 0x00196225
 _0808FB3C: .4byte 0x3C6EF35F
 _0808FB40: .4byte gUnk_03000510
@@ -194284,7 +194284,7 @@ _08090BEC:
 	adds r1, r6, #0
 	adds r1, #0x42
 	strh r0, [r1]
-	ldr r3, _08090C5C @ =gUnk_030068D8
+	ldr r3, _08090C5C @ =gRngVal
 	ldr r0, [r3]
 	ldr r5, _08090C60 @ =0x00196225
 	adds r2, r0, #0
@@ -194325,7 +194325,7 @@ _08090BEC:
 	lsls r0, r0, #8
 	b _08090C6C
 	.align 2, 0
-_08090C5C: .4byte gUnk_030068D8
+_08090C5C: .4byte gRngVal
 _08090C60: .4byte 0x00196225
 _08090C64: .4byte 0x3C6EF35F
 _08090C68:
@@ -194449,7 +194449,7 @@ _08090D40:
 	str r3, [r7, #0x34]
 	ldr r5, [r1, #0x44]
 	str r5, [r7, #0x38]
-	ldr r4, _08090D9C @ =gUnk_030068D8
+	ldr r4, _08090D9C @ =gRngVal
 	ldr r0, [r4]
 	ldr r2, _08090DA0 @ =0x00196225
 	mov r8, r2
@@ -194491,7 +194491,7 @@ _08090D40:
 	lsls r0, r0, #8
 	b _08090DB4
 	.align 2, 0
-_08090D9C: .4byte gUnk_030068D8
+_08090D9C: .4byte gRngVal
 _08090DA0: .4byte 0x00196225
 _08090DA4: .4byte 0x3C6EF35F
 _08090DA8:
@@ -195663,7 +195663,7 @@ _08091658:
 	adds r1, r7, #0
 	adds r1, #0x42
 	strh r0, [r1]
-	ldr r3, _080916CC @ =gUnk_030068D8
+	ldr r3, _080916CC @ =gRngVal
 	ldr r0, [r3]
 	ldr r6, _080916D0 @ =0x00196225
 	adds r2, r0, #0
@@ -195705,7 +195705,7 @@ _08091658:
 	lsls r0, r0, #2
 	b _080916DC
 	.align 2, 0
-_080916CC: .4byte gUnk_030068D8
+_080916CC: .4byte gRngVal
 _080916D0: .4byte 0x00196225
 _080916D4: .4byte 0x3C6EF35F
 _080916D8:
@@ -196364,7 +196364,7 @@ _08091B9C:
 	movs r0, #0x80
 	lsls r0, r0, #1
 	strh r0, [r6, #0x3c]
-	ldr r3, _08091BF0 @ =gUnk_030068D8
+	ldr r3, _08091BF0 @ =gRngVal
 	ldr r0, [r3]
 	ldr r5, _08091BF4 @ =0x00196225
 	adds r2, r0, #0
@@ -196380,14 +196380,14 @@ _08091B9C:
 	subs r0, r0, r1
 	b _08091C1E
 	.align 2, 0
-_08091BF0: .4byte gUnk_030068D8
+_08091BF0: .4byte gRngVal
 _08091BF4: .4byte 0x00196225
 _08091BF8: .4byte 0x3C6EF35F
 _08091BFC:
 	movs r0, #0xff
 	lsls r0, r0, #8
 	strh r0, [r6, #0x3c]
-	ldr r3, _08091C6C @ =gUnk_030068D8
+	ldr r3, _08091C6C @ =gRngVal
 	ldr r0, [r3]
 	ldr r5, _08091C70 @ =0x00196225
 	adds r2, r0, #0
@@ -196440,7 +196440,7 @@ _08091C1E:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08091C6C: .4byte gUnk_030068D8
+_08091C6C: .4byte gRngVal
 _08091C70: .4byte 0x00196225
 _08091C74: .4byte 0x3C6EF35F
 _08091C78: .4byte 0x06010400
@@ -196697,7 +196697,7 @@ _08091E3C:
 	beq _08091EA0
 	adds r0, #0xff
 	strh r0, [r6, #0x3c]
-	ldr r3, _08091E94 @ =gUnk_030068D8
+	ldr r3, _08091E94 @ =gRngVal
 	ldr r0, [r3]
 	ldr r5, _08091E98 @ =0x00196225
 	adds r2, r0, #0
@@ -196723,14 +196723,14 @@ _08091E3C:
 	subs r0, r1, r0
 	b _08091ED6
 	.align 2, 0
-_08091E94: .4byte gUnk_030068D8
+_08091E94: .4byte gRngVal
 _08091E98: .4byte 0x00196225
 _08091E9C: .4byte 0x3C6EF35F
 _08091EA0:
 	movs r0, #0xff
 	lsls r0, r0, #8
 	strh r0, [r6, #0x3c]
-	ldr r3, _08091EE8 @ =gUnk_030068D8
+	ldr r3, _08091EE8 @ =gRngVal
 	ldr r0, [r3]
 	ldr r5, _08091EEC @ =0x00196225
 	adds r2, r0, #0
@@ -196766,7 +196766,7 @@ _08091ED8:
 	adds r0, #0x20
 	b _08091EF8
 	.align 2, 0
-_08091EE8: .4byte gUnk_030068D8
+_08091EE8: .4byte gRngVal
 _08091EEC: .4byte 0x00196225
 _08091EF0: .4byte 0x3C6EF35F
 _08091EF4:
@@ -196872,7 +196872,7 @@ _08091F80:
 	movs r0, #0x80
 	lsls r0, r0, #2
 	strh r0, [r7, #0x3c]
-	ldr r4, _08091FF4 @ =gUnk_030068D8
+	ldr r4, _08091FF4 @ =gRngVal
 	ldr r0, [r4]
 	ldr r6, _08091FF8 @ =0x00196225
 	adds r2, r0, #0
@@ -196901,14 +196901,14 @@ _08091F80:
 	str r3, [r7, #0x34]
 	b _0809203C
 	.align 2, 0
-_08091FF4: .4byte gUnk_030068D8
+_08091FF4: .4byte gRngVal
 _08091FF8: .4byte 0x00196225
 _08091FFC: .4byte 0x3C6EF35F
 _08092000:
 	movs r0, #0xfe
 	lsls r0, r0, #8
 	strh r0, [r7, #0x3c]
-	ldr r4, _08092090 @ =gUnk_030068D8
+	ldr r4, _08092090 @ =gRngVal
 	ldr r0, [r4]
 	ldr r6, _08092094 @ =0x00196225
 	adds r2, r0, #0
@@ -196978,7 +196978,7 @@ _0809203C:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08092090: .4byte gUnk_030068D8
+_08092090: .4byte gRngVal
 _08092094: .4byte 0x00196225
 _08092098: .4byte 0x3C6EF35F
 _0809209C: .4byte 0x06010480
@@ -197236,7 +197236,7 @@ _08092260:
 	movs r0, #0x80
 	lsls r0, r0, #2
 	strh r0, [r7, #0x3c]
-	ldr r4, _080922C0 @ =gUnk_030068D8
+	ldr r4, _080922C0 @ =gRngVal
 	ldr r0, [r4]
 	ldr r6, _080922C4 @ =0x00196225
 	adds r2, r0, #0
@@ -197265,14 +197265,14 @@ _08092260:
 	str r1, [r7, #0x34]
 	b _08092308
 	.align 2, 0
-_080922C0: .4byte gUnk_030068D8
+_080922C0: .4byte gRngVal
 _080922C4: .4byte 0x00196225
 _080922C8: .4byte 0x3C6EF35F
 _080922CC:
 	movs r0, #0xfe
 	lsls r0, r0, #8
 	strh r0, [r7, #0x3c]
-	ldr r4, _08092330 @ =gUnk_030068D8
+	ldr r4, _08092330 @ =gRngVal
 	ldr r0, [r4]
 	ldr r6, _08092334 @ =0x00196225
 	adds r2, r0, #0
@@ -197322,7 +197322,7 @@ _08092320:
 	adds r0, #0x20
 	b _08092340
 	.align 2, 0
-_08092330: .4byte gUnk_030068D8
+_08092330: .4byte gRngVal
 _08092334: .4byte 0x00196225
 _08092338: .4byte 0x3C6EF35F
 _0809233C:
@@ -197416,7 +197416,7 @@ _080923C8:
 	adds r1, r7, #0
 	adds r1, #0x42
 	strh r0, [r1]
-	ldr r4, _08092460 @ =gUnk_030068D8
+	ldr r4, _08092460 @ =gRngVal
 	ldr r0, [r4]
 	ldr r1, _08092464 @ =0x00196225
 	mov r8, r1
@@ -197474,7 +197474,7 @@ _080923C8:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08092460: .4byte gUnk_030068D8
+_08092460: .4byte gRngVal
 _08092464: .4byte 0x00196225
 _08092468: .4byte 0x3C6EF35F
 _0809246C: .4byte 0x0000FE80
@@ -197536,7 +197536,7 @@ _080924BC:
 	adds r1, r7, #0
 	adds r1, #0x42
 	strh r0, [r1]
-	ldr r4, _08092558 @ =gUnk_030068D8
+	ldr r4, _08092558 @ =gRngVal
 	ldr r0, [r4]
 	ldr r1, _0809255C @ =0x00196225
 	mov r8, r1
@@ -197594,7 +197594,7 @@ _080924BC:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08092558: .4byte gUnk_030068D8
+_08092558: .4byte gRngVal
 _0809255C: .4byte 0x00196225
 _08092560: .4byte 0x3C6EF35F
 _08092564: .4byte 0x06010680
@@ -197650,7 +197650,7 @@ _080925AC:
 	adds r1, r7, #0
 	adds r1, #0x42
 	strh r0, [r1]
-	ldr r3, _08092640 @ =gUnk_030068D8
+	ldr r3, _08092640 @ =gRngVal
 	ldr r0, [r3]
 	ldr r1, _08092644 @ =0x00196225
 	mov r8, r1
@@ -197707,7 +197707,7 @@ _080925AC:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08092640: .4byte gUnk_030068D8
+_08092640: .4byte gRngVal
 _08092644: .4byte 0x00196225
 _08092648: .4byte 0x3C6EF35F
 _0809264C: .4byte 0x0000FE80
@@ -197766,7 +197766,7 @@ _0809269C:
 	adds r1, r7, #0
 	adds r1, #0x42
 	strh r0, [r1]
-	ldr r4, _08092734 @ =gUnk_030068D8
+	ldr r4, _08092734 @ =gRngVal
 	ldr r0, [r4]
 	ldr r1, _08092738 @ =0x00196225
 	mov r8, r1
@@ -197824,7 +197824,7 @@ _0809269C:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08092734: .4byte gUnk_030068D8
+_08092734: .4byte gRngVal
 _08092738: .4byte 0x00196225
 _0809273C: .4byte 0x3C6EF35F
 _08092740: .4byte 0x0000FE80
@@ -199376,7 +199376,7 @@ _080932A8:
 	mov r0, r8
 	orrs r2, r0
 	strh r2, [r5, #6]
-	ldr r6, _0809332C @ =gUnk_030068D8
+	ldr r6, _0809332C @ =gRngVal
 	ldr r0, [r6]
 	ldr r7, _08093330 @ =0x00196225
 	muls r0, r7, r0
@@ -199416,7 +199416,7 @@ _080932A8:
 	str r1, [r5, #0x34]
 	b _08093356
 	.align 2, 0
-_0809332C: .4byte gUnk_030068D8
+_0809332C: .4byte gRngVal
 _08093330: .4byte 0x00196225
 _08093334: .4byte 0x3C6EF35F
 _08093338:
@@ -202756,7 +202756,7 @@ _08094C90:
 	adds r1, r4, #0
 	adds r1, #0x42
 	strh r0, [r1]
-	ldr r3, _08094D18 @ =gUnk_030068D8
+	ldr r3, _08094D18 @ =gRngVal
 	ldr r1, [r3]
 	ldr r0, _08094D1C @ =0x00196225
 	adds r2, r1, #0
@@ -202808,7 +202808,7 @@ _08094C90:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08094D18: .4byte gUnk_030068D8
+_08094D18: .4byte gRngVal
 _08094D1C: .4byte 0x00196225
 _08094D20: .4byte 0x3C6EF35F
 _08094D24: .4byte gUnk_08350EE0
@@ -206222,7 +206222,7 @@ _08096740:
 	strh r0, [r3, #0x3e]
 	cmp r1, #2
 	bne _08096768
-	ldr r2, _08096780 @ =gUnk_030068D8
+	ldr r2, _08096780 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08096784 @ =0x00196225
 	muls r0, r1, r0
@@ -206249,7 +206249,7 @@ _08096778:
 	strh r0, [r3, #6]
 	b _080967B0
 	.align 2, 0
-_08096780: .4byte gUnk_030068D8
+_08096780: .4byte gRngVal
 _08096784: .4byte 0x00196225
 _08096788: .4byte 0x3C6EF35F
 _0809678C:
@@ -206771,7 +206771,7 @@ _08096B6E:
 	ldr r1, _08096C0C @ =0xFFFFE800
 	adds r0, r3, r1
 	str r0, [r7, #0x38]
-	ldr r4, _08096C10 @ =gUnk_030068D8
+	ldr r4, _08096C10 @ =gRngVal
 	ldr r0, [r4]
 	ldr r6, _08096C14 @ =0x00196225
 	adds r2, r0, #0
@@ -206847,7 +206847,7 @@ _08096BD4:
 	bx r0
 	.align 2, 0
 _08096C0C: .4byte 0xFFFFE800
-_08096C10: .4byte gUnk_030068D8
+_08096C10: .4byte gRngVal
 _08096C14: .4byte 0x00196225
 _08096C18: .4byte 0x3C6EF35F
 _08096C1C: .4byte 0xFFFFE900
@@ -208491,7 +208491,7 @@ _080978FA:
 	lsls r7, r7, #5
 	adds r0, r2, r7
 	str r0, [r5, #0x38]
-	ldr r0, _080979B8 @ =gUnk_030068D8
+	ldr r0, _080979B8 @ =gRngVal
 	ldr r1, [r0]
 	ldr r0, _080979BC @ =0x00196225
 	adds r3, r1, #0
@@ -208581,7 +208581,7 @@ _08097982:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080979B8: .4byte gUnk_030068D8
+_080979B8: .4byte gRngVal
 _080979BC: .4byte 0x00196225
 _080979C0: .4byte 0x3C6EF35F
 _080979C4: .4byte 0x00001FFF
@@ -209544,7 +209544,7 @@ _0809810C:
 	strh r0, [r3, #0x3e]
 	cmp r1, #2
 	bne _08098134
-	ldr r2, _0809814C @ =gUnk_030068D8
+	ldr r2, _0809814C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08098150 @ =0x00196225
 	muls r0, r1, r0
@@ -209570,7 +209570,7 @@ _08098134:
 	strh r0, [r3, #6]
 	b _0809817C
 	.align 2, 0
-_0809814C: .4byte gUnk_030068D8
+_0809814C: .4byte gRngVal
 _08098150: .4byte 0x00196225
 _08098154: .4byte 0x3C6EF35F
 _08098158:
@@ -209756,7 +209756,7 @@ sub_080982C4: @ 0x080982C4
 	adds r4, r0, #0
 	movs r5, #0x80
 	lsls r5, r5, #2
-	ldr r2, _08098328 @ =gUnk_030068D8
+	ldr r2, _08098328 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0809832C @ =0x00196225
 	adds r3, r1, #0
@@ -209801,7 +209801,7 @@ sub_080982C4: @ 0x080982C4
 	lsls r5, r5, #3
 	b _08098360
 	.align 2, 0
-_08098328: .4byte gUnk_030068D8
+_08098328: .4byte gRngVal
 _0809832C: .4byte 0x00196225
 _08098330: .4byte 0x3C6EF35F
 _08098334: .4byte 0x00000291
@@ -209864,7 +209864,7 @@ _08098370:
 	muls r0, r3, r0
 	asrs r0, r0, #8
 	strh r0, [r7, #0x3e]
-	ldr r3, _080983F4 @ =gUnk_030068D8
+	ldr r3, _080983F4 @ =gRngVal
 	ldr r0, [r3]
 	ldr r6, _080983F8 @ =0x00196225
 	adds r2, r0, #0
@@ -209897,7 +209897,7 @@ _08098370:
 	.align 2, 0
 _080983EC: .4byte 0xFFFFFE00
 _080983F0: .4byte gUnk_08D5FE14
-_080983F4: .4byte gUnk_030068D8
+_080983F4: .4byte gRngVal
 _080983F8: .4byte 0x00196225
 _080983FC: .4byte 0x3C6EF35F
 
@@ -213061,7 +213061,7 @@ _08099C38:
 	ble _08099C42
 	b _08099E30
 _08099C42:
-	ldr r2, _08099C5C @ =gUnk_030068D8
+	ldr r2, _08099C5C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08099C60 @ =0x00196225
 	muls r0, r1, r0
@@ -213075,7 +213075,7 @@ _08099C42:
 	movs r1, #0
 	b _08099C76
 	.align 2, 0
-_08099C5C: .4byte gUnk_030068D8
+_08099C5C: .4byte gRngVal
 _08099C60: .4byte 0x00196225
 _08099C64: .4byte 0x3C6EF35F
 _08099C68: .4byte 0x00005554
@@ -214919,7 +214919,7 @@ _0809AB30:
 	movs r1, #0x90
 	lsls r1, r1, #2
 	strh r1, [r0, #0x20]
-	ldr r4, _0809ABB0 @ =gUnk_030068D8
+	ldr r4, _0809ABB0 @ =gRngVal
 	ldr r1, [r4]
 	ldr r2, _0809ABB4 @ =0x00196225
 	mov sb, r2
@@ -214968,12 +214968,12 @@ _0809AB88:
 	b _0809AC16
 	.align 2, 0
 _0809ABAC: .4byte 0x000002A3
-_0809ABB0: .4byte gUnk_030068D8
+_0809ABB0: .4byte gRngVal
 _0809ABB4: .4byte 0x00196225
 _0809ABB8: .4byte 0x3C6EF35F
 _0809ABBC: .4byte 0x00000FFF
 _0809ABC0:
-	ldr r2, _0809ABEC @ =gUnk_030068D8
+	ldr r2, _0809ABEC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0809ABF0 @ =0x00196225
 	muls r0, r1, r0
@@ -214996,7 +214996,7 @@ _0809ABE4:
 	lsls r2, r2, #1
 	b _0809AC14
 	.align 2, 0
-_0809ABEC: .4byte gUnk_030068D8
+_0809ABEC: .4byte gRngVal
 _0809ABF0: .4byte 0x00196225
 _0809ABF4: .4byte 0x3C6EF35F
 _0809ABF8:
@@ -215046,7 +215046,7 @@ _0809AC36:
 	movs r1, #0x90
 	lsls r1, r1, #2
 	strh r1, [r0, #0x20]
-	ldr r4, _0809AD70 @ =gUnk_030068D8
+	ldr r4, _0809AD70 @ =gRngVal
 	ldr r1, [r4]
 	ldr r2, _0809AD74 @ =0x00196225
 	mov sb, r2
@@ -215133,7 +215133,7 @@ _0809ACD4:
 	movs r1, #0x90
 	lsls r1, r1, #2
 	strh r1, [r0, #0x20]
-	ldr r4, _0809AD70 @ =gUnk_030068D8
+	ldr r4, _0809AD70 @ =gRngVal
 	ldr r1, [r4]
 	ldr r2, _0809AD74 @ =0x00196225
 	mov sb, r2
@@ -215170,7 +215170,7 @@ _0809AD32:
 	bge _0809ADBC
 	lsrs r1, r1, #0x18
 	str r1, [sp, #4]
-	ldr r2, _0809AD70 @ =gUnk_030068D8
+	ldr r2, _0809AD70 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0809AD74 @ =0x00196225
 	muls r0, r1, r0
@@ -215194,7 +215194,7 @@ _0809AD64:
 	b _0809ADBA
 	.align 2, 0
 _0809AD6C: .4byte 0x000002A3
-_0809AD70: .4byte gUnk_030068D8
+_0809AD70: .4byte gRngVal
 _0809AD74: .4byte 0x00196225
 _0809AD78: .4byte 0x3C6EF35F
 _0809AD7C: .4byte 0x00000FFF
@@ -216171,7 +216171,7 @@ _0809B4C2:
 _0809B4D8:
 	strh r1, [r0]
 _0809B4DA:
-	ldr r2, _0809B508 @ =gUnk_030068D8
+	ldr r2, _0809B508 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0809B50C @ =0x00196225
 	muls r0, r1, r0
@@ -216194,7 +216194,7 @@ _0809B4DA:
 	b _0809B528
 	.align 2, 0
 _0809B504: .4byte 0xFFFFF800
-_0809B508: .4byte gUnk_030068D8
+_0809B508: .4byte gRngVal
 _0809B50C: .4byte 0x00196225
 _0809B510: .4byte 0x3C6EF35F
 _0809B514: .4byte gUnk_08351648
@@ -218163,7 +218163,7 @@ _0809C3BC:
 	adds r1, #0x80
 	movs r0, #0
 	strh r0, [r1]
-	ldr r2, _0809C404 @ =gUnk_030068D8
+	ldr r2, _0809C404 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0809C408 @ =0x00196225
 	muls r0, r1, r0
@@ -218186,7 +218186,7 @@ _0809C3BC:
 	b _0809C424
 	.align 2, 0
 _0809C400: .4byte 0x00000103
-_0809C404: .4byte gUnk_030068D8
+_0809C404: .4byte gRngVal
 _0809C408: .4byte 0x00196225
 _0809C40C: .4byte 0x3C6EF35F
 _0809C410: .4byte gUnk_08351648
@@ -218742,7 +218742,7 @@ _0809C84C:
 	adds r0, #1
 	strb r0, [r3]
 _0809C85C:
-	ldr r2, _0809C884 @ =gUnk_030068D8
+	ldr r2, _0809C884 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0809C888 @ =0x00196225
 	muls r0, r1, r0
@@ -218763,7 +218763,7 @@ _0809C85C:
 	ldrb r0, [r0]
 	b _0809C8A2
 	.align 2, 0
-_0809C884: .4byte gUnk_030068D8
+_0809C884: .4byte gRngVal
 _0809C888: .4byte 0x00196225
 _0809C88C: .4byte 0x3C6EF35F
 _0809C890: .4byte gUnk_08351648
@@ -219225,7 +219225,7 @@ _0809CBE4:
 	str r0, [r5, #0x40]
 	subs r0, r4, r3
 	str r0, [r5, #0x44]
-	ldr r2, _0809CC6C @ =gUnk_030068D8
+	ldr r2, _0809CC6C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0809CC70 @ =0x00196225
 	muls r0, r1, r0
@@ -219287,7 +219287,7 @@ _0809CC58:
 _0809CC60: .4byte 0xFFFFF000
 _0809CC64: .4byte 0x00000FFF
 _0809CC68: .4byte 0x000003FF
-_0809CC6C: .4byte gUnk_030068D8
+_0809CC6C: .4byte gRngVal
 _0809CC70: .4byte 0x00196225
 _0809CC74: .4byte 0x3C6EF35F
 _0809CC78: .4byte 0x00002AAA
@@ -219454,7 +219454,7 @@ sub_0809CDBC: @ 0x0809CDBC
 	push {r4, lr}
 	mov ip, r0
 	ldr r4, [r0, #0x6c]
-	ldr r2, _0809CDF0 @ =gUnk_030068D8
+	ldr r2, _0809CDF0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0809CDF4 @ =0x00196225
 	muls r0, r1, r0
@@ -219477,7 +219477,7 @@ sub_0809CDBC: @ 0x0809CDBC
 	ldrb r0, [r0]
 	b _0809CE12
 	.align 2, 0
-_0809CDF0: .4byte gUnk_030068D8
+_0809CDF0: .4byte gRngVal
 _0809CDF4: .4byte 0x00196225
 _0809CDF8: .4byte 0x3C6EF35F
 _0809CDFC: .4byte gUnk_08351648
@@ -219596,7 +219596,7 @@ _0809CECA:
 	mov r8, r1
 	cmp r6, #0x5e
 	bne _0809CF0A
-	ldr r2, _0809CF1C @ =gUnk_030068D8
+	ldr r2, _0809CF1C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0809CF20 @ =0x00196225
 	muls r0, r1, r0
@@ -219631,7 +219631,7 @@ _0809CF0A:
 _0809CF10: .4byte gUnk_08352DD0
 _0809CF14: .4byte gUnk_020229D4
 _0809CF18: .4byte gUnk_020229E0
-_0809CF1C: .4byte gUnk_030068D8
+_0809CF1C: .4byte gRngVal
 _0809CF20: .4byte 0x00196225
 _0809CF24: .4byte 0x3C6EF35F
 _0809CF28: .4byte 0x00002AAA
@@ -219718,7 +219718,7 @@ _0809CFB6:
 sub_0809CFC4: @ 0x0809CFC4
 	push {lr}
 	mov ip, r0
-	ldr r2, _0809CFF4 @ =gUnk_030068D8
+	ldr r2, _0809CFF4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0809CFF8 @ =0x00196225
 	muls r0, r1, r0
@@ -219741,7 +219741,7 @@ sub_0809CFC4: @ 0x0809CFC4
 	ldrb r0, [r0]
 	b _0809D016
 	.align 2, 0
-_0809CFF4: .4byte gUnk_030068D8
+_0809CFF4: .4byte gRngVal
 _0809CFF8: .4byte 0x00196225
 _0809CFFC: .4byte 0x3C6EF35F
 _0809D000: .4byte gUnk_08351648
@@ -220659,7 +220659,7 @@ sub_0809D710: @ 0x0809D710
 	beq _0809D7BC
 	movs r0, #0
 	strh r0, [r3, #4]
-	ldr r2, _0809D750 @ =gUnk_030068D8
+	ldr r2, _0809D750 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0809D754 @ =0x00196225
 	muls r0, r1, r0
@@ -220683,7 +220683,7 @@ sub_0809D710: @ 0x0809D710
 	b _0809D772
 	.align 2, 0
 _0809D74C: .4byte sub_0809F988
-_0809D750: .4byte gUnk_030068D8
+_0809D750: .4byte gRngVal
 _0809D754: .4byte 0x00196225
 _0809D758: .4byte 0x3C6EF35F
 _0809D75C: .4byte gUnk_08351648
@@ -221364,7 +221364,7 @@ _0809DE38:
 	ldrsh r0, [r0, r2]
 	cmp r0, #0
 	bgt _0809DE8C
-	ldr r2, _0809DE60 @ =gUnk_030068D8
+	ldr r2, _0809DE60 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0809DE64 @ =0x00196225
 	muls r0, r1, r0
@@ -221378,7 +221378,7 @@ _0809DE38:
 	movs r1, #0
 	b _0809DE7A
 	.align 2, 0
-_0809DE60: .4byte gUnk_030068D8
+_0809DE60: .4byte gRngVal
 _0809DE64: .4byte 0x00196225
 _0809DE68: .4byte 0x3C6EF35F
 _0809DE6C: .4byte 0x00005554
@@ -221563,7 +221563,7 @@ _0809DFC0:
 	ble _0809DFD8
 	b _0809E1F4
 _0809DFD8:
-	ldr r2, _0809DFF4 @ =gUnk_030068D8
+	ldr r2, _0809DFF4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0809DFF8 @ =0x00196225
 	muls r0, r1, r0
@@ -221577,7 +221577,7 @@ _0809DFD8:
 	movs r1, #0
 	b _0809E00E
 	.align 2, 0
-_0809DFF4: .4byte gUnk_030068D8
+_0809DFF4: .4byte gRngVal
 _0809DFF8: .4byte 0x00196225
 _0809DFFC: .4byte 0x3C6EF35F
 _0809E000: .4byte 0x00005554
@@ -221797,7 +221797,7 @@ _0809E1A8:
 	bl m4aSongNumStart
 _0809E1B0:
 	ldr r2, _0809E1E4 @ =0x00000292
-	ldr r4, _0809E1E8 @ =gUnk_030068D8
+	ldr r4, _0809E1E8 @ =gRngVal
 	ldr r1, [r4]
 	ldr r0, _0809E1EC @ =0x00196225
 	adds r3, r1, #0
@@ -221818,7 +221818,7 @@ _0809E1D8: .4byte gSongTable
 _0809E1DC: .4byte 0x00000974
 _0809E1E0: .4byte gUnk_0203AD10
 _0809E1E4: .4byte 0x00000292
-_0809E1E8: .4byte gUnk_030068D8
+_0809E1E8: .4byte gRngVal
 _0809E1EC: .4byte 0x00196225
 _0809E1F0: .4byte 0x3C6EF35F
 _0809E1F4:
@@ -221826,7 +221826,7 @@ _0809E1F4:
 	bl sub_08073D2C
 	b _0809E3FC
 _0809E1FC:
-	ldr r2, _0809E218 @ =gUnk_030068D8
+	ldr r2, _0809E218 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0809E21C @ =0x00196225
 	muls r0, r1, r0
@@ -221840,7 +221840,7 @@ _0809E1FC:
 	movs r1, #0
 	b _0809E232
 	.align 2, 0
-_0809E218: .4byte gUnk_030068D8
+_0809E218: .4byte gRngVal
 _0809E21C: .4byte 0x00196225
 _0809E220: .4byte 0x3C6EF35F
 _0809E224: .4byte 0x00005554
@@ -222059,7 +222059,7 @@ _0809E3CC:
 	bl m4aSongNumStart
 _0809E3D4:
 	ldr r2, _0809E414 @ =0x00000292
-	ldr r4, _0809E418 @ =gUnk_030068D8
+	ldr r4, _0809E418 @ =gRngVal
 	ldr r1, [r4]
 	ldr r0, _0809E41C @ =0x00196225
 	adds r3, r1, #0
@@ -222086,7 +222086,7 @@ _0809E408: .4byte gSongTable
 _0809E40C: .4byte 0x00000974
 _0809E410: .4byte gUnk_0203AD10
 _0809E414: .4byte 0x00000292
-_0809E418: .4byte gUnk_030068D8
+_0809E418: .4byte gRngVal
 _0809E41C: .4byte 0x00196225
 _0809E420: .4byte 0x3C6EF35F
 
@@ -222153,7 +222153,7 @@ _0809E46C:
 	movs r5, #0
 	orrs r6, r5
 	strh r6, [r7, #6]
-	ldr r1, _0809E544 @ =gUnk_030068D8
+	ldr r1, _0809E544 @ =gRngVal
 	ldr r0, [r1]
 	ldr r4, _0809E548 @ =0x00196225
 	muls r0, r4, r0
@@ -222182,7 +222182,7 @@ _0809E46C:
 	adds r1, r0, #0
 	muls r1, r4, r1
 	adds r1, r1, r3
-	ldr r2, _0809E544 @ =gUnk_030068D8
+	ldr r2, _0809E544 @ =gRngVal
 	str r1, [r2]
 	lsrs r1, r1, #0x10
 	adds r0, r1, #0
@@ -222235,7 +222235,7 @@ _0809E516:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0809E544: .4byte gUnk_030068D8
+_0809E544: .4byte gRngVal
 _0809E548: .4byte 0x00196225
 _0809E54C: .4byte 0x3C6EF35F
 _0809E550: .4byte gUnk_03000510
@@ -222451,7 +222451,7 @@ _0809E6E8:
 	lsrs r0, r2, #0x18
 	cmp r0, #0xa
 	bls _0809E760
-	ldr r6, _0809E754 @ =gUnk_030068D8
+	ldr r6, _0809E754 @ =gRngVal
 	ldr r0, [r6]
 	ldr r5, _0809E758 @ =0x00196225
 	muls r0, r5, r0
@@ -222501,7 +222501,7 @@ _0809E6E8:
 	strh r0, [r7, #6]
 	b _0809E770
 	.align 2, 0
-_0809E754: .4byte gUnk_030068D8
+_0809E754: .4byte gRngVal
 _0809E758: .4byte 0x00196225
 _0809E75C: .4byte 0x3C6EF35F
 _0809E760:
@@ -222600,7 +222600,7 @@ _0809E7E4:
 	movs r5, #0
 	orrs r6, r5
 	strh r6, [r7, #6]
-	ldr r1, _0809E8BC @ =gUnk_030068D8
+	ldr r1, _0809E8BC @ =gRngVal
 	ldr r0, [r1]
 	ldr r4, _0809E8C0 @ =0x00196225
 	muls r0, r4, r0
@@ -222629,7 +222629,7 @@ _0809E7E4:
 	adds r1, r0, #0
 	muls r1, r4, r1
 	adds r1, r1, r3
-	ldr r2, _0809E8BC @ =gUnk_030068D8
+	ldr r2, _0809E8BC @ =gRngVal
 	str r1, [r2]
 	lsrs r1, r1, #0x10
 	adds r0, r1, #0
@@ -222682,7 +222682,7 @@ _0809E88C:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0809E8BC: .4byte gUnk_030068D8
+_0809E8BC: .4byte gRngVal
 _0809E8C0: .4byte 0x00196225
 _0809E8C4: .4byte 0x3C6EF35F
 _0809E8C8: .4byte gUnk_03000510
@@ -222893,7 +222893,7 @@ _0809EA50:
 	cmp r0, #0x31
 	bne _0809EAAE
 _0809EA5E:
-	ldr r6, _0809EAD4 @ =gUnk_030068D8
+	ldr r6, _0809EAD4 @ =gRngVal
 	ldr r0, [r6]
 	ldr r5, _0809EAD8 @ =0x00196225
 	muls r0, r5, r0
@@ -222954,7 +222954,7 @@ _0809EAAE:
 	ldr r0, [r0]
 	mov pc, r0
 	.align 2, 0
-_0809EAD4: .4byte gUnk_030068D8
+_0809EAD4: .4byte gRngVal
 _0809EAD8: .4byte 0x00196225
 _0809EADC: .4byte 0x3C6EF35F
 _0809EAE0: .4byte _0809EAE4
@@ -223101,7 +223101,7 @@ _0809EBD8:
 	strh r6, [r7, #6]
 	movs r0, #0x40
 	strh r0, [r7, #4]
-	ldr r1, _0809ECB8 @ =gUnk_030068D8
+	ldr r1, _0809ECB8 @ =gRngVal
 	ldr r0, [r1]
 	ldr r4, _0809ECBC @ =0x00196225
 	muls r0, r4, r0
@@ -223130,7 +223130,7 @@ _0809EBD8:
 	adds r1, r0, #0
 	muls r1, r4, r1
 	adds r1, r1, r3
-	ldr r2, _0809ECB8 @ =gUnk_030068D8
+	ldr r2, _0809ECB8 @ =gRngVal
 	str r1, [r2]
 	lsrs r1, r1, #0x10
 	adds r0, r1, #0
@@ -223183,7 +223183,7 @@ _0809EC88:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0809ECB8: .4byte gUnk_030068D8
+_0809ECB8: .4byte gRngVal
 _0809ECBC: .4byte 0x00196225
 _0809ECC0: .4byte 0x3C6EF35F
 _0809ECC4: .4byte gUnk_03000510
@@ -223396,7 +223396,7 @@ _0809EE58:
 	ldrb r0, [r7, #1]
 	cmp r0, #0x12
 	bne _0809EEC2
-	ldr r6, _0809EF38 @ =gUnk_030068D8
+	ldr r6, _0809EF38 @ =gRngVal
 	ldr r0, [r6]
 	ldr r5, _0809EF3C @ =0x00196225
 	muls r0, r5, r0
@@ -223450,7 +223450,7 @@ _0809EEC2:
 	ldrb r0, [r7, #1]
 	cmp r0, #0x24
 	bne _0809EF1C
-	ldr r6, _0809EF38 @ =gUnk_030068D8
+	ldr r6, _0809EF38 @ =gRngVal
 	ldr r0, [r6]
 	ldr r5, _0809EF3C @ =0x00196225
 	muls r0, r5, r0
@@ -223507,7 +223507,7 @@ _0809EF1C:
 	adds r0, #7
 	b _0809EF5E
 	.align 2, 0
-_0809EF38: .4byte gUnk_030068D8
+_0809EF38: .4byte gRngVal
 _0809EF3C: .4byte 0x00196225
 _0809EF40: .4byte 0x3C6EF35F
 _0809EF44: .4byte 0x0000FFC0
@@ -224497,7 +224497,7 @@ _0809F6CA:
 	ands r0, r1
 	cmp r0, #0
 	bne _0809F7D0
-	ldr r3, _0809F73C @ =gUnk_030068D8
+	ldr r3, _0809F73C @ =gRngVal
 	ldr r0, [r3]
 	ldr r4, _0809F740 @ =0x00196225
 	muls r0, r4, r0
@@ -224543,7 +224543,7 @@ _0809F72C:
 	b _0809F762
 	.align 2, 0
 _0809F738: .4byte gUnk_0203AD10
-_0809F73C: .4byte gUnk_030068D8
+_0809F73C: .4byte gRngVal
 _0809F740: .4byte 0x00196225
 _0809F744: .4byte 0x3C6EF35F
 _0809F748: .4byte 0x00002AAA
@@ -225851,7 +225851,7 @@ _080A00C4:
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080A0132
-	ldr r2, _080A00FC @ =gUnk_030068D8
+	ldr r2, _080A00FC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080A0100 @ =0x00196225
 	muls r0, r1, r0
@@ -225867,7 +225867,7 @@ _080A00C4:
 	bl sub_0809FE9C
 	b _080A0132
 	.align 2, 0
-_080A00FC: .4byte gUnk_030068D8
+_080A00FC: .4byte gRngVal
 _080A0100: .4byte 0x00196225
 _080A0104: .4byte 0x3C6EF35F
 _080A0108:
@@ -226262,7 +226262,7 @@ _080A03D8:
 	movs r3, #2
 	bl sub_0808AE30
 	adds r7, r0, #0
-	ldr r0, _080A0490 @ =gUnk_030068D8
+	ldr r0, _080A0490 @ =gRngVal
 	mov r8, r0
 	ldr r0, [r0]
 	ldr r1, _080A0494 @ =0x00196225
@@ -226346,7 +226346,7 @@ _080A047E:
 	bx r0
 	.align 2, 0
 _080A048C: .4byte 0x00000293
-_080A0490: .4byte gUnk_030068D8
+_080A0490: .4byte gRngVal
 _080A0494: .4byte 0x00196225
 _080A0498: .4byte 0x3C6EF35F
 
@@ -228231,7 +228231,7 @@ _080A12A4: .4byte gUnk_08351648
 _080A12A8:
 	cmp r0, #1
 	bne _080A12CC
-	ldr r2, _080A12D8 @ =gUnk_030068D8
+	ldr r2, _080A12D8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080A12DC @ =0x00196225
 	muls r0, r1, r0
@@ -228255,7 +228255,7 @@ _080A12CC:
 	pop {r1}
 	bx r1
 	.align 2, 0
-_080A12D8: .4byte gUnk_030068D8
+_080A12D8: .4byte gRngVal
 _080A12DC: .4byte 0x00196225
 _080A12E0: .4byte 0x3C6EF35F
 
@@ -229208,7 +229208,7 @@ _080A1A00:
 	ands r0, r3
 	ldr r6, _080A1A28 @ =gUnk_020229E0
 	mov r8, r6
-	ldr r7, _080A1A2C @ =gUnk_030068D8
+	ldr r7, _080A1A2C @ =gRngVal
 	movs r6, #0x56
 	adds r6, r6, r5
 	mov sb, r6
@@ -229216,7 +229216,7 @@ _080A1A00:
 	.align 2, 0
 _080A1A24: .4byte gUnk_020229D4
 _080A1A28: .4byte gUnk_020229E0
-_080A1A2C: .4byte gUnk_030068D8
+_080A1A2C: .4byte gRngVal
 _080A1A30:
 	adds r0, r4, #1
 	lsls r0, r0, #0x18
@@ -229494,7 +229494,7 @@ _080A1C4A:
 	asrs r0, r0, #8
 	cmp r0, #0x31
 	bgt _080A1C8C
-	ldr r2, _080A1C80 @ =gUnk_030068D8
+	ldr r2, _080A1C80 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080A1C84 @ =0x00196225
 	muls r0, r1, r0
@@ -229517,13 +229517,13 @@ _080A1C4A:
 	b _080A1D2C
 	.align 2, 0
 _080A1C7C: .4byte sub_080A1DE4
-_080A1C80: .4byte gUnk_030068D8
+_080A1C80: .4byte gRngVal
 _080A1C84: .4byte 0x00196225
 _080A1C88: .4byte 0x3C6EF35F
 _080A1C8C:
 	cmp r0, #0x63
 	bgt _080A1CC8
-	ldr r2, _080A1CBC @ =gUnk_030068D8
+	ldr r2, _080A1CBC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080A1CC0 @ =0x00196225
 	muls r0, r1, r0
@@ -229545,13 +229545,13 @@ _080A1C8C:
 	lsls r0, r0, #2
 	b _080A1D2C
 	.align 2, 0
-_080A1CBC: .4byte gUnk_030068D8
+_080A1CBC: .4byte gRngVal
 _080A1CC0: .4byte 0x00196225
 _080A1CC4: .4byte 0x3C6EF35F
 _080A1CC8:
 	cmp r0, #0x95
 	bgt _080A1D04
-	ldr r2, _080A1CF8 @ =gUnk_030068D8
+	ldr r2, _080A1CF8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080A1CFC @ =0x00196225
 	muls r0, r1, r0
@@ -229573,11 +229573,11 @@ _080A1CC8:
 	lsls r0, r0, #2
 	b _080A1D2C
 	.align 2, 0
-_080A1CF8: .4byte gUnk_030068D8
+_080A1CF8: .4byte gRngVal
 _080A1CFC: .4byte 0x00196225
 _080A1D00: .4byte 0x3C6EF35F
 _080A1D04:
-	ldr r2, _080A1DB8 @ =gUnk_030068D8
+	ldr r2, _080A1DB8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080A1DBC @ =0x00196225
 	muls r0, r1, r0
@@ -229673,7 +229673,7 @@ _080A1DB2:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080A1DB8: .4byte gUnk_030068D8
+_080A1DB8: .4byte gRngVal
 _080A1DBC: .4byte 0x00196225
 _080A1DC0: .4byte 0x3C6EF35F
 _080A1DC4: .4byte gUnk_02020EE0
@@ -229790,7 +229790,7 @@ _080A1E98:
 	lsls r0, r0, #0x10
 	cmp r0, #0
 	bne _080A1EEE
-	ldr r2, _080A1EC8 @ =gUnk_030068D8
+	ldr r2, _080A1EC8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080A1ECC @ =0x00196225
 	muls r0, r1, r0
@@ -229808,7 +229808,7 @@ _080A1E98:
 	str r0, [r4, #0x78]
 	b _080A1EEE
 	.align 2, 0
-_080A1EC8: .4byte gUnk_030068D8
+_080A1EC8: .4byte gRngVal
 _080A1ECC: .4byte 0x00196225
 _080A1ED0: .4byte 0x3C6EF35F
 _080A1ED4: .4byte sub_080A290C
@@ -230454,7 +230454,7 @@ sub_080A2380: @ 0x080A2380
 	movs r0, #0xc0
 	lsls r0, r0, #1
 	strh r0, [r1]
-	ldr r2, _080A2424 @ =gUnk_030068D8
+	ldr r2, _080A2424 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080A2428 @ =0x00196225
 	muls r0, r1, r0
@@ -230514,7 +230514,7 @@ _080A241A:
 	bx r0
 	.align 2, 0
 _080A2420: .4byte sub_080A29A0
-_080A2424: .4byte gUnk_030068D8
+_080A2424: .4byte gRngVal
 _080A2428: .4byte 0x00196225
 _080A242C: .4byte 0x3C6EF35F
 _080A2430: .4byte sub_080A250C
@@ -231872,7 +231872,7 @@ _080A2DFC:
 	str r0, [r4, #8]
 	movs r0, #0x3c
 	strh r0, [r4, #4]
-	ldr r2, _080A2E2C @ =gUnk_030068D8
+	ldr r2, _080A2E2C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080A2E30 @ =0x00196225
 	muls r0, r1, r0
@@ -231893,7 +231893,7 @@ _080A2E20:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080A2E2C: .4byte gUnk_030068D8
+_080A2E2C: .4byte gRngVal
 _080A2E30: .4byte 0x00196225
 _080A2E34: .4byte 0x3C6EF35F
 
@@ -232098,7 +232098,7 @@ _080A2FB4:
 	str r0, [r4, #8]
 	movs r0, #0x3c
 	strh r0, [r4, #4]
-	ldr r2, _080A2FF8 @ =gUnk_030068D8
+	ldr r2, _080A2FF8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080A2FFC @ =0x00196225
 	muls r0, r1, r0
@@ -232130,7 +232130,7 @@ _080A2FF0:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080A2FF8: .4byte gUnk_030068D8
+_080A2FF8: .4byte gRngVal
 _080A2FFC: .4byte 0x00196225
 _080A3000: .4byte 0x3C6EF35F
 _080A3004: .4byte sub_080A3A9C
@@ -232336,7 +232336,7 @@ _080A3184:
 	str r0, [r4, #8]
 	movs r0, #0x3c
 	strh r0, [r4, #4]
-	ldr r2, _080A31C8 @ =gUnk_030068D8
+	ldr r2, _080A31C8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080A31CC @ =0x00196225
 	muls r0, r1, r0
@@ -232368,7 +232368,7 @@ _080A31C0:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080A31C8: .4byte gUnk_030068D8
+_080A31C8: .4byte gRngVal
 _080A31CC: .4byte 0x00196225
 _080A31D0: .4byte 0x3C6EF35F
 _080A31D4: .4byte sub_080A3A9C
@@ -232986,7 +232986,7 @@ _080A3600:
 	orrs r0, r4
 	str r0, [r3, #8]
 _080A366A:
-	ldr r1, _080A36A8 @ =gUnk_030068D8
+	ldr r1, _080A36A8 @ =gRngVal
 	ldr r0, [r1]
 	ldr r2, _080A36AC @ =0x00196225
 	mov ip, r2
@@ -233019,7 +233019,7 @@ _080A3692:
 	adds r1, #0xc1
 	b _080A36D2
 	.align 2, 0
-_080A36A8: .4byte gUnk_030068D8
+_080A36A8: .4byte gRngVal
 _080A36AC: .4byte 0x00196225
 _080A36B0: .4byte 0x3C6EF35F
 _080A36B4: .4byte 0x00005554
@@ -234356,7 +234356,7 @@ _080A406E:
 	bne _080A40A8
 	movs r0, #0
 	strh r0, [r4, #4]
-	ldr r2, _080A409C @ =gUnk_030068D8
+	ldr r2, _080A409C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080A40A0 @ =0x00196225
 	muls r0, r1, r0
@@ -234372,7 +234372,7 @@ _080A406E:
 	bl sub_080A44C0
 	b _080A40CE
 	.align 2, 0
-_080A409C: .4byte gUnk_030068D8
+_080A409C: .4byte gRngVal
 _080A40A0: .4byte 0x00196225
 _080A40A4: .4byte 0x3C6EF35F
 _080A40A8:
@@ -234380,7 +234380,7 @@ _080A40A8:
 	ble _080A40CE
 	movs r0, #0
 	strh r0, [r4, #4]
-	ldr r2, _080A40E8 @ =gUnk_030068D8
+	ldr r2, _080A40E8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080A40EC @ =0x00196225
 	muls r0, r1, r0
@@ -234410,7 +234410,7 @@ _080A40E2:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080A40E8: .4byte gUnk_030068D8
+_080A40E8: .4byte gRngVal
 _080A40EC: .4byte 0x00196225
 _080A40F0: .4byte 0x3C6EF35F
 
@@ -236263,7 +236263,7 @@ _080A4E4A:
 	bne _080A4E84
 	movs r0, #0
 	strh r0, [r4, #4]
-	ldr r2, _080A4E78 @ =gUnk_030068D8
+	ldr r2, _080A4E78 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080A4E7C @ =0x00196225
 	muls r0, r1, r0
@@ -236279,7 +236279,7 @@ _080A4E4A:
 	bl sub_080A5030
 	b _080A4EAA
 	.align 2, 0
-_080A4E78: .4byte gUnk_030068D8
+_080A4E78: .4byte gRngVal
 _080A4E7C: .4byte 0x00196225
 _080A4E80: .4byte 0x3C6EF35F
 _080A4E84:
@@ -236287,7 +236287,7 @@ _080A4E84:
 	ble _080A4EAA
 	movs r0, #0
 	strh r0, [r4, #4]
-	ldr r2, _080A4EC4 @ =gUnk_030068D8
+	ldr r2, _080A4EC4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080A4EC8 @ =0x00196225
 	muls r0, r1, r0
@@ -236317,7 +236317,7 @@ _080A4EBE:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080A4EC4: .4byte gUnk_030068D8
+_080A4EC4: .4byte gRngVal
 _080A4EC8: .4byte 0x00196225
 _080A4ECC: .4byte 0x3C6EF35F
 
@@ -238752,7 +238752,7 @@ _080A6100:
 	cmp r1, r0
 	bgt _080A614C
 _080A6108:
-	ldr r2, _080A6138 @ =gUnk_030068D8
+	ldr r2, _080A6138 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080A613C @ =0x00196225
 	muls r0, r1, r0
@@ -238776,7 +238776,7 @@ _080A6128:
 	b _080A615C
 	.align 2, 0
 _080A6134: .4byte 0x00003FFF
-_080A6138: .4byte gUnk_030068D8
+_080A6138: .4byte gRngVal
 _080A613C: .4byte 0x00196225
 _080A6140: .4byte 0x3C6EF35F
 _080A6144: .4byte 0x00005554
@@ -239414,7 +239414,7 @@ _080A661C:
 	ands r0, r1
 	cmp r0, #0
 	beq _080A66B8
-	ldr r2, _080A6668 @ =gUnk_030068D8
+	ldr r2, _080A6668 @ =gRngVal
 	ldr r0, [r2]
 	ldr r5, _080A666C @ =0x00196225
 	muls r0, r5, r0
@@ -239446,7 +239446,7 @@ _080A664A:
 	ldr r0, [r0]
 	mov pc, r0
 	.align 2, 0
-_080A6668: .4byte gUnk_030068D8
+_080A6668: .4byte gRngVal
 _080A666C: .4byte 0x00196225
 _080A6670: .4byte 0x3C6EF35F
 _080A6674: .4byte _080A6678
@@ -239672,7 +239672,7 @@ _080A6830:
 	ands r0, r1
 	cmp r0, #0
 	beq _080A68CC
-	ldr r2, _080A687C @ =gUnk_030068D8
+	ldr r2, _080A687C @ =gRngVal
 	ldr r0, [r2]
 	ldr r5, _080A6880 @ =0x00196225
 	muls r0, r5, r0
@@ -239704,7 +239704,7 @@ _080A685E:
 	ldr r0, [r0]
 	mov pc, r0
 	.align 2, 0
-_080A687C: .4byte gUnk_030068D8
+_080A687C: .4byte gRngVal
 _080A6880: .4byte 0x00196225
 _080A6884: .4byte 0x3C6EF35F
 _080A6888: .4byte _080A688C
@@ -239928,7 +239928,7 @@ _080A6A40:
 	ands r0, r1
 	cmp r0, #0
 	beq _080A6ADA
-	ldr r2, _080A6A8C @ =gUnk_030068D8
+	ldr r2, _080A6A8C @ =gRngVal
 	ldr r0, [r2]
 	ldr r5, _080A6A90 @ =0x00196225
 	muls r0, r5, r0
@@ -239960,7 +239960,7 @@ _080A6A6E:
 	ldr r0, [r0]
 	mov pc, r0
 	.align 2, 0
-_080A6A8C: .4byte gUnk_030068D8
+_080A6A8C: .4byte gRngVal
 _080A6A90: .4byte 0x00196225
 _080A6A94: .4byte 0x3C6EF35F
 _080A6A98: .4byte _080A6A9C
@@ -240151,7 +240151,7 @@ _080A6C14:
 	ands r0, r1
 	cmp r0, #0
 	beq _080A6CAE
-	ldr r2, _080A6C60 @ =gUnk_030068D8
+	ldr r2, _080A6C60 @ =gRngVal
 	ldr r0, [r2]
 	ldr r5, _080A6C64 @ =0x00196225
 	muls r0, r5, r0
@@ -240183,7 +240183,7 @@ _080A6C42:
 	ldr r0, [r0]
 	mov pc, r0
 	.align 2, 0
-_080A6C60: .4byte gUnk_030068D8
+_080A6C60: .4byte gRngVal
 _080A6C64: .4byte 0x00196225
 _080A6C68: .4byte 0x3C6EF35F
 _080A6C6C: .4byte _080A6C70
@@ -241075,7 +241075,7 @@ _080A7338:
 sub_080A7340: @ 0x080A7340
 	push {r4, r5, r6, lr}
 	adds r2, r0, #0
-	ldr r3, _080A7380 @ =gUnk_030068D8
+	ldr r3, _080A7380 @ =gRngVal
 	ldr r0, [r3]
 	ldr r6, _080A7384 @ =0x00196225
 	muls r0, r6, r0
@@ -241106,7 +241106,7 @@ _080A7364:
 	ldr r0, [r0]
 	mov pc, r0
 	.align 2, 0
-_080A7380: .4byte gUnk_030068D8
+_080A7380: .4byte gRngVal
 _080A7384: .4byte 0x00196225
 _080A7388: .4byte 0x3C6EF35F
 _080A738C: .4byte _080A7390
@@ -243512,7 +243512,7 @@ _080A857A:
 	ands r0, r1
 _080A8582:
 	str r0, [r4, #8]
-	ldr r2, _080A85A8 @ =gUnk_030068D8
+	ldr r2, _080A85A8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080A85AC @ =0x00196225
 	muls r0, r1, r0
@@ -243531,7 +243531,7 @@ _080A85A2:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080A85A8: .4byte gUnk_030068D8
+_080A85A8: .4byte gRngVal
 _080A85AC: .4byte 0x00196225
 _080A85B0: .4byte 0x3C6EF35F
 
@@ -244093,7 +244093,7 @@ sub_080A89E8: @ 0x080A89E8
 	strh r1, [r0]
 	adds r0, #2
 	strh r1, [r0]
-	ldr r2, _080A8A30 @ =gUnk_030068D8
+	ldr r2, _080A8A30 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080A8A34 @ =0x00196225
 	muls r0, r1, r0
@@ -244117,7 +244117,7 @@ sub_080A89E8: @ 0x080A89E8
 	bx r0
 	.align 2, 0
 _080A8A2C: .4byte sub_080A8A3C
-_080A8A30: .4byte gUnk_030068D8
+_080A8A30: .4byte gRngVal
 _080A8A34: .4byte 0x00196225
 _080A8A38: .4byte 0x3C6EF35F
 
@@ -246644,7 +246644,7 @@ _080A9D66:
 _080A9DA0:
 	ldr r3, _080A9DB8 @ =gUnk_0203AD40
 	ldr r0, [r3]
-	ldr r2, _080A9DBC @ =gUnk_030068D8
+	ldr r2, _080A9DBC @ =gRngVal
 	ldrh r1, [r2, #2]
 	adds r0, r0, r1
 	movs r1, #0x1f
@@ -246654,7 +246654,7 @@ _080A9DA0:
 	.align 2, 0
 _080A9DB4: .4byte gUnk_02023530
 _080A9DB8: .4byte gUnk_0203AD40
-_080A9DBC: .4byte gUnk_030068D8
+_080A9DBC: .4byte gRngVal
 _080A9DC0:
 	mov r0, ip
 	ldr r1, [r0, #0x40]
@@ -246685,7 +246685,7 @@ _080A9DC0:
 _080A9DF4:
 	ldr r3, _080A9E0C @ =gUnk_0203AD40
 	ldr r0, [r3]
-	ldr r2, _080A9E10 @ =gUnk_030068D8
+	ldr r2, _080A9E10 @ =gRngVal
 	ldrh r1, [r2, #2]
 	adds r0, r0, r1
 	movs r1, #0x1f
@@ -246695,7 +246695,7 @@ _080A9DF4:
 	.align 2, 0
 _080A9E08: .4byte gUnk_02023530
 _080A9E0C: .4byte gUnk_0203AD40
-_080A9E10: .4byte gUnk_030068D8
+_080A9E10: .4byte gRngVal
 _080A9E14:
 	mov r0, ip
 	ldr r1, [r0, #0x44]
@@ -246726,7 +246726,7 @@ _080A9E14:
 _080A9E48:
 	ldr r3, _080A9E9C @ =gUnk_0203AD40
 	ldr r0, [r3]
-	ldr r2, _080A9EA0 @ =gUnk_030068D8
+	ldr r2, _080A9EA0 @ =gRngVal
 	ldrh r1, [r2, #2]
 	adds r0, r0, r1
 	movs r1, #0x1f
@@ -246768,7 +246768,7 @@ _080A9E92:
 	.align 2, 0
 _080A9E98: .4byte gUnk_02023530
 _080A9E9C: .4byte gUnk_0203AD40
-_080A9EA0: .4byte gUnk_030068D8
+_080A9EA0: .4byte gRngVal
 _080A9EA4:
 	ldrb r1, [r1]
 _080A9EA6:
@@ -246831,7 +246831,7 @@ _080A9ED8:
 _080A9F14:
 	ldr r3, _080A9F68 @ =gUnk_0203AD40
 	ldr r0, [r3]
-	ldr r2, _080A9F6C @ =gUnk_030068D8
+	ldr r2, _080A9F6C @ =gRngVal
 	ldrh r1, [r2, #2]
 	adds r0, r0, r1
 	movs r1, #0x1f
@@ -246873,7 +246873,7 @@ _080A9F5E:
 	.align 2, 0
 _080A9F64: .4byte gUnk_02023530
 _080A9F68: .4byte gUnk_0203AD40
-_080A9F6C: .4byte gUnk_030068D8
+_080A9F6C: .4byte gRngVal
 _080A9F70:
 	ldrb r1, [r1]
 _080A9F72:
@@ -247869,7 +247869,7 @@ sub_080AA6F8: @ 0x080AA6F8
 	push {r5, r6, r7}
 	sub sp, #8
 	adds r7, r0, #0
-	ldr r2, _080AA774 @ =gUnk_030068D8
+	ldr r2, _080AA774 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080AA778 @ =0x00196225
 	muls r0, r1, r0
@@ -247926,7 +247926,7 @@ _080AA736:
 	str r1, [r0]
 	b _080AA7A8
 	.align 2, 0
-_080AA774: .4byte gUnk_030068D8
+_080AA774: .4byte gRngVal
 _080AA778: .4byte 0x00196225
 _080AA77C: .4byte 0x3C6EF35F
 _080AA780: .4byte 0x00000D79
@@ -247997,7 +247997,7 @@ _080AA7A8:
 	ldr r2, [sp, #4]
 	ldrb r0, [r2]
 	bl sub_0800A868
-	ldr r4, _080AA864 @ =gUnk_030068D8
+	ldr r4, _080AA864 @ =gRngVal
 	ldr r3, [r7, #0x44]
 	mov ip, r3
 	ldr r0, _080AA868 @ =gUnk_020229D4
@@ -248043,7 +248043,7 @@ _080AA83C:
 _080AA858: .4byte gUnk_020229E0
 _080AA85C: .4byte gUnk_0835390F
 _080AA860: .4byte gUnk_08353922
-_080AA864: .4byte gUnk_030068D8
+_080AA864: .4byte gRngVal
 _080AA868: .4byte gUnk_020229D4
 _080AA86C: .4byte 0x00196225
 _080AA870: .4byte 0x3C6EF35F
@@ -248541,7 +248541,7 @@ _080AAC30:
 	ldrb r0, [r6]
 	cmp r0, #0x1e
 	bls _080AACF6
-	ldr r2, _080AAC64 @ =gUnk_030068D8
+	ldr r2, _080AAC64 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080AAC68 @ =0x00196225
 	muls r0, r1, r0
@@ -248564,7 +248564,7 @@ _080AAC30:
 	orrs r0, r2
 	b _080AACCC
 	.align 2, 0
-_080AAC64: .4byte gUnk_030068D8
+_080AAC64: .4byte gRngVal
 _080AAC68: .4byte 0x00196225
 _080AAC6C: .4byte 0x3C6EF35F
 _080AAC70:
@@ -248582,7 +248582,7 @@ _080AAC84:
 	ldrb r0, [r6]
 	cmp r0, #8
 	bne _080AACF6
-	ldr r2, _080AACB8 @ =gUnk_030068D8
+	ldr r2, _080AACB8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080AACBC @ =0x00196225
 	muls r0, r1, r0
@@ -248605,7 +248605,7 @@ _080AAC84:
 	orrs r0, r2
 	b _080AACCC
 	.align 2, 0
-_080AACB8: .4byte gUnk_030068D8
+_080AACB8: .4byte gRngVal
 _080AACBC: .4byte 0x00196225
 _080AACC0: .4byte 0x3C6EF35F
 _080AACC4:
@@ -248721,7 +248721,7 @@ _080AAD90:
 	adds r6, r0, #0
 	cmp r1, #0x1e
 	bls _080AAE62
-	ldr r2, _080AADC4 @ =gUnk_030068D8
+	ldr r2, _080AADC4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080AADC8 @ =0x00196225
 	muls r0, r1, r0
@@ -248742,7 +248742,7 @@ _080AAD90:
 	orrs r0, r2
 	b _080AAE34
 	.align 2, 0
-_080AADC4: .4byte gUnk_030068D8
+_080AADC4: .4byte gRngVal
 _080AADC8: .4byte 0x00196225
 _080AADCC: .4byte 0x3C6EF35F
 _080AADD0:
@@ -248766,7 +248766,7 @@ _080AADEA:
 	adds r6, r0, #0
 	cmp r1, #8
 	bne _080AAE62
-	ldr r2, _080AAE20 @ =gUnk_030068D8
+	ldr r2, _080AAE20 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080AAE24 @ =0x00196225
 	muls r0, r1, r0
@@ -248787,7 +248787,7 @@ _080AADEA:
 	orrs r0, r2
 	b _080AAE34
 	.align 2, 0
-_080AAE20: .4byte gUnk_030068D8
+_080AAE20: .4byte gRngVal
 _080AAE24: .4byte 0x00196225
 _080AAE28: .4byte 0x3C6EF35F
 _080AAE2C:
@@ -248901,7 +248901,7 @@ _080AAEF8:
 	bhi _080AAF00
 	b _080AB02E
 _080AAF00:
-	ldr r2, _080AAF30 @ =gUnk_030068D8
+	ldr r2, _080AAF30 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080AAF34 @ =0x00196225
 	muls r0, r1, r0
@@ -248926,7 +248926,7 @@ _080AAF1A:
 	orrs r0, r2
 	b _080AAF44
 	.align 2, 0
-_080AAF30: .4byte gUnk_030068D8
+_080AAF30: .4byte gRngVal
 _080AAF34: .4byte 0x00196225
 _080AAF38: .4byte 0x3C6EF35F
 _080AAF3C:
@@ -248940,7 +248940,7 @@ _080AAF44:
 	bl sub_080AB78C
 	lsls r0, r0, #0x18
 	lsrs r5, r0, #0x18
-	ldr r2, _080AAF6C @ =gUnk_030068D8
+	ldr r2, _080AAF6C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080AAF70 @ =0x00196225
 	muls r0, r1, r0
@@ -248955,7 +248955,7 @@ _080AAF44:
 	strb r0, [r1]
 	b _080AB02E
 	.align 2, 0
-_080AAF6C: .4byte gUnk_030068D8
+_080AAF6C: .4byte gRngVal
 _080AAF70: .4byte 0x00196225
 _080AAF74: .4byte 0x3C6EF35F
 _080AAF78:
@@ -248978,7 +248978,7 @@ _080AAF8C:
 	adds r7, r0, #0
 	cmp r1, #8
 	bne _080AB02E
-	ldr r2, _080AAFC8 @ =gUnk_030068D8
+	ldr r2, _080AAFC8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080AAFCC @ =0x00196225
 	muls r0, r1, r0
@@ -249001,7 +249001,7 @@ _080AAF8C:
 	orrs r0, r3
 	b _080AAFDC
 	.align 2, 0
-_080AAFC8: .4byte gUnk_030068D8
+_080AAFC8: .4byte gRngVal
 _080AAFCC: .4byte 0x00196225
 _080AAFD0: .4byte 0x3C6EF35F
 _080AAFD4:
@@ -249140,7 +249140,7 @@ _080AB0C4:
 	bhi _080AB0DE
 	b _080AB34E
 _080AB0DE:
-	ldr r5, _080AB15C @ =gUnk_030068D8
+	ldr r5, _080AB15C @ =gRngVal
 	ldr r0, [r5]
 	ldr r7, _080AB160 @ =0x00196225
 	muls r0, r7, r0
@@ -249206,7 +249206,7 @@ _080AB150:
 	strh r0, [r3]
 	b _080AB34E
 	.align 2, 0
-_080AB15C: .4byte gUnk_030068D8
+_080AB15C: .4byte gRngVal
 _080AB160: .4byte 0x00196225
 _080AB164: .4byte 0x3C6EF35F
 _080AB168:
@@ -249310,7 +249310,7 @@ _080AB1FA:
 	beq _080AB21E
 	b _080AB34E
 _080AB21E:
-	ldr r5, _080AB294 @ =gUnk_030068D8
+	ldr r5, _080AB294 @ =gRngVal
 	ldr r0, [r5]
 	ldr r7, _080AB298 @ =0x00196225
 	muls r0, r7, r0
@@ -249370,7 +249370,7 @@ _080AB23A:
 	strh r0, [r3]
 	b _080AB34E
 	.align 2, 0
-_080AB294: .4byte gUnk_030068D8
+_080AB294: .4byte gRngVal
 _080AB298: .4byte 0x00196225
 _080AB29C: .4byte 0x3C6EF35F
 _080AB2A0:
@@ -250057,7 +250057,7 @@ sub_080AB78C: @ 0x080AB78C
 	push {r4, lr}
 	adds r4, r0, #0
 	movs r3, #0
-	ldr r2, _080AB7B4 @ =gUnk_030068D8
+	ldr r2, _080AB7B4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080AB7B8 @ =0x00196225
 	muls r0, r1, r0
@@ -250075,7 +250075,7 @@ sub_080AB78C: @ 0x080AB78C
 	ldr r0, [r0]
 	mov pc, r0
 	.align 2, 0
-_080AB7B4: .4byte gUnk_030068D8
+_080AB7B4: .4byte gRngVal
 _080AB7B8: .4byte 0x00196225
 _080AB7BC: .4byte 0x3C6EF35F
 _080AB7C0: .4byte _080AB7C4
@@ -251695,7 +251695,7 @@ _080AC3E2:
 	bne _080AC43C
 	movs r0, #0x5a
 	strh r0, [r4, #4]
-	ldr r2, _080AC428 @ =gUnk_030068D8
+	ldr r2, _080AC428 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080AC42C @ =0x00196225
 	muls r0, r1, r0
@@ -251720,7 +251720,7 @@ _080AC3E2:
 	str r0, [r4, #8]
 	b _080AC456
 	.align 2, 0
-_080AC428: .4byte gUnk_030068D8
+_080AC428: .4byte gRngVal
 _080AC42C: .4byte 0x00196225
 _080AC430: .4byte 0x3C6EF35F
 _080AC434: .4byte sub_080ACBEC
@@ -251857,7 +251857,7 @@ _080AC522:
 	movs r3, #2
 	bl sub_0808AE30
 	adds r6, r0, #0
-	ldr r0, _080AC5D4 @ =gUnk_030068D8
+	ldr r0, _080AC5D4 @ =gRngVal
 	mov r8, r0
 	ldr r0, [r0]
 	ldr r4, _080AC5D8 @ =0x00196225
@@ -251935,7 +251935,7 @@ _080AC5C2:
 	bx r0
 	.align 2, 0
 _080AC5D0: .4byte 0x00000293
-_080AC5D4: .4byte gUnk_030068D8
+_080AC5D4: .4byte gRngVal
 _080AC5D8: .4byte 0x00196225
 _080AC5DC: .4byte 0x3C6EF35F
 
@@ -252754,7 +252754,7 @@ sub_080ACBEC: @ 0x080ACBEC
 	cmp r0, #0
 	bne _080ACC30
 	strh r4, [r3, #4]
-	ldr r2, _080ACC38 @ =gUnk_030068D8
+	ldr r2, _080ACC38 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080ACC3C @ =0x00196225
 	muls r0, r1, r0
@@ -252772,7 +252772,7 @@ _080ACC30:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080ACC38: .4byte gUnk_030068D8
+_080ACC38: .4byte gRngVal
 _080ACC3C: .4byte 0x00196225
 _080ACC40: .4byte 0x3C6EF35F
 
@@ -253061,7 +253061,7 @@ _080ACE58:
 	cmp r1, r0
 	bgt _080ACEA2
 _080ACE60:
-	ldr r2, _080ACE88 @ =gUnk_030068D8
+	ldr r2, _080ACE88 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080ACE8C @ =0x00196225
 	muls r0, r1, r0
@@ -253080,7 +253080,7 @@ _080ACE60:
 	b _080ACEA2
 	.align 2, 0
 _080ACE84: .4byte 0x00004FFF
-_080ACE88: .4byte gUnk_030068D8
+_080ACE88: .4byte gRngVal
 _080ACE8C: .4byte 0x00196225
 _080ACE90: .4byte 0x3C6EF35F
 _080ACE94:
@@ -253222,7 +253222,7 @@ sub_080ACF68: @ 0x080ACF68
 	movs r0, #0x80
 	lsls r0, r0, #2
 	strh r0, [r3]
-	ldr r2, _080AD03C @ =gUnk_030068D8
+	ldr r2, _080AD03C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080AD040 @ =0x00196225
 	muls r0, r1, r0
@@ -253314,7 +253314,7 @@ _080AD030:
 	bx r0
 	.align 2, 0
 _080AD038: .4byte sub_080AD068
-_080AD03C: .4byte gUnk_030068D8
+_080AD03C: .4byte gRngVal
 _080AD040: .4byte 0x00196225
 _080AD044: .4byte 0x3C6EF35F
 _080AD048: .4byte gUnk_02020EE0
@@ -255060,7 +255060,7 @@ _080ADCF4:
 	ldr r2, [r0, #0x40]
 	str r2, [r5, #0x40]
 	ldr r4, _080ADD50 @ =gUnk_08353A3C
-	ldr r3, _080ADD54 @ =gUnk_030068D8
+	ldr r3, _080ADD54 @ =gRngVal
 	ldr r1, [r3]
 	ldr r0, _080ADD58 @ =0x00196225
 	muls r0, r1, r0
@@ -255104,7 +255104,7 @@ _080ADD1E:
 	b _080ADD6A
 	.align 2, 0
 _080ADD50: .4byte gUnk_08353A3C
-_080ADD54: .4byte gUnk_030068D8
+_080ADD54: .4byte gRngVal
 _080ADD58: .4byte 0x00196225
 _080ADD5C: .4byte 0x3C6EF35F
 _080ADD60: .4byte gUnk_02023530
@@ -258708,7 +258708,7 @@ _080AF7EA:
 	lsrs r0, r0, #0x18
 	cmp r0, #4
 	bhi _080AF82C
-	ldr r2, _080AF834 @ =gUnk_030068D8
+	ldr r2, _080AF834 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080AF838 @ =0x00196225
 	muls r0, r1, r0
@@ -258725,7 +258725,7 @@ _080AF82C:
 	bl sub_080B0040
 	b _080AF870
 	.align 2, 0
-_080AF834: .4byte gUnk_030068D8
+_080AF834: .4byte gRngVal
 _080AF838: .4byte 0x00196225
 _080AF83C: .4byte 0x3C6EF35F
 _080AF840:
@@ -262502,7 +262502,7 @@ _080B1454:
 	cmp r1, r0
 	bgt _080B148C
 _080B145C:
-	ldr r2, _080B1480 @ =gUnk_030068D8
+	ldr r2, _080B1480 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080B1484 @ =0x00196225
 	muls r0, r1, r0
@@ -262519,7 +262519,7 @@ _080B145C:
 	b _080B149A
 	.align 2, 0
 _080B147C: .4byte 0x00003FFF
-_080B1480: .4byte gUnk_030068D8
+_080B1480: .4byte gRngVal
 _080B1484: .4byte 0x00196225
 _080B1488: .4byte 0x3C6EF35F
 _080B148C:
@@ -265636,7 +265636,7 @@ sub_080B2C48: @ 0x080B2C48
 	strh r1, [r0]
 	adds r0, #2
 	strh r1, [r0]
-	ldr r2, _080B2C80 @ =gUnk_030068D8
+	ldr r2, _080B2C80 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080B2C84 @ =0x00196225
 	muls r0, r1, r0
@@ -265651,7 +265651,7 @@ sub_080B2C48: @ 0x080B2C48
 	b _080B2C9A
 	.align 2, 0
 _080B2C7C: .4byte sub_080B2710
-_080B2C80: .4byte gUnk_030068D8
+_080B2C80: .4byte gRngVal
 _080B2C84: .4byte 0x00196225
 _080B2C88: .4byte 0x3C6EF35F
 _080B2C8C: .4byte 0x00005554
@@ -265980,7 +265980,7 @@ _080B2EEC:
 	adds r1, #0x85
 	movs r0, #0
 	strb r0, [r1]
-	ldr r2, _080B2F18 @ =gUnk_030068D8
+	ldr r2, _080B2F18 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080B2F1C @ =0x00196225
 	muls r0, r1, r0
@@ -265997,7 +265997,7 @@ _080B2EEC:
 	b _080B2F34
 	.align 2, 0
 _080B2F14: .4byte 0x00003FFF
-_080B2F18: .4byte gUnk_030068D8
+_080B2F18: .4byte gRngVal
 _080B2F1C: .4byte 0x00196225
 _080B2F20: .4byte 0x3C6EF35F
 _080B2F24:
@@ -266121,7 +266121,7 @@ sub_080B2FE4: @ 0x080B2FE4
 	mov r8, r0
 	cmp r1, #2
 	bne _080B3082
-	ldr r2, _080B3024 @ =gUnk_030068D8
+	ldr r2, _080B3024 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080B3028 @ =0x00196225
 	muls r0, r1, r0
@@ -266137,7 +266137,7 @@ sub_080B2FE4: @ 0x080B2FE4
 	bl sub_080B3AAC
 	b _080B31E2
 	.align 2, 0
-_080B3024: .4byte gUnk_030068D8
+_080B3024: .4byte gRngVal
 _080B3028: .4byte 0x00196225
 _080B302C: .4byte 0x3C6EF35F
 _080B3030:
@@ -266393,7 +266393,7 @@ sub_080B31F0: @ 0x080B31F0
 	mov r8, r0
 	cmp r1, #4
 	bne _080B32B2
-	ldr r2, _080B3250 @ =gUnk_030068D8
+	ldr r2, _080B3250 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080B3254 @ =0x00196225
 	muls r0, r1, r0
@@ -266425,7 +266425,7 @@ sub_080B31F0: @ 0x080B31F0
 	orrs r0, r1
 	b _080B328C
 	.align 2, 0
-_080B3250: .4byte gUnk_030068D8
+_080B3250: .4byte gRngVal
 _080B3254: .4byte 0x00196225
 _080B3258: .4byte 0x3C6EF35F
 _080B325C: .4byte sub_080B2FE4
@@ -266675,7 +266675,7 @@ sub_080B3420: @ 0x080B3420
 	adds r1, #0x50
 	movs r0, #0
 	strh r0, [r1]
-	ldr r2, _080B3470 @ =gUnk_030068D8
+	ldr r2, _080B3470 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080B3474 @ =0x00196225
 	muls r0, r1, r0
@@ -266705,7 +266705,7 @@ _080B3454:
 	b _080B3484
 	.align 2, 0
 _080B346C: .4byte sub_080B3AF8
-_080B3470: .4byte gUnk_030068D8
+_080B3470: .4byte gRngVal
 _080B3474: .4byte 0x00196225
 _080B3478: .4byte 0x3C6EF35F
 _080B347C:
@@ -268009,7 +268009,7 @@ _080B3E1C:
 	movs r1, #1
 	eors r0, r1
 	str r0, [r4, #8]
-	ldr r2, _080B3E60 @ =gUnk_030068D8
+	ldr r2, _080B3E60 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080B3E64 @ =0x00196225
 	muls r1, r0, r1
@@ -268027,7 +268027,7 @@ _080B3E1C:
 	b _080B3EBA
 	.align 2, 0
 _080B3E5C: .4byte sub_080B3D40
-_080B3E60: .4byte gUnk_030068D8
+_080B3E60: .4byte gRngVal
 _080B3E64: .4byte 0x00196225
 _080B3E68: .4byte 0x3C6EF35F
 _080B3E6C:
@@ -268175,7 +268175,7 @@ sub_080B3F64: @ 0x080B3F64
 	movs r1, #1
 	eors r0, r1
 	str r0, [r4, #8]
-	ldr r2, _080B3FA0 @ =gUnk_030068D8
+	ldr r2, _080B3FA0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080B3FA4 @ =0x00196225
 	muls r1, r0, r1
@@ -268195,7 +268195,7 @@ sub_080B3F64: @ 0x080B3F64
 	bx r0
 	.align 2, 0
 _080B3F9C: .4byte sub_080B3D40
-_080B3FA0: .4byte gUnk_030068D8
+_080B3FA0: .4byte gRngVal
 _080B3FA4: .4byte 0x00196225
 _080B3FA8: .4byte 0x3C6EF35F
 
@@ -268521,7 +268521,7 @@ _080B420E:
 	bne _080B4286
 	movs r0, #1
 	strb r0, [r3]
-	ldr r2, _080B4244 @ =gUnk_030068D8
+	ldr r2, _080B4244 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080B4248 @ =0x00196225
 	muls r0, r1, r0
@@ -268535,7 +268535,7 @@ _080B420E:
 	movs r1, #0
 	b _080B425E
 	.align 2, 0
-_080B4244: .4byte gUnk_030068D8
+_080B4244: .4byte gRngVal
 _080B4248: .4byte 0x00196225
 _080B424C: .4byte 0x3C6EF35F
 _080B4250: .4byte 0x00005554
@@ -268588,7 +268588,7 @@ _080B429E:
 	str r0, [r4, #8]
 	movs r0, #2
 	strb r0, [r3]
-	ldr r2, _080B42C0 @ =gUnk_030068D8
+	ldr r2, _080B42C0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080B42C4 @ =0x00196225
 	muls r0, r1, r0
@@ -268602,7 +268602,7 @@ _080B429E:
 	movs r1, #0
 	b _080B42DA
 	.align 2, 0
-_080B42C0: .4byte gUnk_030068D8
+_080B42C0: .4byte gRngVal
 _080B42C4: .4byte 0x00196225
 _080B42C8: .4byte 0x3C6EF35F
 _080B42CC: .4byte 0x00005554
@@ -271614,7 +271614,7 @@ _080B5976:
 sub_080B597C: @ 0x080B597C
 	push {lr}
 	adds r3, r0, #0
-	ldr r2, _080B59B8 @ =gUnk_030068D8
+	ldr r2, _080B59B8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080B59BC @ =0x00196225
 	muls r0, r1, r0
@@ -271641,7 +271641,7 @@ sub_080B597C: @ 0x080B597C
 	bl sub_080B5AA4
 	b _080B5A0E
 	.align 2, 0
-_080B59B8: .4byte gUnk_030068D8
+_080B59B8: .4byte gRngVal
 _080B59BC: .4byte 0x00196225
 _080B59C0: .4byte 0x3C6EF35F
 _080B59C4:
@@ -272107,7 +272107,7 @@ _080B5D1A:
 	ands r0, r1
 	cmp r0, #0
 	beq _080B5D64
-	ldr r2, _080B5D58 @ =gUnk_030068D8
+	ldr r2, _080B5D58 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080B5D5C @ =0x00196225
 	muls r0, r1, r0
@@ -272123,7 +272123,7 @@ _080B5D1A:
 	bl sub_080B68C0
 	b _080B5D68
 	.align 2, 0
-_080B5D58: .4byte gUnk_030068D8
+_080B5D58: .4byte gRngVal
 _080B5D5C: .4byte 0x00196225
 _080B5D60: .4byte 0x3C6EF35F
 _080B5D64:
@@ -274013,7 +274013,7 @@ _080B6B94:
 	asrs r0, r0, #0x10
 	cmp r0, #0x50
 	ble _080B6BF6
-	ldr r2, _080B6BCC @ =gUnk_030068D8
+	ldr r2, _080B6BCC @ =gRngVal
 	ldr r0, [r2]
 	ldr r4, _080B6BD0 @ =0x00196225
 	muls r0, r4, r0
@@ -274028,7 +274028,7 @@ _080B6B94:
 	bl sub_080B6C78
 	b _080B6BF6
 	.align 2, 0
-_080B6BCC: .4byte gUnk_030068D8
+_080B6BCC: .4byte gRngVal
 _080B6BD0: .4byte 0x00196225
 _080B6BD4: .4byte 0x3C6EF35F
 _080B6BD8:
@@ -282571,7 +282571,7 @@ _080BABE4:
 	ldrb r0, [r0, #0xe]
 	cmp r0, #0
 	bne _080BAC4E
-	ldr r2, _080BAC3C @ =gUnk_030068D8
+	ldr r2, _080BAC3C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080BAC40 @ =0x00196225
 	muls r0, r1, r0
@@ -282587,7 +282587,7 @@ _080BABE4:
 	bl sub_080BBBF8
 	b _080BAC4E
 	.align 2, 0
-_080BAC3C: .4byte gUnk_030068D8
+_080BAC3C: .4byte gRngVal
 _080BAC40: .4byte 0x00196225
 _080BAC44: .4byte 0x3C6EF35F
 _080BAC48:
@@ -282671,7 +282671,7 @@ _080BACD4:
 	ldrb r0, [r4]
 	cmp r0, #0
 	beq _080BAD18
-	ldr r2, _080BAD04 @ =gUnk_030068D8
+	ldr r2, _080BAD04 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080BAD08 @ =0x00196225
 	muls r0, r1, r0
@@ -282693,13 +282693,13 @@ _080BACFA:
 	b _080BAD30
 	.align 2, 0
 _080BAD00: .4byte 0x00003FFF
-_080BAD04: .4byte gUnk_030068D8
+_080BAD04: .4byte gRngVal
 _080BAD08: .4byte 0x00196225
 _080BAD0C: .4byte 0x3C6EF35F
 _080BAD10: .4byte 0x00005554
 _080BAD14: .4byte 0x0000AAA9
 _080BAD18:
-	ldr r2, _080BAD38 @ =gUnk_030068D8
+	ldr r2, _080BAD38 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080BAD3C @ =0x00196225
 	muls r0, r1, r0
@@ -282716,7 +282716,7 @@ _080BAD30:
 	bl sub_080BBCBC
 	b _080BADFC
 	.align 2, 0
-_080BAD38: .4byte gUnk_030068D8
+_080BAD38: .4byte gRngVal
 _080BAD3C: .4byte 0x00196225
 _080BAD40: .4byte 0x3C6EF35F
 _080BAD44:
@@ -282755,7 +282755,7 @@ _080BAD78:
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080BADBC
-	ldr r2, _080BADA8 @ =gUnk_030068D8
+	ldr r2, _080BADA8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080BADAC @ =0x00196225
 	muls r0, r1, r0
@@ -282776,13 +282776,13 @@ _080BADA2:
 	bne _080BADE8
 	b _080BADD4
 	.align 2, 0
-_080BADA8: .4byte gUnk_030068D8
+_080BADA8: .4byte gRngVal
 _080BADAC: .4byte 0x00196225
 _080BADB0: .4byte 0x3C6EF35F
 _080BADB4: .4byte 0x00005554
 _080BADB8: .4byte 0x0000AAA9
 _080BADBC:
-	ldr r2, _080BADDC @ =gUnk_030068D8
+	ldr r2, _080BADDC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080BADE0 @ =0x00196225
 	muls r0, r1, r0
@@ -282799,7 +282799,7 @@ _080BADD4:
 	bl sub_080BBC40
 	b _080BADFC
 	.align 2, 0
-_080BADDC: .4byte gUnk_030068D8
+_080BADDC: .4byte gRngVal
 _080BADE0: .4byte 0x00196225
 _080BADE4: .4byte 0x3C6EF35F
 _080BADE8:
@@ -286089,7 +286089,7 @@ _080BC6E4:
 _080BC6E6:
 	cmp r5, #0
 	beq _080BC708
-	ldr r2, _080BC714 @ =gUnk_030068D8
+	ldr r2, _080BC714 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080BC718 @ =0x00196225
 	muls r0, r1, r0
@@ -286109,7 +286109,7 @@ _080BC708:
 	bx r0
 	.align 2, 0
 _080BC710: .4byte 0x00001FFF
-_080BC714: .4byte gUnk_030068D8
+_080BC714: .4byte gRngVal
 _080BC718: .4byte 0x00196225
 _080BC71C: .4byte 0x3C6EF35F
 
@@ -286273,7 +286273,7 @@ _080BC83C:
 _080BC83E:
 	cmp r5, #0
 	beq _080BC860
-	ldr r2, _080BC86C @ =gUnk_030068D8
+	ldr r2, _080BC86C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080BC870 @ =0x00196225
 	muls r0, r1, r0
@@ -286293,7 +286293,7 @@ _080BC860:
 	bx r0
 	.align 2, 0
 _080BC868: .4byte 0x00001FFF
-_080BC86C: .4byte gUnk_030068D8
+_080BC86C: .4byte gRngVal
 _080BC870: .4byte 0x00196225
 _080BC874: .4byte 0x3C6EF35F
 
@@ -286404,7 +286404,7 @@ sub_080BC928: @ 0x080BC928
 	movs r1, #1
 	eors r0, r1
 	str r0, [r4, #8]
-	ldr r2, _080BC95C @ =gUnk_030068D8
+	ldr r2, _080BC95C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080BC960 @ =0x00196225
 	muls r0, r1, r0
@@ -286419,7 +286419,7 @@ sub_080BC928: @ 0x080BC928
 	b _080BC976
 	.align 2, 0
 _080BC958: .4byte sub_080BCB94
-_080BC95C: .4byte gUnk_030068D8
+_080BC95C: .4byte gRngVal
 _080BC960: .4byte 0x00196225
 _080BC964: .4byte 0x3C6EF35F
 _080BC968: .4byte 0x00005554
@@ -288358,7 +288358,7 @@ _080BD7A4:
 _080BD7D0:
 	movs r0, #0x3c
 	strh r0, [r4, #4]
-	ldr r2, _080BD820 @ =gUnk_030068D8
+	ldr r2, _080BD820 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080BD824 @ =0x00196225
 	muls r0, r1, r0
@@ -288398,7 +288398,7 @@ _080BD7FA:
 	strh r2, [r1]
 	b _080BD976
 	.align 2, 0
-_080BD820: .4byte gUnk_030068D8
+_080BD820: .4byte gRngVal
 _080BD824: .4byte 0x00196225
 _080BD828: .4byte 0x3C6EF35F
 _080BD82C: .4byte 0x00005554
@@ -288418,7 +288418,7 @@ _080BD834:
 _080BD84A:
 	mov r7, r8
 	strb r2, [r7]
-	ldr r2, _080BD870 @ =gUnk_030068D8
+	ldr r2, _080BD870 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080BD874 @ =0x00196225
 	muls r0, r1, r0
@@ -288434,7 +288434,7 @@ _080BD84A:
 	bl sub_080BDE7C
 	b _080BD976
 	.align 2, 0
-_080BD870: .4byte gUnk_030068D8
+_080BD870: .4byte gRngVal
 _080BD874: .4byte 0x00196225
 _080BD878: .4byte 0x3C6EF35F
 _080BD87C:
@@ -290136,7 +290136,7 @@ _080BE5B0:
 	cmp r1, r0
 	bgt _080BE670
 _080BE5B8:
-	ldr r2, _080BE5DC @ =gUnk_030068D8
+	ldr r2, _080BE5DC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080BE5E0 @ =0x00196225
 	muls r0, r1, r0
@@ -290153,7 +290153,7 @@ _080BE5B8:
 	b _080BE670
 	.align 2, 0
 _080BE5D8: .4byte 0x00000FFF
-_080BE5DC: .4byte gUnk_030068D8
+_080BE5DC: .4byte gRngVal
 _080BE5E0: .4byte 0x00196225
 _080BE5E4: .4byte 0x3C6EF35F
 _080BE5E8:
@@ -290203,7 +290203,7 @@ _080BE638:
 	cmp r1, r0
 	bgt _080BE670
 _080BE640:
-	ldr r2, _080BE664 @ =gUnk_030068D8
+	ldr r2, _080BE664 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080BE668 @ =0x00196225
 	muls r0, r1, r0
@@ -290221,7 +290221,7 @@ _080BE658:
 	b _080BE676
 	.align 2, 0
 _080BE660: .4byte 0x00000FFF
-_080BE664: .4byte gUnk_030068D8
+_080BE664: .4byte gRngVal
 _080BE668: .4byte 0x00196225
 _080BE66C: .4byte 0x3C6EF35F
 _080BE670:
@@ -290902,7 +290902,7 @@ _080BEB7C:
 	adds r1, #0x85
 	movs r0, #0
 	strb r0, [r1]
-	ldr r2, _080BEBA8 @ =gUnk_030068D8
+	ldr r2, _080BEBA8 @ =gRngVal
 	ldr r0, [r2]
 	ldr r5, _080BEBAC @ =0x00196225
 	muls r0, r5, r0
@@ -290919,7 +290919,7 @@ _080BEB7C:
 	b _080BED30
 	.align 2, 0
 _080BEBA4: .4byte 0x000059FF
-_080BEBA8: .4byte gUnk_030068D8
+_080BEBA8: .4byte gRngVal
 _080BEBAC: .4byte 0x00196225
 _080BEBB0: .4byte 0x3C6EF35F
 _080BEBB4:
@@ -291429,7 +291429,7 @@ sub_080BEF58: @ 0x080BEF58
 	ldrb r3, [r0]
 	cmp r3, #3
 	bne _080BEFD6
-	ldr r2, _080BEF94 @ =gUnk_030068D8
+	ldr r2, _080BEF94 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080BEF98 @ =0x00196225
 	muls r0, r1, r0
@@ -291444,7 +291444,7 @@ sub_080BEF58: @ 0x080BEF58
 	bl sub_080BFD0C
 	b _080BF18A
 	.align 2, 0
-_080BEF94: .4byte gUnk_030068D8
+_080BEF94: .4byte gRngVal
 _080BEF98: .4byte 0x00196225
 _080BEF9C: .4byte 0x3C6EF35F
 _080BEFA0:
@@ -291730,7 +291730,7 @@ sub_080BF198: @ 0x080BF198
 	ldrb r0, [r0]
 	cmp r0, #6
 	bne _080BF252
-	ldr r2, _080BF1F8 @ =gUnk_030068D8
+	ldr r2, _080BF1F8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080BF1FC @ =0x00196225
 	muls r0, r1, r0
@@ -291762,7 +291762,7 @@ sub_080BF198: @ 0x080BF198
 	orrs r0, r1
 	b _080BF210
 	.align 2, 0
-_080BF1F8: .4byte gUnk_030068D8
+_080BF1F8: .4byte gRngVal
 _080BF1FC: .4byte 0x00196225
 _080BF200: .4byte 0x3C6EF35F
 _080BF204: .4byte sub_080BEF58
@@ -292930,7 +292930,7 @@ _080BFA9E:
 	ands r0, r1
 	cmp r0, #0
 	beq _080BFB5E
-	ldr r2, _080BFB08 @ =gUnk_030068D8
+	ldr r2, _080BFB08 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080BFB0C @ =0x00196225
 	muls r0, r1, r0
@@ -292963,7 +292963,7 @@ _080BFA9E:
 	b _080BFB4C
 	.align 2, 0
 _080BFB04: .4byte 0xFFFBFFFF
-_080BFB08: .4byte gUnk_030068D8
+_080BFB08: .4byte gRngVal
 _080BFB0C: .4byte 0x00196225
 _080BFB10: .4byte 0x3C6EF35F
 _080BFB14: .4byte sub_080BEF58
@@ -293514,7 +293514,7 @@ _080BFF18:
 	ands r0, r1
 _080BFF22:
 	strb r0, [r2]
-	ldr r2, _080BFF44 @ =gUnk_030068D8
+	ldr r2, _080BFF44 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080BFF48 @ =0x00196225
 	muls r0, r1, r0
@@ -293530,7 +293530,7 @@ _080BFF22:
 	bl sub_080C046C
 	b _080BFF6C
 	.align 2, 0
-_080BFF44: .4byte gUnk_030068D8
+_080BFF44: .4byte gRngVal
 _080BFF48: .4byte 0x00196225
 _080BFF4C: .4byte 0x3C6EF35F
 _080BFF50:
@@ -293560,7 +293560,7 @@ sub_080BFF74: @ 0x080BFF74
 	ldr r2, _080BFFCC @ =sub_080C0088
 	movs r1, #2
 	bl sub_0809F7D8
-	ldr r2, _080BFFD0 @ =gUnk_030068D8
+	ldr r2, _080BFFD0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080BFFD4 @ =0x00196225
 	muls r0, r1, r0
@@ -293601,7 +293601,7 @@ _080BFFA2:
 	b _080BFFE2
 	.align 2, 0
 _080BFFCC: .4byte sub_080C0088
-_080BFFD0: .4byte gUnk_030068D8
+_080BFFD0: .4byte gRngVal
 _080BFFD4: .4byte 0x00196225
 _080BFFD8: .4byte 0x3C6EF35F
 _080BFFDC:
@@ -296108,7 +296108,7 @@ _080C129C:
 	cmp r1, r0
 	bgt _080C12DA
 _080C12A4:
-	ldr r2, _080C1318 @ =gUnk_030068D8
+	ldr r2, _080C1318 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C131C @ =0x00196225
 	muls r0, r1, r0
@@ -296170,7 +296170,7 @@ _080C1300:
 	b _080C1412
 	.align 2, 0
 _080C1314: .4byte 0x00001FFF
-_080C1318: .4byte gUnk_030068D8
+_080C1318: .4byte gRngVal
 _080C131C: .4byte 0x00196225
 _080C1320: .4byte 0x3C6EF35F
 _080C1324: .4byte 0x000017FF
@@ -296180,7 +296180,7 @@ _080C1328:
 	cmp r1, r0
 	bgt _080C1412
 _080C1330:
-	ldr r2, _080C1370 @ =gUnk_030068D8
+	ldr r2, _080C1370 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C1374 @ =0x00196225
 	muls r0, r1, r0
@@ -296211,7 +296211,7 @@ _080C1330:
 	b _080C1412
 	.align 2, 0
 _080C136C: .4byte 0x000017FF
-_080C1370: .4byte gUnk_030068D8
+_080C1370: .4byte gRngVal
 _080C1374: .4byte 0x00196225
 _080C1378: .4byte 0x3C6EF35F
 _080C137C:
@@ -296575,7 +296575,7 @@ _080C161C:
 	cmp r1, r0
 	bgt _080C1642
 _080C1624:
-	ldr r2, _080C164C @ =gUnk_030068D8
+	ldr r2, _080C164C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C1650 @ =0x00196225
 	muls r0, r1, r0
@@ -296595,7 +296595,7 @@ _080C1642:
 	bx r0
 	.align 2, 0
 _080C1648: .4byte 0x00003FFF
-_080C164C: .4byte gUnk_030068D8
+_080C164C: .4byte gRngVal
 _080C1650: .4byte 0x00196225
 _080C1654: .4byte 0x3C6EF35F
 
@@ -296774,7 +296774,7 @@ _080C1798:
 	cmp r1, r0
 	bgt _080C17BE
 _080C17A0:
-	ldr r2, _080C17C8 @ =gUnk_030068D8
+	ldr r2, _080C17C8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C17CC @ =0x00196225
 	muls r0, r1, r0
@@ -296794,7 +296794,7 @@ _080C17BE:
 	bx r0
 	.align 2, 0
 _080C17C4: .4byte 0x00003FFF
-_080C17C8: .4byte gUnk_030068D8
+_080C17C8: .4byte gRngVal
 _080C17CC: .4byte 0x00196225
 _080C17D0: .4byte 0x3C6EF35F
 
@@ -300212,7 +300212,7 @@ _080C31A8:
 	cmp r1, r0
 	bgt _080C3200
 _080C31B0:
-	ldr r2, _080C31D4 @ =gUnk_030068D8
+	ldr r2, _080C31D4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C31D8 @ =0x00196225
 	muls r0, r1, r0
@@ -300229,7 +300229,7 @@ _080C31B0:
 	b _080C321A
 	.align 2, 0
 _080C31D0: .4byte 0x00003FFF
-_080C31D4: .4byte gUnk_030068D8
+_080C31D4: .4byte gRngVal
 _080C31D8: .4byte 0x00196225
 _080C31DC: .4byte 0x3C6EF35F
 _080C31E0:
@@ -300417,7 +300417,7 @@ _080C332C:
 	cmp r1, r0
 	bgt _080C3364
 _080C3334:
-	ldr r2, _080C3358 @ =gUnk_030068D8
+	ldr r2, _080C3358 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C335C @ =0x00196225
 	muls r0, r1, r0
@@ -300434,11 +300434,11 @@ _080C3334:
 	b _080C3382
 	.align 2, 0
 _080C3354: .4byte 0x00003FFF
-_080C3358: .4byte gUnk_030068D8
+_080C3358: .4byte gRngVal
 _080C335C: .4byte 0x00196225
 _080C3360: .4byte 0x3C6EF35F
 _080C3364:
-	ldr r2, _080C33A4 @ =gUnk_030068D8
+	ldr r2, _080C33A4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C33A8 @ =0x00196225
 	muls r0, r1, r0
@@ -300471,7 +300471,7 @@ _080C339E:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080C33A4: .4byte gUnk_030068D8
+_080C33A4: .4byte gRngVal
 _080C33A8: .4byte 0x00196225
 _080C33AC: .4byte 0x3C6EF35F
 
@@ -300535,7 +300535,7 @@ _080C33F0:
 	strh r3, [r4, #0x3c]
 	ldr r0, _080C345C @ =0x0000FF80
 	strh r0, [r4, #0x3e]
-	ldr r2, _080C3460 @ =gUnk_030068D8
+	ldr r2, _080C3460 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C3464 @ =0x00196225
 	muls r0, r1, r0
@@ -300564,7 +300564,7 @@ _080C33F0:
 	b _080C3474
 	.align 2, 0
 _080C345C: .4byte 0x0000FF80
-_080C3460: .4byte gUnk_030068D8
+_080C3460: .4byte gRngVal
 _080C3464: .4byte 0x00196225
 _080C3468: .4byte 0x3C6EF35F
 _080C346C:
@@ -302305,7 +302305,7 @@ _080C41F0:
 	cmp r1, r0
 	bgt _080C4228
 _080C41F8:
-	ldr r2, _080C421C @ =gUnk_030068D8
+	ldr r2, _080C421C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C4220 @ =0x00196225
 	muls r0, r1, r0
@@ -302322,7 +302322,7 @@ _080C41F8:
 	b _080C4242
 	.align 2, 0
 _080C4218: .4byte 0x00003FFF
-_080C421C: .4byte gUnk_030068D8
+_080C421C: .4byte gRngVal
 _080C4220: .4byte 0x00196225
 _080C4224: .4byte 0x3C6EF35F
 _080C4228:
@@ -302350,7 +302350,7 @@ sub_080C4248: @ 0x080C4248
 	ldr r2, _080C4280 @ =sub_080C4300
 	movs r1, #4
 	bl sub_0809F7D8
-	ldr r2, _080C4284 @ =gUnk_030068D8
+	ldr r2, _080C4284 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C4288 @ =0x00196225
 	muls r0, r1, r0
@@ -302374,7 +302374,7 @@ sub_080C4248: @ 0x080C4248
 	b _080C4298
 	.align 2, 0
 _080C4280: .4byte sub_080C4300
-_080C4284: .4byte gUnk_030068D8
+_080C4284: .4byte gRngVal
 _080C4288: .4byte 0x00196225
 _080C428C: .4byte 0x3C6EF35F
 _080C4290:
@@ -303490,7 +303490,7 @@ sub_080C4ACC: @ 0x080C4ACC
 	movs r0, #3
 	ands r0, r1
 	strh r0, [r4, #4]
-	ldr r2, _080C4B30 @ =gUnk_030068D8
+	ldr r2, _080C4B30 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C4B34 @ =0x00196225
 	muls r0, r1, r0
@@ -303522,7 +303522,7 @@ _080C4B20:
 	b _080C4B42
 	.align 2, 0
 _080C4B2C: .4byte sub_080C4B70
-_080C4B30: .4byte gUnk_030068D8
+_080C4B30: .4byte gRngVal
 _080C4B34: .4byte 0x00196225
 _080C4B38: .4byte 0x3C6EF35F
 _080C4B3C: .4byte 0x00001999
@@ -304800,7 +304800,7 @@ sub_080C5500: @ 0x080C5500
 	push {lr}
 	mov ip, r0
 	movs r3, #0
-	ldr r2, _080C5534 @ =gUnk_030068D8
+	ldr r2, _080C5534 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C5538 @ =0x00196225
 	muls r0, r1, r0
@@ -304823,7 +304823,7 @@ sub_080C5500: @ 0x080C5500
 	ldr r0, [r0]
 	mov pc, r0
 	.align 2, 0
-_080C5534: .4byte gUnk_030068D8
+_080C5534: .4byte gRngVal
 _080C5538: .4byte 0x00196225
 _080C553C: .4byte 0x3C6EF35F
 _080C5540: .4byte _080C5544
@@ -306953,7 +306953,7 @@ sub_080C6528: @ 0x080C6528
 	adds r3, r0, #0
 	movs r0, #0
 	strh r0, [r3, #4]
-	ldr r2, _080C6550 @ =gUnk_030068D8
+	ldr r2, _080C6550 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C6554 @ =0x00196225
 	muls r0, r1, r0
@@ -306970,7 +306970,7 @@ sub_080C6528: @ 0x080C6528
 	movs r0, #0xb
 	b _080C6562
 	.align 2, 0
-_080C6550: .4byte gUnk_030068D8
+_080C6550: .4byte gRngVal
 _080C6554: .4byte 0x00196225
 _080C6558: .4byte 0x3C6EF35F
 _080C655C:
@@ -309075,7 +309075,7 @@ sub_080C7504: @ 0x080C7504
 	ldrb r0, [r1]
 	cmp r0, #1
 	bls _080C7538
-	ldr r2, _080C752C @ =gUnk_030068D8
+	ldr r2, _080C752C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C7530 @ =0x00196225
 	muls r0, r1, r0
@@ -309089,13 +309089,13 @@ sub_080C7504: @ 0x080C7504
 	bne _080C75B2
 	b _080C75BA
 	.align 2, 0
-_080C752C: .4byte gUnk_030068D8
+_080C752C: .4byte gRngVal
 _080C7530: .4byte 0x00196225
 _080C7534: .4byte 0x3C6EF35F
 _080C7538:
 	adds r0, #1
 	strb r0, [r1]
-	ldr r3, _080C755C @ =gUnk_030068D8
+	ldr r3, _080C755C @ =gRngVal
 	ldr r0, [r3]
 	ldr r2, _080C7560 @ =0x00196225
 	muls r0, r2, r0
@@ -309111,7 +309111,7 @@ _080C7538:
 	bl sub_080C7CD8
 	b _080C75C8
 	.align 2, 0
-_080C755C: .4byte gUnk_030068D8
+_080C755C: .4byte gRngVal
 _080C7560: .4byte 0x00196225
 _080C7564: .4byte 0x3C6EF35F
 _080C7568:
@@ -309202,7 +309202,7 @@ _080C7600:
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080C7650
-	ldr r2, _080C7630 @ =gUnk_030068D8
+	ldr r2, _080C7630 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C7634 @ =0x00196225
 	muls r0, r1, r0
@@ -309220,7 +309220,7 @@ _080C7600:
 	beq _080C7644
 	b _080C7640
 	.align 2, 0
-_080C7630: .4byte gUnk_030068D8
+_080C7630: .4byte gRngVal
 _080C7634: .4byte 0x00196225
 _080C7638: .4byte 0x3C6EF35F
 _080C763C:
@@ -309239,7 +309239,7 @@ _080C764C:
 	movs r0, #0x5a
 	b _080C7692
 _080C7650:
-	ldr r2, _080C7674 @ =gUnk_030068D8
+	ldr r2, _080C7674 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C7678 @ =0x00196225
 	muls r0, r1, r0
@@ -309257,7 +309257,7 @@ _080C7650:
 	beq _080C7688
 	b _080C7684
 	.align 2, 0
-_080C7674: .4byte gUnk_030068D8
+_080C7674: .4byte gRngVal
 _080C7678: .4byte 0x00196225
 _080C767C: .4byte 0x3C6EF35F
 _080C7680:
@@ -309356,7 +309356,7 @@ _080C7718:
 	ands r0, r1
 _080C7720:
 	str r0, [r4, #8]
-	ldr r2, _080C7744 @ =gUnk_030068D8
+	ldr r2, _080C7744 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C7748 @ =0x00196225
 	muls r0, r1, r0
@@ -309374,7 +309374,7 @@ _080C7720:
 	beq _080C7758
 	b _080C7754
 	.align 2, 0
-_080C7744: .4byte gUnk_030068D8
+_080C7744: .4byte gRngVal
 _080C7748: .4byte 0x00196225
 _080C774C: .4byte 0x3C6EF35F
 _080C7750:
@@ -310023,7 +310023,7 @@ sub_080C7C18: @ 0x080C7C18
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
-	ldr r3, _080C7C58 @ =gUnk_030068D8
+	ldr r3, _080C7C58 @ =gRngVal
 	cmp r0, #0
 	beq _080C7C64
 	ldr r1, [r3]
@@ -310046,7 +310046,7 @@ _080C7C4C:
 	bl sub_080C7504
 	b _080C7CD0
 	.align 2, 0
-_080C7C58: .4byte gUnk_030068D8
+_080C7C58: .4byte gRngVal
 _080C7C5C: .4byte 0x00196225
 _080C7C60: .4byte 0x3C6EF35F
 _080C7C64:
@@ -310147,7 +310147,7 @@ _080C7D0C:
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080C7D4C
-	ldr r2, _080C7D40 @ =gUnk_030068D8
+	ldr r2, _080C7D40 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C7D44 @ =0x00196225
 	muls r0, r1, r0
@@ -310162,11 +310162,11 @@ _080C7D0C:
 	movs r0, #2
 	b _080C7D76
 	.align 2, 0
-_080C7D40: .4byte gUnk_030068D8
+_080C7D40: .4byte gRngVal
 _080C7D44: .4byte 0x00196225
 _080C7D48: .4byte 0x3C6EF35F
 _080C7D4C:
-	ldr r2, _080C7D68 @ =gUnk_030068D8
+	ldr r2, _080C7D68 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C7D6C @ =0x00196225
 	muls r0, r1, r0
@@ -310182,7 +310182,7 @@ _080C7D64:
 	strh r1, [r4, #4]
 	b _080C7D78
 	.align 2, 0
-_080C7D68: .4byte gUnk_030068D8
+_080C7D68: .4byte gRngVal
 _080C7D6C: .4byte 0x00196225
 _080C7D70: .4byte 0x3C6EF35F
 _080C7D74:
@@ -310340,7 +310340,7 @@ _080C7E54:
 	adds r0, r5, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
-	ldr r3, _080C7EE0 @ =gUnk_030068D8
+	ldr r3, _080C7EE0 @ =gRngVal
 	cmp r0, #0
 	beq _080C7EEC
 	ldr r1, [r3]
@@ -310371,7 +310371,7 @@ _080C7ED0: .4byte 0x00000CAC
 _080C7ED4: .4byte 0x00000CA8
 _080C7ED8: .4byte gUnk_0203AD10
 _080C7EDC: .4byte 0x00000195
-_080C7EE0: .4byte gUnk_030068D8
+_080C7EE0: .4byte gRngVal
 _080C7EE4: .4byte 0x00196225
 _080C7EE8: .4byte 0x3C6EF35F
 _080C7EEC:
@@ -310844,7 +310844,7 @@ _080C8264:
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
-	ldr r3, _080C82A0 @ =gUnk_030068D8
+	ldr r3, _080C82A0 @ =gRngVal
 	cmp r0, #0
 	beq _080C82AC
 	ldr r1, [r3]
@@ -310867,7 +310867,7 @@ _080C8294:
 	bl sub_080C7504
 	b _080C8318
 	.align 2, 0
-_080C82A0: .4byte gUnk_030068D8
+_080C82A0: .4byte gRngVal
 _080C82A4: .4byte 0x00196225
 _080C82A8: .4byte 0x3C6EF35F
 _080C82AC:
@@ -311118,7 +311118,7 @@ sub_080C8488: @ 0x080C8488
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
-	ldr r3, _080C84C8 @ =gUnk_030068D8
+	ldr r3, _080C84C8 @ =gRngVal
 	cmp r0, #0
 	beq _080C84D4
 	ldr r1, [r3]
@@ -311141,7 +311141,7 @@ _080C84BC:
 	bl sub_080C7504
 	b _080C8540
 	.align 2, 0
-_080C84C8: .4byte gUnk_030068D8
+_080C84C8: .4byte gRngVal
 _080C84CC: .4byte 0x00196225
 _080C84D0: .4byte 0x3C6EF35F
 _080C84D4:
@@ -311612,7 +311612,7 @@ sub_080C885C: @ 0x080C885C
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
-	ldr r3, _080C889C @ =gUnk_030068D8
+	ldr r3, _080C889C @ =gRngVal
 	cmp r0, #0
 	beq _080C88A8
 	ldr r1, [r3]
@@ -311635,7 +311635,7 @@ _080C8890:
 	bl sub_080C7504
 	b _080C8914
 	.align 2, 0
-_080C889C: .4byte gUnk_030068D8
+_080C889C: .4byte gRngVal
 _080C88A0: .4byte 0x00196225
 _080C88A4: .4byte 0x3C6EF35F
 _080C88A8:
@@ -311710,7 +311710,7 @@ sub_080C891C: @ 0x080C891C
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
-	ldr r3, _080C8960 @ =gUnk_030068D8
+	ldr r3, _080C8960 @ =gRngVal
 	cmp r0, #0
 	beq _080C896C
 	ldr r1, [r3]
@@ -311733,7 +311733,7 @@ _080C8952:
 	bl sub_080C7504
 	b _080C89D8
 	.align 2, 0
-_080C8960: .4byte gUnk_030068D8
+_080C8960: .4byte gRngVal
 _080C8964: .4byte 0x00196225
 _080C8968: .4byte 0x3C6EF35F
 _080C896C:
@@ -313467,7 +313467,7 @@ _080C9660:
 	ands r2, r0
 _080C9666:
 	str r2, [r4, #8]
-	ldr r1, _080C96C4 @ =gUnk_030068D8
+	ldr r1, _080C96C4 @ =gRngVal
 	ldr r2, [r1]
 	ldr r0, _080C96C8 @ =0x00196225
 	muls r0, r2, r0
@@ -313514,7 +313514,7 @@ _080C968C:
 	bl sub_080C9D1C
 	b _080C96E6
 	.align 2, 0
-_080C96C4: .4byte gUnk_030068D8
+_080C96C4: .4byte gRngVal
 _080C96C8: .4byte 0x00196225
 _080C96CC: .4byte 0x3C6EF35F
 _080C96D0: .4byte 0x00005554
@@ -313570,7 +313570,7 @@ _080C9712:
 	ldrb r0, [r1]
 	adds r4, r0, #1
 	strb r4, [r1]
-	ldr r2, _080C97C0 @ =gUnk_030068D8
+	ldr r2, _080C97C0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C97C4 @ =0x00196225
 	muls r0, r1, r0
@@ -313641,7 +313641,7 @@ _080C977E:
 	bl sub_080C9D1C
 	b _080C97EA
 	.align 2, 0
-_080C97C0: .4byte gUnk_030068D8
+_080C97C0: .4byte gRngVal
 _080C97C4: .4byte 0x00196225
 _080C97C8: .4byte 0x3C6EF35F
 _080C97CC: .4byte gUnk_08351530
@@ -313734,7 +313734,7 @@ _080C986C:
 	ands r0, r1
 _080C9874:
 	str r0, [r4, #8]
-	ldr r1, _080C98D8 @ =gUnk_030068D8
+	ldr r1, _080C98D8 @ =gRngVal
 	ldr r2, [r1]
 	ldr r0, _080C98DC @ =0x00196225
 	muls r0, r2, r0
@@ -313784,7 +313784,7 @@ _080C989C:
 	bl sub_080C9D1C
 	b _080C98FA
 	.align 2, 0
-_080C98D8: .4byte gUnk_030068D8
+_080C98D8: .4byte gRngVal
 _080C98DC: .4byte 0x00196225
 _080C98E0: .4byte 0x3C6EF35F
 _080C98E4: .4byte 0x00005554
@@ -313839,7 +313839,7 @@ _080C9926:
 	ldrb r0, [r1]
 	adds r4, r0, #1
 	strb r4, [r1]
-	ldr r2, _080C99D4 @ =gUnk_030068D8
+	ldr r2, _080C99D4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C99D8 @ =0x00196225
 	muls r0, r1, r0
@@ -313912,7 +313912,7 @@ _080C9990:
 	bl sub_080C9D1C
 	b _080C9A00
 	.align 2, 0
-_080C99D4: .4byte gUnk_030068D8
+_080C99D4: .4byte gRngVal
 _080C99D8: .4byte 0x00196225
 _080C99DC: .4byte 0x3C6EF35F
 _080C99E0: .4byte gUnk_08351530
@@ -314359,7 +314359,7 @@ sub_080C9D1C: @ 0x080C9D1C
 	push {r6, r7}
 	adds r4, r0, #0
 	movs r6, #0
-	ldr r5, _080C9D90 @ =gUnk_030068D8
+	ldr r5, _080C9D90 @ =gRngVal
 	ldr r0, [r5]
 	ldr r7, _080C9D94 @ =0x00196225
 	muls r0, r7, r0
@@ -314412,7 +314412,7 @@ _080C9D8A:
 	ldr r0, _080C9DA8 @ =sub_080CA0A4
 	b _080C9DFE
 	.align 2, 0
-_080C9D90: .4byte gUnk_030068D8
+_080C9D90: .4byte gRngVal
 _080C9D94: .4byte 0x00196225
 _080C9D98: .4byte 0x3C6EF35F
 _080C9D9C: .4byte sub_080C9E70
@@ -315951,7 +315951,7 @@ _080CA952:
 	adds r1, #0x85
 	movs r0, #0x10
 	strb r0, [r1]
-	ldr r5, _080CA9C0 @ =gUnk_030068D8
+	ldr r5, _080CA9C0 @ =gRngVal
 	ldr r0, [r5]
 	ldr r1, _080CA9C4 @ =0x00196225
 	mov ip, r1
@@ -316002,7 +316002,7 @@ _080CA9B6:
 	b _080CA9D6
 	.align 2, 0
 _080CA9BC: .4byte 0xFFFFFF00
-_080CA9C0: .4byte gUnk_030068D8
+_080CA9C0: .4byte gRngVal
 _080CA9C4: .4byte 0x00196225
 _080CA9C8: .4byte 0x3C6EF35F
 _080CA9CC: .4byte gUnk_08351530
@@ -316110,7 +316110,7 @@ sub_080CAA68: @ 0x080CAA68
 	ldrb r0, [r4]
 	adds r2, r0, #1
 	strb r2, [r4]
-	ldr r3, _080CAB04 @ =gUnk_030068D8
+	ldr r3, _080CAB04 @ =gRngVal
 	ldr r0, [r3]
 	ldr r1, _080CAB08 @ =0x00196225
 	mov ip, r1
@@ -316160,7 +316160,7 @@ _080CAAFA:
 	bx r0
 	.align 2, 0
 _080CAB00: .4byte gUnk_08355C76
-_080CAB04: .4byte gUnk_030068D8
+_080CAB04: .4byte gRngVal
 _080CAB08: .4byte 0x00196225
 _080CAB0C: .4byte 0x3C6EF35F
 _080CAB10: .4byte gUnk_08355C6E
@@ -318124,7 +318124,7 @@ _080CBA1A:
 	lsls r0, r0, #0x10
 	cmp r0, #0
 	bne _080CBAFE
-	ldr r2, _080CBA64 @ =gUnk_030068D8
+	ldr r2, _080CBA64 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080CBA68 @ =0x00196225
 	muls r0, r1, r0
@@ -318157,7 +318157,7 @@ _080CBA5A:
 	strb r0, [r2]
 	b _080CBAE0
 	.align 2, 0
-_080CBA64: .4byte gUnk_030068D8
+_080CBA64: .4byte gRngVal
 _080CBA68: .4byte 0x00196225
 _080CBA6C: .4byte 0x3C6EF35F
 _080CBA70: .4byte 0x00002492
@@ -318337,7 +318337,7 @@ _080CBBB8:
 	ldr r0, _080CBC00 @ =0x00000163
 	bl m4aSongNumStart
 _080CBBBE:
-	ldr r2, _080CBC04 @ =gUnk_030068D8
+	ldr r2, _080CBC04 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080CBC08 @ =0x00196225
 	muls r0, r1, r0
@@ -318365,7 +318365,7 @@ _080CBBF4: .4byte 0x00000B1C
 _080CBBF8: .4byte 0x00000B18
 _080CBBFC: .4byte gUnk_0203AD10
 _080CBC00: .4byte 0x00000163
-_080CBC04: .4byte gUnk_030068D8
+_080CBC04: .4byte gRngVal
 _080CBC08: .4byte 0x00196225
 _080CBC0C: .4byte 0x3C6EF35F
 _080CBC10: .4byte 0x00000107
@@ -318541,7 +318541,7 @@ _080CBD44:
 	cmp r0, #0x73
 	bne _080CBDFC
 _080CBD5C:
-	ldr r2, _080CBD98 @ =gUnk_030068D8
+	ldr r2, _080CBD98 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080CBD9C @ =0x00196225
 	muls r0, r1, r0
@@ -318569,7 +318569,7 @@ _080CBD5C:
 	b _080CBE14
 	.align 2, 0
 _080CBD94: .4byte 0xFFFFF800
-_080CBD98: .4byte gUnk_030068D8
+_080CBD98: .4byte gRngVal
 _080CBD9C: .4byte 0x00196225
 _080CBDA0: .4byte 0x3C6EF35F
 _080CBDA4: .4byte sub_080CB9F4
@@ -318579,7 +318579,7 @@ _080CBDA8:
 	ldrh r3, [r4, #4]
 	cmp r0, #0x64
 	bne _080CBDFC
-	ldr r2, _080CBDEC @ =gUnk_030068D8
+	ldr r2, _080CBDEC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080CBDF0 @ =0x00196225
 	muls r0, r1, r0
@@ -318606,7 +318606,7 @@ _080CBDA8:
 	movs r0, #0x1e
 	b _080CBE14
 	.align 2, 0
-_080CBDEC: .4byte gUnk_030068D8
+_080CBDEC: .4byte gRngVal
 _080CBDF0: .4byte 0x00196225
 _080CBDF4: .4byte 0x3C6EF35F
 _080CBDF8: .4byte sub_080CB9F4
@@ -318995,7 +318995,7 @@ _080CC0E8:
 	ands r0, r1
 _080CC0F0:
 	str r0, [r4, #8]
-	ldr r2, _080CC110 @ =gUnk_030068D8
+	ldr r2, _080CC110 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080CC114 @ =0x00196225
 	muls r0, r1, r0
@@ -319011,7 +319011,7 @@ _080CC0F0:
 	strh r0, [r4, #4]
 	b _080CC11E
 	.align 2, 0
-_080CC110: .4byte gUnk_030068D8
+_080CC110: .4byte gRngVal
 _080CC114: .4byte 0x00196225
 _080CC118: .4byte 0x3C6EF35F
 _080CC11C:
@@ -320826,7 +320826,7 @@ sub_080CCEE0: @ 0x080CCEE0
 	asrs r0, r0, #8
 	adds r6, r0, #0
 	adds r6, #8
-	ldr r2, _080CCF3C @ =gUnk_030068D8
+	ldr r2, _080CCF3C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080CCF40 @ =0x00196225
 	muls r0, r1, r0
@@ -320861,7 +320861,7 @@ _080CCF1A:
 	mov sb, r7
 	b _080CCF6C
 	.align 2, 0
-_080CCF3C: .4byte gUnk_030068D8
+_080CCF3C: .4byte gRngVal
 _080CCF40: .4byte 0x00196225
 _080CCF44: .4byte 0x3C6EF35F
 _080CCF48: .4byte 0x00005554
@@ -321511,7 +321511,7 @@ sub_080CD3FC: @ 0x080CD3FC
 	asrs r0, r0, #0x10
 	cmp r0, #0x2b
 	ble _080CD478
-	ldr r2, _080CD430 @ =gUnk_030068D8
+	ldr r2, _080CD430 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080CD434 @ =0x00196225
 	muls r0, r1, r0
@@ -321525,7 +321525,7 @@ sub_080CD3FC: @ 0x080CD3FC
 	movs r1, #0
 	b _080CD44A
 	.align 2, 0
-_080CD430: .4byte gUnk_030068D8
+_080CD430: .4byte gRngVal
 _080CD434: .4byte 0x00196225
 _080CD438: .4byte 0x3C6EF35F
 _080CD43C: .4byte 0x00005554
@@ -322196,7 +322196,7 @@ _080CD940:
 	bl sub_080CED7C
 	b _080CDA9A
 _080CD962:
-	ldr r2, _080CD98C @ =gUnk_030068D8
+	ldr r2, _080CD98C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080CD990 @ =0x00196225
 	muls r0, r1, r0
@@ -322218,7 +322218,7 @@ _080CD962:
 	movs r3, #1
 	b _080CD9A2
 	.align 2, 0
-_080CD98C: .4byte gUnk_030068D8
+_080CD98C: .4byte gRngVal
 _080CD990: .4byte 0x00196225
 _080CD994: .4byte 0x3C6EF35F
 _080CD998:
@@ -322278,7 +322278,7 @@ _080CD9FC:
 	cmp r0, r3
 	bge _080CDA38
 _080CDA02:
-	ldr r2, _080CDA28 @ =gUnk_030068D8
+	ldr r2, _080CDA28 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080CDA2C @ =0x00196225
 	muls r0, r1, r0
@@ -322298,12 +322298,12 @@ _080CDA02:
 	strb r0, [r1]
 	b _080CDA9A
 	.align 2, 0
-_080CDA28: .4byte gUnk_030068D8
+_080CDA28: .4byte gRngVal
 _080CDA2C: .4byte 0x00196225
 _080CDA30: .4byte 0x3C6EF35F
 _080CDA34: .4byte sub_080CDC84
 _080CDA38:
-	ldr r3, _080CDA60 @ =gUnk_030068D8
+	ldr r3, _080CDA60 @ =gRngVal
 	ldr r0, [r3]
 	ldr r5, _080CDA64 @ =0x00196225
 	muls r0, r5, r0
@@ -322324,7 +322324,7 @@ _080CDA50:
 	strb r0, [r1]
 	b _080CDA9A
 	.align 2, 0
-_080CDA60: .4byte gUnk_030068D8
+_080CDA60: .4byte gRngVal
 _080CDA64: .4byte 0x00196225
 _080CDA68: .4byte 0x3C6EF35F
 _080CDA6C: .4byte sub_080CF4A8
@@ -324071,7 +324071,7 @@ _080CE78C:
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080CE7CC
-	ldr r2, _080CE7C0 @ =gUnk_030068D8
+	ldr r2, _080CE7C0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080CE7C4 @ =0x00196225
 	muls r0, r1, r0
@@ -324086,11 +324086,11 @@ _080CE78C:
 	movs r0, #2
 	b _080CE7F6
 	.align 2, 0
-_080CE7C0: .4byte gUnk_030068D8
+_080CE7C0: .4byte gRngVal
 _080CE7C4: .4byte 0x00196225
 _080CE7C8: .4byte 0x3C6EF35F
 _080CE7CC:
-	ldr r2, _080CE7E8 @ =gUnk_030068D8
+	ldr r2, _080CE7E8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080CE7EC @ =0x00196225
 	muls r0, r1, r0
@@ -324106,7 +324106,7 @@ _080CE7E4:
 	strh r1, [r4, #4]
 	b _080CE7F8
 	.align 2, 0
-_080CE7E8: .4byte gUnk_030068D8
+_080CE7E8: .4byte gRngVal
 _080CE7EC: .4byte 0x00196225
 _080CE7F0: .4byte 0x3C6EF35F
 _080CE7F4:
@@ -324856,7 +324856,7 @@ _080CEDA8:
 	ands r0, r1
 _080CEDB0:
 	str r0, [r4, #8]
-	ldr r2, _080CEDD0 @ =gUnk_030068D8
+	ldr r2, _080CEDD0 @ =gRngVal
 	ldr r0, [r2]
 	ldr r5, _080CEDD4 @ =0x00196225
 	muls r0, r5, r0
@@ -324871,7 +324871,7 @@ _080CEDB0:
 	movs r0, #0x18
 	b _080CEDFA
 	.align 2, 0
-_080CEDD0: .4byte gUnk_030068D8
+_080CEDD0: .4byte gRngVal
 _080CEDD4: .4byte 0x00196225
 _080CEDD8: .4byte 0x3C6EF35F
 _080CEDDC:
@@ -326366,7 +326366,7 @@ _080CF922:
 	rsbs r0, r0, #0
 	strh r0, [r1]
 _080CF934:
-	ldr r2, _080CF954 @ =gUnk_030068D8
+	ldr r2, _080CF954 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080CF958 @ =0x00196225
 	muls r0, r1, r0
@@ -326381,7 +326381,7 @@ _080CF934:
 	bx r0
 	.align 2, 0
 _080CF950: .4byte 0x0000FF80
-_080CF954: .4byte gUnk_030068D8
+_080CF954: .4byte gRngVal
 _080CF958: .4byte 0x00196225
 _080CF95C: .4byte 0x3C6EF35F
 
@@ -326814,7 +326814,7 @@ _080CFC88:
 	ands r0, r1
 _080CFC90:
 	str r0, [r5, #8]
-	ldr r2, _080CFCE8 @ =gUnk_030068D8
+	ldr r2, _080CFCE8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080CFCEC @ =0x00196225
 	muls r0, r1, r0
@@ -326858,7 +326858,7 @@ _080CFCB2:
 	str r4, [sp]
 	b _080CFDDA
 	.align 2, 0
-_080CFCE8: .4byte gUnk_030068D8
+_080CFCE8: .4byte gRngVal
 _080CFCEC: .4byte 0x00196225
 _080CFCF0: .4byte 0x3C6EF35F
 _080CFCF4: .4byte 0x00005554
@@ -326998,7 +326998,7 @@ _080CFDDA:
 	asrs r0, r0, #0x11
 	cmp r1, r0
 	bgt _080CFE3A
-	ldr r2, _080CFE24 @ =gUnk_030068D8
+	ldr r2, _080CFE24 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080CFE28 @ =0x00196225
 	muls r0, r1, r0
@@ -327018,7 +327018,7 @@ _080CFDDA:
 	.align 2, 0
 _080CFE1C: .4byte gUnk_08351530
 _080CFE20: .4byte gUnk_0203AD30
-_080CFE24: .4byte gUnk_030068D8
+_080CFE24: .4byte gRngVal
 _080CFE28: .4byte 0x00196225
 _080CFE2C: .4byte 0x3C6EF35F
 _080CFE30:
@@ -327597,7 +327597,7 @@ _080D028C:
 	rsbs r1, r1, #0
 	ands r0, r1
 	str r0, [r4, #8]
-	ldr r2, _080D02C0 @ =gUnk_030068D8
+	ldr r2, _080D02C0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D02C4 @ =0x00196225
 	muls r0, r1, r0
@@ -327613,7 +327613,7 @@ _080D028C:
 	bl sub_080D14F8
 	b _080D02D8
 	.align 2, 0
-_080D02C0: .4byte gUnk_030068D8
+_080D02C0: .4byte gRngVal
 _080D02C4: .4byte 0x00196225
 _080D02C8: .4byte 0x3C6EF35F
 _080D02CC:
@@ -328021,7 +328021,7 @@ _080D05D4:
 	strh r1, [r0]
 	adds r0, #2
 	strh r1, [r0]
-	ldr r2, _080D0600 @ =gUnk_030068D8
+	ldr r2, _080D0600 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D0604 @ =0x00196225
 	muls r0, r1, r0
@@ -328036,7 +328036,7 @@ _080D05D4:
 	strh r1, [r4, #4]
 	b _080D0610
 	.align 2, 0
-_080D0600: .4byte gUnk_030068D8
+_080D0600: .4byte gRngVal
 _080D0604: .4byte 0x00196225
 _080D0608: .4byte 0x3C6EF35F
 _080D060C:
@@ -328311,7 +328311,7 @@ _080D0814:
 	ands r0, r1
 	cmp r0, #0
 	beq _080D08D0
-	ldr r3, _080D088C @ =gUnk_030068D8
+	ldr r3, _080D088C @ =gRngVal
 	ldr r0, [r3]
 	ldr r4, _080D0890 @ =0x00196225
 	muls r0, r4, r0
@@ -328359,7 +328359,7 @@ _080D087C: .4byte gUnk_08D60FA4
 _080D0880: .4byte gSongTable
 _080D0884: .4byte 0x00000B64
 _080D0888: .4byte gUnk_0203AD10
-_080D088C: .4byte gUnk_030068D8
+_080D088C: .4byte gRngVal
 _080D0890: .4byte 0x00196225
 _080D0894: .4byte 0x3C6EF35F
 _080D0898: .4byte sub_080D02E0
@@ -328546,7 +328546,7 @@ _080D09F8:
 	ands r0, r1
 	cmp r0, #0
 	beq _080D0A98
-	ldr r2, _080D0A5C @ =gUnk_030068D8
+	ldr r2, _080D0A5C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D0A60 @ =0x00196225
 	muls r0, r1, r0
@@ -328584,7 +328584,7 @@ _080D0A4C: .4byte gUnk_08D60FA4
 _080D0A50: .4byte gSongTable
 _080D0A54: .4byte 0x00000B64
 _080D0A58: .4byte gUnk_0203AD10
-_080D0A5C: .4byte gUnk_030068D8
+_080D0A5C: .4byte gRngVal
 _080D0A60: .4byte 0x00196225
 _080D0A64: .4byte 0x3C6EF35F
 _080D0A68: .4byte sub_080D02E0
@@ -328881,7 +328881,7 @@ _080D0C90:
 	rsbs r1, r1, #0
 	ands r0, r1
 	str r0, [r5, #8]
-	ldr r2, _080D0CF0 @ =gUnk_030068D8
+	ldr r2, _080D0CF0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D0CF4 @ =0x00196225
 	muls r0, r1, r0
@@ -328913,7 +328913,7 @@ _080D0C90:
 	orrs r0, r7
 	b _080D0D08
 	.align 2, 0
-_080D0CF0: .4byte gUnk_030068D8
+_080D0CF0: .4byte gRngVal
 _080D0CF4: .4byte 0x00196225
 _080D0CF8: .4byte 0x3C6EF35F
 _080D0CFC: .4byte sub_080D02E0
@@ -329302,7 +329302,7 @@ _080D0FEC:
 	ands r0, r1
 	cmp r0, #0
 	beq _080D107A
-	ldr r2, _080D103C @ =gUnk_030068D8
+	ldr r2, _080D103C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D1040 @ =0x00196225
 	muls r0, r1, r0
@@ -329336,7 +329336,7 @@ _080D0FEC:
 	orrs r0, r1
 	b _080D1054
 	.align 2, 0
-_080D103C: .4byte gUnk_030068D8
+_080D103C: .4byte gRngVal
 _080D1040: .4byte 0x00196225
 _080D1044: .4byte 0x3C6EF35F
 _080D1048: .4byte sub_080D02E0
@@ -329411,7 +329411,7 @@ _080D10C2:
 	ldr r0, [r5, #0x44]
 	asrs r0, r0, #8
 	mov sb, r0
-	ldr r2, _080D1104 @ =gUnk_030068D8
+	ldr r2, _080D1104 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D1108 @ =0x00196225
 	muls r0, r1, r0
@@ -329443,7 +329443,7 @@ _080D10E8:
 	mov ip, r7
 	b _080D1134
 	.align 2, 0
-_080D1104: .4byte gUnk_030068D8
+_080D1104: .4byte gRngVal
 _080D1108: .4byte 0x00196225
 _080D110C: .4byte 0x3C6EF35F
 _080D1110: .4byte 0x00005554
@@ -330553,7 +330553,7 @@ sub_080D1978: @ 0x080D1978
 	ldrb r0, [r1]
 	cmp r0, #1
 	bls _080D19B8
-	ldr r2, _080D19AC @ =gUnk_030068D8
+	ldr r2, _080D19AC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D19B0 @ =0x00196225
 	muls r0, r1, r0
@@ -330567,13 +330567,13 @@ sub_080D1978: @ 0x080D1978
 	bne _080D1A18
 	b _080D1A24
 	.align 2, 0
-_080D19AC: .4byte gUnk_030068D8
+_080D19AC: .4byte gRngVal
 _080D19B0: .4byte 0x00196225
 _080D19B4: .4byte 0x3C6EF35F
 _080D19B8:
 	adds r0, #1
 	strb r0, [r1]
-	ldr r5, _080D19F0 @ =gUnk_030068D8
+	ldr r5, _080D19F0 @ =gRngVal
 	ldr r0, [r5]
 	ldr r3, _080D19F4 @ =0x00196225
 	muls r0, r3, r0
@@ -330599,7 +330599,7 @@ _080D19B8:
 	bl sub_080D3BF0
 	b _080D1A32
 	.align 2, 0
-_080D19F0: .4byte gUnk_030068D8
+_080D19F0: .4byte gRngVal
 _080D19F4: .4byte 0x00196225
 _080D19F8: .4byte 0x3C6EF35F
 _080D19FC:
@@ -330665,7 +330665,7 @@ sub_080D1A38: @ 0x080D1A38
 	cmp r1, r0
 	bgt _080D1AA0
 _080D1A6E:
-	ldr r2, _080D1A94 @ =gUnk_030068D8
+	ldr r2, _080D1A94 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D1A98 @ =0x00196225
 	muls r0, r1, r0
@@ -330681,11 +330681,11 @@ _080D1A6E:
 _080D1A88: .4byte sub_080D1AD4
 _080D1A8C: .4byte gUnk_08351530
 _080D1A90: .4byte gUnk_0203AD30
-_080D1A94: .4byte gUnk_030068D8
+_080D1A94: .4byte gRngVal
 _080D1A98: .4byte 0x00196225
 _080D1A9C: .4byte 0x3C6EF35F
 _080D1AA0:
-	ldr r2, _080D1AC8 @ =gUnk_030068D8
+	ldr r2, _080D1AC8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D1ACC @ =0x00196225
 	muls r0, r1, r0
@@ -330707,7 +330707,7 @@ _080D1AB6:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080D1AC8: .4byte gUnk_030068D8
+_080D1AC8: .4byte gRngVal
 _080D1ACC: .4byte 0x00196225
 _080D1AD0: .4byte 0x3C6EF35F
 
@@ -331731,7 +331731,7 @@ _080D2238:
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080D2274
-	ldr r2, _080D2268 @ =gUnk_030068D8
+	ldr r2, _080D2268 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D226C @ =0x00196225
 	muls r0, r1, r0
@@ -331744,11 +331744,11 @@ _080D2238:
 	ands r1, r0
 	b _080D2292
 	.align 2, 0
-_080D2268: .4byte gUnk_030068D8
+_080D2268: .4byte gRngVal
 _080D226C: .4byte 0x00196225
 _080D2270: .4byte 0x3C6EF35F
 _080D2274:
-	ldr r2, _080D22A4 @ =gUnk_030068D8
+	ldr r2, _080D22A4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D22A8 @ =0x00196225
 	muls r0, r1, r0
@@ -331774,7 +331774,7 @@ _080D229C:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080D22A4: .4byte gUnk_030068D8
+_080D22A4: .4byte gRngVal
 _080D22A8: .4byte 0x00196225
 _080D22AC: .4byte 0x3C6EF35F
 
@@ -333264,7 +333264,7 @@ _080D2D58:
 _080D2D92:
 	cmp r3, #1
 	beq _080D2DF4
-	ldr r2, _080D2DD0 @ =gUnk_030068D8
+	ldr r2, _080D2DD0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D2DD4 @ =0x00196225
 	muls r0, r1, r0
@@ -333283,11 +333283,11 @@ _080D2DC0: .4byte 0x00000177
 _080D2DC4: .4byte gUnk_08356178
 _080D2DC8: .4byte gUnk_08351530
 _080D2DCC: .4byte gUnk_0203AD30
-_080D2DD0: .4byte gUnk_030068D8
+_080D2DD0: .4byte gRngVal
 _080D2DD4: .4byte 0x00196225
 _080D2DD8: .4byte 0x3C6EF35F
 _080D2DDC:
-	ldr r2, _080D2E18 @ =gUnk_030068D8
+	ldr r2, _080D2E18 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D2E1C @ =0x00196225
 	muls r0, r1, r0
@@ -333320,7 +333320,7 @@ _080D2DF4:
 	movs r0, #0xc
 	b _080D2E2A
 	.align 2, 0
-_080D2E18: .4byte gUnk_030068D8
+_080D2E18: .4byte gRngVal
 _080D2E1C: .4byte 0x00196225
 _080D2E20: .4byte 0x3C6EF35F
 _080D2E24:
@@ -333639,7 +333639,7 @@ _080D3058:
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080D3094
-	ldr r2, _080D3088 @ =gUnk_030068D8
+	ldr r2, _080D3088 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D308C @ =0x00196225
 	muls r0, r1, r0
@@ -333652,11 +333652,11 @@ _080D3058:
 	ands r1, r0
 	b _080D30B2
 	.align 2, 0
-_080D3088: .4byte gUnk_030068D8
+_080D3088: .4byte gRngVal
 _080D308C: .4byte 0x00196225
 _080D3090: .4byte 0x3C6EF35F
 _080D3094:
-	ldr r2, _080D30C4 @ =gUnk_030068D8
+	ldr r2, _080D30C4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D30C8 @ =0x00196225
 	muls r0, r1, r0
@@ -333682,7 +333682,7 @@ _080D30BC:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080D30C4: .4byte gUnk_030068D8
+_080D30C4: .4byte gRngVal
 _080D30C8: .4byte 0x00196225
 _080D30CC: .4byte 0x3C6EF35F
 
@@ -334539,7 +334539,7 @@ sub_080D36F8: @ 0x080D36F8
 	strh r1, [r0]
 	adds r0, #2
 	strh r1, [r0]
-	ldr r2, _080D3734 @ =gUnk_030068D8
+	ldr r2, _080D3734 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D3738 @ =0x00196225
 	muls r0, r1, r0
@@ -334557,7 +334557,7 @@ sub_080D36F8: @ 0x080D36F8
 	b _080D3746
 	.align 2, 0
 _080D3730: .4byte sub_080D379C
-_080D3734: .4byte gUnk_030068D8
+_080D3734: .4byte gRngVal
 _080D3738: .4byte 0x00196225
 _080D373C: .4byte 0x3C6EF35F
 _080D3740:
@@ -335141,7 +335141,7 @@ _080D3B78:
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080D3BB4
-	ldr r2, _080D3BA8 @ =gUnk_030068D8
+	ldr r2, _080D3BA8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D3BAC @ =0x00196225
 	muls r0, r1, r0
@@ -335154,11 +335154,11 @@ _080D3B78:
 	ands r1, r0
 	b _080D3BD2
 	.align 2, 0
-_080D3BA8: .4byte gUnk_030068D8
+_080D3BA8: .4byte gRngVal
 _080D3BAC: .4byte 0x00196225
 _080D3BB0: .4byte 0x3C6EF35F
 _080D3BB4:
-	ldr r2, _080D3BE4 @ =gUnk_030068D8
+	ldr r2, _080D3BE4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D3BE8 @ =0x00196225
 	muls r0, r1, r0
@@ -335184,7 +335184,7 @@ _080D3BDC:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080D3BE4: .4byte gUnk_030068D8
+_080D3BE4: .4byte gRngVal
 _080D3BE8: .4byte 0x00196225
 _080D3BEC: .4byte 0x3C6EF35F
 
@@ -336761,7 +336761,7 @@ _080D4788:
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080D47C4
-	ldr r2, _080D47B8 @ =gUnk_030068D8
+	ldr r2, _080D47B8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D47BC @ =0x00196225
 	muls r0, r1, r0
@@ -336774,11 +336774,11 @@ _080D4788:
 	ands r1, r0
 	b _080D47E2
 	.align 2, 0
-_080D47B8: .4byte gUnk_030068D8
+_080D47B8: .4byte gRngVal
 _080D47BC: .4byte 0x00196225
 _080D47C0: .4byte 0x3C6EF35F
 _080D47C4:
-	ldr r2, _080D47F4 @ =gUnk_030068D8
+	ldr r2, _080D47F4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D47F8 @ =0x00196225
 	muls r0, r1, r0
@@ -336804,7 +336804,7 @@ _080D47EC:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080D47F4: .4byte gUnk_030068D8
+_080D47F4: .4byte gRngVal
 _080D47F8: .4byte 0x00196225
 _080D47FC: .4byte 0x3C6EF35F
 
@@ -337166,7 +337166,7 @@ _080D4A7C:
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080D4AB8
-	ldr r2, _080D4AAC @ =gUnk_030068D8
+	ldr r2, _080D4AAC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D4AB0 @ =0x00196225
 	muls r0, r1, r0
@@ -337179,11 +337179,11 @@ _080D4A7C:
 	ands r1, r0
 	b _080D4AD6
 	.align 2, 0
-_080D4AAC: .4byte gUnk_030068D8
+_080D4AAC: .4byte gRngVal
 _080D4AB0: .4byte 0x00196225
 _080D4AB4: .4byte 0x3C6EF35F
 _080D4AB8:
-	ldr r2, _080D4AE8 @ =gUnk_030068D8
+	ldr r2, _080D4AE8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D4AEC @ =0x00196225
 	muls r0, r1, r0
@@ -337209,7 +337209,7 @@ _080D4AE0:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080D4AE8: .4byte gUnk_030068D8
+_080D4AE8: .4byte gRngVal
 _080D4AEC: .4byte 0x00196225
 _080D4AF0: .4byte 0x3C6EF35F
 
@@ -337527,7 +337527,7 @@ _080D4D26:
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080D4D68
-	ldr r2, _080D4D5C @ =gUnk_030068D8
+	ldr r2, _080D4D5C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D4D60 @ =0x00196225
 	muls r0, r1, r0
@@ -337540,11 +337540,11 @@ _080D4D26:
 	ands r1, r0
 	b _080D4D86
 	.align 2, 0
-_080D4D5C: .4byte gUnk_030068D8
+_080D4D5C: .4byte gRngVal
 _080D4D60: .4byte 0x00196225
 _080D4D64: .4byte 0x3C6EF35F
 _080D4D68:
-	ldr r2, _080D4D98 @ =gUnk_030068D8
+	ldr r2, _080D4D98 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D4D9C @ =0x00196225
 	muls r0, r1, r0
@@ -337570,7 +337570,7 @@ _080D4D90:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080D4D98: .4byte gUnk_030068D8
+_080D4D98: .4byte gRngVal
 _080D4D9C: .4byte 0x00196225
 _080D4DA0: .4byte 0x3C6EF35F
 
@@ -339143,7 +339143,7 @@ _080D5990:
 	strb r0, [r4]
 	lsls r0, r0, #0x18
 	lsrs r0, r0, #0x1c
-	ldr r6, _080D59D4 @ =gUnk_030068D8
+	ldr r6, _080D59D4 @ =gRngVal
 	cmp r0, r3
 	bge _080D5A4C
 	ldr r1, [r6]
@@ -339173,7 +339173,7 @@ _080D5990:
 	blt _080D59E6
 	b _080D5A08
 	.align 2, 0
-_080D59D4: .4byte gUnk_030068D8
+_080D59D4: .4byte gRngVal
 _080D59D8: .4byte 0x00196225
 _080D59DC: .4byte 0x3C6EF35F
 _080D59E0:
@@ -340755,7 +340755,7 @@ _080D65E2:
 	lsls r0, r0, #0x18
 	lsrs r6, r0, #0x18
 _080D65E8:
-	ldr r2, _080D661C @ =gUnk_030068D8
+	ldr r2, _080D661C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D6620 @ =0x00196225
 	muls r0, r1, r0
@@ -340782,7 +340782,7 @@ _080D65E8:
 	movs r0, #0x17
 	b _080D6632
 	.align 2, 0
-_080D661C: .4byte gUnk_030068D8
+_080D661C: .4byte gRngVal
 _080D6620: .4byte 0x00196225
 _080D6624: .4byte 0x3C6EF35F
 _080D6628: .4byte gUnk_08356214
@@ -341274,7 +341274,7 @@ _080D69BC:
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080D69FC
-	ldr r2, _080D69F0 @ =gUnk_030068D8
+	ldr r2, _080D69F0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D69F4 @ =0x00196225
 	muls r0, r1, r0
@@ -341289,11 +341289,11 @@ _080D69BC:
 	movs r0, #2
 	b _080D6A26
 	.align 2, 0
-_080D69F0: .4byte gUnk_030068D8
+_080D69F0: .4byte gRngVal
 _080D69F4: .4byte 0x00196225
 _080D69F8: .4byte 0x3C6EF35F
 _080D69FC:
-	ldr r2, _080D6A18 @ =gUnk_030068D8
+	ldr r2, _080D6A18 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D6A1C @ =0x00196225
 	muls r0, r1, r0
@@ -341309,7 +341309,7 @@ _080D6A14:
 	strh r1, [r4, #4]
 	b _080D6A28
 	.align 2, 0
-_080D6A18: .4byte gUnk_030068D8
+_080D6A18: .4byte gRngVal
 _080D6A1C: .4byte 0x00196225
 _080D6A20: .4byte 0x3C6EF35F
 _080D6A24:
@@ -341773,7 +341773,7 @@ sub_080D6D90: @ 0x080D6D90
 	ldrb r0, [r4, #1]
 	cmp r0, #9
 	bne _080D6DD4
-	ldr r2, _080D6DB4 @ =gUnk_030068D8
+	ldr r2, _080D6DB4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D6DB8 @ =0x00196225
 	muls r0, r1, r0
@@ -341787,7 +341787,7 @@ sub_080D6D90: @ 0x080D6D90
 	movs r1, #0
 	b _080D6DCE
 	.align 2, 0
-_080D6DB4: .4byte gUnk_030068D8
+_080D6DB4: .4byte gRngVal
 _080D6DB8: .4byte 0x00196225
 _080D6DBC: .4byte 0x3C6EF35F
 _080D6DC0: .4byte 0x00005554
@@ -342591,7 +342591,7 @@ _080D73DC:
 	adds r1, #0x83
 	movs r0, #1
 	strb r0, [r1]
-	ldr r1, _080D7400 @ =gUnk_030068D8
+	ldr r1, _080D7400 @ =gRngVal
 	ldr r2, [r1]
 	ldr r0, _080D7404 @ =0x00196225
 	muls r0, r2, r0
@@ -342606,7 +342606,7 @@ _080D73DC:
 	movs r3, #0
 	b _080D741A
 	.align 2, 0
-_080D7400: .4byte gUnk_030068D8
+_080D7400: .4byte gRngVal
 _080D7404: .4byte 0x00196225
 _080D7408: .4byte 0x3C6EF35F
 _080D740C: .4byte 0x00005554
@@ -343708,7 +343708,7 @@ sub_080D7C5C: @ 0x080D7C5C
 	ldrb r0, [r1]
 	cmp r0, #1
 	bls _080D7C90
-	ldr r2, _080D7C84 @ =gUnk_030068D8
+	ldr r2, _080D7C84 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D7C88 @ =0x00196225
 	muls r0, r1, r0
@@ -343722,13 +343722,13 @@ sub_080D7C5C: @ 0x080D7C5C
 	bne _080D7D08
 	b _080D7D14
 	.align 2, 0
-_080D7C84: .4byte gUnk_030068D8
+_080D7C84: .4byte gRngVal
 _080D7C88: .4byte 0x00196225
 _080D7C8C: .4byte 0x3C6EF35F
 _080D7C90:
 	adds r0, #1
 	strb r0, [r1]
-	ldr r5, _080D7CC8 @ =gUnk_030068D8
+	ldr r5, _080D7CC8 @ =gRngVal
 	ldr r0, [r5]
 	ldr r3, _080D7CCC @ =0x00196225
 	muls r0, r3, r0
@@ -343753,7 +343753,7 @@ _080D7C90:
 	bl sub_080DA00C
 	b _080D7D22
 	.align 2, 0
-_080D7CC8: .4byte gUnk_030068D8
+_080D7CC8: .4byte gRngVal
 _080D7CCC: .4byte 0x00196225
 _080D7CD0: .4byte 0x3C6EF35F
 _080D7CD4:
@@ -346184,7 +346184,7 @@ _080D8E98:
 	adds r1, #0x52
 	movs r0, #0
 	strh r0, [r1]
-	ldr r2, _080D8EE4 @ =gUnk_030068D8
+	ldr r2, _080D8EE4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D8EE8 @ =0x00196225
 	muls r0, r1, r0
@@ -346216,7 +346216,7 @@ _080D8E98:
 	subs r0, #0x24
 	b _080D8F16
 	.align 2, 0
-_080D8EE4: .4byte gUnk_030068D8
+_080D8EE4: .4byte gRngVal
 _080D8EE8: .4byte 0x00196225
 _080D8EEC: .4byte 0x3C6EF35F
 _080D8EF0:
@@ -346912,7 +346912,7 @@ _080D9410:
 	ldrb r0, [r4, #1]
 	cmp r0, #3
 	bne _080D94B4
-	ldr r2, _080D9438 @ =gUnk_030068D8
+	ldr r2, _080D9438 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080D943C @ =0x00196225
 	muls r0, r1, r0
@@ -346929,7 +346929,7 @@ _080D9410:
 	bl sub_080D9764
 	b _080D944C
 	.align 2, 0
-_080D9438: .4byte gUnk_030068D8
+_080D9438: .4byte gRngVal
 _080D943C: .4byte 0x00196225
 _080D9440: .4byte 0x3C6EF35F
 _080D9444:
@@ -349247,7 +349247,7 @@ _080DA5D0:
 	movs r0, #0x30
 _080DA5D2:
 	strh r0, [r3, #4]
-	ldr r6, _080DA650 @ =gUnk_030068D8
+	ldr r6, _080DA650 @ =gRngVal
 	ldr r0, [r6]
 	ldr r7, _080DA654 @ =0x00196225
 	mov sb, r7
@@ -349310,7 +349310,7 @@ _080DA638:
 	bl sub_080DB6BC
 	b _080DA672
 	.align 2, 0
-_080DA650: .4byte gUnk_030068D8
+_080DA650: .4byte gRngVal
 _080DA654: .4byte 0x00196225
 _080DA658: .4byte 0x3C6EF35F
 _080DA65C: .4byte gUnk_08351530
@@ -349820,7 +349820,7 @@ _080DAA18:
 	cmp r1, r0
 	bge _080DAA90
 _080DAA5C:
-	ldr r2, _080DAA84 @ =gUnk_030068D8
+	ldr r2, _080DAA84 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080DAA88 @ =0x00196225
 	muls r0, r1, r0
@@ -349837,11 +349837,11 @@ _080DAA5C:
 _080DAA78: .4byte sub_080DB7DC
 _080DAA7C: .4byte gUnk_08351530
 _080DAA80: .4byte gUnk_0203AD30
-_080DAA84: .4byte gUnk_030068D8
+_080DAA84: .4byte gRngVal
 _080DAA88: .4byte 0x00196225
 _080DAA8C: .4byte 0x3C6EF35F
 _080DAA90:
-	ldr r2, _080DAAE8 @ =gUnk_030068D8
+	ldr r2, _080DAAE8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080DAAEC @ =0x00196225
 	muls r0, r1, r0
@@ -349889,7 +349889,7 @@ _080DAAD6:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080DAAE8: .4byte gUnk_030068D8
+_080DAAE8: .4byte gRngVal
 _080DAAEC: .4byte 0x00196225
 _080DAAF0: .4byte 0x3C6EF35F
 _080DAAF4: .4byte 0x00000303
@@ -350789,7 +350789,7 @@ _080DB1D4:
 	cmp r1, r0
 	bge _080DB2D4
 _080DB206:
-	ldr r2, _080DB2C0 @ =gUnk_030068D8
+	ldr r2, _080DB2C0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080DB2C4 @ =0x00196225
 	muls r0, r1, r0
@@ -350833,7 +350833,7 @@ _080DB24C:
 	ands r0, r1
 	cmp r0, #0
 	beq _080DB294
-	ldr r5, _080DB2C0 @ =gUnk_030068D8
+	ldr r5, _080DB2C0 @ =gRngVal
 _080DB25C:
 	ldr r1, [r5]
 	ldr r0, _080DB2C4 @ =0x00196225
@@ -350886,13 +350886,13 @@ _080DB294:
 	.align 2, 0
 _080DB2B8: .4byte gUnk_08351530
 _080DB2BC: .4byte gUnk_0203AD30
-_080DB2C0: .4byte gUnk_030068D8
+_080DB2C0: .4byte gRngVal
 _080DB2C4: .4byte 0x00196225
 _080DB2C8: .4byte 0x3C6EF35F
 _080DB2CC: .4byte 0x00002AAA
 _080DB2D0: .4byte gUnk_020229D4
 _080DB2D4:
-	ldr r2, _080DB3A4 @ =gUnk_030068D8
+	ldr r2, _080DB3A4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080DB3A8 @ =0x00196225
 	muls r0, r1, r0
@@ -350937,7 +350937,7 @@ _080DB31C:
 	ands r0, r1
 	cmp r0, #0
 	beq _080DB364
-	ldr r2, _080DB3A4 @ =gUnk_030068D8
+	ldr r2, _080DB3A4 @ =gRngVal
 	movs r7, #1
 	movs r5, #0x80
 	lsls r5, r5, #7
@@ -351004,7 +351004,7 @@ _080DB384:
 	str r1, [r4]
 	b _080DB3D4
 	.align 2, 0
-_080DB3A4: .4byte gUnk_030068D8
+_080DB3A4: .4byte gRngVal
 _080DB3A8: .4byte 0x00196225
 _080DB3AC: .4byte 0x3C6EF35F
 _080DB3B0: .4byte gUnk_020229D4
@@ -351088,7 +351088,7 @@ sub_080DB43C: @ 0x080DB43C
 	sub sp, #0x10
 	adds r4, r0, #0
 	str r4, [sp]
-	ldr r3, _080DB4C0 @ =gUnk_030068D8
+	ldr r3, _080DB4C0 @ =gRngVal
 	ldr r0, [r3]
 	ldr r7, _080DB4C4 @ =0x00196225
 	muls r0, r7, r0
@@ -351148,7 +351148,7 @@ _080DB47C:
 	str r2, [r5]
 	b _080DB4EC
 	.align 2, 0
-_080DB4C0: .4byte gUnk_030068D8
+_080DB4C0: .4byte gRngVal
 _080DB4C4: .4byte 0x00196225
 _080DB4C8: .4byte 0x3C6EF35F
 _080DB4CC: .4byte gUnk_020229D4
@@ -351296,7 +351296,7 @@ sub_080DB5E0: @ 0x080DB5E0
 	adds r0, r3, #0
 	adds r0, #0x83
 	strb r4, [r0]
-	ldr r2, _080DB630 @ =gUnk_030068D8
+	ldr r2, _080DB630 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080DB634 @ =0x00196225
 	muls r0, r1, r0
@@ -351330,7 +351330,7 @@ _080DB60E:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080DB630: .4byte gUnk_030068D8
+_080DB630: .4byte gRngVal
 _080DB634: .4byte 0x00196225
 _080DB638: .4byte 0x3C6EF35F
 _080DB63C: .4byte sub_080DB7FC
@@ -352197,7 +352197,7 @@ sub_080DBCA0: @ 0x080DBCA0
 	strb r0, [r4]
 	b _080DBCF2
 _080DBCD6:
-	ldr r2, _080DBCFC @ =gUnk_030068D8
+	ldr r2, _080DBCFC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080DBD00 @ =0x00196225
 	muls r0, r1, r0
@@ -352216,7 +352216,7 @@ _080DBCF2:
 	bl sub_080DF158
 	b _080DBE2E
 	.align 2, 0
-_080DBCFC: .4byte gUnk_030068D8
+_080DBCFC: .4byte gRngVal
 _080DBD00: .4byte 0x00196225
 _080DBD04: .4byte 0x3C6EF35F
 _080DBD08:
@@ -352235,7 +352235,7 @@ _080DBD08:
 	adds r3, r5, #0
 	adds r3, #0xac
 	str r4, [r3]
-	ldr r2, _080DBD80 @ =gUnk_030068D8
+	ldr r2, _080DBD80 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080DBD84 @ =0x00196225
 	muls r0, r1, r0
@@ -352283,7 +352283,7 @@ _080DBD66:
 	ble _080DBDB0
 	b _080DBDA4
 	.align 2, 0
-_080DBD80: .4byte gUnk_030068D8
+_080DBD80: .4byte gRngVal
 _080DBD84: .4byte 0x00196225
 _080DBD88: .4byte 0x3C6EF35F
 _080DBD8C: .4byte 0xFFFFD000
@@ -352343,7 +352343,7 @@ _080DBDF4:
 	movs r0, #0
 	strb r0, [r4]
 	strb r0, [r2]
-	ldr r2, _080DBE1C @ =gUnk_030068D8
+	ldr r2, _080DBE1C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080DBE20 @ =0x00196225
 	muls r0, r1, r0
@@ -352359,7 +352359,7 @@ _080DBDF4:
 	bl sub_080DF118
 	b _080DBE2E
 	.align 2, 0
-_080DBE1C: .4byte gUnk_030068D8
+_080DBE1C: .4byte gRngVal
 _080DBE20: .4byte 0x00196225
 _080DBE24: .4byte 0x3C6EF35F
 _080DBE28:
@@ -352606,7 +352606,7 @@ _080DBFC8:
 	cmp r1, r0
 	bgt _080DC016
 _080DBFF2:
-	ldr r2, _080DC040 @ =gUnk_030068D8
+	ldr r2, _080DC040 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080DC044 @ =0x00196225
 	muls r0, r1, r0
@@ -352638,7 +352638,7 @@ _080DC030: .4byte 0x00000C04
 _080DC034: .4byte gUnk_0203AD10
 _080DC038: .4byte gUnk_08351530
 _080DC03C: .4byte gUnk_0203AD30
-_080DC040: .4byte gUnk_030068D8
+_080DC040: .4byte gRngVal
 _080DC044: .4byte 0x00196225
 _080DC048: .4byte 0x3C6EF35F
 _080DC04C: .4byte sub_080DC1CC
@@ -353907,7 +353907,7 @@ _080DC9C6:
 	bne _080DC9EA
 	movs r1, #0x30
 	rsbs r1, r1, #0
-	ldr r3, _080DCA10 @ =gUnk_030068D8
+	ldr r3, _080DCA10 @ =gRngVal
 	ldr r2, [r3]
 	ldr r0, _080DCA14 @ =0x00196225
 	muls r0, r2, r0
@@ -353938,7 +353938,7 @@ _080DC9EA:
 	strh r0, [r2]
 	b _080DCA38
 	.align 2, 0
-_080DCA10: .4byte gUnk_030068D8
+_080DCA10: .4byte gRngVal
 _080DCA14: .4byte 0x00196225
 _080DCA18: .4byte 0x3C6EF35F
 _080DCA1C: .4byte 0x00004FFF
@@ -356801,7 +356801,7 @@ sub_080DE064: @ 0x080DE064
 	asrs r0, r0, #8
 	adds r0, #0x18
 	mov sl, r0
-	ldr r3, _080DE0A8 @ =gUnk_030068D8
+	ldr r3, _080DE0A8 @ =gRngVal
 	ldr r0, [r3]
 	ldr r4, _080DE0AC @ =0x00196225
 	muls r0, r4, r0
@@ -356818,7 +356818,7 @@ sub_080DE064: @ 0x080DE064
 	mov sb, r1
 	b _080DE0E0
 	.align 2, 0
-_080DE0A8: .4byte gUnk_030068D8
+_080DE0A8: .4byte gRngVal
 _080DE0AC: .4byte 0x00196225
 _080DE0B0: .4byte 0x3C6EF35F
 _080DE0B4:
@@ -356939,7 +356939,7 @@ sub_080DE188: @ 0x080DE188
 	push {r5, r6, r7}
 	mov sl, r0
 	movs r3, #0
-	ldr r2, _080DE29C @ =gUnk_030068D8
+	ldr r2, _080DE29C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080DE2A0 @ =0x00196225
 	muls r0, r1, r0
@@ -357071,7 +357071,7 @@ _080DE246:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080DE29C: .4byte gUnk_030068D8
+_080DE29C: .4byte gRngVal
 _080DE2A0: .4byte 0x00196225
 _080DE2A4: .4byte 0x3C6EF35F
 _080DE2A8: .4byte 0x00001555
@@ -358193,7 +358193,7 @@ _080DEB72:
 	movs r0, #0xf8
 	lsls r0, r0, #8
 	strh r0, [r1]
-	ldr r2, _080DEC30 @ =gUnk_030068D8
+	ldr r2, _080DEC30 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080DEC34 @ =0x00196225
 	muls r0, r1, r0
@@ -358271,7 +358271,7 @@ _080DEB72:
 	.align 2, 0
 _080DEC28: .4byte gUnk_03000510
 _080DEC2C: .4byte 0x20000043
-_080DEC30: .4byte gUnk_030068D8
+_080DEC30: .4byte gRngVal
 _080DEC34: .4byte 0x00196225
 _080DEC38: .4byte 0x3C6EF35F
 _080DEC3C: .4byte 0x0000033B
@@ -358770,7 +358770,7 @@ _080DF028: .4byte sub_080DBA1C
 sub_080DF02C: @ 0x080DF02C
 	push {r4, r5, lr}
 	adds r5, r0, #0
-	ldr r2, _080DF050 @ =gUnk_030068D8
+	ldr r2, _080DF050 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080DF054 @ =0x00196225
 	muls r0, r1, r0
@@ -358786,7 +358786,7 @@ sub_080DF02C: @ 0x080DF02C
 	bl sub_080DF0EC
 	b _080DF07C
 	.align 2, 0
-_080DF050: .4byte gUnk_030068D8
+_080DF050: .4byte gRngVal
 _080DF054: .4byte 0x00196225
 _080DF058: .4byte 0x3C6EF35F
 _080DF05C:
@@ -358967,7 +358967,7 @@ sub_080DF18C: @ 0x080DF18C
 	strb r1, [r0]
 	adds r0, #1
 	strb r1, [r0]
-	ldr r2, _080DF1C8 @ =gUnk_030068D8
+	ldr r2, _080DF1C8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080DF1CC @ =0x00196225
 	muls r0, r1, r0
@@ -358982,7 +358982,7 @@ sub_080DF18C: @ 0x080DF18C
 	ldr r0, _080DF1D4 @ =sub_080DCBA0
 	b _080DF1DA
 	.align 2, 0
-_080DF1C8: .4byte gUnk_030068D8
+_080DF1C8: .4byte gRngVal
 _080DF1CC: .4byte 0x00196225
 _080DF1D0: .4byte 0x3C6EF35F
 _080DF1D4: .4byte sub_080DCBA0
@@ -359706,7 +359706,7 @@ _080DF76C:
 	mov r8, r0
 	cmp r1, r3
 	blo _080DF7B8
-	ldr r2, _080DF798 @ =gUnk_030068D8
+	ldr r2, _080DF798 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080DF79C @ =0x00196225
 	muls r0, r1, r0
@@ -359722,7 +359722,7 @@ _080DF76C:
 	bl sub_080DF9D0
 	b _080DF7AA
 	.align 2, 0
-_080DF798: .4byte gUnk_030068D8
+_080DF798: .4byte gRngVal
 _080DF79C: .4byte 0x00196225
 _080DF7A0: .4byte 0x3C6EF35F
 _080DF7A4:
@@ -359760,7 +359760,7 @@ _080DF7D2:
 	movs r1, #0
 	mov sb, r1
 _080DF7E0:
-	ldr r5, _080DF810 @ =gUnk_030068D8
+	ldr r5, _080DF810 @ =gRngVal
 	ldr r0, [r5]
 	ldr r7, _080DF814 @ =0x00196225
 	muls r0, r7, r0
@@ -359784,7 +359784,7 @@ _080DF7E0:
 	movs r0, #4
 	b _080DF880
 	.align 2, 0
-_080DF810: .4byte gUnk_030068D8
+_080DF810: .4byte gRngVal
 _080DF814: .4byte 0x00196225
 _080DF818: .4byte 0x3C6EF35F
 _080DF81C:
@@ -359868,7 +359868,7 @@ sub_080DF894: @ 0x080DF894
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080DF8DC
-	ldr r2, _080DF8D0 @ =gUnk_030068D8
+	ldr r2, _080DF8D0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080DF8D4 @ =0x00196225
 	muls r0, r1, r0
@@ -359882,11 +359882,11 @@ sub_080DF894: @ 0x080DF894
 	b _080DF926
 	.align 2, 0
 _080DF8CC: .4byte sub_080DF954
-_080DF8D0: .4byte gUnk_030068D8
+_080DF8D0: .4byte gRngVal
 _080DF8D4: .4byte 0x00196225
 _080DF8D8: .4byte 0x3C6EF35F
 _080DF8DC:
-	ldr r5, _080DF908 @ =gUnk_030068D8
+	ldr r5, _080DF908 @ =gRngVal
 	ldr r0, [r5]
 	ldr r3, _080DF90C @ =0x00196225
 	muls r0, r3, r0
@@ -359909,7 +359909,7 @@ _080DF8DC:
 	adds r0, #0x40
 	b _080DF926
 	.align 2, 0
-_080DF908: .4byte gUnk_030068D8
+_080DF908: .4byte gRngVal
 _080DF90C: .4byte 0x00196225
 _080DF910: .4byte 0x3C6EF35F
 _080DF914:
@@ -360862,7 +360862,7 @@ _080DFFF0:
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080E001E
-	ldr r2, _080E0030 @ =gUnk_030068D8
+	ldr r2, _080E0030 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E0034 @ =0x00196225
 	muls r0, r1, r0
@@ -360882,7 +360882,7 @@ _080E0028:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080E0030: .4byte gUnk_030068D8
+_080E0030: .4byte gRngVal
 _080E0034: .4byte 0x00196225
 _080E0038: .4byte 0x3C6EF35F
 
@@ -362203,7 +362203,7 @@ _080E09DC:
 	adds r6, r0, #0
 	cmp r1, #0
 	beq _080E0A30
-	ldr r2, _080E0A24 @ =gUnk_030068D8
+	ldr r2, _080E0A24 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E0A28 @ =0x00196225
 	muls r0, r1, r0
@@ -362224,12 +362224,12 @@ _080E0A14: .4byte 0x00000BB8
 _080E0A18: .4byte gUnk_0203AD10
 _080E0A1C: .4byte 0x00000177
 _080E0A20: .4byte gUnk_08356A14
-_080E0A24: .4byte gUnk_030068D8
+_080E0A24: .4byte gRngVal
 _080E0A28: .4byte 0x00196225
 _080E0A2C: .4byte 0x3C6EF35F
 _080E0A30:
 	movs r5, #0
-	ldr r1, _080E0AAC @ =gUnk_030068D8
+	ldr r1, _080E0AAC @ =gRngVal
 	ldr r2, [r1]
 	ldr r0, _080E0AB0 @ =0x00196225
 	muls r0, r2, r0
@@ -362298,7 +362298,7 @@ _080E0AA4:
 	movs r0, #0xc
 	b _080E0AC6
 	.align 2, 0
-_080E0AAC: .4byte gUnk_030068D8
+_080E0AAC: .4byte gRngVal
 _080E0AB0: .4byte 0x00196225
 _080E0AB4: .4byte 0x3C6EF35F
 _080E0AB8: .4byte 0x00005554
@@ -362620,7 +362620,7 @@ _080E0CF4:
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080E0D22
-	ldr r2, _080E0D34 @ =gUnk_030068D8
+	ldr r2, _080E0D34 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E0D38 @ =0x00196225
 	muls r0, r1, r0
@@ -362640,7 +362640,7 @@ _080E0D2C:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080E0D34: .4byte gUnk_030068D8
+_080E0D34: .4byte gRngVal
 _080E0D38: .4byte 0x00196225
 _080E0D3C: .4byte 0x3C6EF35F
 
@@ -364066,7 +364066,7 @@ _080E17B4:
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080E17E2
-	ldr r2, _080E17F4 @ =gUnk_030068D8
+	ldr r2, _080E17F4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E17F8 @ =0x00196225
 	muls r0, r1, r0
@@ -364086,7 +364086,7 @@ _080E17EC:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080E17F4: .4byte gUnk_030068D8
+_080E17F4: .4byte gRngVal
 _080E17F8: .4byte 0x00196225
 _080E17FC: .4byte 0x3C6EF35F
 
@@ -365534,7 +365534,7 @@ _080E22A0:
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080E22CE
-	ldr r2, _080E22E0 @ =gUnk_030068D8
+	ldr r2, _080E22E0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E22E4 @ =0x00196225
 	muls r0, r1, r0
@@ -365554,7 +365554,7 @@ _080E22D8:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080E22E0: .4byte gUnk_030068D8
+_080E22E0: .4byte gRngVal
 _080E22E4: .4byte 0x00196225
 _080E22E8: .4byte 0x3C6EF35F
 
@@ -365917,7 +365917,7 @@ _080E2568:
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080E2596
-	ldr r2, _080E25A8 @ =gUnk_030068D8
+	ldr r2, _080E25A8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E25AC @ =0x00196225
 	muls r0, r1, r0
@@ -365937,7 +365937,7 @@ _080E25A0:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080E25A8: .4byte gUnk_030068D8
+_080E25A8: .4byte gRngVal
 _080E25AC: .4byte 0x00196225
 _080E25B0: .4byte 0x3C6EF35F
 
@@ -366256,7 +366256,7 @@ _080E27E6:
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080E2818
-	ldr r2, _080E2828 @ =gUnk_030068D8
+	ldr r2, _080E2828 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E282C @ =0x00196225
 	muls r0, r1, r0
@@ -366276,7 +366276,7 @@ _080E2822:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080E2828: .4byte gUnk_030068D8
+_080E2828: .4byte gRngVal
 _080E282C: .4byte 0x00196225
 _080E2830: .4byte 0x3C6EF35F
 
@@ -367198,7 +367198,7 @@ _080E2EDC:
 	ldrb r0, [r1]
 	cmp r0, #2
 	bhi _080E2FD8
-	ldr r2, _080E2FC8 @ =gUnk_030068D8
+	ldr r2, _080E2FC8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E2FCC @ =0x00196225
 	muls r0, r1, r0
@@ -367294,7 +367294,7 @@ _080E2EDC:
 	b _080E2FE6
 	.align 2, 0
 _080E2FC4: .4byte gUnk_08356A14
-_080E2FC8: .4byte gUnk_030068D8
+_080E2FC8: .4byte gRngVal
 _080E2FCC: .4byte 0x00196225
 _080E2FD0: .4byte 0x3C6EF35F
 _080E2FD4: .4byte sub_080E28CC
@@ -369827,7 +369827,7 @@ _080E42CA:
 	adds r0, #1
 	strb r0, [r1]
 _080E42FE:
-	ldr r2, _080E4334 @ =gUnk_030068D8
+	ldr r2, _080E4334 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E4338 @ =0x00196225
 	muls r0, r1, r0
@@ -369850,7 +369850,7 @@ _080E42FE:
 _080E4328: .4byte sub_080E6784
 _080E432C: .4byte gUnk_08351530
 _080E4330: .4byte gUnk_0203AD30
-_080E4334: .4byte gUnk_030068D8
+_080E4334: .4byte gRngVal
 _080E4338: .4byte 0x00196225
 _080E433C: .4byte 0x3C6EF35F
 _080E4340:
@@ -369963,7 +369963,7 @@ _080E43CC:
 	cmp r1, r0
 	bgt _080E4444
 _080E4410:
-	ldr r2, _080E4438 @ =gUnk_030068D8
+	ldr r2, _080E4438 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E443C @ =0x00196225
 	muls r0, r1, r0
@@ -369980,11 +369980,11 @@ _080E4428: .4byte sub_080E4488
 _080E442C: .4byte 0xFFFFFDFF
 _080E4430: .4byte gUnk_08351530
 _080E4434: .4byte gUnk_0203AD30
-_080E4438: .4byte gUnk_030068D8
+_080E4438: .4byte gRngVal
 _080E443C: .4byte 0x00196225
 _080E4440: .4byte 0x3C6EF35F
 _080E4444:
-	ldr r2, _080E447C @ =gUnk_030068D8
+	ldr r2, _080E447C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E4480 @ =0x00196225
 	muls r0, r1, r0
@@ -370015,7 +370015,7 @@ _080E4476:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080E447C: .4byte gUnk_030068D8
+_080E447C: .4byte gRngVal
 _080E4480: .4byte 0x00196225
 _080E4484: .4byte 0x3C6EF35F
 
@@ -370077,7 +370077,7 @@ _080E44E8:
 	adds r5, #0x52
 	cmp r4, #1
 	bne _080E4534
-	ldr r2, _080E4524 @ =gUnk_030068D8
+	ldr r2, _080E4524 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E4528 @ =0x00196225
 	muls r0, r1, r0
@@ -370104,7 +370104,7 @@ _080E451A:
 	movs r0, #0x40
 	b _080E4532
 	.align 2, 0
-_080E4524: .4byte gUnk_030068D8
+_080E4524: .4byte gRngVal
 _080E4528: .4byte 0x00196225
 _080E452C: .4byte 0x3C6EF35F
 _080E4530:
@@ -370551,7 +370551,7 @@ _080E4864:
 	lsls r0, r0, #8
 	cmp r1, r0
 	ble _080E48C0
-	ldr r5, _080E48AC @ =gUnk_030068D8
+	ldr r5, _080E48AC @ =gRngVal
 	ldr r0, [r5]
 	ldr r4, _080E48B0 @ =0x00196225
 	adds r2, r0, #0
@@ -370579,7 +370579,7 @@ _080E4864:
 	bl sub_080E4FD8
 	b _080E4964
 	.align 2, 0
-_080E48AC: .4byte gUnk_030068D8
+_080E48AC: .4byte gRngVal
 _080E48B0: .4byte 0x00196225
 _080E48B4: .4byte 0x3C6EF35F
 _080E48B8:
@@ -370587,7 +370587,7 @@ _080E48B8:
 	bl sub_080E5554
 	b _080E4964
 _080E48C0:
-	ldr r2, _080E48E4 @ =gUnk_030068D8
+	ldr r2, _080E48E4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E48E8 @ =0x00196225
 	muls r0, r1, r0
@@ -370605,7 +370605,7 @@ _080E48C0:
 	lsls r0, r0, #2
 	b _080E48F8
 	.align 2, 0
-_080E48E4: .4byte gUnk_030068D8
+_080E48E4: .4byte gRngVal
 _080E48E8: .4byte 0x00196225
 _080E48EC: .4byte 0x3C6EF35F
 _080E48F0:
@@ -370703,7 +370703,7 @@ sub_080E498C: @ 0x080E498C
 	movs r1, #1
 	eors r0, r1
 	str r0, [r4, #8]
-	ldr r2, _080E4A48 @ =gUnk_030068D8
+	ldr r2, _080E4A48 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E4A4C @ =0x00196225
 	muls r0, r1, r0
@@ -370782,7 +370782,7 @@ _080E4A3E:
 	bx r0
 	.align 2, 0
 _080E4A44: .4byte sub_080E4A6C
-_080E4A48: .4byte gUnk_030068D8
+_080E4A48: .4byte gRngVal
 _080E4A4C: .4byte 0x00196225
 _080E4A50: .4byte 0x3C6EF35F
 _080E4A54: .4byte gUnk_02020EE0
@@ -370928,7 +370928,7 @@ _080E4B5C:
 	cmp r1, #0
 	beq _080E4B90
 _080E4B6A:
-	ldr r2, _080E4B84 @ =gUnk_030068D8
+	ldr r2, _080E4B84 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E4B88 @ =0x00196225
 	muls r0, r1, r0
@@ -370941,11 +370941,11 @@ _080E4B6A:
 	b _080E4BAE
 	.align 2, 0
 _080E4B80: .4byte 0x00000103
-_080E4B84: .4byte gUnk_030068D8
+_080E4B84: .4byte gRngVal
 _080E4B88: .4byte 0x00196225
 _080E4B8C: .4byte 0x3C6EF35F
 _080E4B90:
-	ldr r2, _080E4BB8 @ =gUnk_030068D8
+	ldr r2, _080E4BB8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E4BBC @ =0x00196225
 	muls r0, r1, r0
@@ -370968,7 +370968,7 @@ _080E4BAE:
 	strh r0, [r4, #4]
 	b _080E4BC8
 	.align 2, 0
-_080E4BB8: .4byte gUnk_030068D8
+_080E4BB8: .4byte gRngVal
 _080E4BBC: .4byte 0x00196225
 _080E4BC0: .4byte 0x3C6EF35F
 _080E4BC4:
@@ -370996,7 +370996,7 @@ sub_080E4BD0: @ 0x080E4BD0
 	adds r5, #0x9f
 	movs r6, #0
 	strb r6, [r5]
-	ldr r2, _080E4C38 @ =gUnk_030068D8
+	ldr r2, _080E4C38 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E4C3C @ =0x00196225
 	muls r0, r1, r0
@@ -371032,7 +371032,7 @@ _080E4C0E:
 	b _080E4CA0
 	.align 2, 0
 _080E4C34: .4byte sub_080E4CAC
-_080E4C38: .4byte gUnk_030068D8
+_080E4C38: .4byte gRngVal
 _080E4C3C: .4byte 0x00196225
 _080E4C40: .4byte 0x3C6EF35F
 _080E4C44: .4byte 0x00005554
@@ -371051,7 +371051,7 @@ _080E4C60:
 	strb r6, [r5]
 	b _080E4CA0
 _080E4C64:
-	ldr r2, _080E4C80 @ =gUnk_030068D8
+	ldr r2, _080E4C80 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E4C84 @ =0x00196225
 	muls r0, r1, r0
@@ -371065,7 +371065,7 @@ _080E4C64:
 	movs r1, #0
 	b _080E4C9A
 	.align 2, 0
-_080E4C80: .4byte gUnk_030068D8
+_080E4C80: .4byte gRngVal
 _080E4C84: .4byte 0x00196225
 _080E4C88: .4byte 0x3C6EF35F
 _080E4C8C: .4byte 0x00005554
@@ -371358,7 +371358,7 @@ sub_080E4E6C: @ 0x080E4E6C
 	bls _080E4F06
 	cmp r0, #6
 	bls _080E4ECC
-	ldr r2, _080E4EC0 @ =gUnk_030068D8
+	ldr r2, _080E4EC0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E4EC4 @ =0x00196225
 	muls r0, r1, r0
@@ -371370,11 +371370,11 @@ sub_080E4E6C: @ 0x080E4E6C
 	b _080E4EDE
 	.align 2, 0
 _080E4EBC: .4byte sub_080E4F0C
-_080E4EC0: .4byte gUnk_030068D8
+_080E4EC0: .4byte gRngVal
 _080E4EC4: .4byte 0x00196225
 _080E4EC8: .4byte 0x3C6EF35F
 _080E4ECC:
-	ldr r2, _080E4EF4 @ =gUnk_030068D8
+	ldr r2, _080E4EF4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E4EF8 @ =0x00196225
 	muls r0, r1, r0
@@ -371395,7 +371395,7 @@ _080E4EDE:
 	strb r2, [r0]
 	b _080E4F06
 	.align 2, 0
-_080E4EF4: .4byte gUnk_030068D8
+_080E4EF4: .4byte gRngVal
 _080E4EF8: .4byte 0x00196225
 _080E4EFC: .4byte 0x3C6EF35F
 _080E4F00:
@@ -372018,7 +372018,7 @@ _080E537C:
 	cmp r1, #0
 	beq _080E53B0
 _080E538A:
-	ldr r2, _080E53A4 @ =gUnk_030068D8
+	ldr r2, _080E53A4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E53A8 @ =0x00196225
 	muls r0, r1, r0
@@ -372031,11 +372031,11 @@ _080E538A:
 	b _080E53CE
 	.align 2, 0
 _080E53A0: .4byte 0x00000103
-_080E53A4: .4byte gUnk_030068D8
+_080E53A4: .4byte gRngVal
 _080E53A8: .4byte 0x00196225
 _080E53AC: .4byte 0x3C6EF35F
 _080E53B0:
-	ldr r2, _080E53DC @ =gUnk_030068D8
+	ldr r2, _080E53DC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E53E0 @ =0x00196225
 	muls r0, r1, r0
@@ -372062,7 +372062,7 @@ _080E53D6:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080E53DC: .4byte gUnk_030068D8
+_080E53DC: .4byte gRngVal
 _080E53E0: .4byte 0x00196225
 _080E53E4: .4byte 0x3C6EF35F
 
@@ -372096,7 +372096,7 @@ sub_080E53E8: @ 0x080E53E8
 	bls _080E5482
 	cmp r0, #6
 	bls _080E5448
-	ldr r2, _080E543C @ =gUnk_030068D8
+	ldr r2, _080E543C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E5440 @ =0x00196225
 	muls r0, r1, r0
@@ -372108,11 +372108,11 @@ sub_080E53E8: @ 0x080E53E8
 	b _080E545A
 	.align 2, 0
 _080E5438: .4byte sub_080E5488
-_080E543C: .4byte gUnk_030068D8
+_080E543C: .4byte gRngVal
 _080E5440: .4byte 0x00196225
 _080E5444: .4byte 0x3C6EF35F
 _080E5448:
-	ldr r2, _080E5470 @ =gUnk_030068D8
+	ldr r2, _080E5470 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E5474 @ =0x00196225
 	muls r0, r1, r0
@@ -372134,7 +372134,7 @@ _080E545A:
 	strb r1, [r0]
 	b _080E5482
 	.align 2, 0
-_080E5470: .4byte gUnk_030068D8
+_080E5470: .4byte gRngVal
 _080E5474: .4byte 0x00196225
 _080E5478: .4byte 0x3C6EF35F
 _080E547C:
@@ -372633,7 +372633,7 @@ _080E5820:
 	cmp r1, #0
 	beq _080E5854
 _080E582E:
-	ldr r2, _080E5848 @ =gUnk_030068D8
+	ldr r2, _080E5848 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E584C @ =0x00196225
 	muls r0, r1, r0
@@ -372646,11 +372646,11 @@ _080E582E:
 	b _080E5872
 	.align 2, 0
 _080E5844: .4byte 0x00000103
-_080E5848: .4byte gUnk_030068D8
+_080E5848: .4byte gRngVal
 _080E584C: .4byte 0x00196225
 _080E5850: .4byte 0x3C6EF35F
 _080E5854:
-	ldr r2, _080E5880 @ =gUnk_030068D8
+	ldr r2, _080E5880 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E5884 @ =0x00196225
 	muls r0, r1, r0
@@ -372677,7 +372677,7 @@ _080E587A:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080E5880: .4byte gUnk_030068D8
+_080E5880: .4byte gRngVal
 _080E5884: .4byte 0x00196225
 _080E5888: .4byte 0x3C6EF35F
 
@@ -373038,7 +373038,7 @@ _080E5B20:
 	cmp r1, #0
 	beq _080E5B54
 _080E5B2E:
-	ldr r2, _080E5B48 @ =gUnk_030068D8
+	ldr r2, _080E5B48 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E5B4C @ =0x00196225
 	muls r0, r1, r0
@@ -373051,11 +373051,11 @@ _080E5B2E:
 	b _080E5B72
 	.align 2, 0
 _080E5B44: .4byte 0x00000103
-_080E5B48: .4byte gUnk_030068D8
+_080E5B48: .4byte gRngVal
 _080E5B4C: .4byte 0x00196225
 _080E5B50: .4byte 0x3C6EF35F
 _080E5B54:
-	ldr r2, _080E5B80 @ =gUnk_030068D8
+	ldr r2, _080E5B80 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E5B84 @ =0x00196225
 	muls r0, r1, r0
@@ -373081,7 +373081,7 @@ _080E5B7A:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080E5B80: .4byte gUnk_030068D8
+_080E5B80: .4byte gRngVal
 _080E5B84: .4byte 0x00196225
 _080E5B88: .4byte 0x3C6EF35F
 
@@ -373132,7 +373132,7 @@ _080E5BD4:
 	adds r7, r0, #0
 	cmp r1, #0
 	beq _080E5C0C
-	ldr r2, _080E5CB4 @ =gUnk_030068D8
+	ldr r2, _080E5CB4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E5CB8 @ =0x00196225
 	muls r0, r1, r0
@@ -373162,7 +373162,7 @@ _080E5C0C:
 	adds r5, r0, #0
 	cmp r1, #0
 	beq _080E5C44
-	ldr r2, _080E5CB4 @ =gUnk_030068D8
+	ldr r2, _080E5CB4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E5CB8 @ =0x00196225
 	muls r0, r1, r0
@@ -373232,7 +373232,7 @@ _080E5C8E:
 	cmp r1, #0
 	beq _080E5CCC
 _080E5C9C:
-	ldr r2, _080E5CB4 @ =gUnk_030068D8
+	ldr r2, _080E5CB4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E5CB8 @ =0x00196225
 	muls r0, r1, r0
@@ -373244,14 +373244,14 @@ _080E5C9C:
 	ands r1, r0
 	b _080E5CEA
 	.align 2, 0
-_080E5CB4: .4byte gUnk_030068D8
+_080E5CB4: .4byte gRngVal
 _080E5CB8: .4byte 0x00196225
 _080E5CBC: .4byte 0x3C6EF35F
 _080E5CC0: .4byte 0x00005554
 _080E5CC4: .4byte 0x0000AAA9
 _080E5CC8: .4byte 0x00000103
 _080E5CCC:
-	ldr r2, _080E5CF8 @ =gUnk_030068D8
+	ldr r2, _080E5CF8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E5CFC @ =0x00196225
 	muls r0, r1, r0
@@ -373277,7 +373277,7 @@ _080E5CF2:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080E5CF8: .4byte gUnk_030068D8
+_080E5CF8: .4byte gRngVal
 _080E5CFC: .4byte 0x00196225
 _080E5D00: .4byte 0x3C6EF35F
 
@@ -373365,7 +373365,7 @@ _080E5D9A:
 	ands r0, r1
 	cmp r0, #0
 	bne _080E5E52
-	ldr r2, _080E5DDC @ =gUnk_030068D8
+	ldr r2, _080E5DDC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E5DE0 @ =0x00196225
 	muls r0, r1, r0
@@ -373385,7 +373385,7 @@ _080E5DCC: .4byte 0x00000BDC
 _080E5DD0: .4byte 0x00000BD8
 _080E5DD4: .4byte gUnk_0203AD10
 _080E5DD8: .4byte 0x0000017B
-_080E5DDC: .4byte gUnk_030068D8
+_080E5DDC: .4byte gRngVal
 _080E5DE0: .4byte 0x00196225
 _080E5DE4: .4byte 0x3C6EF35F
 _080E5DE8:
@@ -373907,7 +373907,7 @@ _080E61DA:
 	ands r0, r1
 	cmp r0, #0
 	bne _080E623C
-	ldr r4, _080E6250 @ =gUnk_030068D8
+	ldr r4, _080E6250 @ =gRngVal
 	ldr r0, [r4]
 	ldr r6, _080E6254 @ =0x00196225
 	muls r0, r6, r0
@@ -373953,7 +373953,7 @@ _080E6242:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080E6250: .4byte gUnk_030068D8
+_080E6250: .4byte gRngVal
 _080E6254: .4byte 0x00196225
 _080E6258: .4byte 0x3C6EF35F
 
@@ -375836,7 +375836,7 @@ _080E7038:
 	ands r0, r1
 	cmp r0, #0
 	beq _080E70C4
-	ldr r2, _080E7070 @ =gUnk_030068D8
+	ldr r2, _080E7070 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E7074 @ =0x00196225
 	muls r0, r1, r0
@@ -375852,7 +375852,7 @@ _080E7038:
 	.align 2, 0
 _080E7068: .4byte sub_080E6784
 _080E706C: .4byte sub_080E7148
-_080E7070: .4byte gUnk_030068D8
+_080E7070: .4byte gRngVal
 _080E7074: .4byte 0x00196225
 _080E7078: .4byte 0x3C6EF35F
 _080E707C: .4byte 0x00005554
@@ -375899,7 +375899,7 @@ _080E70BC:
 	orrs r0, r1
 	b _080E7138
 _080E70C4:
-	ldr r2, _080E70E0 @ =gUnk_030068D8
+	ldr r2, _080E70E0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E70E4 @ =0x00196225
 	muls r0, r1, r0
@@ -375913,7 +375913,7 @@ _080E70C4:
 	movs r1, #0
 	b _080E70FA
 	.align 2, 0
-_080E70E0: .4byte gUnk_030068D8
+_080E70E0: .4byte gRngVal
 _080E70E4: .4byte 0x00196225
 _080E70E8: .4byte 0x3C6EF35F
 _080E70EC: .4byte 0x00005554
@@ -378421,7 +378421,7 @@ sub_080E83A8: @ 0x080E83A8
 _080E83D6:
 	adds r0, #1
 	strb r0, [r1]
-	ldr r2, _080E8400 @ =gUnk_030068D8
+	ldr r2, _080E8400 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E8404 @ =0x00196225
 	muls r0, r1, r0
@@ -378441,7 +378441,7 @@ _080E83D6:
 	beq _080E8424
 	b _080E842A
 	.align 2, 0
-_080E8400: .4byte gUnk_030068D8
+_080E8400: .4byte gRngVal
 _080E8404: .4byte 0x00196225
 _080E8408: .4byte 0x3C6EF35F
 _080E840C:
@@ -378507,7 +378507,7 @@ _080E846E:
 	adds r0, r4, #0
 	adds r0, #0x9e
 	strb r2, [r0]
-	ldr r3, _080E84B0 @ =gUnk_030068D8
+	ldr r3, _080E84B0 @ =gRngVal
 	ldr r0, [r3]
 	ldr r7, _080E84B4 @ =0x00196225
 	muls r0, r7, r0
@@ -378530,7 +378530,7 @@ _080E846E:
 	b _080E84F0
 	.align 2, 0
 _080E84AC: .4byte 0xFFFFFF00
-_080E84B0: .4byte gUnk_030068D8
+_080E84B0: .4byte gRngVal
 _080E84B4: .4byte 0x00196225
 _080E84B8: .4byte 0x3C6EF35F
 _080E84BC: .4byte 0x00003FFF
@@ -378707,7 +378707,7 @@ _080E85CA:
 	cmp r1, r0
 	bgt _080E865A
 _080E8616:
-	ldr r2, _080E8648 @ =gUnk_030068D8
+	ldr r2, _080E8648 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E864C @ =0x00196225
 	muls r0, r1, r0
@@ -378730,7 +378730,7 @@ _080E8616:
 _080E863C: .4byte 0xFFFFFF00
 _080E8640: .4byte gUnk_08351530
 _080E8644: .4byte gUnk_0203AD30
-_080E8648: .4byte gUnk_030068D8
+_080E8648: .4byte gRngVal
 _080E864C: .4byte 0x00196225
 _080E8650: .4byte 0x3C6EF35F
 _080E8654: .4byte 0x00003FFF
@@ -378740,7 +378740,7 @@ _080E865A:
 	mov r7, r8
 	cmp r7, #3
 	beq _080E8692
-	ldr r2, _080E870C @ =gUnk_030068D8
+	ldr r2, _080E870C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E8710 @ =0x00196225
 	muls r0, r1, r0
@@ -378832,7 +378832,7 @@ _080E86FE:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080E870C: .4byte gUnk_030068D8
+_080E870C: .4byte gRngVal
 _080E8710: .4byte 0x00196225
 _080E8714: .4byte 0x3C6EF35F
 _080E8718: .4byte 0x00005554
@@ -379100,7 +379100,7 @@ _080E88DC:
 	cmp r1, r0
 	bgt _080E893C
 _080E8914:
-	ldr r2, _080E8930 @ =gUnk_030068D8
+	ldr r2, _080E8930 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E8934 @ =0x00196225
 	muls r0, r1, r0
@@ -379113,11 +379113,11 @@ _080E8914:
 	.align 2, 0
 _080E8928: .4byte gUnk_08351530
 _080E892C: .4byte gUnk_0203AD30
-_080E8930: .4byte gUnk_030068D8
+_080E8930: .4byte gRngVal
 _080E8934: .4byte 0x00196225
 _080E8938: .4byte 0x3C6EF35F
 _080E893C:
-	ldr r2, _080E8958 @ =gUnk_030068D8
+	ldr r2, _080E8958 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E895C @ =0x00196225
 	muls r0, r1, r0
@@ -379131,7 +379131,7 @@ _080E893C:
 	movs r1, #0
 	b _080E8972
 	.align 2, 0
-_080E8958: .4byte gUnk_030068D8
+_080E8958: .4byte gRngVal
 _080E895C: .4byte 0x00196225
 _080E8960: .4byte 0x3C6EF35F
 _080E8964: .4byte 0x00005554
@@ -379243,7 +379243,7 @@ _080E89E4:
 	cmp r1, r0
 	bgt _080E8A58
 _080E8A2C:
-	ldr r2, _080E8A4C @ =gUnk_030068D8
+	ldr r2, _080E8A4C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E8A50 @ =0x00196225
 	muls r0, r1, r0
@@ -379257,11 +379257,11 @@ _080E8A2C:
 _080E8A40: .4byte 0x0000D2FF
 _080E8A44: .4byte gUnk_08351530
 _080E8A48: .4byte gUnk_0203AD30
-_080E8A4C: .4byte gUnk_030068D8
+_080E8A4C: .4byte gRngVal
 _080E8A50: .4byte 0x00196225
 _080E8A54: .4byte 0x3C6EF35F
 _080E8A58:
-	ldr r2, _080E8A74 @ =gUnk_030068D8
+	ldr r2, _080E8A74 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E8A78 @ =0x00196225
 	muls r0, r1, r0
@@ -379275,7 +379275,7 @@ _080E8A58:
 	movs r1, #0
 	b _080E8A8E
 	.align 2, 0
-_080E8A74: .4byte gUnk_030068D8
+_080E8A74: .4byte gRngVal
 _080E8A78: .4byte 0x00196225
 _080E8A7C: .4byte 0x3C6EF35F
 _080E8A80: .4byte 0x00005554
@@ -379739,7 +379739,7 @@ _080E8DCA:
 	cmp r1, r0
 	bgt _080E8E20
 _080E8DF4:
-	ldr r2, _080E8E14 @ =gUnk_030068D8
+	ldr r2, _080E8E14 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E8E18 @ =0x00196225
 	muls r0, r1, r0
@@ -379753,11 +379753,11 @@ _080E8DF4:
 	.align 2, 0
 _080E8E0C: .4byte gUnk_08351530
 _080E8E10: .4byte gUnk_0203AD30
-_080E8E14: .4byte gUnk_030068D8
+_080E8E14: .4byte gRngVal
 _080E8E18: .4byte 0x00196225
 _080E8E1C: .4byte 0x3C6EF35F
 _080E8E20:
-	ldr r2, _080E8E3C @ =gUnk_030068D8
+	ldr r2, _080E8E3C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E8E40 @ =0x00196225
 	muls r0, r1, r0
@@ -379771,7 +379771,7 @@ _080E8E20:
 	movs r1, #0
 	b _080E8E56
 	.align 2, 0
-_080E8E3C: .4byte gUnk_030068D8
+_080E8E3C: .4byte gRngVal
 _080E8E40: .4byte 0x00196225
 _080E8E44: .4byte 0x3C6EF35F
 _080E8E48: .4byte 0x00005554
@@ -380200,7 +380200,7 @@ _080E913A:
 	cmp r1, r0
 	bgt _080E91D4
 _080E917C:
-	ldr r2, _080E91C8 @ =gUnk_030068D8
+	ldr r2, _080E91C8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E91CC @ =0x00196225
 	muls r0, r1, r0
@@ -380225,11 +380225,11 @@ _080E91B8: .4byte 0x00000CE8
 _080E91BC: .4byte 0x0000019D
 _080E91C0: .4byte gUnk_08351530
 _080E91C4: .4byte gUnk_0203AD30
-_080E91C8: .4byte gUnk_030068D8
+_080E91C8: .4byte gRngVal
 _080E91CC: .4byte 0x00196225
 _080E91D0: .4byte 0x3C6EF35F
 _080E91D4:
-	ldr r2, _080E91FC @ =gUnk_030068D8
+	ldr r2, _080E91FC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E9200 @ =0x00196225
 	muls r0, r1, r0
@@ -380251,7 +380251,7 @@ _080E91F0:
 	bl sub_080EAF24
 	b _080E9214
 	.align 2, 0
-_080E91FC: .4byte gUnk_030068D8
+_080E91FC: .4byte gRngVal
 _080E9200: .4byte 0x00196225
 _080E9204: .4byte 0x3C6EF35F
 _080E9208:
@@ -380290,11 +380290,11 @@ sub_080E921C: @ 0x080E921C
 	movs r5, #0
 	ldrsh r1, [r2, r5]
 	asrs r0, r0, #0x11
-	ldr r6, _080E927C @ =gUnk_030068D8
+	ldr r6, _080E927C @ =gRngVal
 	cmp r1, r0
 	bgt _080E9262
 _080E924C:
-	ldr r2, _080E927C @ =gUnk_030068D8
+	ldr r2, _080E927C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E9280 @ =0x00196225
 	muls r0, r1, r0
@@ -380318,7 +380318,7 @@ _080E9262:
 	.align 2, 0
 _080E9274: .4byte gUnk_08351530
 _080E9278: .4byte gUnk_0203AD30
-_080E927C: .4byte gUnk_030068D8
+_080E927C: .4byte gRngVal
 _080E9280: .4byte 0x00196225
 _080E9284: .4byte 0x3C6EF35F
 _080E9288:
@@ -380569,7 +380569,7 @@ _080E9472:
 	ands r0, r1
 	cmp r0, #0
 	beq _080E951E
-	ldr r2, _080E94A0 @ =gUnk_030068D8
+	ldr r2, _080E94A0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E94A4 @ =0x00196225
 	muls r0, r1, r0
@@ -380588,7 +380588,7 @@ _080E9472:
 	beq _080E94E4
 	b _080E94F6
 	.align 2, 0
-_080E94A0: .4byte gUnk_030068D8
+_080E94A0: .4byte gRngVal
 _080E94A4: .4byte 0x00196225
 _080E94A8: .4byte 0x3C6EF35F
 _080E94AC:
@@ -381003,7 +381003,7 @@ _080E9758:
 	mov r7, sl
 	cmp r7, #0
 	beq _080E97D4
-	ldr r2, _080E97C8 @ =gUnk_030068D8
+	ldr r2, _080E97C8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E97CC @ =0x00196225
 	muls r0, r1, r0
@@ -381015,11 +381015,11 @@ _080E9758:
 	ands r1, r0
 	b _080E97F2
 	.align 2, 0
-_080E97C8: .4byte gUnk_030068D8
+_080E97C8: .4byte gRngVal
 _080E97CC: .4byte 0x00196225
 _080E97D0: .4byte 0x3C6EF35F
 _080E97D4:
-	ldr r2, _080E9808 @ =gUnk_030068D8
+	ldr r2, _080E9808 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E980C @ =0x00196225
 	muls r0, r1, r0
@@ -381048,7 +381048,7 @@ _080E97F2:
 	mov ip, r7
 	b _080E9830
 	.align 2, 0
-_080E9808: .4byte gUnk_030068D8
+_080E9808: .4byte gRngVal
 _080E980C: .4byte 0x00196225
 _080E9810: .4byte 0x3C6EF35F
 _080E9814: .4byte gUnk_020229D4
@@ -381223,7 +381223,7 @@ sub_080E9948: @ 0x080E9948
 	orrs r0, r1
 	str r0, [r4, #8]
 _080E9968:
-	ldr r2, _080E9994 @ =gUnk_030068D8
+	ldr r2, _080E9994 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E9998 @ =0x00196225
 	muls r0, r1, r0
@@ -381245,7 +381245,7 @@ _080E9968:
 	b _080E99D4
 	.align 2, 0
 _080E9990: .4byte sub_080E99F0
-_080E9994: .4byte gUnk_030068D8
+_080E9994: .4byte gRngVal
 _080E9998: .4byte 0x00196225
 _080E999C: .4byte 0x3C6EF35F
 _080E99A0:
@@ -381509,7 +381509,7 @@ _080E9B56:
 	rsbs r0, r0, #0
 	strh r0, [r2]
 _080E9B74:
-	ldr r2, _080E9B94 @ =gUnk_030068D8
+	ldr r2, _080E9B94 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E9B98 @ =0x00196225
 	muls r0, r1, r0
@@ -381525,7 +381525,7 @@ _080E9B74:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080E9B94: .4byte gUnk_030068D8
+_080E9B94: .4byte gRngVal
 _080E9B98: .4byte 0x00196225
 _080E9B9C: .4byte 0x3C6EF35F
 
@@ -381869,7 +381869,7 @@ _080E9E16:
 	rsbs r0, r0, #0
 	strh r0, [r2]
 _080E9E28:
-	ldr r2, _080E9E4C @ =gUnk_030068D8
+	ldr r2, _080E9E4C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080E9E50 @ =0x00196225
 	muls r0, r1, r0
@@ -381887,7 +381887,7 @@ _080E9E28:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080E9E4C: .4byte gUnk_030068D8
+_080E9E4C: .4byte gRngVal
 _080E9E50: .4byte 0x00196225
 _080E9E54: .4byte 0x3C6EF35F
 
@@ -382557,7 +382557,7 @@ _080EA360:
 	adds r3, #0x50
 	movs r0, #0xa0
 	strh r0, [r3]
-	ldr r2, _080EA3AC @ =gUnk_030068D8
+	ldr r2, _080EA3AC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EA3B0 @ =0x00196225
 	muls r0, r1, r0
@@ -382592,7 +382592,7 @@ _080EA39C:
 	bx r0
 	.align 2, 0
 _080EA3A8: .4byte sub_080EB0DC
-_080EA3AC: .4byte gUnk_030068D8
+_080EA3AC: .4byte gRngVal
 _080EA3B0: .4byte 0x00196225
 _080EA3B4: .4byte 0x3C6EF35F
 
@@ -384142,7 +384142,7 @@ _080EAF78:
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080EAFD0
-	ldr r2, _080EAFBC @ =gUnk_030068D8
+	ldr r2, _080EAFBC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EAFC0 @ =0x00196225
 	muls r0, r1, r0
@@ -384160,7 +384160,7 @@ _080EAF78:
 	.align 2, 0
 _080EAFB4: .4byte 0xFFFF7FFF
 _080EAFB8: .4byte 0xFEFFFFFF
-_080EAFBC: .4byte gUnk_030068D8
+_080EAFBC: .4byte gRngVal
 _080EAFC0: .4byte 0x00196225
 _080EAFC4: .4byte 0x3C6EF35F
 _080EAFC8:
@@ -384684,7 +384684,7 @@ _080EB3B0:
 	ands r0, r1
 	cmp r0, #0
 	bne _080EB3F8
-	ldr r5, _080EB494 @ =gUnk_030068D8
+	ldr r5, _080EB494 @ =gRngVal
 	ldr r0, [r5]
 	ldr r7, _080EB498 @ =0x00196225
 	muls r0, r7, r0
@@ -384792,7 +384792,7 @@ _080EB48E:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080EB494: .4byte gUnk_030068D8
+_080EB494: .4byte gRngVal
 _080EB498: .4byte 0x00196225
 _080EB49C: .4byte 0x3C6EF35F
 _080EB4A0: .4byte gUnk_02020EE0
@@ -385125,7 +385125,7 @@ sub_080EB700: @ 0x080EB700
 	mov ip, r0
 	mov r8, r0
 _080EB746:
-	ldr r2, _080EB780 @ =gUnk_030068D8
+	ldr r2, _080EB780 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EB784 @ =0x00196225
 	muls r0, r1, r0
@@ -385153,7 +385153,7 @@ _080EB746:
 	.align 2, 0
 _080EB778: .4byte gUnk_08351530
 _080EB77C: .4byte gUnk_0203AD30
-_080EB780: .4byte gUnk_030068D8
+_080EB780: .4byte gRngVal
 _080EB784: .4byte 0x00196225
 _080EB788: .4byte 0x3C6EF35F
 _080EB78C: .4byte 0xFFFFF7FF
@@ -385310,7 +385310,7 @@ _080EB8A0:
 	rsbs r1, r1, #0
 	ands r0, r1
 	str r0, [r4, #8]
-	ldr r2, _080EB8D8 @ =gUnk_030068D8
+	ldr r2, _080EB8D8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EB8DC @ =0x00196225
 	muls r0, r1, r0
@@ -385327,7 +385327,7 @@ _080EB8A0:
 	.align 2, 0
 _080EB8D0: .4byte 0xFFFFFDFF
 _080EB8D4: .4byte 0xFFFFFBFF
-_080EB8D8: .4byte gUnk_030068D8
+_080EB8D8: .4byte gRngVal
 _080EB8DC: .4byte 0x00196225
 _080EB8E0: .4byte 0x3C6EF35F
 _080EB8E4:
@@ -385476,7 +385476,7 @@ _080EB9DC:
 	beq _080EB9F8
 	b _080EBBC8
 _080EB9F8:
-	ldr r2, _080EBA38 @ =gUnk_030068D8
+	ldr r2, _080EBA38 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EBA3C @ =0x00196225
 	muls r0, r1, r0
@@ -385511,7 +385511,7 @@ _080EBA26:
 	movs r0, #3
 	b _080EBB10
 	.align 2, 0
-_080EBA38: .4byte gUnk_030068D8
+_080EBA38: .4byte gRngVal
 _080EBA3C: .4byte 0x00196225
 _080EBA40: .4byte 0x3C6EF35F
 _080EBA44: .4byte 0x00005554
@@ -385591,7 +385591,7 @@ _080EBAD2:
 	ands r0, r1
 	cmp r0, #0
 	beq _080EBBC8
-	ldr r2, _080EBB3C @ =gUnk_030068D8
+	ldr r2, _080EBB3C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EBB40 @ =0x00196225
 	muls r0, r1, r0
@@ -385636,7 +385636,7 @@ _080EBB2C: .4byte gUnk_08D60FA4
 _080EBB30: .4byte gSongTable
 _080EBB34: .4byte 0x00000C54
 _080EBB38: .4byte gUnk_0203AD10
-_080EBB3C: .4byte gUnk_030068D8
+_080EBB3C: .4byte gRngVal
 _080EBB40: .4byte 0x00196225
 _080EBB44: .4byte 0x3C6EF35F
 _080EBB48: .4byte 0x00005554
@@ -385731,7 +385731,7 @@ sub_080EBBD0: @ 0x080EBBD0
 	ands r0, r1
 	cmp r0, #0
 	bne _080EBC3C
-	ldr r6, _080EBC84 @ =gUnk_030068D8
+	ldr r6, _080EBC84 @ =gRngVal
 	ldr r0, [r6]
 	ldr r1, _080EBC88 @ =0x00196225
 	mov sb, r1
@@ -385779,7 +385779,7 @@ _080EBC3C:
 	ldrb r0, [r1]
 	adds r0, #1
 	strb r0, [r1]
-	ldr r2, _080EBC84 @ =gUnk_030068D8
+	ldr r2, _080EBC84 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EBC88 @ =0x00196225
 	muls r0, r1, r0
@@ -385799,7 +385799,7 @@ _080EBC3C:
 	b _080EBC9A
 	.align 2, 0
 _080EBC80: .4byte sub_080ED5FC
-_080EBC84: .4byte gUnk_030068D8
+_080EBC84: .4byte gRngVal
 _080EBC88: .4byte 0x00196225
 _080EBC8C: .4byte 0x3C6EF35F
 _080EBC90:
@@ -385865,7 +385865,7 @@ sub_080EBCDC: @ 0x080EBCDC
 	rsbs r1, r1, #0
 	ands r0, r1
 	str r0, [r4, #8]
-	ldr r2, _080EBD30 @ =gUnk_030068D8
+	ldr r2, _080EBD30 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EBD34 @ =0x00196225
 	muls r0, r1, r0
@@ -385886,7 +385886,7 @@ sub_080EBCDC: @ 0x080EBCDC
 	.align 2, 0
 _080EBD28: .4byte sub_080EBD4C
 _080EBD2C: .4byte 0xFFFFFBFF
-_080EBD30: .4byte gUnk_030068D8
+_080EBD30: .4byte gRngVal
 _080EBD34: .4byte 0x00196225
 _080EBD38: .4byte 0x3C6EF35F
 _080EBD3C:
@@ -385980,7 +385980,7 @@ _080EBDC2:
 	rsbs r1, r1, #0
 	b _080EBE2E
 _080EBDDC:
-	ldr r2, _080EBE10 @ =gUnk_030068D8
+	ldr r2, _080EBE10 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EBE14 @ =0x00196225
 	muls r0, r1, r0
@@ -386007,7 +386007,7 @@ _080EBDFE:
 	rsbs r1, r1, #0
 	b _080EBE2E
 	.align 2, 0
-_080EBE10: .4byte gUnk_030068D8
+_080EBE10: .4byte gRngVal
 _080EBE14: .4byte 0x00196225
 _080EBE18: .4byte 0x3C6EF35F
 _080EBE1C:
@@ -386197,7 +386197,7 @@ sub_080EBF34: @ 0x080EBF34
 	cmp r1, r0
 	bge _080EBFE0
 _080EBF8C:
-	ldr r2, _080EBFBC @ =gUnk_030068D8
+	ldr r2, _080EBFBC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EBFC0 @ =0x00196225
 	muls r0, r1, r0
@@ -386217,7 +386217,7 @@ _080EBFAC: .4byte 0xFFFFFBFF
 _080EBFB0: .4byte 0xFFFFFDFF
 _080EBFB4: .4byte gUnk_08351530
 _080EBFB8: .4byte gUnk_0203AD30
-_080EBFBC: .4byte gUnk_030068D8
+_080EBFBC: .4byte gRngVal
 _080EBFC0: .4byte 0x00196225
 _080EBFC4: .4byte 0x3C6EF35F
 _080EBFC8:
@@ -386233,7 +386233,7 @@ _080EBFCA:
 _080EBFD8: .4byte gUnk_08351530
 _080EBFDC: .4byte gUnk_0203AD30
 _080EBFE0:
-	ldr r2, _080EBFFC @ =gUnk_030068D8
+	ldr r2, _080EBFFC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EC000 @ =0x00196225
 	muls r0, r1, r0
@@ -386248,7 +386248,7 @@ _080EBFE0:
 	movs r0, #0x24
 	b _080EC00A
 	.align 2, 0
-_080EBFFC: .4byte gUnk_030068D8
+_080EBFFC: .4byte gRngVal
 _080EC000: .4byte 0x00196225
 _080EC004: .4byte 0x3C6EF35F
 _080EC008:
@@ -386341,7 +386341,7 @@ _080EC07E:
 	asrs r0, r0, #0x11
 	cmp r1, r0
 	bge _080EC0D0
-	ldr r2, _080EC0C4 @ =gUnk_030068D8
+	ldr r2, _080EC0C4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EC0C8 @ =0x00196225
 	muls r0, r1, r0
@@ -386354,11 +386354,11 @@ _080EC07E:
 	.align 2, 0
 _080EC0BC: .4byte gUnk_08351530
 _080EC0C0: .4byte gUnk_0203AD30
-_080EC0C4: .4byte gUnk_030068D8
+_080EC0C4: .4byte gRngVal
 _080EC0C8: .4byte 0x00196225
 _080EC0CC: .4byte 0x3C6EF35F
 _080EC0D0:
-	ldr r2, _080EC0EC @ =gUnk_030068D8
+	ldr r2, _080EC0EC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EC0F0 @ =0x00196225
 	muls r0, r1, r0
@@ -386373,7 +386373,7 @@ _080EC0E6:
 	movs r1, #0
 	b _080EC170
 	.align 2, 0
-_080EC0EC: .4byte gUnk_030068D8
+_080EC0EC: .4byte gRngVal
 _080EC0F0: .4byte 0x00196225
 _080EC0F4: .4byte 0x3C6EF35F
 _080EC0F8: .4byte 0x00005554
@@ -386403,7 +386403,7 @@ _080EC10C:
 	asrs r0, r0, #0x11
 	cmp r1, r0
 	bge _080EC15C
-	ldr r2, _080EC14C @ =gUnk_030068D8
+	ldr r2, _080EC14C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EC150 @ =0x00196225
 	muls r0, r1, r0
@@ -386418,12 +386418,12 @@ _080EC10C:
 	.align 2, 0
 _080EC144: .4byte gUnk_08351530
 _080EC148: .4byte gUnk_0203AD30
-_080EC14C: .4byte gUnk_030068D8
+_080EC14C: .4byte gRngVal
 _080EC150: .4byte 0x00196225
 _080EC154: .4byte 0x3C6EF35F
 _080EC158: .4byte 0x00005554
 _080EC15C:
-	ldr r2, _080EC17C @ =gUnk_030068D8
+	ldr r2, _080EC17C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EC180 @ =0x00196225
 	muls r0, r1, r0
@@ -386441,7 +386441,7 @@ _080EC170:
 	bl sub_080ED704
 	b _080EC1EC
 	.align 2, 0
-_080EC17C: .4byte gUnk_030068D8
+_080EC17C: .4byte gRngVal
 _080EC180: .4byte 0x00196225
 _080EC184: .4byte 0x3C6EF35F
 _080EC188:
@@ -386462,7 +386462,7 @@ _080EC188:
 	rsbs r1, r1, #0
 	ands r0, r1
 	str r0, [r4, #8]
-	ldr r2, _080EC1DC @ =gUnk_030068D8
+	ldr r2, _080EC1DC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EC1E0 @ =0x00196225
 	muls r0, r1, r0
@@ -386485,7 +386485,7 @@ _080EC1CE:
 	.align 2, 0
 _080EC1D4: .4byte sub_080ED6D0
 _080EC1D8: .4byte 0xFFFFFBFF
-_080EC1DC: .4byte gUnk_030068D8
+_080EC1DC: .4byte gRngVal
 _080EC1E0: .4byte 0x00196225
 _080EC1E4: .4byte 0x3C6EF35F
 _080EC1E8:
@@ -386545,7 +386545,7 @@ _080EC22C:
 	ldrb r0, [r0]
 	cmp r0, #0
 	beq _080EC284
-	ldr r2, _080EC274 @ =gUnk_030068D8
+	ldr r2, _080EC274 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EC278 @ =0x00196225
 	muls r0, r1, r0
@@ -386561,14 +386561,14 @@ _080EC22C:
 	b _080EC2AE
 	.align 2, 0
 _080EC270: .4byte 0xFFFFFBFF
-_080EC274: .4byte gUnk_030068D8
+_080EC274: .4byte gRngVal
 _080EC278: .4byte 0x00196225
 _080EC27C: .4byte 0x3C6EF35F
 _080EC280:
 	movs r0, #8
 	b _080EC2AE
 _080EC284:
-	ldr r2, _080EC2A0 @ =gUnk_030068D8
+	ldr r2, _080EC2A0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EC2A4 @ =0x00196225
 	muls r0, r1, r0
@@ -386583,7 +386583,7 @@ _080EC284:
 	movs r0, #0x24
 	b _080EC2AE
 	.align 2, 0
-_080EC2A0: .4byte gUnk_030068D8
+_080EC2A0: .4byte gRngVal
 _080EC2A4: .4byte 0x00196225
 _080EC2A8: .4byte 0x3C6EF35F
 _080EC2AC:
@@ -386681,7 +386681,7 @@ _080EC34C:
 	lsls r0, r0, #0x10
 	cmp r0, #0
 	bne _080EC3B2
-	ldr r2, _080EC398 @ =gUnk_030068D8
+	ldr r2, _080EC398 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EC39C @ =0x00196225
 	muls r0, r1, r0
@@ -386716,7 +386716,7 @@ _080EC38C:
 	bl sub_080EBCDC
 	b _080EC3B2
 	.align 2, 0
-_080EC398: .4byte gUnk_030068D8
+_080EC398: .4byte gRngVal
 _080EC39C: .4byte 0x00196225
 _080EC3A0: .4byte 0x3C6EF35F
 _080EC3A4: .4byte 0x00005554
@@ -387090,7 +387090,7 @@ sub_080EC650: @ 0x080EC650
 	lsls r2, r2, #0x18
 	lsrs r2, r2, #0x18
 	mov sl, r2
-	ldr r2, _080EC6B4 @ =gUnk_030068D8
+	ldr r2, _080EC6B4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EC6B8 @ =0x00196225
 	muls r0, r1, r0
@@ -387130,7 +387130,7 @@ _080EC698:
 	subs r0, #0x14
 	b _080EC6CE
 	.align 2, 0
-_080EC6B4: .4byte gUnk_030068D8
+_080EC6B4: .4byte gRngVal
 _080EC6B8: .4byte 0x00196225
 _080EC6BC: .4byte 0x3C6EF35F
 _080EC6C0: .4byte 0x00002492
@@ -387439,7 +387439,7 @@ sub_080EC8E8: @ 0x080EC8E8
 _080EC91C:
 	cmp r0, #0
 	beq _080EC948
-	ldr r2, _080EC93C @ =gUnk_030068D8
+	ldr r2, _080EC93C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EC940 @ =0x00196225
 	muls r0, r1, r0
@@ -387452,7 +387452,7 @@ _080EC91C:
 	b _080EC966
 	.align 2, 0
 _080EC938: .4byte sub_080ECDE0
-_080EC93C: .4byte gUnk_030068D8
+_080EC93C: .4byte gRngVal
 _080EC940: .4byte 0x00196225
 _080EC944: .4byte 0x3C6EF35F
 _080EC948:
@@ -387463,15 +387463,15 @@ _080EC948:
 	cmp r0, #0
 	blt _080EC960
 	asrs r4, r0, #8
-	ldr r1, _080EC95C @ =gUnk_030068D8
+	ldr r1, _080EC95C @ =gRngVal
 	mov ip, r1
 	b _080EC968
 	.align 2, 0
-_080EC95C: .4byte gUnk_030068D8
+_080EC95C: .4byte gRngVal
 _080EC960:
 	subs r0, r1, r2
 	asrs r4, r0, #8
-	ldr r2, _080EC974 @ =gUnk_030068D8
+	ldr r2, _080EC974 @ =gRngVal
 _080EC966:
 	mov ip, r2
 _080EC968:
@@ -387482,7 +387482,7 @@ _080EC968:
 	movs r0, #0x80
 	b _080EC9D2
 	.align 2, 0
-_080EC974: .4byte gUnk_030068D8
+_080EC974: .4byte gRngVal
 _080EC978:
 	cmp r4, #0x3b
 	bhi _080EC984
@@ -387950,7 +387950,7 @@ _080ECCDE:
 	ldrb r0, [r0]
 	cmp r0, #0xc2
 	bne _080ECD8E
-	ldr r2, _080ECD10 @ =gUnk_030068D8
+	ldr r2, _080ECD10 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080ECD14 @ =0x00196225
 	muls r0, r1, r0
@@ -387970,7 +387970,7 @@ _080ECCDE:
 	beq _080ECD56
 	b _080ECD6A
 	.align 2, 0
-_080ECD10: .4byte gUnk_030068D8
+_080ECD10: .4byte gRngVal
 _080ECD14: .4byte 0x00196225
 _080ECD18: .4byte 0x3C6EF35F
 _080ECD1C:
@@ -388521,19 +388521,19 @@ _080ED106:
 	adds r0, r5, #0
 	adds r0, #0x52
 	strh r3, [r0]
-	ldr r7, _080ED138 @ =gUnk_030068D8
+	ldr r7, _080ED138 @ =gRngVal
 	b _080ED166
 	.align 2, 0
 _080ED130: .4byte gUnk_03000510
 _080ED134: .4byte 0xFFFFF800
-_080ED138: .4byte gUnk_030068D8
+_080ED138: .4byte gRngVal
 _080ED13C:
 	ldr r0, [r5, #0x44]
 	movs r1, #0xb0
 	lsls r1, r1, #5
 	adds r0, r0, r1
 	str r0, [r5, #0x44]
-	ldr r2, _080ED1B4 @ =gUnk_030068D8
+	ldr r2, _080ED1B4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080ED1B8 @ =0x00196225
 	muls r0, r1, r0
@@ -388590,7 +388590,7 @@ _080ED166:
 	strh r0, [r6]
 	b _080ED1C8
 	.align 2, 0
-_080ED1B4: .4byte gUnk_030068D8
+_080ED1B4: .4byte gRngVal
 _080ED1B8: .4byte 0x00196225
 _080ED1BC: .4byte 0x3C6EF35F
 _080ED1C0:
@@ -389155,7 +389155,7 @@ sub_080ED5FC: @ 0x080ED5FC
 	bl sub_0806FE64
 	adds r0, r4, #0
 	bl sub_080ED078
-	ldr r2, _080ED670 @ =gUnk_030068D8
+	ldr r2, _080ED670 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080ED674 @ =0x00196225
 	muls r0, r1, r0
@@ -389176,7 +389176,7 @@ _080ED63A:
 	lsls r0, r0, #0x10
 	cmp r0, #0
 	bne _080ED66A
-	ldr r2, _080ED670 @ =gUnk_030068D8
+	ldr r2, _080ED670 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080ED674 @ =0x00196225
 	muls r0, r1, r0
@@ -389198,7 +389198,7 @@ _080ED66A:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080ED670: .4byte gUnk_030068D8
+_080ED670: .4byte gRngVal
 _080ED674: .4byte 0x00196225
 _080ED678: .4byte 0x3C6EF35F
 
@@ -389212,7 +389212,7 @@ sub_080ED67C: @ 0x080ED67C
 	lsls r0, r0, #0x10
 	cmp r0, #0
 	bne _080ED6CA
-	ldr r2, _080ED6B8 @ =gUnk_030068D8
+	ldr r2, _080ED6B8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080ED6BC @ =0x00196225
 	muls r0, r1, r0
@@ -389234,7 +389234,7 @@ _080ED6AE:
 	bl sub_080EC040
 	b _080ED6CA
 	.align 2, 0
-_080ED6B8: .4byte gUnk_030068D8
+_080ED6B8: .4byte gRngVal
 _080ED6BC: .4byte 0x00196225
 _080ED6C0: .4byte 0x3C6EF35F
 _080ED6C4:
@@ -390319,7 +390319,7 @@ _080EDEE0:
 	asrs r0, r0, #0x11
 	cmp r1, r0
 	bgt _080EDF54
-	ldr r3, _080EDF48 @ =gUnk_030068D8
+	ldr r3, _080EDF48 @ =gRngVal
 	ldr r0, [r3]
 	ldr r5, _080EDF4C @ =0x00196225
 	muls r0, r5, r0
@@ -390348,11 +390348,11 @@ _080EDF3A:
 	.align 2, 0
 _080EDF40: .4byte gUnk_08351530
 _080EDF44: .4byte gUnk_0203AD30
-_080EDF48: .4byte gUnk_030068D8
+_080EDF48: .4byte gRngVal
 _080EDF4C: .4byte 0x00196225
 _080EDF50: .4byte 0x3C6EF35F
 _080EDF54:
-	ldr r2, _080EDF84 @ =gUnk_030068D8
+	ldr r2, _080EDF84 @ =gRngVal
 	ldr r0, [r2]
 	ldr r5, _080EDF88 @ =0x00196225
 	muls r0, r5, r0
@@ -390378,7 +390378,7 @@ _080EDF7E:
 	strh r0, [r4, #4]
 	b _080EDFAC
 	.align 2, 0
-_080EDF84: .4byte gUnk_030068D8
+_080EDF84: .4byte gRngVal
 _080EDF88: .4byte 0x00196225
 _080EDF8C: .4byte 0x3C6EF35F
 _080EDF90:
@@ -392798,7 +392798,7 @@ _080EF20E:
 	.align 2, 0
 _080EF224: .4byte sub_080EF2A0
 _080EF228:
-	ldr r2, _080EF24C @ =gUnk_030068D8
+	ldr r2, _080EF24C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EF250 @ =0x00196225
 	muls r0, r1, r0
@@ -392816,7 +392816,7 @@ _080EF228:
 	ldr r0, [r0]
 	mov pc, r0
 	.align 2, 0
-_080EF24C: .4byte gUnk_030068D8
+_080EF24C: .4byte gRngVal
 _080EF250: .4byte 0x00196225
 _080EF254: .4byte 0x3C6EF35F
 _080EF258: .4byte _080EF25C
@@ -393505,7 +393505,7 @@ _080EF748:
 	.align 2, 0
 _080EF75C: .4byte sub_080EF7D8
 _080EF760:
-	ldr r2, _080EF784 @ =gUnk_030068D8
+	ldr r2, _080EF784 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EF788 @ =0x00196225
 	muls r0, r1, r0
@@ -393523,7 +393523,7 @@ _080EF760:
 	ldr r0, [r0]
 	mov pc, r0
 	.align 2, 0
-_080EF784: .4byte gUnk_030068D8
+_080EF784: .4byte gRngVal
 _080EF788: .4byte 0x00196225
 _080EF78C: .4byte 0x3C6EF35F
 _080EF790: .4byte _080EF794
@@ -394270,7 +394270,7 @@ _080EFCF4:
 	strh r0, [r5, #4]
 	b _080EFD46
 _080EFCFA:
-	ldr r2, _080EFD2C @ =gUnk_030068D8
+	ldr r2, _080EFD2C @ =gRngVal
 	ldr r0, [r2]
 	ldr r4, _080EFD30 @ =0x00196225
 	muls r0, r4, r0
@@ -394295,7 +394295,7 @@ _080EFCFA:
 	bl sub_080F0410
 	b _080EFD46
 	.align 2, 0
-_080EFD2C: .4byte gUnk_030068D8
+_080EFD2C: .4byte gRngVal
 _080EFD30: .4byte 0x00196225
 _080EFD34: .4byte 0x3C6EF35F
 _080EFD38:
@@ -394425,7 +394425,7 @@ _080EFE00:
 	ldrb r3, [r0]
 	cmp r3, #1
 	bne _080EFE42
-	ldr r2, _080EFE90 @ =gUnk_030068D8
+	ldr r2, _080EFE90 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EFE94 @ =0x00196225
 	muls r0, r1, r0
@@ -394442,7 +394442,7 @@ _080EFE42:
 	ldrb r0, [r1]
 	cmp r0, #2
 	bne _080EFE66
-	ldr r2, _080EFE90 @ =gUnk_030068D8
+	ldr r2, _080EFE90 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080EFE94 @ =0x00196225
 	muls r0, r1, r0
@@ -394480,7 +394480,7 @@ _080EFE86:
 	bx r0
 	.align 2, 0
 _080EFE8C: .4byte 0xFFFFFDFF
-_080EFE90: .4byte gUnk_030068D8
+_080EFE90: .4byte gRngVal
 _080EFE94: .4byte 0x00196225
 _080EFE98: .4byte 0x3C6EF35F
 
@@ -397583,7 +397583,7 @@ _080F15FE:
 	.align 2, 0
 _080F1614: .4byte sub_080F1690
 _080F1618:
-	ldr r2, _080F163C @ =gUnk_030068D8
+	ldr r2, _080F163C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080F1640 @ =0x00196225
 	muls r0, r1, r0
@@ -397601,7 +397601,7 @@ _080F1618:
 	ldr r0, [r0]
 	mov pc, r0
 	.align 2, 0
-_080F163C: .4byte gUnk_030068D8
+_080F163C: .4byte gRngVal
 _080F1640: .4byte 0x00196225
 _080F1644: .4byte 0x3C6EF35F
 _080F1648: .4byte _080F164C
@@ -398277,7 +398277,7 @@ _080F1B20:
 	.align 2, 0
 _080F1B34: .4byte sub_080F1BB0
 _080F1B38:
-	ldr r2, _080F1B5C @ =gUnk_030068D8
+	ldr r2, _080F1B5C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080F1B60 @ =0x00196225
 	muls r0, r1, r0
@@ -398295,7 +398295,7 @@ _080F1B38:
 	ldr r0, [r0]
 	mov pc, r0
 	.align 2, 0
-_080F1B5C: .4byte gUnk_030068D8
+_080F1B5C: .4byte gRngVal
 _080F1B60: .4byte 0x00196225
 _080F1B64: .4byte 0x3C6EF35F
 _080F1B68: .4byte _080F1B6C
@@ -399174,7 +399174,7 @@ _080F21D6:
 	.align 2, 0
 _080F21EC: .4byte sub_080F2268
 _080F21F0:
-	ldr r2, _080F2214 @ =gUnk_030068D8
+	ldr r2, _080F2214 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080F2218 @ =0x00196225
 	muls r0, r1, r0
@@ -399192,7 +399192,7 @@ _080F21F0:
 	ldr r0, [r0]
 	mov pc, r0
 	.align 2, 0
-_080F2214: .4byte gUnk_030068D8
+_080F2214: .4byte gRngVal
 _080F2218: .4byte 0x00196225
 _080F221C: .4byte 0x3C6EF35F
 _080F2220: .4byte _080F2224
@@ -399881,7 +399881,7 @@ _080F2710:
 	.align 2, 0
 _080F2724: .4byte sub_080F27A0
 _080F2728:
-	ldr r2, _080F274C @ =gUnk_030068D8
+	ldr r2, _080F274C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080F2750 @ =0x00196225
 	muls r0, r1, r0
@@ -399899,7 +399899,7 @@ _080F2728:
 	ldr r0, [r0]
 	mov pc, r0
 	.align 2, 0
-_080F274C: .4byte gUnk_030068D8
+_080F274C: .4byte gRngVal
 _080F2750: .4byte 0x00196225
 _080F2754: .4byte 0x3C6EF35F
 _080F2758: .4byte _080F275C
@@ -400787,7 +400787,7 @@ _080F2DDA:
 	.align 2, 0
 _080F2DF0: .4byte sub_080F2E6C
 _080F2DF4:
-	ldr r2, _080F2E18 @ =gUnk_030068D8
+	ldr r2, _080F2E18 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080F2E1C @ =0x00196225
 	muls r0, r1, r0
@@ -400805,7 +400805,7 @@ _080F2DF4:
 	ldr r0, [r0]
 	mov pc, r0
 	.align 2, 0
-_080F2E18: .4byte gUnk_030068D8
+_080F2E18: .4byte gRngVal
 _080F2E1C: .4byte 0x00196225
 _080F2E20: .4byte 0x3C6EF35F
 _080F2E24: .4byte _080F2E28
@@ -401479,7 +401479,7 @@ _080F32F8:
 	.align 2, 0
 _080F330C: .4byte sub_080F3388
 _080F3310:
-	ldr r2, _080F3334 @ =gUnk_030068D8
+	ldr r2, _080F3334 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080F3338 @ =0x00196225
 	muls r0, r1, r0
@@ -401497,7 +401497,7 @@ _080F3310:
 	ldr r0, [r0]
 	mov pc, r0
 	.align 2, 0
-_080F3334: .4byte gUnk_030068D8
+_080F3334: .4byte gRngVal
 _080F3338: .4byte 0x00196225
 _080F333C: .4byte 0x3C6EF35F
 _080F3340: .4byte _080F3344
@@ -404298,7 +404298,7 @@ _080F4896:
 	movs r0, #1
 	strb r0, [r1]
 _080F48C4:
-	ldr r2, _080F48F4 @ =gUnk_030068D8
+	ldr r2, _080F48F4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080F48F8 @ =0x00196225
 	muls r0, r1, r0
@@ -404320,7 +404320,7 @@ _080F48C4:
 	.align 2, 0
 _080F48EC: .4byte sub_080F4924
 _080F48F0: .4byte 0xFFFFFDFF
-_080F48F4: .4byte gUnk_030068D8
+_080F48F4: .4byte gRngVal
 _080F48F8: .4byte 0x00196225
 _080F48FC: .4byte 0x3C6EF35F
 _080F4900:
@@ -404623,7 +404623,7 @@ _080F4B18:
 	ldrb r5, [r0]
 	cmp r5, #0
 	beq _080F4B4C
-	ldr r2, _080F4B40 @ =gUnk_030068D8
+	ldr r2, _080F4B40 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080F4B44 @ =0x00196225
 	muls r0, r1, r0
@@ -404639,11 +404639,11 @@ _080F4B18:
 	b _080F4BBE
 	.align 2, 0
 _080F4B3C: .4byte 0x00003BFF
-_080F4B40: .4byte gUnk_030068D8
+_080F4B40: .4byte gRngVal
 _080F4B44: .4byte 0x00196225
 _080F4B48: .4byte 0x3C6EF35F
 _080F4B4C:
-	ldr r1, _080F4B7C @ =gUnk_030068D8
+	ldr r1, _080F4B7C @ =gRngVal
 	ldr r2, [r1]
 	ldr r0, _080F4B80 @ =0x00196225
 	muls r0, r2, r0
@@ -404668,7 +404668,7 @@ _080F4B6E:
 	strb r5, [r0]
 	b _080F4BBE
 	.align 2, 0
-_080F4B7C: .4byte gUnk_030068D8
+_080F4B7C: .4byte gRngVal
 _080F4B80: .4byte 0x00196225
 _080F4B84: .4byte 0x3C6EF35F
 _080F4B88: .4byte 0x00005554
@@ -405231,7 +405231,7 @@ _080F4FBA:
 	bne _080F4FC2
 	b _080F50C4
 _080F4FC2:
-	ldr r1, _080F500C @ =gUnk_030068D8
+	ldr r1, _080F500C @ =gRngVal
 	ldr r2, [r1]
 	ldr r0, _080F5010 @ =0x00196225
 	muls r0, r2, r0
@@ -405271,7 +405271,7 @@ _080F4FFE:
 	b _080F5026
 	.align 2, 0
 _080F5008: .4byte 0x00003BFF
-_080F500C: .4byte gUnk_030068D8
+_080F500C: .4byte gRngVal
 _080F5010: .4byte 0x00196225
 _080F5014: .4byte 0x3C6EF35F
 _080F5018: .4byte 0x00005554
@@ -405602,7 +405602,7 @@ sub_080F5284: @ 0x080F5284
 	ands r0, r1
 	cmp r0, #0
 	bne _080F5316
-	ldr r7, _080F5368 @ =gUnk_030068D8
+	ldr r7, _080F5368 @ =gRngVal
 	ldr r0, [r7]
 	ldr r1, _080F536C @ =0x00196225
 	mov sb, r1
@@ -405707,7 +405707,7 @@ _080F5360:
 	strb r0, [r3]
 	b _080F5380
 	.align 2, 0
-_080F5368: .4byte gUnk_030068D8
+_080F5368: .4byte gRngVal
 _080F536C: .4byte 0x00196225
 _080F5370: .4byte 0x3C6EF35F
 _080F5374: .4byte 0x00000292
@@ -409818,7 +409818,7 @@ sub_080F738C: @ 0x080F738C
 	ands r0, r1
 	cmp r0, #0
 	beq _080F7488
-	ldr r2, _080F73F0 @ =gUnk_030068D8
+	ldr r2, _080F73F0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080F73F4 @ =0x00196225
 	muls r0, r1, r0
@@ -409859,7 +409859,7 @@ sub_080F738C: @ 0x080F738C
 	movs r5, #2
 	b _080F743A
 	.align 2, 0
-_080F73F0: .4byte gUnk_030068D8
+_080F73F0: .4byte gRngVal
 _080F73F4: .4byte 0x00196225
 _080F73F8: .4byte 0x3C6EF35F
 _080F73FC: .4byte gUnk_08351530
@@ -409942,7 +409942,7 @@ sub_080F7490: @ 0x080F7490
 	push {r4, r5, r6, r7, lr}
 	adds r4, r0, #0
 	adds r7, r4, #0
-	ldr r2, _080F74EC @ =gUnk_030068D8
+	ldr r2, _080F74EC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080F74F0 @ =0x00196225
 	muls r0, r1, r0
@@ -409985,7 +409985,7 @@ sub_080F7490: @ 0x080F7490
 	movs r5, #2
 	b _080F7544
 	.align 2, 0
-_080F74EC: .4byte gUnk_030068D8
+_080F74EC: .4byte gRngVal
 _080F74F0: .4byte 0x00196225
 _080F74F4: .4byte 0x3C6EF35F
 _080F74F8: .4byte gUnk_08351530
@@ -410091,7 +410091,7 @@ sub_080F75B4: @ 0x080F75B4
 	adds r3, r0, #0
 	mov ip, r3
 	movs r7, #0
-	ldr r2, _080F75E0 @ =gUnk_030068D8
+	ldr r2, _080F75E0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080F75E4 @ =0x00196225
 	muls r0, r1, r0
@@ -410109,7 +410109,7 @@ sub_080F75B4: @ 0x080F75B4
 	strb r7, [r1]
 	b _080F769A
 	.align 2, 0
-_080F75E0: .4byte gUnk_030068D8
+_080F75E0: .4byte gRngVal
 _080F75E4: .4byte 0x00196225
 _080F75E8: .4byte 0x3C6EF35F
 _080F75EC:
@@ -410249,7 +410249,7 @@ sub_080F76DC: @ 0x080F76DC
 	adds r4, r0, #0
 	adds r7, r4, #0
 	movs r3, #0
-	ldr r2, _080F7708 @ =gUnk_030068D8
+	ldr r2, _080F7708 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080F770C @ =0x00196225
 	muls r0, r1, r0
@@ -410267,7 +410267,7 @@ sub_080F76DC: @ 0x080F76DC
 	strb r3, [r1]
 	b _080F77A0
 	.align 2, 0
-_080F7708: .4byte gUnk_030068D8
+_080F7708: .4byte gRngVal
 _080F770C: .4byte 0x00196225
 _080F7710: .4byte 0x3C6EF35F
 _080F7714:
@@ -410394,7 +410394,7 @@ sub_080F77D0: @ 0x080F77D0
 	movs r6, #0
 	movs r1, #5
 	mov sl, r1
-	ldr r2, _080F7830 @ =gUnk_030068D8
+	ldr r2, _080F7830 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080F7834 @ =0x00196225
 	muls r0, r1, r0
@@ -410427,7 +410427,7 @@ sub_080F77D0: @ 0x080F77D0
 	strb r6, [r3]
 	b _080F78A4
 	.align 2, 0
-_080F7830: .4byte gUnk_030068D8
+_080F7830: .4byte gRngVal
 _080F7834: .4byte 0x00196225
 _080F7838: .4byte 0x3C6EF35F
 _080F783C:
@@ -410580,7 +410580,7 @@ _080F7942:
 sub_080F7950: @ 0x080F7950
 	push {lr}
 	adds r3, r0, #0
-	ldr r2, _080F7978 @ =gUnk_030068D8
+	ldr r2, _080F7978 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080F797C @ =0x00196225
 	muls r0, r1, r0
@@ -410598,7 +410598,7 @@ sub_080F7950: @ 0x080F7950
 	bl sub_080F95D4
 	b _080F79A8
 	.align 2, 0
-_080F7978: .4byte gUnk_030068D8
+_080F7978: .4byte gRngVal
 _080F797C: .4byte 0x00196225
 _080F7980: .4byte 0x3C6EF35F
 _080F7984:
@@ -410628,7 +410628,7 @@ sub_080F79AC: @ 0x080F79AC
 	push {r4, lr}
 	mov ip, r0
 	movs r4, #0
-	ldr r2, _080F79E0 @ =gUnk_030068D8
+	ldr r2, _080F79E0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080F79E4 @ =0x00196225
 	muls r0, r1, r0
@@ -410652,7 +410652,7 @@ sub_080F79AC: @ 0x080F79AC
 	adds r1, r4, #0
 	b _080F7A26
 	.align 2, 0
-_080F79E0: .4byte gUnk_030068D8
+_080F79E0: .4byte gRngVal
 _080F79E4: .4byte 0x00196225
 _080F79E8: .4byte 0x3C6EF35F
 _080F79EC: .4byte 0xFFFFC000
@@ -410724,7 +410724,7 @@ sub_080F7A60: @ 0x080F7A60
 	push {r4, r5, r6, r7, lr}
 	adds r3, r0, #0
 	adds r7, r3, #0
-	ldr r2, _080F7A9C @ =gUnk_030068D8
+	ldr r2, _080F7A9C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080F7AA0 @ =0x00196225
 	muls r0, r1, r0
@@ -410752,7 +410752,7 @@ sub_080F7A60: @ 0x080F7A60
 	mov ip, r4
 	b _080F7AC0
 	.align 2, 0
-_080F7A9C: .4byte gUnk_030068D8
+_080F7A9C: .4byte gRngVal
 _080F7AA0: .4byte 0x00196225
 _080F7AA4: .4byte 0x3C6EF35F
 _080F7AA8:
@@ -410890,7 +410890,7 @@ _080F7B94:
 	adds r0, r4, #0
 	adds r0, #0x52
 	strh r1, [r0]
-	ldr r1, _080F7C10 @ =gUnk_030068D8
+	ldr r1, _080F7C10 @ =gRngVal
 	ldr r0, [r1]
 	ldr r7, _080F7C14 @ =0x00196225
 	muls r0, r7, r0
@@ -410944,7 +410944,7 @@ _080F7BCE:
 	strh r1, [r4, #4]
 	b _080F7C54
 	.align 2, 0
-_080F7C10: .4byte gUnk_030068D8
+_080F7C10: .4byte gRngVal
 _080F7C14: .4byte 0x00196225
 _080F7C18: .4byte 0x3C6EF35F
 _080F7C1C: .4byte 0x00005554
@@ -411582,7 +411582,7 @@ _080F80B8:
 _080F80C0:
 	strh r0, [r1]
 _080F80C2:
-	ldr r2, _080F8100 @ =gUnk_030068D8
+	ldr r2, _080F8100 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080F8104 @ =0x00196225
 	muls r0, r1, r0
@@ -411615,7 +411615,7 @@ _080F80E2:
 	ble _080F8118
 	b _080F8124
 	.align 2, 0
-_080F8100: .4byte gUnk_030068D8
+_080F8100: .4byte gRngVal
 _080F8104: .4byte 0x00196225
 _080F8108: .4byte 0x3C6EF35F
 _080F810C: .4byte 0x000005FF
@@ -416126,7 +416126,7 @@ _080FA382:
 	lsls r0, r0, #7
 	cmp r1, r0
 	ble _080FA3CC
-	ldr r2, _080FA3B8 @ =gUnk_030068D8
+	ldr r2, _080FA3B8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080FA3BC @ =0x00196225
 	muls r0, r1, r0
@@ -416149,7 +416149,7 @@ _080FA3AA:
 	bl sub_080FA5C0
 	b _080FA48C
 	.align 2, 0
-_080FA3B8: .4byte gUnk_030068D8
+_080FA3B8: .4byte gRngVal
 _080FA3BC: .4byte 0x00196225
 _080FA3C0: .4byte 0x3C6EF35F
 _080FA3C4: .4byte 0x00005554
@@ -416523,7 +416523,7 @@ _080FA68A:
 _080FA6A0:
 	strh r0, [r5, #4]
 _080FA6A2:
-	ldr r2, _080FA6E0 @ =gUnk_030068D8
+	ldr r2, _080FA6E0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080FA6E4 @ =0x00196225
 	muls r0, r1, r0
@@ -416553,7 +416553,7 @@ _080FA6A2:
 	b _080FA6F4
 	.align 2, 0
 _080FA6DC: .4byte 0x00000103
-_080FA6E0: .4byte gUnk_030068D8
+_080FA6E0: .4byte gRngVal
 _080FA6E4: .4byte 0x00196225
 _080FA6E8: .4byte 0x3C6EF35F
 _080FA6EC:
@@ -416669,7 +416669,7 @@ _080FA7AA:
 _080FA7C0:
 	strh r0, [r5, #4]
 _080FA7C2:
-	ldr r2, _080FA800 @ =gUnk_030068D8
+	ldr r2, _080FA800 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080FA804 @ =0x00196225
 	muls r0, r1, r0
@@ -416699,7 +416699,7 @@ _080FA7C2:
 	b _080FA814
 	.align 2, 0
 _080FA7FC: .4byte 0x00000103
-_080FA800: .4byte gUnk_030068D8
+_080FA800: .4byte gRngVal
 _080FA804: .4byte 0x00196225
 _080FA808: .4byte 0x3C6EF35F
 _080FA80C:
@@ -416880,7 +416880,7 @@ _080FA94C:
 	bl sub_080FB000
 	b _080FA9DC
 _080FA958:
-	ldr r2, _080FA98C @ =gUnk_030068D8
+	ldr r2, _080FA98C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080FA990 @ =0x00196225
 	muls r0, r1, r0
@@ -416905,7 +416905,7 @@ _080FA958:
 	bl sub_081000C0
 	b _080FA9DC
 	.align 2, 0
-_080FA98C: .4byte gUnk_030068D8
+_080FA98C: .4byte gRngVal
 _080FA990: .4byte 0x00196225
 _080FA994: .4byte 0x3C6EF35F
 _080FA998: .4byte 0xFFFFF000
@@ -417804,7 +417804,7 @@ _080FB052:
 	asrs r0, r0, #0x11
 	cmp r1, r0
 	blt _080FB08E
-	ldr r2, _080FB0AC @ =gUnk_030068D8
+	ldr r2, _080FB0AC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080FB0B0 @ =0x00196225
 	muls r0, r1, r0
@@ -417833,7 +417833,7 @@ _080FB098:
 	.align 2, 0
 _080FB0A4: .4byte gUnk_08351530
 _080FB0A8: .4byte gUnk_0203AD30
-_080FB0AC: .4byte gUnk_030068D8
+_080FB0AC: .4byte gRngVal
 _080FB0B0: .4byte 0x00196225
 _080FB0B4: .4byte 0x3C6EF35F
 _080FB0B8:
@@ -418515,7 +418515,7 @@ _080FB5BE:
 	cmp r0, #0
 	beq _080FB67E
 _080FB5DC:
-	ldr r2, _080FB62C @ =gUnk_030068D8
+	ldr r2, _080FB62C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080FB630 @ =0x00196225
 	muls r0, r1, r0
@@ -418556,7 +418556,7 @@ _080FB5DC:
 	orrs r0, r7
 	b _080FB68A
 	.align 2, 0
-_080FB62C: .4byte gUnk_030068D8
+_080FB62C: .4byte gRngVal
 _080FB630: .4byte 0x00196225
 _080FB634: .4byte 0x3C6EF35F
 _080FB638: .4byte gUnk_08351530
@@ -426480,7 +426480,7 @@ _080FF448:
 	strh r0, [r2]
 	strh r1, [r6, #4]
 	mov ip, r1
-	ldr r3, _080FF568 @ =gUnk_030068D8
+	ldr r3, _080FF568 @ =gRngVal
 	mov sb, r3
 	ldr r4, _080FF56C @ =0x3C6EF35F
 	mov sl, r4
@@ -426603,7 +426603,7 @@ _080FF528:
 	strb r0, [r4]
 	b _080FF582
 	.align 2, 0
-_080FF568: .4byte gUnk_030068D8
+_080FF568: .4byte gRngVal
 _080FF56C: .4byte 0x3C6EF35F
 _080FF570: .4byte 0x00196225
 _080FF574: .4byte 0x00000397
@@ -427262,7 +427262,7 @@ _080FFA36:
 	.align 2, 0
 _080FFA7C: .4byte 0x00008FFF
 _080FFA80:
-	ldr r3, _080FFB64 @ =gUnk_030068D8
+	ldr r3, _080FFB64 @ =gRngVal
 	ldr r0, [r3]
 	ldr r2, _080FFB68 @ =0x00196225
 	mov sl, r2
@@ -427377,7 +427377,7 @@ _080FFAC8:
 	bl sub_081564D8
 	b _080FFB86
 	.align 2, 0
-_080FFB64: .4byte gUnk_030068D8
+_080FFB64: .4byte gRngVal
 _080FFB68: .4byte 0x00196225
 _080FFB6C: .4byte 0x3C6EF35F
 _080FFB70: .4byte gUnk_0203AD3C
@@ -428685,7 +428685,7 @@ sub_08100538: @ 0x08100538
 	str r2, [sp, #0x10]
 	movs r0, #0
 	mov r8, r0
-	ldr r2, _08100594 @ =gUnk_030068D8
+	ldr r2, _08100594 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08100598 @ =0x00196225
 	muls r0, r1, r0
@@ -428706,7 +428706,7 @@ sub_08100538: @ 0x08100538
 	beq _081005A6
 	b _081005F0
 	.align 2, 0
-_08100594: .4byte gUnk_030068D8
+_08100594: .4byte gRngVal
 _08100598: .4byte 0x00196225
 _0810059C: .4byte 0x3C6EF35F
 _081005A0:
@@ -428989,7 +428989,7 @@ sub_081007A8: @ 0x081007A8
 	cmp r0, #5
 	beq _08100820
 _081007C0:
-	ldr r2, _081007DC @ =gUnk_030068D8
+	ldr r2, _081007DC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _081007E0 @ =0x00196225
 	muls r0, r1, r0
@@ -429003,11 +429003,11 @@ _081007C0:
 	bne _08100838
 	b _08100800
 	.align 2, 0
-_081007DC: .4byte gUnk_030068D8
+_081007DC: .4byte gRngVal
 _081007E0: .4byte 0x00196225
 _081007E4: .4byte 0x3C6EF35F
 _081007E8:
-	ldr r2, _08100808 @ =gUnk_030068D8
+	ldr r2, _08100808 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0810080C @ =0x00196225
 	muls r0, r1, r0
@@ -429024,7 +429024,7 @@ _08100800:
 	bl sub_08100538
 	b _08100852
 	.align 2, 0
-_08100808: .4byte gUnk_030068D8
+_08100808: .4byte gRngVal
 _0810080C: .4byte 0x00196225
 _08100810: .4byte 0x3C6EF35F
 _08100814:
@@ -429034,7 +429034,7 @@ _08100814:
 	bl sub_08101630
 	b _08100852
 _08100820:
-	ldr r2, _08100840 @ =gUnk_030068D8
+	ldr r2, _08100840 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08100844 @ =0x00196225
 	muls r0, r1, r0
@@ -429051,7 +429051,7 @@ _08100838:
 	bl sub_08101968
 	b _08100852
 	.align 2, 0
-_08100840: .4byte gUnk_030068D8
+_08100840: .4byte gRngVal
 _08100844: .4byte 0x00196225
 _08100848: .4byte 0x3C6EF35F
 _0810084C:
@@ -429087,7 +429087,7 @@ _08100878: @ jump table
 	.4byte _08100936 @ case 4
 	.4byte _08100936 @ case 5
 _08100890:
-	ldr r2, _081008BC @ =gUnk_030068D8
+	ldr r2, _081008BC @ =gRngVal
 	ldr r0, [r2]
 	ldr r5, _081008C0 @ =0x00196225
 	muls r0, r5, r0
@@ -429110,11 +429110,11 @@ _08100890:
 	bne _08100990
 	b _08100984
 	.align 2, 0
-_081008BC: .4byte gUnk_030068D8
+_081008BC: .4byte gRngVal
 _081008C0: .4byte 0x00196225
 _081008C4: .4byte 0x3C6EF35F
 _081008C8:
-	ldr r2, _081008F0 @ =gUnk_030068D8
+	ldr r2, _081008F0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _081008F4 @ =0x00196225
 	muls r0, r1, r0
@@ -429134,7 +429134,7 @@ _081008C8:
 	movs r0, #2
 	b _081008FE
 	.align 2, 0
-_081008F0: .4byte gUnk_030068D8
+_081008F0: .4byte gRngVal
 _081008F4: .4byte 0x00196225
 _081008F8: .4byte 0x3C6EF35F
 _081008FC:
@@ -429170,7 +429170,7 @@ _0810092E:
 	bl sub_08101630
 	b _0810099E
 _08100936:
-	ldr r2, _0810095C @ =gUnk_030068D8
+	ldr r2, _0810095C @ =gRngVal
 	ldr r0, [r2]
 	ldr r6, _08100960 @ =0x00196225
 	muls r0, r6, r0
@@ -429189,7 +429189,7 @@ _08100936:
 	beq _08100990
 	b _08100984
 	.align 2, 0
-_0810095C: .4byte gUnk_030068D8
+_0810095C: .4byte gRngVal
 _08100960: .4byte 0x00196225
 _08100964: .4byte 0x3C6EF35F
 _08100968:
@@ -429249,7 +429249,7 @@ _081009C0: @ jump table
 	.4byte _08100B36 @ case 4
 	.4byte _08100B36 @ case 5
 _081009D8:
-	ldr r1, _081009F0 @ =gUnk_030068D8
+	ldr r1, _081009F0 @ =gRngVal
 	ldr r2, [r1]
 	ldr r0, _081009F4 @ =0x00196225
 	muls r0, r2, r0
@@ -429261,7 +429261,7 @@ _081009D8:
 	adds r6, r1, #0
 	b _08100A00
 	.align 2, 0
-_081009F0: .4byte gUnk_030068D8
+_081009F0: .4byte gRngVal
 _081009F4: .4byte 0x00196225
 _081009F8: .4byte 0x3C6EF35F
 _081009FC:
@@ -429331,7 +429331,7 @@ _08100A70:
 	bl sub_081030A8
 	b _08100BCA
 _08100A80:
-	ldr r2, _08100AA8 @ =gUnk_030068D8
+	ldr r2, _08100AA8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08100AAC @ =0x00196225
 	muls r0, r1, r0
@@ -429352,7 +429352,7 @@ _08100A80:
 	movs r0, #3
 	b _08100AB6
 	.align 2, 0
-_08100AA8: .4byte gUnk_030068D8
+_08100AA8: .4byte gRngVal
 _08100AAC: .4byte 0x00196225
 _08100AB0: .4byte 0x3C6EF35F
 _08100AB4:
@@ -429380,7 +429380,7 @@ _08100AC4:
 _08100AD8: .4byte 0x00196225
 _08100ADC: .4byte 0x3C6EF35F
 _08100AE0:
-	ldr r6, _08100B14 @ =gUnk_030068D8
+	ldr r6, _08100B14 @ =gRngVal
 	ldr r0, [r6]
 	ldr r5, _08100B18 @ =0x00196225
 	muls r0, r5, r0
@@ -429407,7 +429407,7 @@ _08100B0C:
 	bl sub_08100538
 	b _08100BCA
 	.align 2, 0
-_08100B14: .4byte gUnk_030068D8
+_08100B14: .4byte gRngVal
 _08100B18: .4byte 0x00196225
 _08100B1C: .4byte 0x3C6EF35F
 _08100B20:
@@ -429424,7 +429424,7 @@ _08100B2E:
 	muls r0, r5, r0
 	b _08100A50
 _08100B36:
-	ldr r6, _08100B68 @ =gUnk_030068D8
+	ldr r6, _08100B68 @ =gRngVal
 	ldr r0, [r6]
 	ldr r5, _08100B6C @ =0x00196225
 	muls r0, r5, r0
@@ -429450,7 +429450,7 @@ _08100B62:
 	movs r2, #0
 	b _08100B82
 	.align 2, 0
-_08100B68: .4byte gUnk_030068D8
+_08100B68: .4byte gRngVal
 _08100B6C: .4byte 0x00196225
 _08100B70: .4byte 0x3C6EF35F
 _08100B74: .4byte 0x00005554
@@ -429529,7 +429529,7 @@ _08100BF0: @ jump table
 	.4byte _08100E1C @ case 5
 	.4byte _08100E90 @ case 6
 _08100C0C:
-	ldr r1, _08100C24 @ =gUnk_030068D8
+	ldr r1, _08100C24 @ =gRngVal
 	ldr r2, [r1]
 	ldr r0, _08100C28 @ =0x00196225
 	muls r0, r2, r0
@@ -429541,7 +429541,7 @@ _08100C0C:
 	mov r8, r1
 	b _08100C34
 	.align 2, 0
-_08100C24: .4byte gUnk_030068D8
+_08100C24: .4byte gRngVal
 _08100C28: .4byte 0x00196225
 _08100C2C: .4byte 0x3C6EF35F
 _08100C30:
@@ -429616,7 +429616,7 @@ _08100CB0:
 	bl sub_081030A8
 	b _08100E96
 _08100CC0:
-	ldr r2, _08100CE8 @ =gUnk_030068D8
+	ldr r2, _08100CE8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08100CEC @ =0x00196225
 	muls r0, r1, r0
@@ -429636,7 +429636,7 @@ _08100CC0:
 	movs r3, #4
 	b _08100CF6
 	.align 2, 0
-_08100CE8: .4byte gUnk_030068D8
+_08100CE8: .4byte gRngVal
 _08100CEC: .4byte 0x00196225
 _08100CF0: .4byte 0x3C6EF35F
 _08100CF4:
@@ -429677,7 +429677,7 @@ _08100D22:
 _08100D34: .4byte 0x00196225
 _08100D38: .4byte 0x3C6EF35F
 _08100D3C:
-	ldr r0, _08100D8C @ =gUnk_030068D8
+	ldr r0, _08100D8C @ =gRngVal
 	ldr r1, [r0]
 	ldr r2, _08100D90 @ =0x00196225
 	mov ip, r2
@@ -429720,7 +429720,7 @@ _08100D84:
 	bl sub_08100538
 	b _08100E96
 	.align 2, 0
-_08100D8C: .4byte gUnk_030068D8
+_08100D8C: .4byte gRngVal
 _08100D90: .4byte 0x00196225
 _08100D94: .4byte 0x3C6EF35F
 _08100D98: .4byte 0x00005554
@@ -429786,7 +429786,7 @@ _08100E04:
 _08100E14: .4byte 0x00196225
 _08100E18: .4byte 0x3C6EF35F
 _08100E1C:
-	ldr r5, _08100E4C @ =gUnk_030068D8
+	ldr r5, _08100E4C @ =gRngVal
 	ldr r0, [r5]
 	ldr r6, _08100E50 @ =0x00196225
 	muls r0, r6, r0
@@ -429812,7 +429812,7 @@ _08100E48:
 	movs r2, #0
 	b _08100E66
 	.align 2, 0
-_08100E4C: .4byte gUnk_030068D8
+_08100E4C: .4byte gRngVal
 _08100E50: .4byte 0x00196225
 _08100E54: .4byte 0x3C6EF35F
 _08100E58: .4byte 0x00005554
@@ -430547,7 +430547,7 @@ sub_081013C8: @ 0x081013C8
 	bne _08101464
 _0810140C:
 	ldr r2, _08101514 @ =0x00000292
-	ldr r4, _08101518 @ =gUnk_030068D8
+	ldr r4, _08101518 @ =gRngVal
 	ldr r0, [r4]
 	ldr r6, _0810151C @ =0x00196225
 	adds r3, r0, #0
@@ -430599,7 +430599,7 @@ _08101464:
 	ands r0, r1
 	cmp r0, #0
 	bne _081014E2
-	ldr r4, _08101518 @ =gUnk_030068D8
+	ldr r4, _08101518 @ =gRngVal
 	ldr r0, [r4]
 	ldr r5, _0810151C @ =0x00196225
 	muls r0, r5, r0
@@ -430677,7 +430677,7 @@ _081014E2:
 	b _08101554
 	.align 2, 0
 _08101514: .4byte 0x00000292
-_08101518: .4byte gUnk_030068D8
+_08101518: .4byte gRngVal
 _0810151C: .4byte 0x00196225
 _08101520: .4byte 0x3C6EF35F
 _08101524:
@@ -430747,7 +430747,7 @@ sub_08101560: @ 0x08101560
 	bne _081015F2
 _0810159C:
 	ldr r2, _08101620 @ =0x00000292
-	ldr r4, _08101624 @ =gUnk_030068D8
+	ldr r4, _08101624 @ =gRngVal
 	ldr r0, [r4]
 	ldr r6, _08101628 @ =0x00196225
 	adds r3, r0, #0
@@ -430814,7 +430814,7 @@ _0810161A:
 	bx r0
 	.align 2, 0
 _08101620: .4byte 0x00000292
-_08101624: .4byte gUnk_030068D8
+_08101624: .4byte gRngVal
 _08101628: .4byte 0x00196225
 _0810162C: .4byte 0x3C6EF35F
 
@@ -430880,7 +430880,7 @@ _0810169C:
 	adds r1, r5, #0
 	adds r1, #0xa2
 	strh r0, [r1]
-	ldr r2, _081016E8 @ =gUnk_030068D8
+	ldr r2, _081016E8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _081016EC @ =0x00196225
 	muls r0, r1, r0
@@ -430912,7 +430912,7 @@ _0810169C:
 	str r1, [sp, #0xc]
 	b _081016F8
 	.align 2, 0
-_081016E8: .4byte gUnk_030068D8
+_081016E8: .4byte gRngVal
 _081016EC: .4byte 0x00196225
 _081016F0: .4byte 0x3C6EF35F
 _081016F4:
@@ -433765,7 +433765,7 @@ _08102C5C:
 	adds r0, r2, r3
 _08102C60:
 	str r0, [r6, #0x44]
-	ldr r5, _08102C94 @ =gUnk_030068D8
+	ldr r5, _08102C94 @ =gRngVal
 	ldr r0, [r5]
 	ldr r4, _08102C98 @ =0x00196225
 	adds r2, r0, #0
@@ -433790,7 +433790,7 @@ _08102C60:
 	b _08102D24
 	.align 2, 0
 _08102C90: .4byte 0xFFFFD000
-_08102C94: .4byte gUnk_030068D8
+_08102C94: .4byte gRngVal
 _08102C98: .4byte 0x00196225
 _08102C9C: .4byte 0x3C6EF35F
 _08102CA0:
@@ -434927,7 +434927,7 @@ _0810353C:
 	bhi _08103548
 	b _08103670
 _08103548:
-	ldr r2, _08103590 @ =gUnk_030068D8
+	ldr r2, _08103590 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08103594 @ =0x00196225
 	muls r0, r1, r0
@@ -434954,7 +434954,7 @@ _08103580: .4byte 0x00000D6C
 _08103584: .4byte 0x00000D68
 _08103588: .4byte gUnk_0203AD10
 _0810358C: .4byte 0x000001AD
-_08103590: .4byte gUnk_030068D8
+_08103590: .4byte gRngVal
 _08103594: .4byte 0x00196225
 _08103598: .4byte 0x3C6EF35F
 _0810359C:
@@ -435538,7 +435538,7 @@ sub_08103A00: @ 0x08103A00
 	strb r2, [r0]
 	adds r0, #0x55
 	strb r2, [r0]
-	ldr r3, _08103A3C @ =gUnk_030068D8
+	ldr r3, _08103A3C @ =gRngVal
 	ldr r1, [r3]
 	ldr r0, _08103A40 @ =0x00196225
 	muls r0, r1, r0
@@ -435554,7 +435554,7 @@ sub_08103A00: @ 0x08103A00
 	movs r0, #0x2e
 	b _08103A4E
 	.align 2, 0
-_08103A3C: .4byte gUnk_030068D8
+_08103A3C: .4byte gRngVal
 _08103A40: .4byte 0x00196225
 _08103A44: .4byte 0x3C6EF35F
 _08103A48:
@@ -435864,7 +435864,7 @@ sub_08103C68: @ 0x08103C68
 	subs r1, #0x43
 	ands r0, r1
 	str r0, [r5, #8]
-	ldr r2, _08103CC4 @ =gUnk_030068D8
+	ldr r2, _08103CC4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08103CC8 @ =0x00196225
 	muls r0, r1, r0
@@ -435885,7 +435885,7 @@ sub_08103C68: @ 0x08103C68
 	bx r0
 	.align 2, 0
 _08103CC0: .4byte sub_08103CD0
-_08103CC4: .4byte gUnk_030068D8
+_08103CC4: .4byte gRngVal
 _08103CC8: .4byte 0x00196225
 _08103CCC: .4byte 0x3C6EF35F
 
@@ -436447,7 +436447,7 @@ _081040EC:
 	adds r6, r2, #0
 	cmp r0, #0
 	bne _081041DE
-	ldr r2, _081041FC @ =gUnk_030068D8
+	ldr r2, _081041FC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08104200 @ =0x00196225
 	muls r0, r1, r0
@@ -436566,7 +436566,7 @@ _081041F0:
 	b _081042B8
 	.align 2, 0
 _081041F8: .4byte gUnk_0203AD40
-_081041FC: .4byte gUnk_030068D8
+_081041FC: .4byte gRngVal
 _08104200: .4byte 0x00196225
 _08104204: .4byte 0x3C6EF35F
 _08104208: .4byte gUnk_08D5FE14
@@ -437409,13 +437409,13 @@ sub_0810487C: @ 0x0810487C
 	push {r5, r6, r7}
 	mov sb, r0
 	mov r8, sb
-	ldr r1, _0810490C @ =gUnk_030068D8
+	ldr r1, _0810490C @ =gRngVal
 	ldr r0, [r1]
 	ldr r3, _08104910 @ =0x00196225
 	muls r0, r3, r0
 	ldr r1, _08104914 @ =0x3C6EF35F
 	adds r6, r0, r1
-	ldr r3, _0810490C @ =gUnk_030068D8
+	ldr r3, _0810490C @ =gRngVal
 	str r6, [r3]
 	lsrs r5, r6, #0x10
 	movs r0, #7
@@ -437463,7 +437463,7 @@ _081048DA:
 	muls r0, r1, r0
 	ldr r1, _08104914 @ =0x3C6EF35F
 	adds r0, r0, r1
-	ldr r1, _0810490C @ =gUnk_030068D8
+	ldr r1, _0810490C @ =gRngVal
 	str r0, [r1]
 	lsrs r0, r0, #0x10
 	movs r1, #1
@@ -437475,7 +437475,7 @@ _081048DA:
 	mov r4, sl
 	b _08104924
 	.align 2, 0
-_0810490C: .4byte gUnk_030068D8
+_0810490C: .4byte gRngVal
 _08104910: .4byte 0x00196225
 _08104914: .4byte 0x3C6EF35F
 _08104918: .4byte gUnk_083571E0
@@ -437542,13 +437542,13 @@ _08104984:
 	bls _081049CC
 	cmp r5, #4
 	beq _081049CC
-	ldr r0, _081049B8 @ =gUnk_030068D8
+	ldr r0, _081049B8 @ =gRngVal
 	ldr r1, [r0]
 	ldr r0, _081049BC @ =0x00196225
 	muls r0, r1, r0
 	ldr r1, _081049C0 @ =0x3C6EF35F
 	adds r0, r0, r1
-	ldr r3, _081049B8 @ =gUnk_030068D8
+	ldr r3, _081049B8 @ =gRngVal
 	str r0, [r3]
 	lsrs r0, r0, #0x10
 	movs r1, #1
@@ -437560,7 +437560,7 @@ _08104984:
 	adds r4, r7, #0
 	b _081049CC
 	.align 2, 0
-_081049B8: .4byte gUnk_030068D8
+_081049B8: .4byte gRngVal
 _081049BC: .4byte 0x00196225
 _081049C0: .4byte 0x3C6EF35F
 _081049C4:
@@ -438370,7 +438370,7 @@ _08104FC8:
 	blt _08105010
 	b _0810501C
 _08104FDC:
-	ldr r2, _08104FF8 @ =gUnk_030068D8
+	ldr r2, _08104FF8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08104FFC @ =0x00196225
 	muls r0, r1, r0
@@ -438385,7 +438385,7 @@ _08104FDC:
 	subs r1, #0xb
 	b _08105014
 	.align 2, 0
-_08104FF8: .4byte gUnk_030068D8
+_08104FF8: .4byte gRngVal
 _08104FFC: .4byte 0x00196225
 _08105000: .4byte 0x3C6EF35F
 _08105004:
@@ -438419,7 +438419,7 @@ _0810501C:
 	ldrb r0, [r6]
 	cmp r0, #0
 	bne _08105070
-	ldr r2, _08105064 @ =gUnk_030068D8
+	ldr r2, _08105064 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08105068 @ =0x00196225
 	muls r0, r1, r0
@@ -438439,7 +438439,7 @@ _0810501C:
 	bl sub_08104D94
 	b _081050D8
 	.align 2, 0
-_08105064: .4byte gUnk_030068D8
+_08105064: .4byte gRngVal
 _08105068: .4byte 0x00196225
 _0810506C: .4byte 0x3C6EF35F
 _08105070:
@@ -440309,7 +440309,7 @@ sub_08105EC4: @ 0x08105EC4
 	sub sp, #0x18
 	adds r4, r0, #0
 	adds r7, r4, #0
-	ldr r1, _08105F20 @ =gUnk_030068D8
+	ldr r1, _08105F20 @ =gRngVal
 	ldr r0, [r1]
 	ldr r2, _08105F24 @ =0x00196225
 	muls r0, r2, r0
@@ -440349,7 +440349,7 @@ _08105EF6:
 	beq _08105F32
 	b _08105F90
 	.align 2, 0
-_08105F20: .4byte gUnk_030068D8
+_08105F20: .4byte gRngVal
 _08105F24: .4byte 0x00196225
 _08105F28: .4byte 0x3C6EF35F
 _08105F2C:
@@ -440585,7 +440585,7 @@ sub_081060C0: @ 0x081060C0
 	ldr r0, [sp]
 	cmp r0, #1
 	bne _08106124
-	ldr r2, _0810613C @ =gUnk_030068D8
+	ldr r2, _0810613C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08106140 @ =0x00196225
 	muls r0, r1, r0
@@ -440619,7 +440619,7 @@ _08106124:
 	beq _0810614E
 	b _081061B4
 	.align 2, 0
-_0810613C: .4byte gUnk_030068D8
+_0810613C: .4byte gRngVal
 _08106140: .4byte 0x00196225
 _08106144: .4byte 0x3C6EF35F
 _08106148:
@@ -440630,7 +440630,7 @@ _0810614E:
 	movs r3, #0
 	b _081061C8
 _08106152:
-	ldr r2, _08106168 @ =gUnk_030068D8
+	ldr r2, _08106168 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0810616C @ =0x00196225
 	muls r0, r1, r0
@@ -440641,11 +440641,11 @@ _08106152:
 	ands r3, r4
 	b _081061C8
 	.align 2, 0
-_08106168: .4byte gUnk_030068D8
+_08106168: .4byte gRngVal
 _0810616C: .4byte 0x00196225
 _08106170: .4byte 0x3C6EF35F
 _08106174:
-	ldr r2, _08106190 @ =gUnk_030068D8
+	ldr r2, _08106190 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08106194 @ =0x00196225
 	muls r0, r1, r0
@@ -440659,7 +440659,7 @@ _08106174:
 	movs r1, #0
 	b _081061AA
 	.align 2, 0
-_08106190: .4byte gUnk_030068D8
+_08106190: .4byte gRngVal
 _08106194: .4byte 0x00196225
 _08106198: .4byte 0x3C6EF35F
 _0810619C: .4byte 0x00005554
@@ -440675,7 +440675,7 @@ _081061AA:
 	.align 2, 0
 _081061B0: .4byte 0x0000AAA9
 _081061B4:
-	ldr r2, _081061F4 @ =gUnk_030068D8
+	ldr r2, _081061F4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _081061F8 @ =0x00196225
 	muls r0, r1, r0
@@ -440708,7 +440708,7 @@ _081061C8:
 	orrs r2, r5
 	b _08106222
 	.align 2, 0
-_081061F4: .4byte gUnk_030068D8
+_081061F4: .4byte gRngVal
 _081061F8: .4byte 0x00196225
 _081061FC: .4byte 0x3C6EF35F
 _08106200: .4byte gUnk_020229D4
@@ -440843,7 +440843,7 @@ _081062F6:
 	movs r3, #0
 	b _08106370
 _081062FA:
-	ldr r2, _08106310 @ =gUnk_030068D8
+	ldr r2, _08106310 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08106314 @ =0x00196225
 	muls r0, r1, r0
@@ -440854,11 +440854,11 @@ _081062FA:
 	ands r3, r4
 	b _08106370
 	.align 2, 0
-_08106310: .4byte gUnk_030068D8
+_08106310: .4byte gRngVal
 _08106314: .4byte 0x00196225
 _08106318: .4byte 0x3C6EF35F
 _0810631C:
-	ldr r2, _08106338 @ =gUnk_030068D8
+	ldr r2, _08106338 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0810633C @ =0x00196225
 	muls r0, r1, r0
@@ -440872,7 +440872,7 @@ _0810631C:
 	movs r1, #0
 	b _08106352
 	.align 2, 0
-_08106338: .4byte gUnk_030068D8
+_08106338: .4byte gRngVal
 _0810633C: .4byte 0x00196225
 _08106340: .4byte 0x3C6EF35F
 _08106344: .4byte 0x00005554
@@ -440888,7 +440888,7 @@ _08106352:
 	.align 2, 0
 _08106358: .4byte 0x0000AAA9
 _0810635C:
-	ldr r2, _08106394 @ =gUnk_030068D8
+	ldr r2, _08106394 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08106398 @ =0x00196225
 	muls r0, r1, r0
@@ -440918,7 +440918,7 @@ _08106370:
 	orrs r2, r5
 	b _081063C2
 	.align 2, 0
-_08106394: .4byte gUnk_030068D8
+_08106394: .4byte gRngVal
 _08106398: .4byte 0x00196225
 _0810639C: .4byte 0x3C6EF35F
 _081063A0: .4byte gUnk_020229D4
@@ -446974,7 +446974,7 @@ _08109358:
 	str r0, [r4, #0x44]
 	strh r1, [r4, #4]
 	mov ip, r1
-	ldr r6, _08109490 @ =gUnk_030068D8
+	ldr r6, _08109490 @ =gRngVal
 	ldr r7, _08109494 @ =0x00196225
 	mov sb, r7
 	ldr r0, _08109498 @ =0x3C6EF35F
@@ -447107,7 +447107,7 @@ _08109436:
 	strb r0, [r5]
 	b _081094B2
 	.align 2, 0
-_08109490: .4byte gUnk_030068D8
+_08109490: .4byte gRngVal
 _08109494: .4byte 0x00196225
 _08109498: .4byte 0x3C6EF35F
 _0810949C: .4byte 0x000003FF
@@ -448839,7 +448839,7 @@ sub_0810A168: @ 0x0810A168
 	movs r2, #1
 	str r2, [sp]
 	adds r6, r7, #0
-	ldr r2, _0810A20C @ =gUnk_030068D8
+	ldr r2, _0810A20C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0810A210 @ =0x00196225
 	muls r0, r1, r0
@@ -448911,7 +448911,7 @@ _0810A1D8:
 	adds r6, #0x56
 	b _0810A244
 	.align 2, 0
-_0810A20C: .4byte gUnk_030068D8
+_0810A20C: .4byte gRngVal
 _0810A210: .4byte 0x00196225
 _0810A214: .4byte 0x3C6EF35F
 _0810A218: .4byte gUnk_0203AD34
@@ -449169,7 +449169,7 @@ _0810A40C: .4byte 0x00000139
 _0810A410:
 	movs r5, #2
 _0810A412:
-	ldr r6, _0810A450 @ =gUnk_030068D8
+	ldr r6, _0810A450 @ =gRngVal
 	ldr r0, [r6]
 	ldr r1, _0810A454 @ =0x00196225
 	mov r8, r1
@@ -449201,7 +449201,7 @@ _0810A412:
 	strb r1, [r0]
 	b _0810A526
 	.align 2, 0
-_0810A450: .4byte gUnk_030068D8
+_0810A450: .4byte gRngVal
 _0810A454: .4byte 0x00196225
 _0810A458: .4byte 0x3C6EF35F
 _0810A45C: .4byte 0x0000012B
@@ -449327,7 +449327,7 @@ sub_0810A534: @ 0x0810A534
 	bgt _0810A62C
 	cmp r1, #0
 	bne _0810A62C
-	ldr r2, _0810A55C @ =gUnk_030068D8
+	ldr r2, _0810A55C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0810A560 @ =0x00196225
 	muls r0, r1, r0
@@ -449338,7 +449338,7 @@ sub_0810A534: @ 0x0810A534
 	movs r2, #0
 	b _0810A570
 	.align 2, 0
-_0810A55C: .4byte gUnk_030068D8
+_0810A55C: .4byte gRngVal
 _0810A560: .4byte 0x00196225
 _0810A564: .4byte 0x3C6EF35F
 _0810A568:
@@ -449389,7 +449389,7 @@ _0810A5AA:
 _0810A5B8: .4byte 0x0000012D
 _0810A5BC: .4byte gUnk_083572F3
 _0810A5C0:
-	ldr r2, _0810A5D4 @ =gUnk_030068D8
+	ldr r2, _0810A5D4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0810A5D8 @ =0x00196225
 	muls r0, r1, r0
@@ -449400,7 +449400,7 @@ _0810A5C0:
 	movs r2, #0
 	b _0810A5E8
 	.align 2, 0
-_0810A5D4: .4byte gUnk_030068D8
+_0810A5D4: .4byte gRngVal
 _0810A5D8: .4byte 0x00196225
 _0810A5DC: .4byte 0x3C6EF35F
 _0810A5E0:
@@ -449444,7 +449444,7 @@ _0810A614:
 _0810A624: .4byte 0x0000012D
 _0810A628: .4byte gUnk_083572F3
 _0810A62C:
-	ldr r1, _0810A644 @ =gUnk_030068D8
+	ldr r1, _0810A644 @ =gRngVal
 	ldr r2, [r1]
 	ldr r0, _0810A648 @ =0x00196225
 	muls r0, r2, r0
@@ -449456,7 +449456,7 @@ _0810A62C:
 	adds r5, r1, #0
 	b _0810A654
 	.align 2, 0
-_0810A644: .4byte gUnk_030068D8
+_0810A644: .4byte gRngVal
 _0810A648: .4byte 0x00196225
 _0810A64C: .4byte 0x3C6EF35F
 _0810A650:
@@ -449584,7 +449584,7 @@ sub_0810A71C: @ 0x0810A71C
 	adds r0, r4, r1
 	ldr r0, [r0]
 	mov sb, r0
-	ldr r1, _0810A7C0 @ =gUnk_030068D8
+	ldr r1, _0810A7C0 @ =gRngVal
 	ldr r0, [r1]
 	ldr r7, _0810A7C4 @ =0x00196225
 	muls r0, r7, r0
@@ -449653,7 +449653,7 @@ _0810A794:
 	strb r0, [r1]
 	b _0810A7D4
 	.align 2, 0
-_0810A7C0: .4byte gUnk_030068D8
+_0810A7C0: .4byte gRngVal
 _0810A7C4: .4byte 0x00196225
 _0810A7C8: .4byte 0x3C6EF35F
 _0810A7CC:
@@ -450103,7 +450103,7 @@ sub_0810AB1C: @ 0x0810AB1C
 	movs r4, #5
 	movs r6, #1
 _0810AB34:
-	ldr r2, _0810AB60 @ =gUnk_030068D8
+	ldr r2, _0810AB60 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0810AB64 @ =0x00196225
 	muls r0, r1, r0
@@ -450124,7 +450124,7 @@ _0810AB34:
 	bl sub_0810DCA4
 	b _0810AB80
 	.align 2, 0
-_0810AB60: .4byte gUnk_030068D8
+_0810AB60: .4byte gRngVal
 _0810AB64: .4byte 0x00196225
 _0810AB68: .4byte 0x3C6EF35F
 _0810AB6C:
@@ -450204,7 +450204,7 @@ _0810ABEC:
 _0810ABF6:
 	movs r5, #5
 _0810ABF8:
-	ldr r2, _0810AC3C @ =gUnk_030068D8
+	ldr r2, _0810AC3C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0810AC40 @ =0x00196225
 	muls r0, r1, r0
@@ -450237,7 +450237,7 @@ _0810ABF8:
 	bl sub_0810EA50
 	b _0810AC64
 	.align 2, 0
-_0810AC3C: .4byte gUnk_030068D8
+_0810AC3C: .4byte gRngVal
 _0810AC40: .4byte 0x00196225
 _0810AC44: .4byte 0x3C6EF35F
 _0810AC48:
@@ -453996,7 +453996,7 @@ sub_0810C9C8: @ 0x0810C9C8
 	adds r1, r4, r0
 	movs r0, #2
 	strb r0, [r1]
-	ldr r2, _0810CA1C @ =gUnk_030068D8
+	ldr r2, _0810CA1C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0810CA20 @ =0x00196225
 	muls r0, r1, r0
@@ -454016,7 +454016,7 @@ sub_0810C9C8: @ 0x0810C9C8
 	.align 2, 0
 _0810CA14: .4byte sub_0810CA50
 _0810CA18: .4byte 0x00000135
-_0810CA1C: .4byte gUnk_030068D8
+_0810CA1C: .4byte gRngVal
 _0810CA20: .4byte 0x00196225
 _0810CA24: .4byte 0x3C6EF35F
 _0810CA28:
@@ -454066,7 +454066,7 @@ sub_0810CA50: @ 0x0810CA50
 	ands r0, r1
 	cmp r0, #0
 	bne _0810CACE
-	ldr r2, _0810CAB4 @ =gUnk_030068D8
+	ldr r2, _0810CAB4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0810CAB8 @ =0x00196225
 	muls r0, r1, r0
@@ -454094,7 +454094,7 @@ sub_0810CA50: @ 0x0810CA50
 	b _0810CAC4
 	.align 2, 0
 _0810CAB0: .4byte gUnk_0835736C
-_0810CAB4: .4byte gUnk_030068D8
+_0810CAB4: .4byte gRngVal
 _0810CAB8: .4byte 0x00196225
 _0810CABC: .4byte 0x3C6EF35F
 _0810CAC0:
@@ -454658,7 +454658,7 @@ _0810CEF0:
 	orrs r0, r1
 _0810CEF6:
 	str r0, [r4, #8]
-	ldr r2, _0810CF24 @ =gUnk_030068D8
+	ldr r2, _0810CF24 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0810CF28 @ =0x00196225
 	muls r0, r1, r0
@@ -454680,7 +454680,7 @@ _0810CEF6:
 	strh r1, [r0]
 	b _0810CF4C
 	.align 2, 0
-_0810CF24: .4byte gUnk_030068D8
+_0810CF24: .4byte gRngVal
 _0810CF28: .4byte 0x00196225
 _0810CF2C: .4byte 0x3C6EF35F
 _0810CF30:
@@ -455140,7 +455140,7 @@ _0810D27A:
 	adds r0, r5, r1
 	movs r3, #1
 	strb r3, [r0]
-	ldr r2, _0810D2C8 @ =gUnk_030068D8
+	ldr r2, _0810D2C8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0810D2CC @ =0x00196225
 	muls r0, r1, r0
@@ -455173,7 +455173,7 @@ _0810D27A:
 	b _0810D2E4
 	.align 2, 0
 _0810D2C4: .4byte 0x00000129
-_0810D2C8: .4byte gUnk_030068D8
+_0810D2C8: .4byte gRngVal
 _0810D2CC: .4byte 0x00196225
 _0810D2D0: .4byte 0x3C6EF35F
 _0810D2D4:
@@ -455402,7 +455402,7 @@ sub_0810D430: @ 0x0810D430
 	lsls r0, r0, #7
 	cmp r1, r0
 	ble _0810D4A8
-	ldr r2, _0810D49C @ =gUnk_030068D8
+	ldr r2, _0810D49C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0810D4A0 @ =0x00196225
 	muls r0, r1, r0
@@ -455419,11 +455419,11 @@ sub_0810D430: @ 0x0810D430
 	b _0810D4C2
 	.align 2, 0
 _0810D498: .4byte sub_0810D4E0
-_0810D49C: .4byte gUnk_030068D8
+_0810D49C: .4byte gRngVal
 _0810D4A0: .4byte 0x00196225
 _0810D4A4: .4byte 0x3C6EF35F
 _0810D4A8:
-	ldr r2, _0810D4D0 @ =gUnk_030068D8
+	ldr r2, _0810D4D0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0810D4D4 @ =0x00196225
 	muls r0, r1, r0
@@ -455445,7 +455445,7 @@ _0810D4C2:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0810D4D0: .4byte gUnk_030068D8
+_0810D4D0: .4byte gRngVal
 _0810D4D4: .4byte 0x00196225
 _0810D4D8: .4byte 0x3C6EF35F
 _0810D4DC: .4byte 0x00000135
@@ -456550,7 +456550,7 @@ sub_0810DCA4: @ 0x0810DCA4
 _0810DCEC: .4byte sub_0810DD60
 _0810DCF0: .4byte 0x00000135
 _0810DCF4:
-	ldr r2, _0810DD20 @ =gUnk_030068D8
+	ldr r2, _0810DD20 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0810DD24 @ =0x00196225
 	muls r0, r1, r0
@@ -456573,7 +456573,7 @@ _0810DD18:
 	lsls r0, r0, #1
 	b _0810DD56
 	.align 2, 0
-_0810DD20: .4byte gUnk_030068D8
+_0810DD20: .4byte gRngVal
 _0810DD24: .4byte 0x00196225
 _0810DD28: .4byte 0x3C6EF35F
 _0810DD2C:
@@ -457748,7 +457748,7 @@ _0810E5E6:
 	adds r1, r4, #0
 	adds r1, #0x9e
 	strb r0, [r1]
-	ldr r2, _0810E61C @ =gUnk_030068D8
+	ldr r2, _0810E61C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0810E620 @ =0x00196225
 	muls r0, r1, r0
@@ -457769,7 +457769,7 @@ _0810E5E6:
 	strh r3, [r0]
 	b _0810E632
 	.align 2, 0
-_0810E61C: .4byte gUnk_030068D8
+_0810E61C: .4byte gRngVal
 _0810E620: .4byte 0x00196225
 _0810E624: .4byte 0x3C6EF35F
 _0810E628:
@@ -459746,7 +459746,7 @@ _0810F4D8:
 	cmp r0, r1
 	bne _0810F56A
 _0810F524:
-	ldr r2, _0810F598 @ =gUnk_030068D8
+	ldr r2, _0810F598 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0810F59C @ =0x00196225
 	muls r0, r1, r0
@@ -459805,7 +459805,7 @@ _0810F56A:
 	bx r0
 	.align 2, 0
 _0810F594: .4byte sub_0810F5A4
-_0810F598: .4byte gUnk_030068D8
+_0810F598: .4byte gRngVal
 _0810F59C: .4byte 0x00196225
 _0810F5A0: .4byte 0x3C6EF35F
 
@@ -461007,7 +461007,7 @@ _0810FEC6:
 	beq _0810FED0
 	b _0811004A
 _0810FED0:
-	ldr r2, _0810FF54 @ =gUnk_030068D8
+	ldr r2, _0810FF54 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _0810FF58 @ =0x00196225
 	muls r0, r1, r0
@@ -461078,7 +461078,7 @@ _0810FF4C:
 	movs r2, #1
 	b _0810FF7A
 	.align 2, 0
-_0810FF54: .4byte gUnk_030068D8
+_0810FF54: .4byte gRngVal
 _0810FF58: .4byte 0x00196225
 _0810FF5C: .4byte 0x3C6EF35F
 _0810FF60: .4byte 0x00001999
@@ -461206,7 +461206,7 @@ _0811004A:
 	beq _08110054
 	b _081101CE
 _08110054:
-	ldr r2, _081100D8 @ =gUnk_030068D8
+	ldr r2, _081100D8 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _081100DC @ =0x00196225
 	muls r0, r1, r0
@@ -461268,7 +461268,7 @@ _081100C8: .4byte 0x00000B3C
 _081100CC: .4byte 0x00000B38
 _081100D0: .4byte gUnk_0203AD10
 _081100D4: .4byte 0x00000167
-_081100D8: .4byte gUnk_030068D8
+_081100D8: .4byte gRngVal
 _081100DC: .4byte 0x00196225
 _081100E0: .4byte 0x3C6EF35F
 _081100E4: .4byte 0x00001999
@@ -461396,7 +461396,7 @@ _081101CE:
 	beq _081101D8
 	b _08110376
 _081101D8:
-	ldr r2, _08110280 @ =gUnk_030068D8
+	ldr r2, _08110280 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08110284 @ =0x00196225
 	muls r0, r1, r0
@@ -461476,7 +461476,7 @@ _08110270: .4byte 0x00000B3C
 _08110274: .4byte 0x00000B38
 _08110278: .4byte gUnk_0203AD10
 _0811027C: .4byte 0x00000167
-_08110280: .4byte gUnk_030068D8
+_08110280: .4byte gRngVal
 _08110284: .4byte 0x00196225
 _08110288: .4byte 0x3C6EF35F
 _0811028C: .4byte 0x00001999
@@ -464089,7 +464089,7 @@ _08111692:
 	adds r1, r5, #0
 	adds r1, #0xac
 	str r0, [r1]
-	ldr r3, _081116C0 @ =gUnk_030068D8
+	ldr r3, _081116C0 @ =gRngVal
 	ldr r2, [r3]
 	ldr r1, _081116C4 @ =0x00196225
 	muls r1, r2, r1
@@ -464107,7 +464107,7 @@ _08111692:
 	movs r0, #3
 	b _081116D0
 	.align 2, 0
-_081116C0: .4byte gUnk_030068D8
+_081116C0: .4byte gRngVal
 _081116C4: .4byte 0x00196225
 _081116C8: .4byte 0x3C6EF35F
 _081116CC:
@@ -466094,7 +466094,7 @@ _08112672:
 	lsls r6, r6, #8
 	adds r0, r0, r6
 	str r0, [r5, #0x38]
-	ldr r2, _081126B4 @ =gUnk_030068D8
+	ldr r2, _081126B4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _081126B8 @ =0x00196225
 	muls r0, r1, r0
@@ -466121,7 +466121,7 @@ _081126A6:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_081126B4: .4byte gUnk_030068D8
+_081126B4: .4byte gRngVal
 _081126B8: .4byte 0x00196225
 _081126BC: .4byte 0x3C6EF35F
 
@@ -466188,7 +466188,7 @@ _08112714:
 	strh r0, [r2]
 	strh r1, [r6, #4]
 	movs r7, #0
-	ldr r0, _08112820 @ =gUnk_030068D8
+	ldr r0, _08112820 @ =gRngVal
 	mov ip, r0
 	ldr r1, _08112824 @ =0x3C6EF35F
 	mov sl, r1
@@ -466302,7 +466302,7 @@ _081127E0:
 	strb r0, [r4]
 	b _0811283E
 	.align 2, 0
-_08112820: .4byte gUnk_030068D8
+_08112820: .4byte gRngVal
 _08112824: .4byte 0x3C6EF35F
 _08112828: .4byte 0x00196225
 _0811282C: .4byte 0x00000399
@@ -466803,14 +466803,14 @@ _08112C08:
 	ldr r4, [sp, #0x2c]
 	adds r4, #0x48
 	add r4, ip
-	ldr r2, _08112CFC @ =gUnk_030068D8
+	ldr r2, _08112CFC @ =gRngVal
 	ldr r0, [r2]
 	ldr r1, _08112D00 @ =0x00196225
 	adds r3, r0, #0
 	muls r3, r1, r3
 	ldr r2, _08112D04 @ =0x3C6EF35F
 	adds r3, r3, r2
-	ldr r0, _08112CFC @ =gUnk_030068D8
+	ldr r0, _08112CFC @ =gRngVal
 	str r3, [r0]
 	lsrs r2, r3, #0x10
 	movs r0, #0x1f
@@ -466832,7 +466832,7 @@ _08112C08:
 	muls r0, r2, r0
 	ldr r1, _08112D04 @ =0x3C6EF35F
 	adds r0, r0, r1
-	ldr r2, _08112CFC @ =gUnk_030068D8
+	ldr r2, _08112CFC @ =gRngVal
 	str r0, [r2]
 	lsls r0, r0, #5
 	lsrs r0, r0, #0x15
@@ -466922,7 +466922,7 @@ _08112C58:
 	bl sub_081564D8
 	b _08112D1E
 	.align 2, 0
-_08112CFC: .4byte gUnk_030068D8
+_08112CFC: .4byte gRngVal
 _08112D00: .4byte 0x00196225
 _08112D04: .4byte 0x3C6EF35F
 _08112D08: .4byte gUnk_0203AD3C
@@ -466995,7 +466995,7 @@ sub_08112D58: @ 0x08112D58
 	ldrb r0, [r0]
 	cmp r1, r0
 	bgt _08112E18
-	ldr r1, _08112DAC @ =gUnk_030068D8
+	ldr r1, _08112DAC @ =gRngVal
 	ldr r2, [r1]
 	ldr r0, _08112DB0 @ =0x00196225
 	muls r0, r2, r0
@@ -467010,7 +467010,7 @@ sub_08112D58: @ 0x08112D58
 	movs r1, #0
 	b _08112DC6
 	.align 2, 0
-_08112DAC: .4byte gUnk_030068D8
+_08112DAC: .4byte gRngVal
 _08112DB0: .4byte 0x00196225
 _08112DB4: .4byte 0x3C6EF35F
 _08112DB8: .4byte 0x00005554
@@ -470669,7 +470669,7 @@ _0811494A:
 sub_08114954: @ 0x08114954
 	push {lr}
 	adds r3, r0, #0
-	ldr r2, _08114980 @ =gUnk_030068D8
+	ldr r2, _08114980 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08114984 @ =0x00196225
 	muls r0, r1, r0
@@ -470688,7 +470688,7 @@ sub_08114954: @ 0x08114954
 	bl sub_0811530C
 	b _081149D8
 	.align 2, 0
-_08114980: .4byte gUnk_030068D8
+_08114980: .4byte gRngVal
 _08114984: .4byte 0x00196225
 _08114988: .4byte 0x3C6EF35F
 _0811498C:
@@ -470737,7 +470737,7 @@ _081149D8:
 sub_081149DC: @ 0x081149DC
 	push {lr}
 	adds r3, r0, #0
-	ldr r2, _08114A04 @ =gUnk_030068D8
+	ldr r2, _08114A04 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08114A08 @ =0x00196225
 	muls r0, r1, r0
@@ -470755,7 +470755,7 @@ sub_081149DC: @ 0x081149DC
 	bl sub_08118678
 	b _08114A46
 	.align 2, 0
-_08114A04: .4byte gUnk_030068D8
+_08114A04: .4byte gRngVal
 _08114A08: .4byte 0x00196225
 _08114A0C: .4byte 0x3C6EF35F
 _08114A10:
@@ -470794,7 +470794,7 @@ _08114A46:
 sub_08114A4C: @ 0x08114A4C
 	push {lr}
 	adds r3, r0, #0
-	ldr r2, _08114A78 @ =gUnk_030068D8
+	ldr r2, _08114A78 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08114A7C @ =0x00196225
 	muls r0, r1, r0
@@ -470813,7 +470813,7 @@ sub_08114A4C: @ 0x08114A4C
 	bl sub_081186B8
 	b _08114AAC
 	.align 2, 0
-_08114A78: .4byte gUnk_030068D8
+_08114A78: .4byte gRngVal
 _08114A7C: .4byte 0x00196225
 _08114A80: .4byte 0x3C6EF35F
 _08114A84:
@@ -470844,7 +470844,7 @@ _08114AAC:
 sub_08114AB0: @ 0x08114AB0
 	push {lr}
 	adds r3, r0, #0
-	ldr r2, _08114ADC @ =gUnk_030068D8
+	ldr r2, _08114ADC @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08114AE0 @ =0x00196225
 	muls r0, r1, r0
@@ -470863,7 +470863,7 @@ sub_08114AB0: @ 0x08114AB0
 	bl sub_08114BA0
 	b _08114B22
 	.align 2, 0
-_08114ADC: .4byte gUnk_030068D8
+_08114ADC: .4byte gRngVal
 _08114AE0: .4byte 0x00196225
 _08114AE4: .4byte 0x3C6EF35F
 _08114AE8:
@@ -470992,7 +470992,7 @@ _08114BBC:
 	movs r1, #0x40
 	orrs r0, r1
 	str r0, [r4, #8]
-	ldr r2, _08114C30 @ =gUnk_030068D8
+	ldr r2, _08114C30 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08114C34 @ =0x00196225
 	muls r0, r1, r0
@@ -471034,7 +471034,7 @@ _08114C22:
 	.align 2, 0
 _08114C28: .4byte sub_081164E0
 _08114C2C: .4byte sub_08114C44
-_08114C30: .4byte gUnk_030068D8
+_08114C30: .4byte gRngVal
 _08114C34: .4byte 0x00196225
 _08114C38: .4byte 0x3C6EF35F
 _08114C3C: .4byte gUnk_08351530
@@ -471309,7 +471309,7 @@ _08114E38:
 	beq _08114E42
 	b _08114FCA
 _08114E42:
-	ldr r2, _08114F00 @ =gUnk_030068D8
+	ldr r2, _08114F00 @ =gRngVal
 	ldr r0, [r2]
 	ldr r4, _08114F04 @ =0x00196225
 	muls r0, r4, r0
@@ -471408,7 +471408,7 @@ _08114EF6:
 	bl m4aSongNumStart
 	b _08114FCA
 	.align 2, 0
-_08114F00: .4byte gUnk_030068D8
+_08114F00: .4byte gRngVal
 _08114F04: .4byte 0x00196225
 _08114F08: .4byte 0x3C6EF35F
 _08114F0C: .4byte 0xFFFFFD60
@@ -471631,7 +471631,7 @@ sub_081150C0: @ 0x081150C0
 	bne _0811517A
 	adds r0, r4, #0
 	bl sub_08118A60
-	ldr r2, _08115104 @ =gUnk_030068D8
+	ldr r2, _08115104 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08115108 @ =0x00196225
 	muls r0, r1, r0
@@ -471649,7 +471649,7 @@ sub_081150C0: @ 0x081150C0
 	lsls r0, r0, #3
 	b _08115118
 	.align 2, 0
-_08115104: .4byte gUnk_030068D8
+_08115104: .4byte gRngVal
 _08115108: .4byte 0x00196225
 _0811510C: .4byte 0x3C6EF35F
 _08115110:
@@ -471948,7 +471948,7 @@ sub_0811530C: @ 0x0811530C
 	adds r0, r4, #0
 	adds r0, #0x9f
 	strb r2, [r0]
-	ldr r2, _08115364 @ =gUnk_030068D8
+	ldr r2, _08115364 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08115368 @ =0x00196225
 	muls r0, r1, r0
@@ -471971,7 +471971,7 @@ _0811535A:
 	bx r0
 	.align 2, 0
 _08115360: .4byte sub_08115370
-_08115364: .4byte gUnk_030068D8
+_08115364: .4byte gRngVal
 _08115368: .4byte 0x00196225
 _0811536C: .4byte 0x3C6EF35F
 
@@ -472364,7 +472364,7 @@ _0811567A:
 	adds r1, #0x52
 	movs r0, #0x40
 	strh r0, [r1]
-	ldr r2, _081156D4 @ =gUnk_030068D8
+	ldr r2, _081156D4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _081156D8 @ =0x00196225
 	muls r0, r1, r0
@@ -472406,7 +472406,7 @@ _081156C2:
 	b _081157EE
 	.align 2, 0
 _081156D0: .4byte gUnk_0203AD40
-_081156D4: .4byte gUnk_030068D8
+_081156D4: .4byte gRngVal
 _081156D8: .4byte 0x00196225
 _081156DC: .4byte 0x3C6EF35F
 _081156E0: .4byte 0x00005554
@@ -472601,7 +472601,7 @@ sub_08115814: @ 0x08115814
 	asrs r0, r0, #0x11
 	cmp r1, r0
 	bgt _0811587C
-	ldr r2, _08115890 @ =gUnk_030068D8
+	ldr r2, _08115890 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08115894 @ =0x00196225
 	muls r0, r1, r0
@@ -472620,7 +472620,7 @@ _0811587C:
 _08115884: .4byte sub_0811589C
 _08115888: .4byte gUnk_08351530
 _0811588C: .4byte gUnk_0203AD30
-_08115890: .4byte gUnk_030068D8
+_08115890: .4byte gRngVal
 _08115894: .4byte 0x00196225
 _08115898: .4byte 0x3C6EF35F
 
@@ -475176,7 +475176,7 @@ sub_08116C54: @ 0x08116C54
 	bne _08116D16
 	movs r2, #0xa6
 	lsls r2, r2, #2
-	ldr r4, _08116DD4 @ =gUnk_030068D8
+	ldr r4, _08116DD4 @ =gRngVal
 	ldr r0, [r4]
 	ldr r1, _08116DD8 @ =0x00196225
 	mov sb, r1
@@ -475230,7 +475230,7 @@ _08116D16:
 	bne _08116DB6
 	adds r0, r6, #0
 	bl sub_08117C84
-	ldr r5, _08116DD4 @ =gUnk_030068D8
+	ldr r5, _08116DD4 @ =gRngVal
 	ldr r0, [r5]
 	ldr r1, _08116DD8 @ =0x00196225
 	mov r8, r1
@@ -475315,7 +475315,7 @@ _08116DB6:
 	bx r0
 	.align 2, 0
 _08116DD0: .4byte gUnk_08357B14
-_08116DD4: .4byte gUnk_030068D8
+_08116DD4: .4byte gRngVal
 _08116DD8: .4byte 0x00196225
 _08116DDC: .4byte 0x3C6EF35F
 _08116DE0: .4byte 0x00000292
@@ -476799,7 +476799,7 @@ sub_08117964: @ 0x08117964
 	str r0, [sp]
 	cmp r3, #0
 	beq _081179C2
-	ldr r2, _081179E4 @ =gUnk_030068D8
+	ldr r2, _081179E4 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _081179E8 @ =0x00196225
 	muls r0, r1, r0
@@ -476839,7 +476839,7 @@ _081179C2:
 	mov r8, r6
 	b _08117A08
 	.align 2, 0
-_081179E4: .4byte gUnk_030068D8
+_081179E4: .4byte gRngVal
 _081179E8: .4byte 0x00196225
 _081179EC: .4byte 0x3C6EF35F
 _081179F0: .4byte gUnk_020229D4
@@ -477225,7 +477225,7 @@ _08117CCC:
 	adds r1, r7, #0
 	adds r1, #0x42
 	strh r0, [r1]
-	ldr r4, _08117D58 @ =gUnk_030068D8
+	ldr r4, _08117D58 @ =gRngVal
 	ldr r0, [r4]
 	ldr r6, _08117D5C @ =0x00196225
 	adds r2, r0, #0
@@ -477278,7 +477278,7 @@ _08117CCC:
 	movs r4, #9
 	b _08117D6A
 	.align 2, 0
-_08117D58: .4byte gUnk_030068D8
+_08117D58: .4byte gRngVal
 _08117D5C: .4byte 0x00196225
 _08117D60: .4byte 0x3C6EF35F
 _08117D64:
@@ -477604,7 +477604,7 @@ _08117FB0:
 	adds r1, r7, #0
 	adds r1, #0x42
 	strh r0, [r1]
-	ldr r3, _08118050 @ =gUnk_030068D8
+	ldr r3, _08118050 @ =gRngVal
 	ldr r0, [r3]
 	ldr r5, _08118054 @ =0x00196225
 	adds r2, r0, #0
@@ -477666,7 +477666,7 @@ _08117FB0:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08118050: .4byte gUnk_030068D8
+_08118050: .4byte gRngVal
 _08118054: .4byte 0x00196225
 _08118058: .4byte 0x3C6EF35F
 _0811805C: .4byte 0x06012000
@@ -478407,7 +478407,7 @@ sub_08118600: @ 0x08118600
 	ldr r2, _08118668 @ =sub_08118AC8
 	movs r1, #0
 	bl sub_0809F7D8
-	ldr r2, _0811866C @ =gUnk_030068D8
+	ldr r2, _0811866C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08118670 @ =0x00196225
 	muls r0, r1, r0
@@ -478450,7 +478450,7 @@ _08118658:
 	bx r0
 	.align 2, 0
 _08118668: .4byte sub_08118AC8
-_0811866C: .4byte gUnk_030068D8
+_0811866C: .4byte gRngVal
 _08118670: .4byte 0x00196225
 _08118674: .4byte 0x3C6EF35F
 
@@ -478564,7 +478564,7 @@ sub_08118734: @ 0x08118734
 	adds r1, #0x50
 	movs r0, #0
 	strh r0, [r1]
-	ldr r2, _08118774 @ =gUnk_030068D8
+	ldr r2, _08118774 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08118778 @ =0x00196225
 	muls r0, r1, r0
@@ -478585,7 +478585,7 @@ sub_08118734: @ 0x08118734
 	b _08118786
 	.align 2, 0
 _08118770: .4byte sub_08115284
-_08118774: .4byte gUnk_030068D8
+_08118774: .4byte gRngVal
 _08118778: .4byte 0x00196225
 _0811877C: .4byte 0x3C6EF35F
 _08118780: .4byte 0x000077FF
@@ -479809,7 +479809,7 @@ _081190EC: .4byte gUnk_02023530
 _081190F0: .4byte 0x0000065E
 _081190F4: .4byte 0x00000FFF
 _081190F8:
-	ldr r2, _08119154 @ =gUnk_030068D8
+	ldr r2, _08119154 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08119158 @ =0x00196225
 	muls r0, r1, r0
@@ -479860,7 +479860,7 @@ _0811914E:
 	movs r2, #0
 	b _0811911E
 	.align 2, 0
-_08119154: .4byte gUnk_030068D8
+_08119154: .4byte gRngVal
 _08119158: .4byte 0x00196225
 _0811915C: .4byte 0x3C6EF35F
 _08119160: .4byte 0x0000FFFF
@@ -500428,7 +500428,7 @@ _08122D7C:
 _08122D82:
 	adds r0, r7, #0
 	bl sub_08123814
-	ldr r5, _08122DE8 @ =gUnk_030068D8
+	ldr r5, _08122DE8 @ =gRngVal
 	ldr r0, [r5]
 	ldr r4, _08122DEC @ =0x00196225
 	adds r1, r0, #0
@@ -500471,7 +500471,7 @@ _08122DD8: .4byte gUnk_08D60FA4
 _08122DDC: .4byte gSongTable
 _08122DE0: .4byte 0x00000534
 _08122DE4: .4byte gUnk_0203AD10
-_08122DE8: .4byte gUnk_030068D8
+_08122DE8: .4byte gRngVal
 _08122DEC: .4byte 0x00196225
 _08122DF0: .4byte 0x3C6EF35F
 _08122DF4:
