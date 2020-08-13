@@ -72120,7 +72120,7 @@ _08055F18:
 	lsls r1, r1, #0x18
 	lsrs r1, r1, #0x18
 	adds r0, r5, #0
-	bl sub_08123624
+	bl BonusCreateRandom
 _08055F60:
 	movs r0, #5
 	strb r0, [r4]
@@ -174049,7 +174049,7 @@ _08087058:
 	strh r2, [r1, #0x18]
 	mov r2, ip
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 _080870A2:
 	adds r0, r5, #0
 	movs r1, #2
@@ -174171,7 +174171,7 @@ _08087148:
 	strh r2, [r1, #0x18]
 	mov r2, ip
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 _08087196:
 	adds r0, r5, #0
 	movs r1, #5
@@ -174289,7 +174289,7 @@ _08087234:
 	strh r2, [r1, #0x18]
 	mov r2, ip
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 _08087282:
 	adds r0, r5, #0
 	movs r1, #7
@@ -174412,7 +174412,7 @@ _08087328:
 	strh r2, [r1, #0x18]
 	mov r2, ip
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 _08087376:
 	adds r0, r5, #0
 	bl sub_080886A8
@@ -174534,7 +174534,7 @@ _08087420:
 	strh r3, [r1, #0x18]
 	mov r2, ip
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 _0808746C:
 	adds r0, r5, #0
 	movs r1, #1
@@ -174670,7 +174670,7 @@ _08087530:
 	strh r2, [r1, #0x18]
 	mov r2, ip
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 _0808757E:
 	adds r0, r5, #0
 	movs r1, #3
@@ -174788,7 +174788,7 @@ _0808761C:
 	strh r2, [r1, #0x18]
 	mov r2, ip
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 _0808766A:
 	adds r0, r5, #0
 	movs r1, #4
@@ -174912,7 +174912,7 @@ _08087714:
 	strh r2, [r1, #0x18]
 	mov r2, ip
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 _08087762:
 	adds r0, r5, #0
 	movs r1, #8
@@ -177497,7 +177497,7 @@ _08088A88:
 	lsls r2, r0, #0x10
 	asrs r2, r2, #0x10
 	adds r0, r5, #0
-	bl sub_081234D4
+	bl BonusCreateTomatoAt
 	str r0, [r4, #8]
 	ldr r2, _08088AC4 @ =0x0000028F
 	movs r1, #0
@@ -212959,8 +212959,8 @@ _08099B6E:
 	.align 2, 0
 _08099B7C: .4byte gUnk_0203AD3C
 
-	thumb_func_start sub_08099B80
-sub_08099B80: @ 0x08099B80
+	thumb_func_start ObjectMain
+ObjectMain: @ 0x08099B80
 	push {r4, r5, r6, r7, lr}
 	ldr r2, _08099BA0 @ =gCurTask
 	ldr r3, [r2]
@@ -213764,8 +213764,8 @@ _0809A1B6:
 _0809A1BC: .4byte 0x00000296
 _0809A1C0: .4byte 0xFFFBFFFF
 
-	thumb_func_start sub_0809A1C4
-sub_0809A1C4: @ 0x0809A1C4
+	thumb_func_start ObjectDestroy
+ObjectDestroy: @ 0x0809A1C4
 	push {r4, r5, r6, r7, lr}
 	mov r7, sb
 	mov r6, r8
@@ -219349,7 +219349,7 @@ _0809CC9C:
 	strh r2, [r1, #0x18]
 	mov r2, sl
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r7, [r0, #0x70]
 	ldrb r0, [r7]
 	cmp r0, #0
@@ -219691,7 +219691,7 @@ _0809CF48:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	mov r1, sb
 	str r1, [r0, #0x70]
 	ldr r0, [r4, #8]
@@ -223633,8 +223633,8 @@ _0809F022:
 _0809F028: .4byte gUnk_03000510
 _0809F02C: .4byte gUnk_02023530
 
-	thumb_func_start sub_0809F030
-sub_0809F030: @ 0x0809F030
+	thumb_func_start InitObject
+InitObject: @ 0x0809F030
 	push {r4, r5, r6, r7, lr}
 	mov r7, sb
 	mov r6, r8
@@ -224368,10 +224368,10 @@ sub_0809F5D8: @ 0x0809F5D8
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r7, r1, #0x18
-	ldr r0, _0809F60C @ =sub_08099B80
+	ldr r0, _0809F60C @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _0809F610 @ =sub_0809A1C4
+	ldr r1, _0809F610 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
@@ -224389,8 +224389,8 @@ sub_0809F5D8: @ 0x0809F5D8
 	adds r4, r0, r1
 	b _0809F61C
 	.align 2, 0
-_0809F60C: .4byte sub_08099B80
-_0809F610: .4byte sub_0809A1C4
+_0809F60C: .4byte ObjectMain
+_0809F610: .4byte ObjectDestroy
 _0809F614:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -224605,7 +224605,7 @@ _0809F770:
 	strh r2, [r1, #0x18]
 	mov r2, ip
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	movs r2, #0xad
 	lsls r2, r2, #2
 	adds r0, r5, #0
@@ -224902,10 +224902,10 @@ sub_0809F9C0: @ 0x0809F9C0
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _0809F9F4 @ =sub_08099B80
+	ldr r0, _0809F9F4 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _0809F9F8 @ =sub_0809A1C4
+	ldr r1, _0809F9F8 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -224923,8 +224923,8 @@ sub_0809F9C0: @ 0x0809F9C0
 	adds r0, r0, r1
 	b _0809FA04
 	.align 2, 0
-_0809F9F4: .4byte sub_08099B80
-_0809F9F8: .4byte sub_0809A1C4
+_0809F9F4: .4byte ObjectMain
+_0809F9F8: .4byte ObjectDestroy
 _0809F9FC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -224934,7 +224934,7 @@ _0809FA04:
 	adds r5, r0, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r5, #8]
 	movs r1, #0x80
 	lsls r1, r1, #7
@@ -225390,10 +225390,10 @@ sub_0809FD40: @ 0x0809FD40
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _0809FD74 @ =sub_08099B80
+	ldr r0, _0809FD74 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _0809FD78 @ =sub_0809A1C4
+	ldr r1, _0809FD78 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -225411,8 +225411,8 @@ sub_0809FD40: @ 0x0809FD40
 	adds r0, r0, r1
 	b _0809FD84
 	.align 2, 0
-_0809FD74: .4byte sub_08099B80
-_0809FD78: .4byte sub_0809A1C4
+_0809FD74: .4byte ObjectMain
+_0809FD78: .4byte ObjectDestroy
 _0809FD7C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -225422,7 +225422,7 @@ _0809FD84:
 	adds r5, r0, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r2, [r5, #8]
 	movs r0, #0x80
 	lsls r0, r0, #0x10
@@ -226807,7 +226807,7 @@ _080A07D8:
 	strh r2, [r1, #0x18]
 	mov r2, sb
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r4, [r0, #0x70]
 	b _080A0854
 	.align 2, 0
@@ -227568,10 +227568,10 @@ sub_080A0DBC: @ 0x080A0DBC
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080A0DF0 @ =sub_08099B80
+	ldr r0, _080A0DF0 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080A0DF4 @ =sub_0809A1C4
+	ldr r1, _080A0DF4 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -227589,8 +227589,8 @@ sub_080A0DBC: @ 0x080A0DBC
 	adds r0, r0, r1
 	b _080A0E00
 	.align 2, 0
-_080A0DF0: .4byte sub_08099B80
-_080A0DF4: .4byte sub_0809A1C4
+_080A0DF0: .4byte ObjectMain
+_080A0DF4: .4byte ObjectDestroy
 _080A0DF8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -227600,7 +227600,7 @@ _080A0E00:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -228110,10 +228110,10 @@ sub_080A11AC: @ 0x080A11AC
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080A11E0 @ =sub_08099B80
+	ldr r0, _080A11E0 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080A11E4 @ =sub_0809A1C4
+	ldr r1, _080A11E4 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -228131,8 +228131,8 @@ sub_080A11AC: @ 0x080A11AC
 	adds r0, r0, r1
 	b _080A11F0
 	.align 2, 0
-_080A11E0: .4byte sub_08099B80
-_080A11E4: .4byte sub_0809A1C4
+_080A11E0: .4byte ObjectMain
+_080A11E4: .4byte ObjectDestroy
 _080A11E8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -228142,7 +228142,7 @@ _080A11F0:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r2, [r4, #8]
 	movs r0, #0x80
 	lsls r0, r0, #0x12
@@ -229300,7 +229300,7 @@ _080A1AA2:
 	strh r0, [r1, #0x18]
 	mov r2, sb
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -229319,10 +229319,10 @@ sub_080A1AE8: @ 0x080A1AE8
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080A1B1C @ =sub_08099B80
+	ldr r0, _080A1B1C @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080A1B20 @ =sub_0809A1C4
+	ldr r1, _080A1B20 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -229340,8 +229340,8 @@ sub_080A1AE8: @ 0x080A1AE8
 	adds r0, r0, r1
 	b _080A1B2C
 	.align 2, 0
-_080A1B1C: .4byte sub_08099B80
-_080A1B20: .4byte sub_0809A1C4
+_080A1B1C: .4byte ObjectMain
+_080A1B20: .4byte ObjectDestroy
 _080A1B24:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -229351,7 +229351,7 @@ _080A1B2C:
 	adds r5, r0, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r5, #8]
 	movs r2, #0x80
 	lsls r2, r2, #1
@@ -229922,7 +229922,7 @@ _080A1F58:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	pop {r3, r4}
 	mov r8, r3
@@ -230287,7 +230287,7 @@ _080A2214:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	pop {r3, r4}
 	mov r8, r3
@@ -230304,10 +230304,10 @@ sub_080A2274: @ 0x080A2274
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080A22A8 @ =sub_08099B80
+	ldr r0, _080A22A8 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080A22AC @ =sub_0809A1C4
+	ldr r1, _080A22AC @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -230325,8 +230325,8 @@ sub_080A2274: @ 0x080A2274
 	adds r5, r0, r1
 	b _080A22B8
 	.align 2, 0
-_080A22A8: .4byte sub_08099B80
-_080A22AC: .4byte sub_0809A1C4
+_080A22A8: .4byte ObjectMain
+_080A22AC: .4byte ObjectDestroy
 _080A22B0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -230336,7 +230336,7 @@ _080A22B8:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r3, [r5, #0x5c]
 	movs r4, #8
 	rsbs r4, r4, #0
@@ -231352,10 +231352,10 @@ sub_080A2A10: @ 0x080A2A10
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080A2A44 @ =sub_08099B80
+	ldr r0, _080A2A44 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080A2A48 @ =sub_0809A1C4
+	ldr r1, _080A2A48 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -231373,8 +231373,8 @@ sub_080A2A10: @ 0x080A2A10
 	adds r0, r0, r1
 	b _080A2A54
 	.align 2, 0
-_080A2A44: .4byte sub_08099B80
-_080A2A48: .4byte sub_0809A1C4
+_080A2A44: .4byte ObjectMain
+_080A2A48: .4byte ObjectDestroy
 _080A2A4C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -231384,7 +231384,7 @@ _080A2A54:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	movs r1, #5
 	rsbs r1, r1, #0
 	movs r2, #3
@@ -232975,7 +232975,7 @@ _080A3600:
 	adds r0, r6, #0
 	adds r0, #0x56
 	ldrb r0, [r0]
-	bl sub_0800A868
+	bl CreateObject
 	str r6, [r0, #0x70]
 	adds r3, r0, #0
 	ldr r0, [r6, #8]
@@ -233071,10 +233071,10 @@ sub_080A3708: @ 0x080A3708
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080A373C @ =sub_08099B80
+	ldr r0, _080A373C @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080A3740 @ =sub_0809A1C4
+	ldr r1, _080A3740 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -233092,8 +233092,8 @@ sub_080A3708: @ 0x080A3708
 	adds r5, r0, r1
 	b _080A374C
 	.align 2, 0
-_080A373C: .4byte sub_08099B80
-_080A3740: .4byte sub_0809A1C4
+_080A373C: .4byte ObjectMain
+_080A3740: .4byte ObjectDestroy
 _080A3744:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -233103,7 +233103,7 @@ _080A374C:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r5, #0
 	adds r0, #0x63
 	movs r3, #0
@@ -233721,10 +233721,10 @@ sub_080A3BDC: @ 0x080A3BDC
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080A3C10 @ =sub_08099B80
+	ldr r0, _080A3C10 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080A3C14 @ =sub_0809A1C4
+	ldr r1, _080A3C14 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -233742,8 +233742,8 @@ sub_080A3BDC: @ 0x080A3BDC
 	adds r0, r0, r1
 	b _080A3C20
 	.align 2, 0
-_080A3C10: .4byte sub_08099B80
-_080A3C14: .4byte sub_0809A1C4
+_080A3C10: .4byte ObjectMain
+_080A3C14: .4byte ObjectDestroy
 _080A3C18:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -233753,7 +233753,7 @@ _080A3C20:
 	adds r5, r0, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	movs r4, #5
 	rsbs r4, r4, #0
 	movs r2, #4
@@ -235161,10 +235161,10 @@ sub_080A4654: @ 0x080A4654
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080A4688 @ =sub_08099B80
+	ldr r0, _080A4688 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080A468C @ =sub_0809A1C4
+	ldr r1, _080A468C @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -235182,8 +235182,8 @@ sub_080A4654: @ 0x080A4654
 	adds r6, r0, r1
 	b _080A4698
 	.align 2, 0
-_080A4688: .4byte sub_08099B80
-_080A468C: .4byte sub_0809A1C4
+_080A4688: .4byte ObjectMain
+_080A468C: .4byte ObjectDestroy
 _080A4690:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -235193,7 +235193,7 @@ _080A4698:
 	adds r0, r6, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r1, [r6, #8]
 	movs r0, #0x80
 	lsls r0, r0, #8
@@ -235730,10 +235730,10 @@ sub_080A4A90: @ 0x080A4A90
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080A4AC4 @ =sub_08099B80
+	ldr r0, _080A4AC4 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080A4AC8 @ =sub_0809A1C4
+	ldr r1, _080A4AC8 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -235751,8 +235751,8 @@ sub_080A4A90: @ 0x080A4A90
 	adds r0, r0, r1
 	b _080A4AD4
 	.align 2, 0
-_080A4AC4: .4byte sub_08099B80
-_080A4AC8: .4byte sub_0809A1C4
+_080A4AC4: .4byte ObjectMain
+_080A4AC8: .4byte ObjectDestroy
 _080A4ACC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -235762,7 +235762,7 @@ _080A4AD4:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #0xe
@@ -236599,10 +236599,10 @@ sub_080A50C0: @ 0x080A50C0
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080A50F4 @ =sub_08099B80
+	ldr r0, _080A50F4 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080A50F8 @ =sub_0809A1C4
+	ldr r1, _080A50F8 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -236620,8 +236620,8 @@ sub_080A50C0: @ 0x080A50C0
 	adds r0, r0, r1
 	b _080A5104
 	.align 2, 0
-_080A50F4: .4byte sub_08099B80
-_080A50F8: .4byte sub_0809A1C4
+_080A50F4: .4byte ObjectMain
+_080A50F8: .4byte ObjectDestroy
 _080A50FC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -236631,7 +236631,7 @@ _080A5104:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -241279,10 +241279,10 @@ sub_080A74D0: @ 0x080A74D0
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080A7504 @ =sub_08099B80
+	ldr r0, _080A7504 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080A7508 @ =sub_0809A1C4
+	ldr r1, _080A7508 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -241300,8 +241300,8 @@ sub_080A74D0: @ 0x080A74D0
 	adds r0, r0, r1
 	b _080A7514
 	.align 2, 0
-_080A7504: .4byte sub_08099B80
-_080A7508: .4byte sub_0809A1C4
+_080A7504: .4byte ObjectMain
+_080A7508: .4byte ObjectDestroy
 _080A750C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -241311,7 +241311,7 @@ _080A7514:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -243072,7 +243072,7 @@ sub_080A821C: @ 0x080A821C
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080A8250 @ =sub_08099B80
+	ldr r0, _080A8250 @ =ObjectMain
 	ldr r2, _080A8254 @ =0x00000FFF
 	ldr r1, _080A8258 @ =sub_080A8BC0
 	str r1, [sp]
@@ -243092,7 +243092,7 @@ sub_080A821C: @ 0x080A821C
 	adds r0, r0, r1
 	b _080A8264
 	.align 2, 0
-_080A8250: .4byte sub_08099B80
+_080A8250: .4byte ObjectMain
 _080A8254: .4byte 0x00000FFF
 _080A8258: .4byte sub_080A8BC0
 _080A825C:
@@ -243104,7 +243104,7 @@ _080A8264:
 	adds r6, r0, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r6, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -243609,7 +243609,7 @@ _080A85EC:
 	adds r0, r5, #0
 	adds r0, #0x56
 	ldrb r0, [r0]
-	bl sub_0800A868
+	bl CreateObject
 	adds r3, r0, #0
 	str r5, [r3, #0x70]
 	adds r1, r3, #0
@@ -243666,10 +243666,10 @@ sub_080A869C: @ 0x080A869C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080A86D0 @ =sub_08099B80
+	ldr r0, _080A86D0 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080A86D4 @ =sub_0809A1C4
+	ldr r1, _080A86D4 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -243687,8 +243687,8 @@ sub_080A869C: @ 0x080A869C
 	adds r5, r0, r1
 	b _080A86E0
 	.align 2, 0
-_080A86D0: .4byte sub_08099B80
-_080A86D4: .4byte sub_0809A1C4
+_080A86D0: .4byte ObjectMain
+_080A86D4: .4byte ObjectDestroy
 _080A86D8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -243698,7 +243698,7 @@ _080A86E0:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r5, #0
 	adds r0, #0x63
 	movs r3, #0
@@ -244366,7 +244366,7 @@ _080A8BE2:
 	str r1, [r0]
 _080A8C12:
 	adds r0, r4, #0
-	bl sub_0809A1C4
+	bl ObjectDestroy
 	pop {r4}
 	pop {r0}
 	bx r0
@@ -244477,7 +244477,7 @@ _080A8CA4:
 	strh r3, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	adds r1, r0, #0
 	adds r2, r1, #0
 	str r5, [r1, #0x70]
@@ -244614,7 +244614,7 @@ _080A8DA4:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	adds r1, r0, #0
 	adds r2, r1, #0
 	str r5, [r1, #0x70]
@@ -244644,10 +244644,10 @@ sub_080A8E20: @ 0x080A8E20
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080A8E54 @ =sub_08099B80
+	ldr r0, _080A8E54 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080A8E58 @ =sub_0809A1C4
+	ldr r1, _080A8E58 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -244665,8 +244665,8 @@ sub_080A8E20: @ 0x080A8E20
 	adds r5, r0, r1
 	b _080A8E64
 	.align 2, 0
-_080A8E54: .4byte sub_08099B80
-_080A8E58: .4byte sub_0809A1C4
+_080A8E54: .4byte ObjectMain
+_080A8E58: .4byte ObjectDestroy
 _080A8E5C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -244676,7 +244676,7 @@ _080A8E64:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r5, #0xc]
 	movs r1, #1
 	orrs r0, r1
@@ -245020,7 +245020,7 @@ _080A90B0:
 	strh r2, [r1, #0x18]
 	mov r7, r8
 	ldrb r0, [r7]
-	bl sub_0800A868
+	bl CreateObject
 	adds r2, r0, #0
 	adds r3, r2, #0
 	str r5, [r2, #0x70]
@@ -245068,7 +245068,7 @@ sub_080A9154: @ 0x080A9154
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080A9188 @ =sub_08099B80
+	ldr r0, _080A9188 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
 	ldr r1, _080A918C @ =sub_080AAA14
@@ -245089,7 +245089,7 @@ sub_080A9154: @ 0x080A9154
 	adds r4, r0, r1
 	b _080A9198
 	.align 2, 0
-_080A9188: .4byte sub_08099B80
+_080A9188: .4byte ObjectMain
 _080A918C: .4byte sub_080AAA14
 _080A9190:
 	ldrh r1, [r2, #6]
@@ -245100,7 +245100,7 @@ _080A9198:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r1, [r4, #8]
 	movs r0, #0x80
 	lsls r0, r0, #7
@@ -246306,10 +246306,10 @@ sub_080A9B0C: @ 0x080A9B0C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080A9B40 @ =sub_08099B80
+	ldr r0, _080A9B40 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080A9B44 @ =sub_0809A1C4
+	ldr r1, _080A9B44 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -246327,8 +246327,8 @@ sub_080A9B0C: @ 0x080A9B0C
 	adds r4, r0, r1
 	b _080A9B50
 	.align 2, 0
-_080A9B40: .4byte sub_08099B80
-_080A9B44: .4byte sub_0809A1C4
+_080A9B40: .4byte ObjectMain
+_080A9B44: .4byte ObjectDestroy
 _080A9B48:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -246338,7 +246338,7 @@ _080A9B50:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -246448,10 +246448,10 @@ sub_080A9C20: @ 0x080A9C20
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080A9C54 @ =sub_08099B80
+	ldr r0, _080A9C54 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080A9C58 @ =sub_0809A1C4
+	ldr r1, _080A9C58 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -246469,8 +246469,8 @@ sub_080A9C20: @ 0x080A9C20
 	adds r0, r0, r1
 	b _080A9C64
 	.align 2, 0
-_080A9C54: .4byte sub_08099B80
-_080A9C58: .4byte sub_0809A1C4
+_080A9C54: .4byte ObjectMain
+_080A9C58: .4byte ObjectDestroy
 _080A9C5C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -246480,7 +246480,7 @@ _080A9C64:
 	adds r5, r0, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r5, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -247478,10 +247478,10 @@ sub_080AA3F4: @ 0x080AA3F4
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080AA428 @ =sub_08099B80
+	ldr r0, _080AA428 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080AA42C @ =sub_0809A1C4
+	ldr r1, _080AA42C @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -247499,8 +247499,8 @@ sub_080AA3F4: @ 0x080AA3F4
 	adds r6, r0, r1
 	b _080AA438
 	.align 2, 0
-_080AA428: .4byte sub_08099B80
-_080AA42C: .4byte sub_0809A1C4
+_080AA428: .4byte ObjectMain
+_080AA42C: .4byte ObjectDestroy
 _080AA430:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -247510,7 +247510,7 @@ _080AA438:
 	adds r0, r6, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r6, #0x68]
 	movs r1, #8
 	rsbs r1, r1, #0
@@ -247996,7 +247996,7 @@ _080AA7A8:
 	strh r2, [r1, #0x18]
 	ldr r2, [sp, #4]
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	ldr r4, _080AA864 @ =gRngVal
 	ldr r3, [r7, #0x44]
 	mov ip, r3
@@ -248112,7 +248112,7 @@ _080AA898:
 	strh r2, [r1, #0x18]
 	ldr r2, [sp, #4]
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	ldr r0, [r7, #8]
 	movs r1, #0x80
 	lsls r1, r1, #5
@@ -248198,10 +248198,10 @@ sub_080AA98C: @ 0x080AA98C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080AA9C0 @ =sub_08099B80
+	ldr r0, _080AA9C0 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080AA9C4 @ =sub_0809A1C4
+	ldr r1, _080AA9C4 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -248219,8 +248219,8 @@ sub_080AA98C: @ 0x080AA98C
 	adds r4, r0, r1
 	b _080AA9D0
 	.align 2, 0
-_080AA9C0: .4byte sub_08099B80
-_080AA9C4: .4byte sub_0809A1C4
+_080AA9C0: .4byte ObjectMain
+_080AA9C4: .4byte ObjectDestroy
 _080AA9C8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -248230,7 +248230,7 @@ _080AA9D0:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #3
@@ -248297,7 +248297,7 @@ _080AAA36:
 	strb r0, [r1]
 _080AAA54:
 	adds r0, r2, #0
-	bl sub_0809A1C4
+	bl ObjectDestroy
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -248345,10 +248345,10 @@ sub_080AAAA0: @ 0x080AAAA0
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080AAAD4 @ =sub_08099B80
+	ldr r0, _080AAAD4 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080AAAD8 @ =sub_0809A1C4
+	ldr r1, _080AAAD8 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -248366,8 +248366,8 @@ sub_080AAAA0: @ 0x080AAAA0
 	adds r0, r0, r1
 	b _080AAAE4
 	.align 2, 0
-_080AAAD4: .4byte sub_08099B80
-_080AAAD8: .4byte sub_0809A1C4
+_080AAAD4: .4byte ObjectMain
+_080AAAD8: .4byte ObjectDestroy
 _080AAADC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -248377,7 +248377,7 @@ _080AAAE4:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -250116,10 +250116,10 @@ sub_080AB804: @ 0x080AB804
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080AB838 @ =sub_08099B80
+	ldr r0, _080AB838 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080AB83C @ =sub_0809A1C4
+	ldr r1, _080AB83C @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -250137,8 +250137,8 @@ sub_080AB804: @ 0x080AB804
 	adds r0, r0, r1
 	b _080AB848
 	.align 2, 0
-_080AB838: .4byte sub_08099B80
-_080AB83C: .4byte sub_0809A1C4
+_080AB838: .4byte ObjectMain
+_080AB83C: .4byte ObjectDestroy
 _080AB840:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -250148,7 +250148,7 @@ _080AB848:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -252597,10 +252597,10 @@ sub_080ACAD0: @ 0x080ACAD0
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080ACB04 @ =sub_08099B80
+	ldr r0, _080ACB04 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080ACB08 @ =sub_0809A1C4
+	ldr r1, _080ACB08 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -252618,8 +252618,8 @@ sub_080ACAD0: @ 0x080ACAD0
 	adds r4, r0, r1
 	b _080ACB14
 	.align 2, 0
-_080ACB04: .4byte sub_08099B80
-_080ACB08: .4byte sub_0809A1C4
+_080ACB04: .4byte ObjectMain
+_080ACB08: .4byte ObjectDestroy
 _080ACB0C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -252629,7 +252629,7 @@ _080ACB14:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	movs r2, #5
 	rsbs r2, r2, #0
 	movs r0, #6
@@ -252860,10 +252860,10 @@ sub_080ACCD0: @ 0x080ACCD0
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080ACD04 @ =sub_08099B80
+	ldr r0, _080ACD04 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080ACD08 @ =sub_0809A1C4
+	ldr r1, _080ACD08 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -252881,8 +252881,8 @@ sub_080ACCD0: @ 0x080ACCD0
 	adds r0, r0, r1
 	b _080ACD14
 	.align 2, 0
-_080ACD04: .4byte sub_08099B80
-_080ACD08: .4byte sub_0809A1C4
+_080ACD04: .4byte ObjectMain
+_080ACD08: .4byte ObjectDestroy
 _080ACD0C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -252892,7 +252892,7 @@ _080ACD14:
 	adds r5, r0, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r5, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -254189,10 +254189,10 @@ sub_080AD67C: @ 0x080AD67C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080AD6B0 @ =sub_08099B80
+	ldr r0, _080AD6B0 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080AD6B4 @ =sub_0809A1C4
+	ldr r1, _080AD6B4 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -254210,8 +254210,8 @@ sub_080AD67C: @ 0x080AD67C
 	adds r0, r0, r1
 	b _080AD6C0
 	.align 2, 0
-_080AD6B0: .4byte sub_08099B80
-_080AD6B4: .4byte sub_0809A1C4
+_080AD6B0: .4byte ObjectMain
+_080AD6B4: .4byte ObjectDestroy
 _080AD6B8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -254221,7 +254221,7 @@ _080AD6C0:
 	adds r5, r0, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r5, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -257399,10 +257399,10 @@ sub_080AEDDC: @ 0x080AEDDC
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080AEE10 @ =sub_08099B80
+	ldr r0, _080AEE10 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080AEE14 @ =sub_0809A1C4
+	ldr r1, _080AEE14 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -257420,8 +257420,8 @@ sub_080AEDDC: @ 0x080AEDDC
 	adds r0, r0, r1
 	b _080AEE20
 	.align 2, 0
-_080AEE10: .4byte sub_08099B80
-_080AEE14: .4byte sub_0809A1C4
+_080AEE10: .4byte ObjectMain
+_080AEE14: .4byte ObjectDestroy
 _080AEE18:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -257431,7 +257431,7 @@ _080AEE20:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -257621,7 +257621,7 @@ _080AEF4C:
 	adds r0, r5, #0
 	adds r0, #0x56
 	ldrb r0, [r0]
-	bl sub_0800A868
+	bl CreateObject
 	adds r1, r0, #0
 	str r5, [r1, #0x70]
 	ldr r0, [r5, #8]
@@ -257643,10 +257643,10 @@ sub_080AEFBC: @ 0x080AEFBC
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080AEFF0 @ =sub_08099B80
+	ldr r0, _080AEFF0 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080AEFF4 @ =sub_0809A1C4
+	ldr r1, _080AEFF4 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -257664,8 +257664,8 @@ sub_080AEFBC: @ 0x080AEFBC
 	adds r6, r0, r1
 	b _080AF000
 	.align 2, 0
-_080AEFF0: .4byte sub_08099B80
-_080AEFF4: .4byte sub_0809A1C4
+_080AEFF0: .4byte ObjectMain
+_080AEFF4: .4byte ObjectDestroy
 _080AEFF8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -257675,7 +257675,7 @@ _080AF000:
 	adds r0, r6, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r6, #0
 	adds r0, #0x63
 	movs r5, #0
@@ -258503,10 +258503,10 @@ sub_080AF680: @ 0x080AF680
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080AF6B4 @ =sub_08099B80
+	ldr r0, _080AF6B4 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080AF6B8 @ =sub_0809A1C4
+	ldr r1, _080AF6B8 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -258524,8 +258524,8 @@ sub_080AF680: @ 0x080AF680
 	adds r0, r0, r1
 	b _080AF6C4
 	.align 2, 0
-_080AF6B4: .4byte sub_08099B80
-_080AF6B8: .4byte sub_0809A1C4
+_080AF6B4: .4byte ObjectMain
+_080AF6B8: .4byte ObjectDestroy
 _080AF6BC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -258535,7 +258535,7 @@ _080AF6C4:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -259988,10 +259988,10 @@ sub_080B0158: @ 0x080B0158
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080B018C @ =sub_08099B80
+	ldr r0, _080B018C @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080B0190 @ =sub_0809A1C4
+	ldr r1, _080B0190 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -260009,8 +260009,8 @@ sub_080B0158: @ 0x080B0158
 	adds r0, r0, r1
 	b _080B019C
 	.align 2, 0
-_080B018C: .4byte sub_08099B80
-_080B0190: .4byte sub_0809A1C4
+_080B018C: .4byte ObjectMain
+_080B0190: .4byte ObjectDestroy
 _080B0194:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -260020,7 +260020,7 @@ _080B019C:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #0xc]
 	movs r3, #1
 	orrs r0, r3
@@ -261861,9 +261861,9 @@ sub_080B0F90: @ 0x080B0F90
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080B0FC4 @ =sub_08099B80
+	ldr r0, _080B0FC4 @ =ObjectMain
 	ldr r2, _080B0FC8 @ =0x00003064
-	ldr r1, _080B0FCC @ =sub_0809A1C4
+	ldr r1, _080B0FCC @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -261881,9 +261881,9 @@ sub_080B0F90: @ 0x080B0F90
 	adds r0, r0, r1
 	b _080B0FD8
 	.align 2, 0
-_080B0FC4: .4byte sub_08099B80
+_080B0FC4: .4byte ObjectMain
 _080B0FC8: .4byte 0x00003064
-_080B0FCC: .4byte sub_0809A1C4
+_080B0FCC: .4byte ObjectDestroy
 _080B0FD0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -261893,7 +261893,7 @@ _080B0FD8:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #0x12
@@ -262246,10 +262246,10 @@ sub_080B126C: @ 0x080B126C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080B12A0 @ =sub_08099B80
+	ldr r0, _080B12A0 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080B12A4 @ =sub_0809A1C4
+	ldr r1, _080B12A4 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -262267,8 +262267,8 @@ sub_080B126C: @ 0x080B126C
 	adds r0, r0, r1
 	b _080B12B0
 	.align 2, 0
-_080B12A0: .4byte sub_08099B80
-_080B12A4: .4byte sub_0809A1C4
+_080B12A0: .4byte ObjectMain
+_080B12A4: .4byte ObjectDestroy
 _080B12A8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -262278,7 +262278,7 @@ _080B12B0:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -262853,10 +262853,10 @@ sub_080B16EC: @ 0x080B16EC
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080B1720 @ =sub_08099B80
+	ldr r0, _080B1720 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080B1724 @ =sub_0809A1C4
+	ldr r1, _080B1724 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -262874,8 +262874,8 @@ sub_080B16EC: @ 0x080B16EC
 	adds r4, r0, r1
 	b _080B1730
 	.align 2, 0
-_080B1720: .4byte sub_08099B80
-_080B1724: .4byte sub_0809A1C4
+_080B1720: .4byte ObjectMain
+_080B1724: .4byte ObjectDestroy
 _080B1728:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -262885,7 +262885,7 @@ _080B1730:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	ldr r1, _080B17B4 @ =gUnk_02000140
 	orrs r0, r1
@@ -263814,7 +263814,7 @@ _080B1E30:
 	adds r0, r5, #0
 	adds r0, #0x56
 	ldrb r0, [r0]
-	bl sub_0800A868
+	bl CreateObject
 	adds r2, r0, #0
 	str r5, [r2, #0x70]
 	ldr r0, [r5, #8]
@@ -263871,10 +263871,10 @@ sub_080B1EE4: @ 0x080B1EE4
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080B1F18 @ =sub_08099B80
+	ldr r0, _080B1F18 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080B1F1C @ =sub_0809A1C4
+	ldr r1, _080B1F1C @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -263892,8 +263892,8 @@ sub_080B1EE4: @ 0x080B1EE4
 	adds r5, r0, r1
 	b _080B1F28
 	.align 2, 0
-_080B1F18: .4byte sub_08099B80
-_080B1F1C: .4byte sub_0809A1C4
+_080B1F18: .4byte ObjectMain
+_080B1F1C: .4byte ObjectDestroy
 _080B1F20:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -263903,7 +263903,7 @@ _080B1F28:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r5, #0
 	adds r0, #0x63
 	movs r3, #0
@@ -264325,10 +264325,10 @@ sub_080B224C: @ 0x080B224C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080B2280 @ =sub_08099B80
+	ldr r0, _080B2280 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080B2284 @ =sub_0809A1C4
+	ldr r1, _080B2284 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -264346,8 +264346,8 @@ sub_080B224C: @ 0x080B224C
 	adds r0, r0, r1
 	b _080B2290
 	.align 2, 0
-_080B2280: .4byte sub_08099B80
-_080B2284: .4byte sub_0809A1C4
+_080B2280: .4byte ObjectMain
+_080B2284: .4byte ObjectDestroy
 _080B2288:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -264357,7 +264357,7 @@ _080B2290:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	movs r1, #0xa0
 	lsls r1, r1, #1
@@ -265818,10 +265818,10 @@ sub_080B2DA4: @ 0x080B2DA4
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080B2DD8 @ =sub_08099B80
+	ldr r0, _080B2DD8 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080B2DDC @ =sub_0809A1C4
+	ldr r1, _080B2DDC @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -265839,8 +265839,8 @@ sub_080B2DA4: @ 0x080B2DA4
 	adds r4, r0, r1
 	b _080B2DE8
 	.align 2, 0
-_080B2DD8: .4byte sub_08099B80
-_080B2DDC: .4byte sub_0809A1C4
+_080B2DD8: .4byte ObjectMain
+_080B2DDC: .4byte ObjectDestroy
 _080B2DE0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -265850,7 +265850,7 @@ _080B2DE8:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #0x44]
 	ldr r1, _080B2E64 @ =0xFFFFFF00
 	adds r0, r0, r1
@@ -267639,10 +267639,10 @@ sub_080B3B78: @ 0x080B3B78
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080B3BAC @ =sub_08099B80
+	ldr r0, _080B3BAC @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080B3BB0 @ =sub_0809A1C4
+	ldr r1, _080B3BB0 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -267660,8 +267660,8 @@ sub_080B3B78: @ 0x080B3B78
 	adds r0, r0, r1
 	b _080B3BBC
 	.align 2, 0
-_080B3BAC: .4byte sub_08099B80
-_080B3BB0: .4byte sub_0809A1C4
+_080B3BAC: .4byte ObjectMain
+_080B3BB0: .4byte ObjectDestroy
 _080B3BB4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -267671,7 +267671,7 @@ _080B3BBC:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -268206,10 +268206,10 @@ sub_080B3FAC: @ 0x080B3FAC
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080B3FE0 @ =sub_08099B80
+	ldr r0, _080B3FE0 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080B3FE4 @ =sub_0809A1C4
+	ldr r1, _080B3FE4 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -268227,8 +268227,8 @@ sub_080B3FAC: @ 0x080B3FAC
 	adds r0, r0, r1
 	b _080B3FF0
 	.align 2, 0
-_080B3FE0: .4byte sub_08099B80
-_080B3FE4: .4byte sub_0809A1C4
+_080B3FE0: .4byte ObjectMain
+_080B3FE4: .4byte ObjectDestroy
 _080B3FE8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -268238,7 +268238,7 @@ _080B3FF0:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -271833,10 +271833,10 @@ sub_080B5B18: @ 0x080B5B18
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080B5B4C @ =sub_08099B80
+	ldr r0, _080B5B4C @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080B5B50 @ =sub_0809A1C4
+	ldr r1, _080B5B50 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -271854,8 +271854,8 @@ sub_080B5B18: @ 0x080B5B18
 	adds r0, r0, r1
 	b _080B5B5C
 	.align 2, 0
-_080B5B4C: .4byte sub_08099B80
-_080B5B50: .4byte sub_0809A1C4
+_080B5B4C: .4byte ObjectMain
+_080B5B50: .4byte ObjectDestroy
 _080B5B54:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -271865,7 +271865,7 @@ _080B5B5C:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -272351,10 +272351,10 @@ sub_080B5F18: @ 0x080B5F18
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080B5F4C @ =sub_08099B80
+	ldr r0, _080B5F4C @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080B5F50 @ =sub_0809A1C4
+	ldr r1, _080B5F50 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -272372,8 +272372,8 @@ sub_080B5F18: @ 0x080B5F18
 	adds r0, r0, r1
 	b _080B5F5C
 	.align 2, 0
-_080B5F4C: .4byte sub_08099B80
-_080B5F50: .4byte sub_0809A1C4
+_080B5F4C: .4byte ObjectMain
+_080B5F50: .4byte ObjectDestroy
 _080B5F54:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -272383,7 +272383,7 @@ _080B5F5C:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r1, [r4, #8]
 	ldr r0, _080B6088 @ =gUnk_02000140
 	orrs r1, r0
@@ -273142,7 +273142,7 @@ _080B64E4:
 	strh r2, [r1, #0x18]
 	mov r2, ip
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	b _080B65C8
 _080B653A:
 	movs r4, #0
@@ -273215,7 +273215,7 @@ _080B6578:
 	strh r2, [r1, #0x18]
 	mov r2, ip
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 _080B65C8:
 	str r5, [r0, #0x70]
 	pop {r3, r4, r5}
@@ -273712,10 +273712,10 @@ sub_080B6968: @ 0x080B6968
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080B699C @ =sub_08099B80
+	ldr r0, _080B699C @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080B69A0 @ =sub_0809A1C4
+	ldr r1, _080B69A0 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -273733,8 +273733,8 @@ sub_080B6968: @ 0x080B6968
 	adds r0, r0, r1
 	b _080B69AC
 	.align 2, 0
-_080B699C: .4byte sub_08099B80
-_080B69A0: .4byte sub_0809A1C4
+_080B699C: .4byte ObjectMain
+_080B69A0: .4byte ObjectDestroy
 _080B69A4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -273744,7 +273744,7 @@ _080B69AC:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	movs r1, #5
 	rsbs r1, r1, #0
 	movs r2, #3
@@ -275239,10 +275239,10 @@ sub_080B74DC: @ 0x080B74DC
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080B7510 @ =sub_08099B80
+	ldr r0, _080B7510 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080B7514 @ =sub_0809A1C4
+	ldr r1, _080B7514 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
@@ -275260,8 +275260,8 @@ sub_080B74DC: @ 0x080B74DC
 	adds r0, r0, r1
 	b _080B7520
 	.align 2, 0
-_080B7510: .4byte sub_08099B80
-_080B7514: .4byte sub_0809A1C4
+_080B7510: .4byte ObjectMain
+_080B7514: .4byte ObjectDestroy
 _080B7518:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -275271,7 +275271,7 @@ _080B7520:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #0x40]
 	movs r1, #0x80
 	lsls r1, r1, #1
@@ -282496,10 +282496,10 @@ sub_080BAB78: @ 0x080BAB78
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080BABAC @ =sub_08099B80
+	ldr r0, _080BABAC @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080BABB0 @ =sub_0809A1C4
+	ldr r1, _080BABB0 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -282517,8 +282517,8 @@ sub_080BAB78: @ 0x080BAB78
 	adds r0, r0, r1
 	b _080BABBC
 	.align 2, 0
-_080BABAC: .4byte sub_08099B80
-_080BABB0: .4byte sub_0809A1C4
+_080BABAC: .4byte ObjectMain
+_080BABB0: .4byte ObjectDestroy
 _080BABB4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -282528,7 +282528,7 @@ _080BABBC:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -284803,10 +284803,10 @@ sub_080BBD38: @ 0x080BBD38
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080BBD6C @ =sub_08099B80
+	ldr r0, _080BBD6C @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080BBD70 @ =sub_0809A1C4
+	ldr r1, _080BBD70 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -284824,8 +284824,8 @@ sub_080BBD38: @ 0x080BBD38
 	adds r0, r0, r1
 	b _080BBD7C
 	.align 2, 0
-_080BBD6C: .4byte sub_08099B80
-_080BBD70: .4byte sub_0809A1C4
+_080BBD6C: .4byte ObjectMain
+_080BBD70: .4byte ObjectDestroy
 _080BBD74:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -284835,7 +284835,7 @@ _080BBD7C:
 	adds r5, r0, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r5, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -285806,10 +285806,10 @@ sub_080BC4C4: @ 0x080BC4C4
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080BC4F8 @ =sub_08099B80
+	ldr r0, _080BC4F8 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080BC4FC @ =sub_0809A1C4
+	ldr r1, _080BC4FC @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -285827,8 +285827,8 @@ sub_080BC4C4: @ 0x080BC4C4
 	adds r0, r0, r1
 	b _080BC508
 	.align 2, 0
-_080BC4F8: .4byte sub_08099B80
-_080BC4FC: .4byte sub_0809A1C4
+_080BC4F8: .4byte ObjectMain
+_080BC4FC: .4byte ObjectDestroy
 _080BC500:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -285838,7 +285838,7 @@ _080BC508:
 	adds r5, r0, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r5, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -286752,10 +286752,10 @@ sub_080BCBCC: @ 0x080BCBCC
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080BCC00 @ =sub_08099B80
+	ldr r0, _080BCC00 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080BCC04 @ =sub_0809A1C4
+	ldr r1, _080BCC04 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -286773,8 +286773,8 @@ sub_080BCBCC: @ 0x080BCBCC
 	adds r0, r0, r1
 	b _080BCC10
 	.align 2, 0
-_080BCC00: .4byte sub_08099B80
-_080BCC04: .4byte sub_0809A1C4
+_080BCC00: .4byte ObjectMain
+_080BCC04: .4byte ObjectDestroy
 _080BCC08:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -286784,7 +286784,7 @@ _080BCC10:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -288022,10 +288022,10 @@ sub_080BD53C: @ 0x080BD53C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080BD570 @ =sub_08099B80
+	ldr r0, _080BD570 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080BD574 @ =sub_0809A1C4
+	ldr r1, _080BD574 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -288043,8 +288043,8 @@ sub_080BD53C: @ 0x080BD53C
 	adds r0, r0, r1
 	b _080BD580
 	.align 2, 0
-_080BD570: .4byte sub_08099B80
-_080BD574: .4byte sub_0809A1C4
+_080BD570: .4byte ObjectMain
+_080BD574: .4byte ObjectDestroy
 _080BD578:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -288054,7 +288054,7 @@ _080BD580:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -289767,10 +289767,10 @@ sub_080BE2F8: @ 0x080BE2F8
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080BE32C @ =sub_08099B80
+	ldr r0, _080BE32C @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080BE330 @ =sub_0809A1C4
+	ldr r1, _080BE330 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -289788,8 +289788,8 @@ sub_080BE2F8: @ 0x080BE2F8
 	adds r0, r0, r1
 	b _080BE33C
 	.align 2, 0
-_080BE32C: .4byte sub_08099B80
-_080BE330: .4byte sub_0809A1C4
+_080BE32C: .4byte ObjectMain
+_080BE330: .4byte ObjectDestroy
 _080BE334:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -289799,7 +289799,7 @@ _080BE33C:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -290718,10 +290718,10 @@ sub_080BEA08: @ 0x080BEA08
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080BEA3C @ =sub_08099B80
+	ldr r0, _080BEA3C @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080BEA40 @ =sub_0809A1C4
+	ldr r1, _080BEA40 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -290739,8 +290739,8 @@ sub_080BEA08: @ 0x080BEA08
 	adds r6, r0, r1
 	b _080BEA4C
 	.align 2, 0
-_080BEA3C: .4byte sub_08099B80
-_080BEA40: .4byte sub_0809A1C4
+_080BEA3C: .4byte ObjectMain
+_080BEA40: .4byte ObjectDestroy
 _080BEA44:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -290750,7 +290750,7 @@ _080BEA4C:
 	adds r0, r6, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r6, #8]
 	movs r1, #0x80
 	lsls r1, r1, #0x10
@@ -293323,10 +293323,10 @@ sub_080BFDA4: @ 0x080BFDA4
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080BFDD8 @ =sub_08099B80
+	ldr r0, _080BFDD8 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080BFDDC @ =sub_0809A1C4
+	ldr r1, _080BFDDC @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -293344,8 +293344,8 @@ sub_080BFDA4: @ 0x080BFDA4
 	adds r0, r0, r1
 	b _080BFDE8
 	.align 2, 0
-_080BFDD8: .4byte sub_08099B80
-_080BFDDC: .4byte sub_0809A1C4
+_080BFDD8: .4byte ObjectMain
+_080BFDDC: .4byte ObjectDestroy
 _080BFDE0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -293355,7 +293355,7 @@ _080BFDE8:
 	adds r6, r0, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r6, #0x5c]
 	movs r1, #8
 	rsbs r1, r1, #0
@@ -294387,10 +294387,10 @@ sub_080C05A8: @ 0x080C05A8
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080C05DC @ =sub_08099B80
+	ldr r0, _080C05DC @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080C05E0 @ =sub_0809A1C4
+	ldr r1, _080C05E0 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -294408,8 +294408,8 @@ sub_080C05A8: @ 0x080C05A8
 	adds r4, r0, r1
 	b _080C05EC
 	.align 2, 0
-_080C05DC: .4byte sub_08099B80
-_080C05E0: .4byte sub_0809A1C4
+_080C05DC: .4byte ObjectMain
+_080C05E0: .4byte ObjectDestroy
 _080C05E4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -294419,7 +294419,7 @@ _080C05EC:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	movs r1, #5
 	rsbs r1, r1, #0
 	movs r2, #3
@@ -295041,10 +295041,10 @@ sub_080C0A9C: @ 0x080C0A9C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080C0AD0 @ =sub_08099B80
+	ldr r0, _080C0AD0 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080C0AD4 @ =sub_0809A1C4
+	ldr r1, _080C0AD4 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -295062,8 +295062,8 @@ sub_080C0A9C: @ 0x080C0A9C
 	adds r4, r0, r1
 	b _080C0AE0
 	.align 2, 0
-_080C0AD0: .4byte sub_08099B80
-_080C0AD4: .4byte sub_0809A1C4
+_080C0AD0: .4byte ObjectMain
+_080C0AD4: .4byte ObjectDestroy
 _080C0AD8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -295073,7 +295073,7 @@ _080C0AE0:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	movs r1, #0xa0
 	lsls r1, r1, #1
@@ -295266,7 +295266,7 @@ _080C0C18:
 	adds r0, r5, #0
 	adds r0, #0x56
 	ldrb r0, [r0]
-	bl sub_0800A868
+	bl CreateObject
 	pop {r4, r5, r6, r7}
 	pop {r0}
 	bx r0
@@ -295438,10 +295438,10 @@ sub_080C0D98: @ 0x080C0D98
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080C0DCC @ =sub_08099B80
+	ldr r0, _080C0DCC @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080C0DD0 @ =sub_0809A1C4
+	ldr r1, _080C0DD0 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -295459,8 +295459,8 @@ sub_080C0D98: @ 0x080C0D98
 	adds r0, r0, r1
 	b _080C0DDC
 	.align 2, 0
-_080C0DCC: .4byte sub_08099B80
-_080C0DD0: .4byte sub_0809A1C4
+_080C0DCC: .4byte ObjectMain
+_080C0DD0: .4byte ObjectDestroy
 _080C0DD4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -295470,7 +295470,7 @@ _080C0DDC:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #0xc]
 	movs r2, #1
 	orrs r0, r2
@@ -297476,7 +297476,7 @@ _080C1CD8:
 	adds r0, r5, #0
 	adds r0, #0x56
 	ldrb r0, [r0]
-	bl sub_0800A868
+	bl CreateObject
 	adds r1, r0, #0
 	str r5, [r1, #0x70]
 	ldr r0, [r5, #8]
@@ -297504,10 +297504,10 @@ sub_080C1D54: @ 0x080C1D54
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080C1D88 @ =sub_08099B80
+	ldr r0, _080C1D88 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080C1D8C @ =sub_0809A1C4
+	ldr r1, _080C1D8C @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -297525,8 +297525,8 @@ sub_080C1D54: @ 0x080C1D54
 	adds r5, r0, r1
 	b _080C1D98
 	.align 2, 0
-_080C1D88: .4byte sub_08099B80
-_080C1D8C: .4byte sub_0809A1C4
+_080C1D88: .4byte ObjectMain
+_080C1D8C: .4byte ObjectDestroy
 _080C1D90:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -297536,7 +297536,7 @@ _080C1D98:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r5, #0
 	adds r0, #0x63
 	movs r2, #0
@@ -298139,10 +298139,10 @@ sub_080C2200: @ 0x080C2200
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080C2234 @ =sub_08099B80
+	ldr r0, _080C2234 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080C2238 @ =sub_0809A1C4
+	ldr r1, _080C2238 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -298160,8 +298160,8 @@ sub_080C2200: @ 0x080C2200
 	adds r0, r0, r1
 	b _080C2244
 	.align 2, 0
-_080C2234: .4byte sub_08099B80
-_080C2238: .4byte sub_0809A1C4
+_080C2234: .4byte ObjectMain
+_080C2238: .4byte ObjectDestroy
 _080C223C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -298171,7 +298171,7 @@ _080C2244:
 	adds r5, r0, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r5, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -299231,7 +299231,7 @@ _080C2A10:
 	adds r0, r5, #0
 	adds r0, #0x56
 	ldrb r0, [r0]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	pop {r3}
 	mov r8, r3
@@ -299247,9 +299247,9 @@ sub_080C2A6C: @ 0x080C2A6C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080C2AA0 @ =sub_08099B80
+	ldr r0, _080C2AA0 @ =ObjectMain
 	ldr r2, _080C2AA4 @ =0x00001001
-	ldr r1, _080C2AA8 @ =sub_0809A1C4
+	ldr r1, _080C2AA8 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -299267,9 +299267,9 @@ sub_080C2A6C: @ 0x080C2A6C
 	adds r4, r0, r1
 	b _080C2AB4
 	.align 2, 0
-_080C2AA0: .4byte sub_08099B80
+_080C2AA0: .4byte ObjectMain
 _080C2AA4: .4byte 0x00001001
-_080C2AA8: .4byte sub_0809A1C4
+_080C2AA8: .4byte ObjectDestroy
 _080C2AAC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -299279,7 +299279,7 @@ _080C2AB4:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	movs r1, #0xd0
 	lsls r1, r1, #2
@@ -300097,10 +300097,10 @@ sub_080C30C0: @ 0x080C30C0
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080C30F4 @ =sub_08099B80
+	ldr r0, _080C30F4 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080C30F8 @ =sub_0809A1C4
+	ldr r1, _080C30F8 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -300118,8 +300118,8 @@ sub_080C30C0: @ 0x080C30C0
 	adds r0, r0, r1
 	b _080C3104
 	.align 2, 0
-_080C30F4: .4byte sub_08099B80
-_080C30F8: .4byte sub_0809A1C4
+_080C30F4: .4byte ObjectMain
+_080C30F8: .4byte ObjectDestroy
 _080C30FC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -300129,7 +300129,7 @@ _080C3104:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -302144,10 +302144,10 @@ sub_080C40AC: @ 0x080C40AC
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080C40E0 @ =sub_08099B80
+	ldr r0, _080C40E0 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080C40E4 @ =sub_0809A1C4
+	ldr r1, _080C40E4 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -302165,8 +302165,8 @@ sub_080C40AC: @ 0x080C40AC
 	adds r0, r0, r1
 	b _080C40F0
 	.align 2, 0
-_080C40E0: .4byte sub_08099B80
-_080C40E4: .4byte sub_0809A1C4
+_080C40E0: .4byte ObjectMain
+_080C40E4: .4byte ObjectDestroy
 _080C40E8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -302176,7 +302176,7 @@ _080C40F0:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #0x44]
 	ldr r1, _080C4120 @ =0xFFFFFF00
 	adds r0, r0, r1
@@ -302937,10 +302937,10 @@ sub_080C46B4: @ 0x080C46B4
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080C46E8 @ =sub_08099B80
+	ldr r0, _080C46E8 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080C46EC @ =sub_0809A1C4
+	ldr r1, _080C46EC @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -302958,8 +302958,8 @@ sub_080C46B4: @ 0x080C46B4
 	adds r0, r0, r1
 	b _080C46F8
 	.align 2, 0
-_080C46E8: .4byte sub_08099B80
-_080C46EC: .4byte sub_0809A1C4
+_080C46E8: .4byte ObjectMain
+_080C46EC: .4byte ObjectDestroy
 _080C46F0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -302969,7 +302969,7 @@ _080C46F8:
 	adds r5, r0, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r5, #0xc]
 	movs r1, #0x80
 	lsls r1, r1, #1
@@ -303339,10 +303339,10 @@ sub_080C49B8: @ 0x080C49B8
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080C49EC @ =sub_08099B80
+	ldr r0, _080C49EC @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080C49F0 @ =sub_0809A1C4
+	ldr r1, _080C49F0 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -303360,8 +303360,8 @@ sub_080C49B8: @ 0x080C49B8
 	adds r0, r0, r1
 	b _080C49FC
 	.align 2, 0
-_080C49EC: .4byte sub_08099B80
-_080C49F0: .4byte sub_0809A1C4
+_080C49EC: .4byte ObjectMain
+_080C49F0: .4byte ObjectDestroy
 _080C49F4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -303371,7 +303371,7 @@ _080C49FC:
 	adds r5, r0, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r5, #0xc]
 	movs r2, #1
 	orrs r0, r2
@@ -304673,19 +304673,19 @@ sub_080C53F0: @ 0x080C53F0
 	ands r0, r1
 	cmp r0, #0
 	beq _080C5418
-	ldr r0, _080C5410 @ =sub_08099B80
+	ldr r0, _080C5410 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
 	ldr r1, _080C5414 @ =sub_080C6734
 	b _080C5420
 	.align 2, 0
-_080C5410: .4byte sub_08099B80
+_080C5410: .4byte ObjectMain
 _080C5414: .4byte sub_080C6734
 _080C5418:
-	ldr r0, _080C5444 @ =sub_08099B80
+	ldr r0, _080C5444 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080C5448 @ =sub_0809A1C4
+	ldr r1, _080C5448 @ =ObjectDestroy
 _080C5420:
 	str r1, [sp]
 	movs r1, #0xb4
@@ -304704,8 +304704,8 @@ _080C5420:
 	adds r0, r0, r1
 	b _080C5454
 	.align 2, 0
-_080C5444: .4byte sub_08099B80
-_080C5448: .4byte sub_0809A1C4
+_080C5444: .4byte ObjectMain
+_080C5448: .4byte ObjectDestroy
 _080C544C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -304715,7 +304715,7 @@ _080C5454:
 	adds r4, r0, #0
 	adds r1, r5, #0
 	adds r2, r6, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #0xe
@@ -307248,7 +307248,7 @@ _080C6756:
 	str r0, [r1]
 _080C6764:
 	adds r0, r2, #0
-	bl sub_0809A1C4
+	bl ObjectDestroy
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -307297,10 +307297,10 @@ sub_080C67B4: @ 0x080C67B4
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080C67E8 @ =sub_08099B80
+	ldr r0, _080C67E8 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080C67EC @ =sub_0809A1C4
+	ldr r1, _080C67EC @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -307318,8 +307318,8 @@ sub_080C67B4: @ 0x080C67B4
 	adds r0, r0, r1
 	b _080C67F8
 	.align 2, 0
-_080C67E8: .4byte sub_08099B80
-_080C67EC: .4byte sub_0809A1C4
+_080C67E8: .4byte ObjectMain
+_080C67EC: .4byte ObjectDestroy
 _080C67F0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -307329,7 +307329,7 @@ _080C67F8:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -308673,10 +308673,10 @@ sub_080C71DC: @ 0x080C71DC
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080C7210 @ =sub_08099B80
+	ldr r0, _080C7210 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080C7214 @ =sub_0809A1C4
+	ldr r1, _080C7214 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -308694,8 +308694,8 @@ sub_080C71DC: @ 0x080C71DC
 	adds r0, r0, r1
 	b _080C7220
 	.align 2, 0
-_080C7210: .4byte sub_08099B80
-_080C7214: .4byte sub_0809A1C4
+_080C7210: .4byte ObjectMain
+_080C7214: .4byte ObjectDestroy
 _080C7218:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -308705,7 +308705,7 @@ _080C7220:
 	adds r6, r0, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r6, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -312201,7 +312201,7 @@ _080C8C9C:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -312219,10 +312219,10 @@ sub_080C8D00: @ 0x080C8D00
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080C8D34 @ =sub_08099B80
+	ldr r0, _080C8D34 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080C8D38 @ =sub_0809A1C4
+	ldr r1, _080C8D38 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -312240,8 +312240,8 @@ sub_080C8D00: @ 0x080C8D00
 	adds r4, r0, r1
 	b _080C8D44
 	.align 2, 0
-_080C8D34: .4byte sub_08099B80
-_080C8D38: .4byte sub_0809A1C4
+_080C8D34: .4byte ObjectMain
+_080C8D38: .4byte ObjectDestroy
 _080C8D3C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -312251,7 +312251,7 @@ _080C8D44:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #9
@@ -313004,10 +313004,10 @@ sub_080C92B8: @ 0x080C92B8
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080C92EC @ =sub_08099B80
+	ldr r0, _080C92EC @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080C92F0 @ =sub_0809A1C4
+	ldr r1, _080C92F0 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -313025,8 +313025,8 @@ sub_080C92B8: @ 0x080C92B8
 	adds r4, r0, r1
 	b _080C92FC
 	.align 2, 0
-_080C92EC: .4byte sub_08099B80
-_080C92F0: .4byte sub_0809A1C4
+_080C92EC: .4byte ObjectMain
+_080C92F0: .4byte ObjectDestroy
 _080C92F4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -313036,7 +313036,7 @@ _080C92FC:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #0xc]
 	movs r1, #1
 	orrs r0, r1
@@ -316389,10 +316389,10 @@ sub_080CACB4: @ 0x080CACB4
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080CACE8 @ =sub_08099B80
+	ldr r0, _080CACE8 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080CACEC @ =sub_0809A1C4
+	ldr r1, _080CACEC @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -316410,8 +316410,8 @@ sub_080CACB4: @ 0x080CACB4
 	adds r4, r0, r1
 	b _080CACF8
 	.align 2, 0
-_080CACE8: .4byte sub_08099B80
-_080CACEC: .4byte sub_0809A1C4
+_080CACE8: .4byte ObjectMain
+_080CACEC: .4byte ObjectDestroy
 _080CACF0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -316421,7 +316421,7 @@ _080CACF8:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	movs r1, #0xa0
 	lsls r1, r1, #1
@@ -316723,7 +316723,7 @@ _080CAF04:
 	adds r0, r5, #0
 	adds r0, #0x56
 	ldrb r0, [r0]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	pop {r3}
 	mov r8, r3
@@ -317728,10 +317728,10 @@ sub_080CB6FC: @ 0x080CB6FC
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080CB730 @ =sub_08099B80
+	ldr r0, _080CB730 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080CB734 @ =sub_0809A1C4
+	ldr r1, _080CB734 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -317749,8 +317749,8 @@ sub_080CB6FC: @ 0x080CB6FC
 	adds r0, r0, r1
 	b _080CB740
 	.align 2, 0
-_080CB730: .4byte sub_08099B80
-_080CB734: .4byte sub_0809A1C4
+_080CB730: .4byte ObjectMain
+_080CB734: .4byte ObjectDestroy
 _080CB738:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -317760,7 +317760,7 @@ _080CB740:
 	adds r6, r0, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r6, #0xc]
 	movs r3, #1
 	orrs r0, r3
@@ -320338,7 +320338,7 @@ sub_080CCB38: @ 0x080CCB38
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080CCB6C @ =sub_08099B80
+	ldr r0, _080CCB6C @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
 	ldr r1, _080CCB70 @ =sub_080CD588
@@ -320359,7 +320359,7 @@ sub_080CCB38: @ 0x080CCB38
 	adds r0, r0, r1
 	b _080CCB7C
 	.align 2, 0
-_080CCB6C: .4byte sub_08099B80
+_080CCB6C: .4byte ObjectMain
 _080CCB70: .4byte sub_080CD588
 _080CCB74:
 	ldrh r1, [r2, #6]
@@ -320370,7 +320370,7 @@ _080CCB7C:
 	adds r5, r0, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r5, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -320977,7 +320977,7 @@ _080CD006:
 	strh r3, [r1, #0x18]
 	mov r2, ip
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	adds r1, r0, #0
 	str r5, [r1, #0x70]
 	mov r7, sb
@@ -321701,7 +321701,7 @@ _080CD584: .4byte sub_080CC5A4
 	thumb_func_start sub_080CD588
 sub_080CD588: @ 0x080CD588
 	push {lr}
-	bl sub_0809A1C4
+	bl ObjectDestroy
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -321745,10 +321745,10 @@ sub_080CD5CC: @ 0x080CD5CC
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080CD600 @ =sub_08099B80
+	ldr r0, _080CD600 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080CD604 @ =sub_0809A1C4
+	ldr r1, _080CD604 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -321766,8 +321766,8 @@ sub_080CD5CC: @ 0x080CD5CC
 	adds r0, r0, r1
 	b _080CD610
 	.align 2, 0
-_080CD600: .4byte sub_08099B80
-_080CD604: .4byte sub_0809A1C4
+_080CD600: .4byte ObjectMain
+_080CD604: .4byte ObjectDestroy
 _080CD608:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -321777,7 +321777,7 @@ _080CD610:
 	adds r6, r0, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r6, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -325101,7 +325101,7 @@ _080CEF38:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -325118,10 +325118,10 @@ sub_080CEF9C: @ 0x080CEF9C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080CEFD0 @ =sub_08099B80
+	ldr r0, _080CEFD0 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080CEFD4 @ =sub_0809A1C4
+	ldr r1, _080CEFD4 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -325139,8 +325139,8 @@ sub_080CEF9C: @ 0x080CEF9C
 	adds r0, r0, r1
 	b _080CEFE0
 	.align 2, 0
-_080CEFD0: .4byte sub_08099B80
-_080CEFD4: .4byte sub_0809A1C4
+_080CEFD0: .4byte ObjectMain
+_080CEFD4: .4byte ObjectDestroy
 _080CEFD8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -325150,7 +325150,7 @@ _080CEFE0:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #9
@@ -325921,10 +325921,10 @@ sub_080CF5A4: @ 0x080CF5A4
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080CF5D8 @ =sub_08099B80
+	ldr r0, _080CF5D8 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080CF5DC @ =sub_0809A1C4
+	ldr r1, _080CF5DC @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -325942,8 +325942,8 @@ sub_080CF5A4: @ 0x080CF5A4
 	adds r0, r0, r1
 	b _080CF5E8
 	.align 2, 0
-_080CF5D8: .4byte sub_08099B80
-_080CF5DC: .4byte sub_0809A1C4
+_080CF5D8: .4byte ObjectMain
+_080CF5DC: .4byte ObjectDestroy
 _080CF5E0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -325953,7 +325953,7 @@ _080CF5E8:
 	adds r5, r0, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r5, #0xc]
 	movs r3, #1
 	orrs r0, r3
@@ -329505,7 +329505,7 @@ _080D113C:
 	strh r2, [r1, #0x18]
 	mov r2, ip
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	b _080D121C
 _080D118E:
 	movs r4, #0
@@ -329578,7 +329578,7 @@ _080D11CC:
 	strh r2, [r1, #0x18]
 	mov r2, ip
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 _080D121C:
 	str r5, [r0, #0x70]
 	pop {r3, r4}
@@ -329596,10 +329596,10 @@ sub_080D122C: @ 0x080D122C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080D1260 @ =sub_08099B80
+	ldr r0, _080D1260 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080D1264 @ =sub_0809A1C4
+	ldr r1, _080D1264 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -329617,8 +329617,8 @@ sub_080D122C: @ 0x080D122C
 	adds r0, r0, r1
 	b _080D1270
 	.align 2, 0
-_080D1260: .4byte sub_08099B80
-_080D1264: .4byte sub_0809A1C4
+_080D1260: .4byte ObjectMain
+_080D1264: .4byte ObjectDestroy
 _080D1268:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -329628,7 +329628,7 @@ _080D1270:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #9
@@ -330181,10 +330181,10 @@ sub_080D168C: @ 0x080D168C
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080D16C0 @ =sub_08099B80
+	ldr r0, _080D16C0 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080D16C4 @ =sub_0809A1C4
+	ldr r1, _080D16C4 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -330202,8 +330202,8 @@ sub_080D168C: @ 0x080D168C
 	adds r0, r0, r1
 	b _080D16D0
 	.align 2, 0
-_080D16C0: .4byte sub_08099B80
-_080D16C4: .4byte sub_0809A1C4
+_080D16C0: .4byte ObjectMain
+_080D16C4: .4byte ObjectDestroy
 _080D16C8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -330213,7 +330213,7 @@ _080D16D0:
 	adds r6, r0, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r2, [r6, #8]
 	movs r0, #0x80
 	lsls r0, r0, #0x12
@@ -337674,7 +337674,7 @@ _080D4E14:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -337692,10 +337692,10 @@ sub_080D4E78: @ 0x080D4E78
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080D4EAC @ =sub_08099B80
+	ldr r0, _080D4EAC @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080D4EB0 @ =sub_0809A1C4
+	ldr r1, _080D4EB0 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -337713,8 +337713,8 @@ sub_080D4E78: @ 0x080D4E78
 	adds r4, r0, r1
 	b _080D4EBC
 	.align 2, 0
-_080D4EAC: .4byte sub_08099B80
-_080D4EB0: .4byte sub_0809A1C4
+_080D4EAC: .4byte ObjectMain
+_080D4EB0: .4byte ObjectDestroy
 _080D4EB4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -337724,7 +337724,7 @@ _080D4EBC:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #9
@@ -338710,10 +338710,10 @@ sub_080D5624: @ 0x080D5624
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080D5658 @ =sub_08099B80
+	ldr r0, _080D5658 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080D565C @ =sub_0809A1C4
+	ldr r1, _080D565C @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0x10
@@ -338731,8 +338731,8 @@ sub_080D5624: @ 0x080D5624
 	adds r0, r0, r1
 	b _080D5668
 	.align 2, 0
-_080D5658: .4byte sub_08099B80
-_080D565C: .4byte sub_0809A1C4
+_080D5658: .4byte ObjectMain
+_080D565C: .4byte ObjectDestroy
 _080D5660:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -338742,7 +338742,7 @@ _080D5668:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0xb4
 	movs r1, #0
@@ -341935,7 +341935,7 @@ _080D6E8C:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -341953,10 +341953,10 @@ sub_080D6EF0: @ 0x080D6EF0
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080D6F24 @ =sub_08099B80
+	ldr r0, _080D6F24 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080D6F28 @ =sub_0809A1C4
+	ldr r1, _080D6F28 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -341974,8 +341974,8 @@ sub_080D6EF0: @ 0x080D6EF0
 	adds r0, r0, r1
 	b _080D6F34
 	.align 2, 0
-_080D6F24: .4byte sub_08099B80
-_080D6F28: .4byte sub_0809A1C4
+_080D6F24: .4byte ObjectMain
+_080D6F28: .4byte ObjectDestroy
 _080D6F2C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -341985,7 +341985,7 @@ _080D6F34:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #9
@@ -342848,7 +342848,7 @@ _080D75D2:
 	strh r2, [r1, #0x18]
 	mov r2, ip
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	b _080D775A
 _080D75E4:
 	adds r2, r4, #0
@@ -342934,7 +342934,7 @@ _080D763C:
 	strh r3, [r1, #0x18]
 	mov r2, ip
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r0, [r6]
 	b _080D775A
 _080D7690:
@@ -343040,7 +343040,7 @@ _080D7708:
 	strh r2, [r1, #0x18]
 	mov r2, ip
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 _080D775A:
 	ldrh r0, [r5, #4]
@@ -343352,10 +343352,10 @@ sub_080D7988: @ 0x080D7988
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080D79BC @ =sub_08099B80
+	ldr r0, _080D79BC @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080D79C0 @ =sub_0809A1C4
+	ldr r1, _080D79C0 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -343373,8 +343373,8 @@ sub_080D7988: @ 0x080D7988
 	adds r0, r0, r1
 	b _080D79CC
 	.align 2, 0
-_080D79BC: .4byte sub_08099B80
-_080D79C0: .4byte sub_0809A1C4
+_080D79BC: .4byte ObjectMain
+_080D79C0: .4byte ObjectDestroy
 _080D79C4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -343384,7 +343384,7 @@ _080D79CC:
 	adds r6, r0, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r2, [r6, #8]
 	movs r0, #0x80
 	lsls r0, r0, #0x12
@@ -347193,7 +347193,7 @@ _080D95FC:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	pop {r3, r4}
 	mov r8, r3
@@ -347210,10 +347210,10 @@ sub_080D965C: @ 0x080D965C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080D9690 @ =sub_08099B80
+	ldr r0, _080D9690 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080D9694 @ =sub_0809A1C4
+	ldr r1, _080D9694 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -347231,8 +347231,8 @@ sub_080D965C: @ 0x080D965C
 	adds r4, r0, r1
 	b _080D96A0
 	.align 2, 0
-_080D9690: .4byte sub_08099B80
-_080D9694: .4byte sub_0809A1C4
+_080D9690: .4byte ObjectMain
+_080D9694: .4byte ObjectDestroy
 _080D9698:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -347242,7 +347242,7 @@ _080D96A0:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #0xc]
 	movs r1, #2
 	orrs r0, r1
@@ -347437,7 +347437,7 @@ _080D97D0:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	adds r1, r0, #0
 	str r5, [r1, #0x70]
 	movs r0, #0xd8
@@ -347531,7 +347531,7 @@ _080D988C:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	adds r1, r0, #0
 	str r5, [r1, #0x70]
 	pop {r3, r4, r5}
@@ -347550,10 +347550,10 @@ sub_080D98F0: @ 0x080D98F0
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080D9924 @ =sub_08099B80
+	ldr r0, _080D9924 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080D9928 @ =sub_0809A1C4
+	ldr r1, _080D9928 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -347571,8 +347571,8 @@ sub_080D98F0: @ 0x080D98F0
 	adds r4, r0, r1
 	b _080D9934
 	.align 2, 0
-_080D9924: .4byte sub_08099B80
-_080D9928: .4byte sub_0809A1C4
+_080D9924: .4byte ObjectMain
+_080D9928: .4byte ObjectDestroy
 _080D992C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -347582,7 +347582,7 @@ _080D9934:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #1
@@ -348642,9 +348642,9 @@ sub_080DA0F0: @ 0x080DA0F0
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080DA124 @ =sub_08099B80
+	ldr r0, _080DA124 @ =ObjectMain
 	ldr r2, _080DA128 @ =0x00001001
-	ldr r1, _080DA12C @ =sub_0809A1C4
+	ldr r1, _080DA12C @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xc0
 	movs r3, #0x10
@@ -348662,9 +348662,9 @@ sub_080DA0F0: @ 0x080DA0F0
 	adds r0, r0, r1
 	b _080DA138
 	.align 2, 0
-_080DA124: .4byte sub_08099B80
+_080DA124: .4byte ObjectMain
 _080DA128: .4byte 0x00001001
-_080DA12C: .4byte sub_0809A1C4
+_080DA12C: .4byte ObjectDestroy
 _080DA130:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -348675,7 +348675,7 @@ _080DA138:
 	adds r7, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #0xc]
 	movs r5, #1
 	orrs r0, r5
@@ -350533,10 +350533,10 @@ sub_080DB00C: @ 0x080DB00C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080DB040 @ =sub_08099B80
+	ldr r0, _080DB040 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080DB044 @ =sub_0809A1C4
+	ldr r1, _080DB044 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -350554,8 +350554,8 @@ sub_080DB00C: @ 0x080DB00C
 	adds r4, r0, r1
 	b _080DB050
 	.align 2, 0
-_080DB040: .4byte sub_08099B80
-_080DB044: .4byte sub_0809A1C4
+_080DB040: .4byte ObjectMain
+_080DB044: .4byte ObjectDestroy
 _080DB048:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -350565,7 +350565,7 @@ _080DB050:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r2, [r4, #8]
 	movs r0, #0xa0
 	lsls r0, r0, #1
@@ -351065,7 +351065,7 @@ _080DB3D4:
 	strh r2, [r1, #0x18]
 	ldr r2, [sp, #8]
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r6, [r0, #0x70]
 	add sp, #0xc
 	pop {r3, r4, r5}
@@ -351208,7 +351208,7 @@ _080DB4EC:
 	strh r2, [r1, #0x18]
 	ldr r7, [sp, #0xc]
 	ldrb r0, [r7]
-	bl sub_0800A868
+	bl CreateObject
 	mov r1, sl
 	str r0, [r1]
 	ldr r2, [sp, #4]
@@ -351684,10 +351684,10 @@ sub_080DB8A8: @ 0x080DB8A8
 	adds r7, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080DB8DC @ =sub_08099B80
+	ldr r0, _080DB8DC @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080DB8E0 @ =sub_0809A1C4
+	ldr r1, _080DB8E0 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xc4
 	movs r3, #0x10
@@ -351705,8 +351705,8 @@ sub_080DB8A8: @ 0x080DB8A8
 	adds r0, r0, r1
 	b _080DB8EC
 	.align 2, 0
-_080DB8DC: .4byte sub_08099B80
-_080DB8E0: .4byte sub_0809A1C4
+_080DB8DC: .4byte ObjectMain
+_080DB8E0: .4byte ObjectDestroy
 _080DB8E4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -351717,7 +351717,7 @@ _080DB8EC:
 	adds r6, r5, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r5, #0xc]
 	movs r2, #1
 	orrs r0, r2
@@ -356915,7 +356915,7 @@ _080DE11C:
 	strh r2, [r1, #0x18]
 	mov r7, r8
 	ldrb r0, [r7]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	ldr r1, _080DE184 @ =sub_0809F840
 	str r1, [r0, #0x7c]
@@ -359175,7 +359175,7 @@ sub_080DF318: @ 0x080DF318
 	bne _080DF32E
 	adds r2, #0x10
 _080DF32E:
-	ldr r0, _080DF354 @ =sub_08099B80
+	ldr r0, _080DF354 @ =ObjectMain
 	ldr r1, _080DF358 @ =sub_080E3E30
 	str r1, [sp]
 	movs r1, #0xbc
@@ -359194,7 +359194,7 @@ _080DF32E:
 	adds r0, r0, r1
 	b _080DF364
 	.align 2, 0
-_080DF354: .4byte sub_08099B80
+_080DF354: .4byte ObjectMain
 _080DF358: .4byte sub_080E3E30
 _080DF35C:
 	ldrh r1, [r2, #6]
@@ -359215,7 +359215,7 @@ _080DF364:
 	adds r0, r4, #0
 	adds r1, r5, #0
 	adds r2, r6, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r1, [r4, #0xc]
 	movs r3, #1
 	orrs r1, r3
@@ -367672,7 +367672,7 @@ _080E3244:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -367690,10 +367690,10 @@ sub_080E32A8: @ 0x080E32A8
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080E32DC @ =sub_08099B80
+	ldr r0, _080E32DC @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080E32E0 @ =sub_0809A1C4
+	ldr r1, _080E32E0 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -367711,8 +367711,8 @@ sub_080E32A8: @ 0x080E32A8
 	adds r4, r0, r1
 	b _080E32EC
 	.align 2, 0
-_080E32DC: .4byte sub_08099B80
-_080E32E0: .4byte sub_0809A1C4
+_080E32DC: .4byte ObjectMain
+_080E32E0: .4byte ObjectDestroy
 _080E32E4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -367722,7 +367722,7 @@ _080E32EC:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #9
@@ -368214,7 +368214,7 @@ _080E365C:
 	adds r0, r6, #0
 	adds r0, #0x56
 	ldrb r0, [r0]
-	bl sub_0800A868
+	bl CreateObject
 	str r0, [r6, #0x70]
 	str r5, [r0, #0x70]
 	adds r1, r5, #0
@@ -369251,7 +369251,7 @@ _080E3E52:
 	str r0, [r2, #0x70]
 _080E3E6C:
 	adds r0, r4, #0
-	bl sub_0809A1C4
+	bl ObjectDestroy
 	pop {r4}
 	pop {r0}
 	bx r0
@@ -369263,10 +369263,10 @@ sub_080E3E78: @ 0x080E3E78
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080E3EAC @ =sub_08099B80
+	ldr r0, _080E3EAC @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080E3EB0 @ =sub_0809A1C4
+	ldr r1, _080E3EB0 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xc4
 	movs r3, #0x10
@@ -369284,8 +369284,8 @@ sub_080E3E78: @ 0x080E3E78
 	adds r0, r0, r1
 	b _080E3EBC
 	.align 2, 0
-_080E3EAC: .4byte sub_08099B80
-_080E3EB0: .4byte sub_0809A1C4
+_080E3EAC: .4byte ObjectMain
+_080E3EB0: .4byte ObjectDestroy
 _080E3EB4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -369295,7 +369295,7 @@ _080E3EBC:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #0xc]
 	movs r2, #1
 	orrs r0, r2
@@ -374528,10 +374528,10 @@ sub_080E669C: @ 0x080E669C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080E66D0 @ =sub_08099B80
+	ldr r0, _080E66D0 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080E66D4 @ =sub_0809A1C4
+	ldr r1, _080E66D4 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -374549,8 +374549,8 @@ sub_080E669C: @ 0x080E669C
 	adds r4, r0, r1
 	b _080E66E0
 	.align 2, 0
-_080E66D0: .4byte sub_08099B80
-_080E66D4: .4byte sub_0809A1C4
+_080E66D0: .4byte ObjectMain
+_080E66D4: .4byte ObjectDestroy
 _080E66D8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -374560,7 +374560,7 @@ _080E66E0:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r2, [r4, #8]
 	movs r0, #0xa0
 	lsls r0, r0, #1
@@ -376990,7 +376990,7 @@ _080E789C:
 	adds r4, r5, #0
 	adds r4, #0x56
 	ldrb r0, [r4]
-	bl sub_0800A868
+	bl CreateObject
 	adds r1, r0, #0
 	str r5, [r1, #0x70]
 	cmp r6, #1
@@ -377619,10 +377619,10 @@ sub_080E7D74: @ 0x080E7D74
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080E7DA8 @ =sub_08099B80
+	ldr r0, _080E7DA8 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080E7DAC @ =sub_0809A1C4
+	ldr r1, _080E7DAC @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -377640,8 +377640,8 @@ sub_080E7D74: @ 0x080E7D74
 	adds r0, r0, r1
 	b _080E7DB8
 	.align 2, 0
-_080E7DA8: .4byte sub_08099B80
-_080E7DAC: .4byte sub_0809A1C4
+_080E7DA8: .4byte ObjectMain
+_080E7DAC: .4byte ObjectDestroy
 _080E7DB0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -377651,7 +377651,7 @@ _080E7DB8:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #0x5c]
 	movs r1, #8
 	rsbs r1, r1, #0
@@ -380530,7 +380530,7 @@ _080E93E4:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -380750,7 +380750,7 @@ _080E9584:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -380998,7 +380998,7 @@ _080E9758:
 	strh r2, [r1, #0x18]
 	mov r2, sb
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	mov r7, sl
 	cmp r7, #0
@@ -381108,7 +381108,7 @@ _080E9838:
 	strh r2, [r1, #0x18]
 	mov r2, sb
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 _080E988A:
 	pop {r3, r4, r5}
@@ -381126,10 +381126,10 @@ sub_080E9898: @ 0x080E9898
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080E98CC @ =sub_08099B80
+	ldr r0, _080E98CC @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080E98D0 @ =sub_0809A1C4
+	ldr r1, _080E98D0 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -381147,8 +381147,8 @@ sub_080E9898: @ 0x080E9898
 	adds r4, r0, r1
 	b _080E98DC
 	.align 2, 0
-_080E98CC: .4byte sub_08099B80
-_080E98D0: .4byte sub_0809A1C4
+_080E98CC: .4byte ObjectMain
+_080E98D0: .4byte ObjectDestroy
 _080E98D4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -381158,7 +381158,7 @@ _080E98DC:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #0xc]
 	movs r1, #2
 	orrs r0, r1
@@ -381447,7 +381447,7 @@ _080E9AB4:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -381722,7 +381722,7 @@ _080E9CB8:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -381740,10 +381740,10 @@ sub_080E9D1C: @ 0x080E9D1C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080E9D50 @ =sub_08099B80
+	ldr r0, _080E9D50 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080E9D54 @ =sub_0809A1C4
+	ldr r1, _080E9D54 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -381761,8 +381761,8 @@ sub_080E9D1C: @ 0x080E9D1C
 	adds r4, r0, r1
 	b _080E9D60
 	.align 2, 0
-_080E9D50: .4byte sub_08099B80
-_080E9D54: .4byte sub_0809A1C4
+_080E9D50: .4byte ObjectMain
+_080E9D54: .4byte ObjectDestroy
 _080E9D58:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -381772,7 +381772,7 @@ _080E9D60:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #0xc]
 	movs r1, #2
 	orrs r0, r1
@@ -382162,7 +382162,7 @@ _080EA020:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -382424,7 +382424,7 @@ _080EA220:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -382524,7 +382524,7 @@ _080EA2DC:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -383116,10 +383116,10 @@ sub_080EA7D0: @ 0x080EA7D0
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080EA804 @ =sub_08099B80
+	ldr r0, _080EA804 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080EA808 @ =sub_0809A1C4
+	ldr r1, _080EA808 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -383137,8 +383137,8 @@ sub_080EA7D0: @ 0x080EA7D0
 	adds r4, r0, r1
 	b _080EA814
 	.align 2, 0
-_080EA804: .4byte sub_08099B80
-_080EA808: .4byte sub_0809A1C4
+_080EA804: .4byte ObjectMain
+_080EA808: .4byte ObjectDestroy
 _080EA80C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -383148,7 +383148,7 @@ _080EA814:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #0xc]
 	movs r1, #2
 	orrs r0, r1
@@ -383238,10 +383238,10 @@ sub_080EA8C0: @ 0x080EA8C0
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080EA8F4 @ =sub_08099B80
+	ldr r0, _080EA8F4 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080EA8F8 @ =sub_0809A1C4
+	ldr r1, _080EA8F8 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -383259,8 +383259,8 @@ sub_080EA8C0: @ 0x080EA8C0
 	adds r4, r0, r1
 	b _080EA904
 	.align 2, 0
-_080EA8F4: .4byte sub_08099B80
-_080EA8F8: .4byte sub_0809A1C4
+_080EA8F4: .4byte ObjectMain
+_080EA8F8: .4byte ObjectDestroy
 _080EA8FC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -383270,7 +383270,7 @@ _080EA904:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r1, r4, #0
 	adds r1, #0x9e
 	movs r0, #0
@@ -383340,10 +383340,10 @@ sub_080EA98C: @ 0x080EA98C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080EA9C0 @ =sub_08099B80
+	ldr r0, _080EA9C0 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080EA9C4 @ =sub_0809A1C4
+	ldr r1, _080EA9C4 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -383361,8 +383361,8 @@ sub_080EA98C: @ 0x080EA98C
 	adds r5, r0, r1
 	b _080EA9D0
 	.align 2, 0
-_080EA9C0: .4byte sub_08099B80
-_080EA9C4: .4byte sub_0809A1C4
+_080EA9C0: .4byte ObjectMain
+_080EA9C4: .4byte ObjectDestroy
 _080EA9C8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -383372,7 +383372,7 @@ _080EA9D0:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r5, #0xc]
 	movs r1, #2
 	orrs r0, r1
@@ -383464,10 +383464,10 @@ sub_080EAA80: @ 0x080EAA80
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080EAAB4 @ =sub_08099B80
+	ldr r0, _080EAAB4 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080EAAB8 @ =sub_0809A1C4
+	ldr r1, _080EAAB8 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -383485,8 +383485,8 @@ sub_080EAA80: @ 0x080EAA80
 	adds r5, r0, r1
 	b _080EAAC4
 	.align 2, 0
-_080EAAB4: .4byte sub_08099B80
-_080EAAB8: .4byte sub_0809A1C4
+_080EAAB4: .4byte ObjectMain
+_080EAAB8: .4byte ObjectDestroy
 _080EAABC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -383496,7 +383496,7 @@ _080EAAC4:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r5, #0xc]
 	movs r1, #2
 	orrs r0, r1
@@ -383544,10 +383544,10 @@ sub_080EAB24: @ 0x080EAB24
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080EAB58 @ =sub_08099B80
+	ldr r0, _080EAB58 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080EAB5C @ =sub_0809A1C4
+	ldr r1, _080EAB5C @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -383565,8 +383565,8 @@ sub_080EAB24: @ 0x080EAB24
 	adds r4, r0, r1
 	b _080EAB68
 	.align 2, 0
-_080EAB58: .4byte sub_08099B80
-_080EAB5C: .4byte sub_0809A1C4
+_080EAB58: .4byte ObjectMain
+_080EAB5C: .4byte ObjectDestroy
 _080EAB60:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -383576,7 +383576,7 @@ _080EAB68:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r1, r4, #0
 	adds r1, #0x9e
 	movs r0, #0
@@ -384372,10 +384372,10 @@ sub_080EB134: @ 0x080EB134
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080EB168 @ =sub_08099B80
+	ldr r0, _080EB168 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080EB16C @ =sub_0809A1C4
+	ldr r1, _080EB16C @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb8
 	movs r3, #0x10
@@ -384393,8 +384393,8 @@ sub_080EB134: @ 0x080EB134
 	adds r0, r0, r1
 	b _080EB178
 	.align 2, 0
-_080EB168: .4byte sub_08099B80
-_080EB16C: .4byte sub_0809A1C4
+_080EB168: .4byte ObjectMain
+_080EB16C: .4byte ObjectDestroy
 _080EB170:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -384404,7 +384404,7 @@ _080EB178:
 	adds r5, r0, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r5, #0xc]
 	movs r3, #1
 	orrs r0, r3
@@ -387231,7 +387231,7 @@ _080EC72A:
 	strh r2, [r1, #0x18]
 	mov r2, ip
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	adds r1, r0, #0
 	str r4, [r1, #0x70]
 	ldr r0, [r4, #8]
@@ -387260,10 +387260,10 @@ sub_080EC7A4: @ 0x080EC7A4
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080EC7D8 @ =sub_08099B80
+	ldr r0, _080EC7D8 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080EC7DC @ =sub_0809A1C4
+	ldr r1, _080EC7DC @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -387281,8 +387281,8 @@ sub_080EC7A4: @ 0x080EC7A4
 	adds r0, r0, r1
 	b _080EC7E8
 	.align 2, 0
-_080EC7D8: .4byte sub_08099B80
-_080EC7DC: .4byte sub_0809A1C4
+_080EC7D8: .4byte ObjectMain
+_080EC7DC: .4byte ObjectDestroy
 _080EC7E0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -387292,7 +387292,7 @@ _080EC7E8:
 	adds r5, r0, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r5, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -389598,10 +389598,10 @@ sub_080ED950: @ 0x080ED950
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _080ED984 @ =sub_08099B80
+	ldr r0, _080ED984 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080ED988 @ =sub_0809A1C4
+	ldr r1, _080ED988 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xc8
 	movs r3, #0x10
@@ -389619,8 +389619,8 @@ sub_080ED950: @ 0x080ED950
 	adds r0, r0, r1
 	b _080ED994
 	.align 2, 0
-_080ED984: .4byte sub_08099B80
-_080ED988: .4byte sub_0809A1C4
+_080ED984: .4byte ObjectMain
+_080ED988: .4byte ObjectDestroy
 _080ED98C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -389630,7 +389630,7 @@ _080ED994:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #0xc]
 	movs r2, #1
 	orrs r0, r2
@@ -392618,7 +392618,7 @@ _080EF078:
 	strh r2, [r1, #0x18]
 	mov r2, sb
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	str r0, [r6]
 	add sp, #4
@@ -392638,10 +392638,10 @@ sub_080EF0DC: @ 0x080EF0DC
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080EF110 @ =sub_08099B80
+	ldr r0, _080EF110 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080EF114 @ =sub_0809A1C4
+	ldr r1, _080EF114 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -392659,8 +392659,8 @@ sub_080EF0DC: @ 0x080EF0DC
 	adds r6, r0, r1
 	b _080EF120
 	.align 2, 0
-_080EF110: .4byte sub_08099B80
-_080EF114: .4byte sub_0809A1C4
+_080EF110: .4byte ObjectMain
+_080EF114: .4byte ObjectDestroy
 _080EF118:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -392670,7 +392670,7 @@ _080EF120:
 	adds r0, r6, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r1, [r6, #8]
 	movs r0, #0x40
 	orrs r1, r0
@@ -397403,7 +397403,7 @@ _080F1468:
 	strh r2, [r1, #0x18]
 	mov r2, sb
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	str r0, [r6]
 	add sp, #4
@@ -397423,10 +397423,10 @@ sub_080F14CC: @ 0x080F14CC
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080F1500 @ =sub_08099B80
+	ldr r0, _080F1500 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080F1504 @ =sub_0809A1C4
+	ldr r1, _080F1504 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -397444,8 +397444,8 @@ sub_080F14CC: @ 0x080F14CC
 	adds r6, r0, r1
 	b _080F1510
 	.align 2, 0
-_080F1500: .4byte sub_08099B80
-_080F1504: .4byte sub_0809A1C4
+_080F1500: .4byte ObjectMain
+_080F1504: .4byte ObjectDestroy
 _080F1508:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -397455,7 +397455,7 @@ _080F1510:
 	adds r0, r6, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r1, [r6, #8]
 	movs r0, #0x40
 	orrs r1, r0
@@ -398995,7 +398995,7 @@ _080F2040:
 	strh r2, [r1, #0x18]
 	mov r2, sb
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	str r0, [r6]
 	add sp, #4
@@ -399015,10 +399015,10 @@ sub_080F20A4: @ 0x080F20A4
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080F20D8 @ =sub_08099B80
+	ldr r0, _080F20D8 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080F20DC @ =sub_0809A1C4
+	ldr r1, _080F20DC @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -399036,8 +399036,8 @@ sub_080F20A4: @ 0x080F20A4
 	adds r5, r0, r1
 	b _080F20E8
 	.align 2, 0
-_080F20D8: .4byte sub_08099B80
-_080F20DC: .4byte sub_0809A1C4
+_080F20D8: .4byte ObjectMain
+_080F20DC: .4byte ObjectDestroy
 _080F20E0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -399047,7 +399047,7 @@ _080F20E8:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r1, [r5, #8]
 	movs r0, #0x40
 	orrs r1, r0
@@ -400608,7 +400608,7 @@ _080F2C44:
 	strh r2, [r1, #0x18]
 	mov r2, sb
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	str r0, [r6]
 	add sp, #4
@@ -400628,10 +400628,10 @@ sub_080F2CA8: @ 0x080F2CA8
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080F2CDC @ =sub_08099B80
+	ldr r0, _080F2CDC @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080F2CE0 @ =sub_0809A1C4
+	ldr r1, _080F2CE0 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -400649,8 +400649,8 @@ sub_080F2CA8: @ 0x080F2CA8
 	adds r5, r0, r1
 	b _080F2CEC
 	.align 2, 0
-_080F2CDC: .4byte sub_08099B80
-_080F2CE0: .4byte sub_0809A1C4
+_080F2CDC: .4byte ObjectMain
+_080F2CE0: .4byte ObjectDestroy
 _080F2CE4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -400660,7 +400660,7 @@ _080F2CEC:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r1, [r5, #8]
 	movs r0, #0x40
 	orrs r1, r0
@@ -403845,7 +403845,7 @@ _080F44E4:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	pop {r3, r4}
 	mov r8, r3
 	mov sb, r4
@@ -403860,10 +403860,10 @@ sub_080F453C: @ 0x080F453C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080F4570 @ =sub_08099B80
+	ldr r0, _080F4570 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080F4574 @ =sub_0809A1C4
+	ldr r1, _080F4574 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xc8
 	movs r3, #0x10
@@ -403881,8 +403881,8 @@ sub_080F453C: @ 0x080F453C
 	adds r0, r0, r1
 	b _080F4580
 	.align 2, 0
-_080F4570: .4byte sub_08099B80
-_080F4574: .4byte sub_0809A1C4
+_080F4570: .4byte ObjectMain
+_080F4574: .4byte ObjectDestroy
 _080F4578:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -403892,7 +403892,7 @@ _080F4580:
 	adds r5, r0, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r5, #0xc]
 	movs r3, #1
 	orrs r0, r3
@@ -405835,7 +405835,7 @@ _080F5410:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -405853,10 +405853,10 @@ sub_080F5474: @ 0x080F5474
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080F54A8 @ =sub_08099B80
+	ldr r0, _080F54A8 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080F54AC @ =sub_0809A1C4
+	ldr r1, _080F54AC @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -405874,8 +405874,8 @@ sub_080F5474: @ 0x080F5474
 	adds r0, r0, r1
 	b _080F54B8
 	.align 2, 0
-_080F54A8: .4byte sub_08099B80
-_080F54AC: .4byte sub_0809A1C4
+_080F54A8: .4byte ObjectMain
+_080F54AC: .4byte ObjectDestroy
 _080F54B0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -405885,7 +405885,7 @@ _080F54B8:
 	adds r5, r0, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r5, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -406298,10 +406298,10 @@ sub_080F57DC: @ 0x080F57DC
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _080F5810 @ =sub_08099B80
+	ldr r0, _080F5810 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _080F5814 @ =sub_0809A1C4
+	ldr r1, _080F5814 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xd0
 	movs r3, #0x10
@@ -406319,8 +406319,8 @@ sub_080F57DC: @ 0x080F57DC
 	adds r0, r0, r1
 	b _080F5820
 	.align 2, 0
-_080F5810: .4byte sub_08099B80
-_080F5814: .4byte sub_0809A1C4
+_080F5810: .4byte ObjectMain
+_080F5814: .4byte ObjectDestroy
 _080F5818:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -406331,7 +406331,7 @@ _080F5820:
 	adds r7, r5, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r5, #0xc]
 	movs r3, #1
 	orrs r0, r3
@@ -409193,7 +409193,7 @@ _080F6E54:
 	strh r3, [r1, #0x18]
 	ldr r6, [sp, #0x2c]
 	ldrb r0, [r6]
-	bl sub_0800A868
+	bl CreateObject
 	add sp, #0x34
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -419789,7 +419789,7 @@ _080FBF6C:
 	strh r2, [r1, #0x16]
 	strh r2, [r1, #0x18]
 	ldrb r0, [r6]
-	bl sub_0800A868
+	bl CreateObject
 	ldr r0, [r7, #8]
 	movs r1, #0x80
 	lsls r1, r1, #5
@@ -428273,10 +428273,10 @@ sub_0810020C: @ 0x0810020C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _08100240 @ =sub_08099B80
+	ldr r0, _08100240 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _08100244 @ =sub_0809A1C4
+	ldr r1, _08100244 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xe4
 	movs r3, #0x10
@@ -428294,8 +428294,8 @@ sub_0810020C: @ 0x0810020C
 	adds r0, r0, r1
 	b _08100250
 	.align 2, 0
-_08100240: .4byte sub_08099B80
-_08100244: .4byte sub_0809A1C4
+_08100240: .4byte ObjectMain
+_08100244: .4byte ObjectDestroy
 _08100248:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -428305,7 +428305,7 @@ _08100250:
 	adds r5, r0, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, _081003C4 @ =gUnk_0203AD10
 	ldr r0, [r0]
 	movs r6, #4
@@ -439727,7 +439727,7 @@ _08105A24:
 	strh r2, [r1, #0x18]
 	ldr r7, [sp]
 	ldrb r0, [r7]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	mov r1, r8
 	str r0, [r1]
@@ -439813,7 +439813,7 @@ _08105ACC:
 	strh r2, [r1, #0x18]
 	ldr r2, [sp]
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	ldr r4, [sp, #4]
 	str r0, [r4]
@@ -439833,10 +439833,10 @@ sub_08105B30: @ 0x08105B30
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _08105B64 @ =sub_08099B80
+	ldr r0, _08105B64 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _08105B68 @ =sub_0809A1C4
+	ldr r1, _08105B68 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -439854,8 +439854,8 @@ sub_08105B30: @ 0x08105B30
 	adds r4, r0, r1
 	b _08105B74
 	.align 2, 0
-_08105B64: .4byte sub_08099B80
-_08105B68: .4byte sub_0809A1C4
+_08105B64: .4byte ObjectMain
+_08105B68: .4byte ObjectDestroy
 _08105B6C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -439865,7 +439865,7 @@ _08105B74:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -440495,7 +440495,7 @@ _08105FFC:
 	strh r6, [r1, #0x18]
 	ldr r3, [sp, #0xc]
 	ldrb r0, [r3]
-	bl sub_0800A868
+	bl CreateObject
 	str r7, [r0, #0x70]
 	adds r4, r0, #0
 	ldr r0, [r7, #8]
@@ -440769,7 +440769,7 @@ _08106224:
 	strh r2, [r1, #0x18]
 	mov r2, sb
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r7, [r0, #0x70]
 	adds r4, r0, #0
 	ldr r0, [r7, #8]
@@ -440979,7 +440979,7 @@ _081063C4:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r7, [r0, #0x70]
 	adds r2, r0, #0
 	ldr r0, [r7, #8]
@@ -441018,10 +441018,10 @@ sub_08106450: @ 0x08106450
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _08106484 @ =sub_08099B80
+	ldr r0, _08106484 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _08106488 @ =sub_0809A1C4
+	ldr r1, _08106488 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -441039,8 +441039,8 @@ sub_08106450: @ 0x08106450
 	adds r6, r0, r1
 	b _08106494
 	.align 2, 0
-_08106484: .4byte sub_08099B80
-_08106488: .4byte sub_0809A1C4
+_08106484: .4byte ObjectMain
+_08106488: .4byte ObjectDestroy
 _0810648C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -441050,7 +441050,7 @@ _08106494:
 	adds r0, r6, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r6, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -442907,7 +442907,7 @@ _081072C8:
 	strh r2, [r1, #0x18]
 	mov r6, sl
 	ldrb r0, [r6]
-	bl sub_0800A868
+	bl CreateObject
 	str r7, [r0, #0x70]
 	adds r3, r0, #0
 	ldr r0, [r7, #8]
@@ -442934,10 +442934,10 @@ sub_08107338: @ 0x08107338
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _0810736C @ =sub_08099B80
+	ldr r0, _0810736C @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _08107370 @ =sub_0809A1C4
+	ldr r1, _08107370 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb8
 	movs r3, #0x10
@@ -442955,8 +442955,8 @@ sub_08107338: @ 0x08107338
 	adds r6, r0, r1
 	b _0810737C
 	.align 2, 0
-_0810736C: .4byte sub_08099B80
-_08107370: .4byte sub_0809A1C4
+_0810736C: .4byte ObjectMain
+_08107370: .4byte ObjectDestroy
 _08107374:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -442966,7 +442966,7 @@ _0810737C:
 	adds r0, r6, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r6, #0
 	adds r0, #0xb4
 	movs r2, #0
@@ -443348,7 +443348,7 @@ _0810763C:
 	strh r4, [r1, #0x18]
 	mov r2, sl
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	adds r3, r0, #0
 	str r5, [r3, #0x70]
 	mov r0, r8
@@ -443435,7 +443435,7 @@ _081076EE:
 	strh r4, [r1, #0x18]
 	mov r2, sl
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	adds r3, r0, #0
 	str r5, [r3, #0x70]
 	ldr r6, [sp, #4]
@@ -443476,10 +443476,10 @@ sub_08107780: @ 0x08107780
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _081077B4 @ =sub_08099B80
+	ldr r0, _081077B4 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _081077B8 @ =sub_0809A1C4
+	ldr r1, _081077B8 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -443497,8 +443497,8 @@ sub_08107780: @ 0x08107780
 	adds r4, r0, r1
 	b _081077C4
 	.align 2, 0
-_081077B4: .4byte sub_08099B80
-_081077B8: .4byte sub_0809A1C4
+_081077B4: .4byte ObjectMain
+_081077B8: .4byte ObjectDestroy
 _081077BC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -443508,7 +443508,7 @@ _081077C4:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -448976,7 +448976,7 @@ _0810A24C:
 	strh r3, [r1, #0x16]
 	strh r3, [r1, #0x18]
 	ldrb r0, [r6]
-	bl sub_0800A868
+	bl CreateObject
 	adds r0, r7, #0
 	bl sub_0810C9C8
 	b _0810A3C0
@@ -451937,7 +451937,7 @@ _0810B938:
 	strh r1, [r0]
 	strh r1, [r0, #2]
 	adds r0, r5, #0
-	bl sub_0809A1C4
+	bl ObjectDestroy
 	pop {r4, r5}
 	pop {r0}
 	bx r0
@@ -451991,7 +451991,7 @@ _0810B9C0:
 	adds r7, r0, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r7, #0
 	adds r0, #0x91
 	movs r4, #0
@@ -453187,7 +453187,7 @@ _0810C310:
 	strh r2, [r1, #0x18]
 	ldr r2, [sp]
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	ldr r0, [r5, #8]
 	ldr r1, _0810C3EC @ =0xFFFFFBFF
 	ands r0, r1
@@ -453807,7 +453807,7 @@ _0810C822:
 	strh r2, [r1, #0x16]
 	strh r2, [r1, #0x18]
 	ldrb r0, [r6]
-	bl sub_0800A868
+	bl CreateObject
 	movs r4, #0
 	ldr r2, _0810C888 @ =gUnk_020229D4
 	ldr r1, [r2]
@@ -453873,7 +453873,7 @@ _0810C8AE:
 	strh r2, [r1, #0x16]
 	strh r2, [r1, #0x18]
 	ldrb r0, [r6]
-	bl sub_0800A868
+	bl CreateObject
 	movs r6, #0
 	ldr r0, _0810C9B8 @ =gUnk_0203AD44
 	ldrb r0, [r0]
@@ -459366,7 +459366,7 @@ _0810F1DC:
 	strh r2, [r1, #0x18]
 	ldr r2, [sp]
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	adds r1, r0, #0
 	str r5, [r1, #0x70]
 	str r1, [r7]
@@ -459472,7 +459472,7 @@ _0810F2B4:
 	strh r2, [r1, #0x18]
 	ldr r6, [sp]
 	ldrb r0, [r6]
-	bl sub_0800A868
+	bl CreateObject
 	adds r1, r0, #0
 	str r5, [r1, #0x70]
 	movs r0, #0x80
@@ -459496,7 +459496,7 @@ sub_0810F320: @ 0x0810F320
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _0810F354 @ =sub_08099B80
+	ldr r0, _0810F354 @ =ObjectMain
 	ldr r2, _0810F358 @ =0x00000FFF
 	ldr r1, _0810F35C @ =sub_081147F0
 	str r1, [sp]
@@ -459516,7 +459516,7 @@ sub_0810F320: @ 0x0810F320
 	adds r4, r0, r1
 	b _0810F368
 	.align 2, 0
-_0810F354: .4byte sub_08099B80
+_0810F354: .4byte ObjectMain
 _0810F358: .4byte 0x00000FFF
 _0810F35C: .4byte sub_081147F0
 _0810F360:
@@ -459528,7 +459528,7 @@ _0810F368:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0xdc
 	movs r2, #0
@@ -461142,7 +461142,7 @@ _0810FF88:
 	strh r2, [r1, #0x16]
 	strh r2, [r1, #0x18]
 	ldrb r0, [r6]
-	bl sub_0800A868
+	bl CreateObject
 	adds r1, r0, #0
 	movs r0, #0x88
 	lsls r0, r0, #1
@@ -461332,7 +461332,7 @@ _0811010C:
 	strh r2, [r1, #0x16]
 	strh r2, [r1, #0x18]
 	ldrb r0, [r6]
-	bl sub_0800A868
+	bl CreateObject
 	adds r1, r0, #0
 	movs r0, #0x8a
 	lsls r0, r0, #1
@@ -461540,7 +461540,7 @@ _081102B4:
 	strh r2, [r1, #0x16]
 	strh r2, [r1, #0x18]
 	ldrb r0, [r6]
-	bl sub_0800A868
+	bl CreateObject
 	adds r1, r0, #0
 	movs r0, #0x8c
 	lsls r0, r0, #1
@@ -463729,7 +463729,7 @@ _0811137C:
 	strh r2, [r1, #0x18]
 	mov r2, sl
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	movs r4, #0x82
 	lsls r4, r4, #1
@@ -463753,10 +463753,10 @@ sub_081113EC: @ 0x081113EC
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _08111420 @ =sub_08099B80
+	ldr r0, _08111420 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _08111424 @ =sub_0809A1C4
+	ldr r1, _08111424 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -463774,8 +463774,8 @@ sub_081113EC: @ 0x081113EC
 	adds r0, r0, r1
 	b _08111430
 	.align 2, 0
-_08111420: .4byte sub_08099B80
-_08111424: .4byte sub_0809A1C4
+_08111420: .4byte ObjectMain
+_08111424: .4byte ObjectDestroy
 _08111428:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -463785,7 +463785,7 @@ _08111430:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0x85
 	movs r3, #0
@@ -464370,7 +464370,7 @@ _08111874:
 	adds r0, r6, #0
 	adds r0, #0x56
 	ldrb r0, [r0]
-	bl sub_0800A868
+	bl CreateObject
 	adds r4, r0, #0
 	str r6, [r4, #0x70]
 	movs r0, #0x84
@@ -464467,10 +464467,10 @@ sub_08111984: @ 0x08111984
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _081119B8 @ =sub_08099B80
+	ldr r0, _081119B8 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _081119BC @ =sub_0809A1C4
+	ldr r1, _081119BC @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -464488,8 +464488,8 @@ sub_08111984: @ 0x08111984
 	adds r0, r0, r1
 	b _081119C8
 	.align 2, 0
-_081119B8: .4byte sub_08099B80
-_081119BC: .4byte sub_0809A1C4
+_081119B8: .4byte ObjectMain
+_081119BC: .4byte ObjectDestroy
 _081119C0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -464499,7 +464499,7 @@ _081119C8:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r4, #0
 	adds r0, #0x85
 	movs r3, #0
@@ -467150,7 +467150,7 @@ _08112E78:
 	strh r2, [r1, #0x18]
 	mov r7, r8
 	ldrb r0, [r7]
-	bl sub_0800A868
+	bl CreateObject
 	str r6, [r0, #0x70]
 	adds r1, r0, #0
 	adds r1, #0x9e
@@ -467232,7 +467232,7 @@ _08112F1C:
 	strh r2, [r1, #0x18]
 	mov r7, r8
 	ldrb r0, [r7]
-	bl sub_0800A868
+	bl CreateObject
 	str r6, [r0, #0x70]
 	adds r1, r0, #0
 	adds r1, #0x9e
@@ -467317,7 +467317,7 @@ _08112FC4:
 	strh r2, [r1, #0x18]
 	mov r2, r8
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r6, [r0, #0x70]
 	adds r1, r0, #0
 	adds r1, #0x9e
@@ -467399,7 +467399,7 @@ _08113068:
 	strh r2, [r1, #0x18]
 	mov r7, r8
 	ldrb r0, [r7]
-	bl sub_0800A868
+	bl CreateObject
 	str r6, [r0, #0x70]
 	adds r1, r0, #0
 	adds r1, #0x9e
@@ -467491,10 +467491,10 @@ sub_0811316C: @ 0x0811316C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _081131A0 @ =sub_08099B80
+	ldr r0, _081131A0 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _081131A4 @ =sub_0809A1C4
+	ldr r1, _081131A4 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -467512,8 +467512,8 @@ sub_0811316C: @ 0x0811316C
 	adds r5, r0, r1
 	b _081131B0
 	.align 2, 0
-_081131A0: .4byte sub_08099B80
-_081131A4: .4byte sub_0809A1C4
+_081131A0: .4byte ObjectMain
+_081131A4: .4byte ObjectDestroy
 _081131A8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -467523,7 +467523,7 @@ _081131B0:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r5, #0
 	adds r0, #0x85
 	movs r4, #0
@@ -470517,7 +470517,7 @@ _08114812:
 	str r0, [r5]
 _08114824:
 	adds r0, r4, #0
-	bl sub_0809A1C4
+	bl ObjectDestroy
 	pop {r4, r5}
 	pop {r0}
 	bx r0
@@ -470529,10 +470529,10 @@ sub_08114830: @ 0x08114830
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _08114864 @ =sub_08099B80
+	ldr r0, _08114864 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _08114868 @ =sub_0809A1C4
+	ldr r1, _08114868 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xc4
 	movs r3, #0x10
@@ -470550,8 +470550,8 @@ sub_08114830: @ 0x08114830
 	adds r6, r0, r1
 	b _08114874
 	.align 2, 0
-_08114864: .4byte sub_08099B80
-_08114868: .4byte sub_0809A1C4
+_08114864: .4byte ObjectMain
+_08114868: .4byte ObjectDestroy
 _0811486C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -470561,7 +470561,7 @@ _08114874:
 	adds r0, r6, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r6, #0xc]
 	movs r2, #1
 	orrs r0, r2
@@ -476899,7 +476899,7 @@ _08117A10:
 	strh r2, [r1, #0x18]
 	mov r2, sb
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	adds r4, r0, #0
 	str r5, [r4, #0x70]
 	mov r6, sl
@@ -477053,7 +477053,7 @@ _08117B44:
 	strh r2, [r1, #0x18]
 	ldr r2, [sp]
 	ldrb r0, [r2]
-	bl sub_0800A868
+	bl CreateObject
 	str r6, [r0, #0x70]
 	adds r4, r0, #0
 	mov r0, sb
@@ -477080,10 +477080,10 @@ sub_08117BBC: @ 0x08117BBC
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _08117BF0 @ =sub_08099B80
+	ldr r0, _08117BF0 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _08117BF4 @ =sub_0809A1C4
+	ldr r1, _08117BF4 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -477101,8 +477101,8 @@ sub_08117BBC: @ 0x08117BBC
 	adds r6, r0, r1
 	b _08117C00
 	.align 2, 0
-_08117BF0: .4byte sub_08099B80
-_08117BF4: .4byte sub_0809A1C4
+_08117BF0: .4byte ObjectMain
+_08117BF4: .4byte ObjectDestroy
 _08117BF8:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -477112,7 +477112,7 @@ _08117C00:
 	adds r0, r6, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r6, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -479102,10 +479102,10 @@ sub_08118B50: @ 0x08118B50
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _08118B84 @ =sub_08099B80
+	ldr r0, _08118B84 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _08118B88 @ =sub_0809A1C4
+	ldr r1, _08118B88 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0
@@ -479123,8 +479123,8 @@ sub_08118B50: @ 0x08118B50
 	adds r6, r0, r1
 	b _08118B94
 	.align 2, 0
-_08118B84: .4byte sub_08099B80
-_08118B88: .4byte sub_0809A1C4
+_08118B84: .4byte ObjectMain
+_08118B88: .4byte ObjectDestroy
 _08118B8C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -479134,7 +479134,7 @@ _08118B94:
 	adds r0, r6, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r6, #8]
 	ldr r1, _08118C10 @ =gUnk_0201CB40
 	orrs r0, r1
@@ -479933,9 +479933,9 @@ sub_081191C4: @ 0x081191C4
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _081191F8 @ =sub_08099B80
+	ldr r0, _081191F8 @ =ObjectMain
 	ldr r2, _081191FC @ =0x00001001
-	ldr r1, _08119200 @ =sub_0809A1C4
+	ldr r1, _08119200 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0
@@ -479953,9 +479953,9 @@ sub_081191C4: @ 0x081191C4
 	adds r7, r0, r1
 	b _0811920C
 	.align 2, 0
-_081191F8: .4byte sub_08099B80
+_081191F8: .4byte ObjectMain
 _081191FC: .4byte 0x00001001
-_08119200: .4byte sub_0809A1C4
+_08119200: .4byte ObjectDestroy
 _08119204:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -479965,7 +479965,7 @@ _0811920C:
 	adds r0, r7, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r7, #8]
 	ldr r1, _081192B0 @ =0x02608000
 	orrs r0, r1
@@ -480053,10 +480053,10 @@ sub_081192C4: @ 0x081192C4
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _081192F8 @ =sub_08099B80
+	ldr r0, _081192F8 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _081192FC @ =sub_0809A1C4
+	ldr r1, _081192FC @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0
@@ -480074,8 +480074,8 @@ sub_081192C4: @ 0x081192C4
 	adds r7, r0, r1
 	b _08119308
 	.align 2, 0
-_081192F8: .4byte sub_08099B80
-_081192FC: .4byte sub_0809A1C4
+_081192F8: .4byte ObjectMain
+_081192FC: .4byte ObjectDestroy
 _08119300:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -480085,7 +480085,7 @@ _08119308:
 	adds r0, r7, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r7, #8]
 	ldr r1, _08119384 @ =0x02308000
 	orrs r0, r1
@@ -480703,7 +480703,7 @@ _0811978A:
 	b _0811963C
 _081197AE:
 	adds r0, r2, #0
-	bl sub_08123570
+	bl BonusCreateTomato
 	b _0811963C
 	.align 2, 0
 _081197B8: .4byte gUnk_0203AD44
@@ -481291,10 +481291,10 @@ sub_08119C18: @ 0x08119C18
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _08119C4C @ =sub_08099B80
+	ldr r0, _08119C4C @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _08119C50 @ =sub_0809A1C4
+	ldr r1, _08119C50 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
@@ -481312,8 +481312,8 @@ sub_08119C18: @ 0x08119C18
 	adds r4, r0, r1
 	b _08119C5C
 	.align 2, 0
-_08119C4C: .4byte sub_08099B80
-_08119C50: .4byte sub_0809A1C4
+_08119C4C: .4byte ObjectMain
+_08119C50: .4byte ObjectDestroy
 _08119C54:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -481323,7 +481323,7 @@ _08119C5C:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	movs r1, #0xc0
 	lsls r1, r1, #9
@@ -481404,7 +481404,7 @@ sub_08119CE8: @ 0x08119CE8
 	lsrs r4, r1, #0x18
 	movs r0, #0
 	str r0, [sp, #8]
-	ldr r0, _08119D28 @ =sub_08099B80
+	ldr r0, _08119D28 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
 	ldr r1, _08119D2C @ =sub_0811A6A0
@@ -481425,7 +481425,7 @@ sub_08119CE8: @ 0x08119CE8
 	adds r0, r0, r1
 	b _08119D38
 	.align 2, 0
-_08119D28: .4byte sub_08099B80
+_08119D28: .4byte ObjectMain
 _08119D2C: .4byte sub_0811A6A0
 _08119D30:
 	ldrh r1, [r2, #6]
@@ -481437,7 +481437,7 @@ _08119D38:
 	str r5, [sp, #4]
 	mov r1, sb
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r1, r5, #0
 	adds r1, #0xb4
 	str r1, [sp, #0xc]
@@ -482707,7 +482707,7 @@ _0811A6C2:
 	bl sub_0800255C
 _0811A6FA:
 	adds r0, r4, #0
-	bl sub_0809A1C4
+	bl ObjectDestroy
 	pop {r4}
 	pop {r0}
 	bx r0
@@ -482751,10 +482751,10 @@ sub_0811A740: @ 0x0811A740
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _0811A774 @ =sub_08099B80
+	ldr r0, _0811A774 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _0811A778 @ =sub_0809A1C4
+	ldr r1, _0811A778 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
@@ -482772,8 +482772,8 @@ sub_0811A740: @ 0x0811A740
 	adds r0, r0, r1
 	b _0811A784
 	.align 2, 0
-_0811A774: .4byte sub_08099B80
-_0811A778: .4byte sub_0809A1C4
+_0811A774: .4byte ObjectMain
+_0811A778: .4byte ObjectDestroy
 _0811A77C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -482783,7 +482783,7 @@ _0811A784:
 	adds r5, r0, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r1, r5, #0
 	adds r1, #0x85
 	movs r0, #0
@@ -483922,7 +483922,7 @@ _0811AF50:
 	strh r4, [r1, #0x18]
 	mov r3, ip
 	ldrb r0, [r3]
-	bl sub_0800A868
+	bl CreateObject
 	str r5, [r0, #0x70]
 	adds r3, r0, #0
 	ldr r0, [r5, #8]
@@ -484233,10 +484233,10 @@ sub_0811B1B8: @ 0x0811B1B8
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _0811B1EC @ =sub_08099B80
+	ldr r0, _0811B1EC @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _0811B1F0 @ =sub_0809A1C4
+	ldr r1, _0811B1F0 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0x10
@@ -484254,8 +484254,8 @@ sub_0811B1B8: @ 0x0811B1B8
 	adds r5, r0, r1
 	b _0811B1FC
 	.align 2, 0
-_0811B1EC: .4byte sub_08099B80
-_0811B1F0: .4byte sub_0809A1C4
+_0811B1EC: .4byte ObjectMain
+_0811B1F0: .4byte ObjectDestroy
 _0811B1F4:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -484265,7 +484265,7 @@ _0811B1FC:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	adds r0, r5, #0
 	adds r0, #0x63
 	movs r3, #0
@@ -484649,10 +484649,10 @@ sub_0811B4F0: @ 0x0811B4F0
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _0811B524 @ =sub_08099B80
+	ldr r0, _0811B524 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _0811B528 @ =sub_0809A1C4
+	ldr r1, _0811B528 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb8
 	movs r3, #0
@@ -484670,8 +484670,8 @@ sub_0811B4F0: @ 0x0811B4F0
 	adds r7, r0, r1
 	b _0811B534
 	.align 2, 0
-_0811B524: .4byte sub_08099B80
-_0811B528: .4byte sub_0809A1C4
+_0811B524: .4byte ObjectMain
+_0811B528: .4byte ObjectDestroy
 _0811B52C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -484681,7 +484681,7 @@ _0811B534:
 	adds r0, r7, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r7, #8]
 	ldr r1, _0811B5B0 @ =0x02408940
 	orrs r0, r1
@@ -485715,7 +485715,7 @@ _0811BD04:
 	ldr r0, [r2]
 	adds r0, #0x56
 	ldrb r0, [r0]
-	bl sub_0800A868
+	bl CreateObject
 	adds r4, r0, #0
 	mov r7, sb
 	ldr r1, [r7]
@@ -485771,7 +485771,7 @@ sub_0811BDD0: @ 0x0811BDD0
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _0811BE04 @ =sub_08099B80
+	ldr r0, _0811BE04 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
 	ldr r1, _0811BE08 @ =sub_0811BEBC
@@ -485792,7 +485792,7 @@ sub_0811BDD0: @ 0x0811BDD0
 	adds r4, r0, r1
 	b _0811BE14
 	.align 2, 0
-_0811BE04: .4byte sub_08099B80
+_0811BE04: .4byte ObjectMain
 _0811BE08: .4byte sub_0811BEBC
 _0811BE0C:
 	ldrh r1, [r2, #6]
@@ -485803,7 +485803,7 @@ _0811BE14:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	ldr r1, _0811BE5C @ =gUnk_02018F40
 	orrs r0, r1
@@ -485924,7 +485924,7 @@ _0811BEDE:
 	adds r0, r0, r1
 	ldrb r4, [r0]
 	adds r0, r2, #0
-	bl sub_0809A1C4
+	bl ObjectDestroy
 	cmp r5, #0
 	bne _0811BF0A
 	cmp r6, #0xff
@@ -486255,7 +486255,7 @@ sub_0811C180: @ 0x0811C180
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _0811C1B4 @ =sub_08099B80
+	ldr r0, _0811C1B4 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
 	ldr r1, _0811C1B8 @ =sub_0811C234
@@ -486276,7 +486276,7 @@ sub_0811C180: @ 0x0811C180
 	adds r4, r0, r1
 	b _0811C1C4
 	.align 2, 0
-_0811C1B4: .4byte sub_08099B80
+_0811C1B4: .4byte ObjectMain
 _0811C1B8: .4byte sub_0811C234
 _0811C1BC:
 	ldrh r1, [r2, #6]
@@ -486287,7 +486287,7 @@ _0811C1C4:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	ldr r1, _0811C20C @ =gUnk_02018F40
 	orrs r0, r1
@@ -486376,7 +486376,7 @@ _0811C256:
 	adds r0, r0, r1
 	ldrb r4, [r0]
 	adds r0, r2, #0
-	bl sub_0809A1C4
+	bl ObjectDestroy
 	cmp r5, #0
 	bne _0811C282
 	cmp r6, #0xff
@@ -486529,10 +486529,10 @@ sub_0811C394: @ 0x0811C394
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _0811C3C8 @ =sub_08099B80
+	ldr r0, _0811C3C8 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _0811C3CC @ =sub_0809A1C4
+	ldr r1, _0811C3CC @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xb4
 	movs r3, #0
@@ -486550,8 +486550,8 @@ sub_0811C394: @ 0x0811C394
 	adds r4, r0, r1
 	b _0811C3D8
 	.align 2, 0
-_0811C3C8: .4byte sub_08099B80
-_0811C3CC: .4byte sub_0809A1C4
+_0811C3C8: .4byte ObjectMain
+_0811C3CC: .4byte ObjectDestroy
 _0811C3D0:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -486561,7 +486561,7 @@ _0811C3D8:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	ldr r1, _0811C420 @ =gUnk_02018F40
 	orrs r0, r1
@@ -486602,7 +486602,7 @@ sub_0811C428: @ 0x0811C428
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _0811C45C @ =sub_08099B80
+	ldr r0, _0811C45C @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
 	ldr r1, _0811C460 @ =sub_0811C768
@@ -486623,7 +486623,7 @@ sub_0811C428: @ 0x0811C428
 	adds r0, r0, r1
 	b _0811C46C
 	.align 2, 0
-_0811C45C: .4byte sub_08099B80
+_0811C45C: .4byte ObjectMain
 _0811C460: .4byte sub_0811C768
 _0811C464:
 	ldrh r1, [r2, #6]
@@ -486634,7 +486634,7 @@ _0811C46C:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r2, [r4, #8]
 	ldr r0, _0811C4A4 @ =gUnk_02008540
 	orrs r2, r0
@@ -487054,7 +487054,7 @@ _0811C78A:
 	adds r0, r0, r1
 	ldrb r4, [r0]
 	adds r0, r2, #0
-	bl sub_0809A1C4
+	bl ObjectDestroy
 	cmp r5, #0
 	bne _0811C7B6
 	cmp r6, #0xff
@@ -489592,7 +489592,7 @@ _0811DB0A:
 	blo _0811DA30
 _0811DB10:
 	adds r0, r7, #0
-	bl sub_0809A1C4
+	bl ObjectDestroy
 	mov r1, sl
 	cmp r1, #0
 	bne _0811DB22
@@ -489751,7 +489751,7 @@ sub_0811DC40: @ 0x0811DC40
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _0811DC74 @ =sub_08099B80
+	ldr r0, _0811DC74 @ =ObjectMain
 	ldr r2, _0811DC78 @ =0x00000FF6
 	ldr r1, _0811DC7C @ =sub_0811D9AC
 	str r1, [sp]
@@ -489771,7 +489771,7 @@ sub_0811DC40: @ 0x0811DC40
 	adds r4, r0, r1
 	b _0811DC88
 	.align 2, 0
-_0811DC74: .4byte sub_08099B80
+_0811DC74: .4byte ObjectMain
 _0811DC78: .4byte 0x00000FF6
 _0811DC7C: .4byte sub_0811D9AC
 _0811DC80:
@@ -489783,7 +489783,7 @@ _0811DC88:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	ldr r1, _0811DCD0 @ =gUnk_02018F40
 	orrs r0, r1
@@ -489824,9 +489824,9 @@ sub_0811DCD8: @ 0x0811DCD8
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _0811DD0C @ =sub_08099B80
+	ldr r0, _0811DD0C @ =ObjectMain
 	ldr r2, _0811DD10 @ =0x00000FFE
-	ldr r1, _0811DD14 @ =sub_0809A1C4
+	ldr r1, _0811DD14 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xc4
 	movs r3, #0
@@ -489844,9 +489844,9 @@ sub_0811DCD8: @ 0x0811DCD8
 	adds r4, r0, r1
 	b _0811DD20
 	.align 2, 0
-_0811DD0C: .4byte sub_08099B80
+_0811DD0C: .4byte ObjectMain
 _0811DD10: .4byte 0x00000FFE
-_0811DD14: .4byte sub_0809A1C4
+_0811DD14: .4byte ObjectDestroy
 _0811DD18:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -489856,7 +489856,7 @@ _0811DD20:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	ldr r1, _0811DD88 @ =0x02618141
 	orrs r0, r1
@@ -491473,7 +491473,7 @@ sub_0811E960: @ 0x0811E960
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _0811E994 @ =sub_08099B80
+	ldr r0, _0811E994 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
 	ldr r1, _0811E998 @ =sub_0811F034
@@ -491494,7 +491494,7 @@ sub_0811E960: @ 0x0811E960
 	adds r0, r0, r1
 	b _0811E9A4
 	.align 2, 0
-_0811E994: .4byte sub_08099B80
+_0811E994: .4byte ObjectMain
 _0811E998: .4byte sub_0811F034
 _0811E99C:
 	ldrh r1, [r2, #6]
@@ -491505,7 +491505,7 @@ _0811E9A4:
 	adds r7, r0, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r7, #8]
 	ldr r1, _0811E9F8 @ =0x82C08000
 	orrs r0, r1
@@ -492446,7 +492446,7 @@ _0811F05C:
 	mov sb, r0
 _0811F088:
 	adds r0, r3, #0
-	bl sub_0809A1C4
+	bl ObjectDestroy
 	cmp r4, #0
 	bne _0811F096
 	cmp r7, #0xff
@@ -492538,7 +492538,7 @@ sub_0811F128: @ 0x0811F128
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _0811F15C @ =sub_08099B80
+	ldr r0, _0811F15C @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
 	ldr r1, _0811F160 @ =sub_0811F824
@@ -492559,7 +492559,7 @@ sub_0811F128: @ 0x0811F128
 	adds r5, r0, r1
 	b _0811F16C
 	.align 2, 0
-_0811F15C: .4byte sub_08099B80
+_0811F15C: .4byte ObjectMain
 _0811F160: .4byte sub_0811F824
 _0811F164:
 	ldrh r1, [r2, #6]
@@ -492570,7 +492570,7 @@ _0811F16C:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r5, #8]
 	ldr r1, _0811F204 @ =gUnk_02008740
 	orrs r0, r1
@@ -493671,7 +493671,7 @@ sub_0811F98C: @ 0x0811F98C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _0811F9C0 @ =sub_08099B80
+	ldr r0, _0811F9C0 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
 	ldr r1, _0811F9C4 @ =sub_0811FC88
@@ -493692,7 +493692,7 @@ sub_0811F98C: @ 0x0811F98C
 	adds r4, r0, r1
 	b _0811F9D0
 	.align 2, 0
-_0811F9C0: .4byte sub_08099B80
+_0811F9C0: .4byte ObjectMain
 _0811F9C4: .4byte sub_0811FC88
 _0811F9C8:
 	ldrh r1, [r2, #6]
@@ -493703,7 +493703,7 @@ _0811F9D0:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	ldr r1, _0811FA84 @ =0x0210A940
 	orrs r0, r1
@@ -494079,7 +494079,7 @@ _0811FCAA:
 	adds r0, r0, r1
 	ldrb r4, [r0]
 	adds r0, r2, #0
-	bl sub_0809A1C4
+	bl ObjectDestroy
 	cmp r5, #0
 	bne _0811FCD6
 	cmp r6, #0xff
@@ -494105,10 +494105,10 @@ sub_0811FCF0: @ 0x0811FCF0
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _0811FD24 @ =sub_08099B80
+	ldr r0, _0811FD24 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _0811FD28 @ =sub_0809A1C4
+	ldr r1, _0811FD28 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xc0
 	movs r3, #0
@@ -494126,8 +494126,8 @@ sub_0811FCF0: @ 0x0811FCF0
 	adds r0, r0, r1
 	b _0811FD34
 	.align 2, 0
-_0811FD24: .4byte sub_08099B80
-_0811FD28: .4byte sub_0809A1C4
+_0811FD24: .4byte ObjectMain
+_0811FD28: .4byte ObjectDestroy
 _0811FD2C:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -494137,7 +494137,7 @@ _0811FD34:
 	adds r4, r0, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r3, [r4, #8]
 	ldr r0, _0811FD80 @ =0x00018940
 	orrs r3, r0
@@ -494563,10 +494563,10 @@ sub_0812004C: @ 0x0812004C
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _08120080 @ =sub_08099B80
+	ldr r0, _08120080 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _08120084 @ =sub_0809A1C4
+	ldr r1, _08120084 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xe4
 	movs r3, #0
@@ -494584,8 +494584,8 @@ sub_0812004C: @ 0x0812004C
 	adds r0, r0, r1
 	b _08120090
 	.align 2, 0
-_08120080: .4byte sub_08099B80
-_08120084: .4byte sub_0809A1C4
+_08120080: .4byte ObjectMain
+_08120084: .4byte ObjectDestroy
 _08120088:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -494595,7 +494595,7 @@ _08120090:
 	adds r7, r0, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r7, #8]
 	ldr r1, _081200E4 @ =0x82C08000
 	orrs r0, r1
@@ -494741,7 +494741,7 @@ sub_081201A8: @ 0x081201A8
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _081201DC @ =sub_08099B80
+	ldr r0, _081201DC @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
 	ldr r1, _081201E0 @ =sub_08120608
@@ -494762,7 +494762,7 @@ sub_081201A8: @ 0x081201A8
 	adds r0, r0, r1
 	b _081201EC
 	.align 2, 0
-_081201DC: .4byte sub_08099B80
+_081201DC: .4byte ObjectMain
 _081201E0: .4byte sub_08120608
 _081201E4:
 	ldrh r1, [r2, #6]
@@ -494773,7 +494773,7 @@ _081201EC:
 	adds r6, r0, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r6, #8]
 	ldr r1, _08120240 @ =0x82408040
 	orrs r0, r1
@@ -495332,7 +495332,7 @@ _0812062A:
 	adds r0, r0, r1
 	ldrb r4, [r0]
 	adds r0, r2, #0
-	bl sub_0809A1C4
+	bl ObjectDestroy
 	cmp r5, #0
 	bne _08120656
 	cmp r6, #0xff
@@ -495688,7 +495688,7 @@ sub_081208F4: @ 0x081208F4
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _08120928 @ =sub_08099B80
+	ldr r0, _08120928 @ =ObjectMain
 	ldr r2, _0812092C @ =0x00001001
 	ldr r1, _08120930 @ =sub_081209D8
 	str r1, [sp]
@@ -495708,7 +495708,7 @@ sub_081208F4: @ 0x081208F4
 	adds r4, r0, r1
 	b _0812093C
 	.align 2, 0
-_08120928: .4byte sub_08099B80
+_08120928: .4byte ObjectMain
 _0812092C: .4byte 0x00001001
 _08120930: .4byte sub_081209D8
 _08120934:
@@ -495720,7 +495720,7 @@ _0812093C:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	ldr r1, _08120984 @ =gUnk_02018F40
 	orrs r0, r1
@@ -495832,7 +495832,7 @@ _081209FA:
 	adds r0, r0, r1
 	ldrb r4, [r0]
 	adds r0, r2, #0
-	bl sub_0809A1C4
+	bl ObjectDestroy
 	cmp r5, #0
 	bne _08120A26
 	cmp r6, #0xff
@@ -496199,7 +496199,7 @@ sub_08120CE4: @ 0x08120CE4
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _08120D18 @ =sub_08099B80
+	ldr r0, _08120D18 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
 	ldr r1, _08120D1C @ =sub_08120D78
@@ -496220,7 +496220,7 @@ sub_08120CE4: @ 0x08120CE4
 	adds r4, r0, r1
 	b _08120D28
 	.align 2, 0
-_08120D18: .4byte sub_08099B80
+_08120D18: .4byte ObjectMain
 _08120D1C: .4byte sub_08120D78
 _08120D20:
 	ldrh r1, [r2, #6]
@@ -496231,7 +496231,7 @@ _08120D28:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	ldr r1, _08120D70 @ =gUnk_02018F40
 	orrs r0, r1
@@ -496302,7 +496302,7 @@ _08120D9A:
 	adds r0, r0, r1
 	ldrb r4, [r0]
 	adds r0, r2, #0
-	bl sub_0809A1C4
+	bl ObjectDestroy
 	cmp r5, #0
 	bne _08120DC6
 	cmp r6, #0xff
@@ -496564,10 +496564,10 @@ sub_08120F90: @ 0x08120F90
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r5, r1, #0x18
-	ldr r0, _08120FC4 @ =sub_08099B80
+	ldr r0, _08120FC4 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _08120FC8 @ =sub_0809A1C4
+	ldr r1, _08120FC8 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xbc
 	movs r3, #0
@@ -496585,8 +496585,8 @@ sub_08120F90: @ 0x08120F90
 	adds r4, r0, r1
 	b _08120FD4
 	.align 2, 0
-_08120FC4: .4byte sub_08099B80
-_08120FC8: .4byte sub_0809A1C4
+_08120FC4: .4byte ObjectMain
+_08120FC8: .4byte ObjectDestroy
 _08120FCC:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -496596,7 +496596,7 @@ _08120FD4:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r4, #8]
 	ldr r1, _08121024 @ =gUnk_02008300
 	orrs r0, r1
@@ -496699,7 +496699,7 @@ sub_0812109C: @ 0x0812109C
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _081210D0 @ =sub_08099B80
+	ldr r0, _081210D0 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
 	ldr r1, _081210D4 @ =sub_081214F4
@@ -496720,7 +496720,7 @@ sub_0812109C: @ 0x0812109C
 	adds r0, r0, r1
 	b _081210E0
 	.align 2, 0
-_081210D0: .4byte sub_08099B80
+_081210D0: .4byte ObjectMain
 _081210D4: .4byte sub_081214F4
 _081210D8:
 	ldrh r1, [r2, #6]
@@ -496731,7 +496731,7 @@ _081210E0:
 	adds r6, r0, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r6, #8]
 	ldr r1, _08121134 @ =0x82408040
 	orrs r0, r1
@@ -497286,7 +497286,7 @@ _08121516:
 	adds r0, r0, r1
 	ldrb r4, [r0]
 	adds r0, r2, #0
-	bl sub_0809A1C4
+	bl ObjectDestroy
 	cmp r5, #0
 	bne _08121542
 	cmp r6, #0xff
@@ -497312,7 +497312,7 @@ sub_0812155C: @ 0x0812155C
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _08121590 @ =sub_08099B80
+	ldr r0, _08121590 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
 	ldr r1, _08121594 @ =sub_081219B4
@@ -497333,7 +497333,7 @@ sub_0812155C: @ 0x0812155C
 	adds r0, r0, r1
 	b _081215A0
 	.align 2, 0
-_08121590: .4byte sub_08099B80
+_08121590: .4byte ObjectMain
 _08121594: .4byte sub_081219B4
 _08121598:
 	ldrh r1, [r2, #6]
@@ -497344,7 +497344,7 @@ _081215A0:
 	adds r6, r0, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r6, #8]
 	ldr r1, _081215F4 @ =0x82408040
 	orrs r0, r1
@@ -497899,7 +497899,7 @@ _081219D6:
 	adds r0, r0, r1
 	ldrb r4, [r0]
 	adds r0, r2, #0
-	bl sub_0809A1C4
+	bl ObjectDestroy
 	cmp r5, #0
 	bne _08121A02
 	cmp r6, #0xff
@@ -497925,10 +497925,10 @@ sub_08121A1C: @ 0x08121A1C
 	adds r6, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _08121A50 @ =sub_08099B80
+	ldr r0, _08121A50 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _08121A54 @ =sub_0809A1C4
+	ldr r1, _08121A54 @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xc0
 	movs r3, #0
@@ -497946,8 +497946,8 @@ sub_08121A1C: @ 0x08121A1C
 	adds r5, r0, r1
 	b _08121A60
 	.align 2, 0
-_08121A50: .4byte sub_08099B80
-_08121A54: .4byte sub_0809A1C4
+_08121A50: .4byte ObjectMain
+_08121A54: .4byte ObjectDestroy
 _08121A58:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -497957,7 +497957,7 @@ _08121A60:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r5, #8]
 	ldr r1, _08121AEC @ =0x02218140
 	orrs r0, r1
@@ -499187,10 +499187,10 @@ sub_081223F4: @ 0x081223F4
 	adds r5, r0, #0
 	lsls r1, r1, #0x18
 	lsrs r4, r1, #0x18
-	ldr r0, _08122428 @ =sub_08099B80
+	ldr r0, _08122428 @ =ObjectMain
 	movs r2, #0x80
 	lsls r2, r2, #5
-	ldr r1, _0812242C @ =sub_0809A1C4
+	ldr r1, _0812242C @ =ObjectDestroy
 	str r1, [sp]
 	movs r1, #0xc0
 	movs r3, #0
@@ -499208,8 +499208,8 @@ sub_081223F4: @ 0x081223F4
 	adds r6, r0, r1
 	b _08122438
 	.align 2, 0
-_08122428: .4byte sub_08099B80
-_0812242C: .4byte sub_0809A1C4
+_08122428: .4byte ObjectMain
+_0812242C: .4byte ObjectDestroy
 _08122430:
 	ldrh r1, [r2, #6]
 	movs r0, #0xc0
@@ -499219,7 +499219,7 @@ _08122438:
 	adds r0, r6, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_0809F030
+	bl InitObject
 	ldr r0, [r6, #8]
 	ldr r1, _081224B0 @ =0x00218940
 	orrs r0, r1
