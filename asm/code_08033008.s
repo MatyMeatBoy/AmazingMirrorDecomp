@@ -224361,8 +224361,8 @@ _0809F5CC:
 	bx r0
 	.align 2, 0
 
-	thumb_func_start sub_0809F5D8
-sub_0809F5D8: @ 0x0809F5D8
+	thumb_func_start CreateEmpty
+CreateEmpty: @ 0x0809F5D8
 	push {r4, r5, r6, r7, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -224895,8 +224895,8 @@ nullsub_124: @ 0x0809F9BC
 	bx lr
 	.align 2, 0
 
-	thumb_func_start sub_0809F9C0
-sub_0809F9C0: @ 0x0809F9C0
+	thumb_func_start CreateGordo
+CreateGordo: @ 0x0809F9C0
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -225383,8 +225383,8 @@ sub_0809FD20: @ 0x0809FD20
 	.align 2, 0
 _0809FD3C: .4byte sub_0809FBA8
 
-	thumb_func_start sub_0809FD40
-sub_0809FD40: @ 0x0809FD40
+	thumb_func_start CreateDroppy
+CreateDroppy: @ 0x0809FD40
 	push {r4, r5, r6, lr}
 	sub sp, #0x2c
 	adds r6, r0, #0
@@ -227561,8 +227561,8 @@ _080A0DB6:
 	pop {r0}
 	bx r0
 
-	thumb_func_start sub_080A0DBC
-sub_080A0DBC: @ 0x080A0DBC
+	thumb_func_start CreateHaley
+CreateHaley: @ 0x080A0DBC
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -228103,8 +228103,8 @@ sub_080A118C: @ 0x080A118C
 	.align 2, 0
 _080A11A8: .4byte sub_080A100C
 
-	thumb_func_start sub_080A11AC
-sub_080A11AC: @ 0x080A11AC
+	thumb_func_start CreatePrank
+CreatePrank: @ 0x080A11AC
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -231345,8 +231345,8 @@ _080A2A0A:
 	bx r0
 	.align 2, 0
 
-	thumb_func_start sub_080A2A10
-sub_080A2A10: @ 0x080A2A10
+	thumb_func_start CreateCupie
+CreateCupie: @ 0x080A2A10
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -233714,8 +233714,8 @@ _080A3BB2:
 _080A3BD4: .4byte 0x0000FFB8
 _080A3BD8: .4byte gUnk_083533F4
 
-	thumb_func_start sub_080A3BDC
-sub_080A3BDC: @ 0x080A3BDC
+	thumb_func_start CreateWaddleDee
+CreateWaddleDee: @ 0x080A3BDC
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -235154,8 +235154,8 @@ _080A464E:
 	bx r0
 	.align 2, 0
 
-	thumb_func_start sub_080A4654
-sub_080A4654: @ 0x080A4654
+	thumb_func_start CreateBlockin
+CreateBlockin: @ 0x080A4654
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r5, r0, #0
@@ -235723,8 +235723,8 @@ sub_080A4A7C: @ 0x080A4A7C
 	.align 2, 0
 _080A4A8C: .4byte sub_080A4840
 
-	thumb_func_start sub_080A4A90
-sub_080A4A90: @ 0x080A4A90
+	thumb_func_start CreateBigWaddleDee
+CreateBigWaddleDee: @ 0x080A4A90
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -236592,8 +236592,8 @@ _080A50B8:
 	bx r0
 	.align 2, 0
 
-	thumb_func_start sub_080A50C0
-sub_080A50C0: @ 0x080A50C0
+	thumb_func_start CreateBlipper
+CreateBlipper: @ 0x080A50C0
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -241272,8 +241272,8 @@ sub_080A7498: @ 0x080A7498
 	.align 2, 0
 _080A74CC: .4byte sub_080A6AE8
 
-	thumb_func_start sub_080A74D0
-sub_080A74D0: @ 0x080A74D0
+	thumb_func_start CreateScarfy
+CreateScarfy: @ 0x080A74D0
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -243065,8 +243065,8 @@ _080A8212:
 	.align 2, 0
 _080A8218: .4byte 0x000009FF
 
-	thumb_func_start sub_080A821C
-sub_080A821C: @ 0x080A821C
+	thumb_func_start CreateJack
+CreateJack: @ 0x080A821C
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r5, r0, #0
@@ -248338,8 +248338,8 @@ sub_080AAA94: @ 0x080AAA94
 	.align 2, 0
 _080AAA9C: .4byte sub_080AA6F8
 
-	thumb_func_start sub_080AAAA0
-sub_080AAAA0: @ 0x080AAAA0
+	thumb_func_start CreateChip
+CreateChip: @ 0x080AAAA0
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -250109,8 +250109,8 @@ _080AB7FA:
 	bx r1
 	.align 2, 0
 
-	thumb_func_start sub_080AB804
-sub_080AB804: @ 0x080AB804
+	thumb_func_start CreateSoarar
+CreateSoarar: @ 0x080AB804
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -252590,8 +252590,8 @@ _080ACAC2:
 _080ACAC8: .4byte gUnk_02022EB0
 _080ACACC: .4byte gUnk_02022F50
 
-	thumb_func_start sub_080ACAD0
-sub_080ACAD0: @ 0x080ACAD0
+	thumb_func_start CreateSnooter
+CreateSnooter: @ 0x080ACAD0
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -252853,8 +252853,8 @@ _080ACCCA:
 	pop {r0}
 	bx r0
 
-	thumb_func_start sub_080ACCD0
-sub_080ACCD0: @ 0x080ACCD0
+	thumb_func_start CreateRolyPoly
+CreateRolyPoly: @ 0x080ACCD0
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -254182,8 +254182,8 @@ _080AD66E:
 	.align 2, 0
 _080AD678: .4byte sub_080AD1D8
 
-	thumb_func_start sub_080AD67C
-sub_080AD67C: @ 0x080AD67C
+	thumb_func_start CreateBrontoBurt
+CreateBrontoBurt: @ 0x080AD67C
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -257392,8 +257392,8 @@ sub_080AEDD0: @ 0x080AEDD0
 	bx lr
 	.align 2, 0
 
-	thumb_func_start sub_080AEDDC
-sub_080AEDDC: @ 0x080AEDDC
+	thumb_func_start CreateGlunk
+CreateGlunk: @ 0x080AEDDC
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -258496,8 +258496,8 @@ sub_080AF65C: @ 0x080AF65C
 	.align 2, 0
 _080AF67C: .4byte sub_080AEEA4
 
-	thumb_func_start sub_080AF680
-sub_080AF680: @ 0x080AF680
+	thumb_func_start CreateSquishy
+CreateSquishy: @ 0x080AF680
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -259981,8 +259981,8 @@ sub_080B0134: @ 0x080B0134
 	.align 2, 0
 _080B0154: .4byte sub_080AFD80
 
-	thumb_func_start sub_080B0158
-sub_080B0158: @ 0x080B0158
+	thumb_func_start CreateLeap
+CreateLeap: @ 0x080B0158
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -261854,8 +261854,8 @@ _080B0F86:
 	.align 2, 0
 _080B0F8C: .4byte sub_080B024C
 
-	thumb_func_start sub_080B0F90
-sub_080B0F90: @ 0x080B0F90
+	thumb_func_start CreateMirra
+CreateMirra: @ 0x080B0F90
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -262239,8 +262239,8 @@ _080B1268:
 	pop {r0}
 	bx r0
 
-	thumb_func_start sub_080B126C
-sub_080B126C: @ 0x080B126C
+	thumb_func_start CreateSirKibble
+CreateSirKibble: @ 0x080B126C
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -264318,8 +264318,8 @@ _080B2246:
 	bx r0
 	.align 2, 0
 
-	thumb_func_start sub_080B224C
-sub_080B224C: @ 0x080B224C
+	thumb_func_start CreateLaserBall
+CreateLaserBall: @ 0x080B224C
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -265811,8 +265811,8 @@ sub_080B2D74: @ 0x080B2D74
 _080B2D9C: .4byte 0xFFFFFDFF
 _080B2DA0: .4byte 0xFFFFFEFF
 
-	thumb_func_start sub_080B2DA4
-sub_080B2DA4: @ 0x080B2DA4
+	thumb_func_start CreateSwordKnight
+CreateSwordKnight: @ 0x080B2DA4
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -267632,8 +267632,8 @@ _080B3B70:
 	bx r0
 	.align 2, 0
 
-	thumb_func_start sub_080B3B78
-sub_080B3B78: @ 0x080B3B78
+	thumb_func_start CreateMinny
+CreateMinny: @ 0x080B3B78
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -268199,8 +268199,8 @@ _080B3FA0: .4byte gRngVal
 _080B3FA4: .4byte 0x00196225
 _080B3FA8: .4byte 0x3C6EF35F
 
-	thumb_func_start sub_080B3FAC
-sub_080B3FAC: @ 0x080B3FAC
+	thumb_func_start CreateBoxin
+CreateBoxin: @ 0x080B3FAC
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -271826,8 +271826,8 @@ sub_080B5B0C: @ 0x080B5B0C
 	bx lr
 	.align 2, 0
 
-	thumb_func_start sub_080B5B18
-sub_080B5B18: @ 0x080B5B18
+	thumb_func_start CreateCookin
+CreateCookin: @ 0x080B5B18
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -273705,8 +273705,8 @@ sub_080B6960: @ 0x080B6960
 	strb r1, [r0]
 	bx lr
 
-	thumb_func_start sub_080B6968
-sub_080B6968: @ 0x080B6968
+	thumb_func_start CreateWaddleDoo
+CreateWaddleDoo: @ 0x080B6968
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -275232,8 +275232,8 @@ sub_080B74B4: @ 0x080B74B4
 	.align 2, 0
 _080B74D8: .4byte 0xFFFFDFFF
 
-	thumb_func_start sub_080B74DC
-sub_080B74DC: @ 0x080B74DC
+	thumb_func_start CreateFlamer
+CreateFlamer: @ 0x080B74DC
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -282489,8 +282489,8 @@ _080BAB6E:
 	.align 2, 0
 _080BAB74: .4byte 0xFFFFF0FF
 
-	thumb_func_start sub_080BAB78
-sub_080BAB78: @ 0x080BAB78
+	thumb_func_start CreatePengy
+CreatePengy: @ 0x080BAB78
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -284796,8 +284796,8 @@ sub_080BBD14: @ 0x080BBD14
 	.align 2, 0
 _080BBD34: .4byte sub_080BAFBC
 
-	thumb_func_start sub_080BBD38
-sub_080BBD38: @ 0x080BBD38
+	thumb_func_start CreateTwister
+CreateTwister: @ 0x080BBD38
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -285799,8 +285799,8 @@ sub_080BC4A8: @ 0x080BC4A8
 	.align 2, 0
 _080BC4C0: .4byte sub_080BC35C
 
-	thumb_func_start sub_080BC4C4
-sub_080BC4C4: @ 0x080BC4C4
+	thumb_func_start CreateWheelie
+CreateWheelie: @ 0x080BC4C4
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -286745,8 +286745,8 @@ sub_080BCBB8: @ 0x080BCBB8
 	.align 2, 0
 _080BCBC8: .4byte sub_080BCAC8
 
-	thumb_func_start sub_080BCBCC
-sub_080BCBCC: @ 0x080BCBCC
+	thumb_func_start CreateBatty
+CreateBatty: @ 0x080BCBCC
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -288015,8 +288015,8 @@ _080BD538:
 	pop {r0}
 	bx r0
 
-	thumb_func_start sub_080BD53C
-sub_080BD53C: @ 0x080BD53C
+	thumb_func_start CreateMetalGuardian
+CreateMetalGuardian: @ 0x080BD53C
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -289760,8 +289760,8 @@ sub_080BE2C4: @ 0x080BE2C4
 _080BE2F0: .4byte 0xFFFFFDFF
 _080BE2F4: .4byte 0xFFFFFEFF
 
-	thumb_func_start sub_080BE2F8
-sub_080BE2F8: @ 0x080BE2F8
+	thumb_func_start CreateRocky
+CreateRocky: @ 0x080BE2F8
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -290711,8 +290711,8 @@ sub_080BE9FC: @ 0x080BE9FC
 	bx lr
 	.align 2, 0
 
-	thumb_func_start sub_080BEA08
-sub_080BEA08: @ 0x080BEA08
+	thumb_func_start CreateHeavyKnight
+CreateHeavyKnight: @ 0x080BEA08
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r5, r0, #0
@@ -293316,8 +293316,8 @@ _080BFD90:
 	bx r0
 	.align 2, 0
 
-	thumb_func_start sub_080BFDA4
-sub_080BFDA4: @ 0x080BFDA4
+	thumb_func_start CreateGiantRocky
+CreateGiantRocky: @ 0x080BFDA4
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r5, r0, #0
@@ -294380,8 +294380,8 @@ sub_080C059C: @ 0x080C059C
 	bx lr
 	.align 2, 0
 
-	thumb_func_start sub_080C05A8
-sub_080C05A8: @ 0x080C05A8
+	thumb_func_start CreateFoley
+CreateFoley: @ 0x080C05A8
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -295431,8 +295431,8 @@ _080C0D90:
 	bx r0
 	.align 2, 0
 
-	thumb_func_start sub_080C0D98
-sub_080C0D98: @ 0x080C0D98
+	thumb_func_start CreateShooty
+CreateShooty: @ 0x080C0D98
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -298132,8 +298132,8 @@ _080C21E8:
 _080C21F8: .4byte sub_080C1F78
 _080C21FC: .4byte 0x0000FD76
 
-	thumb_func_start sub_080C2200
-sub_080C2200: @ 0x080C2200
+	thumb_func_start CreateNoddy
+CreateNoddy: @ 0x080C2200
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -300090,8 +300090,8 @@ _080C30BC:
 	pop {r0}
 	bx r0
 
-	thumb_func_start sub_080C30C0
-sub_080C30C0: @ 0x080C30C0
+	thumb_func_start CreateHotHead
+CreateHotHead: @ 0x080C30C0
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -302137,8 +302137,8 @@ _080C40A6:
 	pop {r0}
 	bx r0
 
-	thumb_func_start sub_080C40AC
-sub_080C40AC: @ 0x080C40AC
+	thumb_func_start CreateSparky
+CreateSparky: @ 0x080C40AC
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -302930,8 +302930,8 @@ sub_080C46A0: @ 0x080C46A0
 	.align 2, 0
 _080C46B0: .4byte sub_080C4428
 
-	thumb_func_start sub_080C46B4
-sub_080C46B4: @ 0x080C46B4
+	thumb_func_start CreateBomber
+CreateBomber: @ 0x080C46B4
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -303332,8 +303332,8 @@ _080C49AC:
 	.align 2, 0
 _080C49B4: .4byte gUnk_083555A8
 
-	thumb_func_start sub_080C49B8
-sub_080C49B8: @ 0x080C49B8
+	thumb_func_start CreateUFO
+CreateUFO: @ 0x080C49B8
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -304661,8 +304661,8 @@ sub_080C53C0: @ 0x080C53C0
 _080C53E8: .4byte 0xFFFFFDFF
 _080C53EC: .4byte 0xFFFFFEFF
 
-	thumb_func_start sub_080C53F0
-sub_080C53F0: @ 0x080C53F0
+	thumb_func_start CreateGolem
+CreateGolem: @ 0x080C53F0
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r5, r0, #0
@@ -307290,8 +307290,8 @@ _080C67AC:
 	.align 2, 0
 _080C67B0: .4byte 0x00000292
 
-	thumb_func_start sub_080C67B4
-sub_080C67B4: @ 0x080C67B4
+	thumb_func_start CreateBangBang
+CreateBangBang: @ 0x080C67B4
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -308666,8 +308666,8 @@ _080C71D8:
 	pop {r0}
 	bx r0
 
-	thumb_func_start sub_080C71DC
-sub_080C71DC: @ 0x080C71DC
+	thumb_func_start CreateBoxBoxer
+CreateBoxBoxer: @ 0x080C71DC
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r5, r0, #0
@@ -312997,8 +312997,8 @@ sub_080C9298: @ 0x080C9298
 	.align 2, 0
 _080C92B4: .4byte sub_080C7F64
 
-	thumb_func_start sub_080C92B8
-sub_080C92B8: @ 0x080C92B8
+	thumb_func_start CreateBatafire
+CreateBatafire: @ 0x080C92B8
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -317721,8 +317721,8 @@ _080CB6EA:
 	.align 2, 0
 _080CB6F8: .4byte 0xFFFFFF00
 
-	thumb_func_start sub_080CB6FC
-sub_080CB6FC: @ 0x080CB6FC
+	thumb_func_start CreateMrFrosty
+CreateMrFrosty: @ 0x080CB6FC
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r5, r0, #0
@@ -321738,8 +321738,8 @@ _080CD5C6:
 	bx r0
 	.align 2, 0
 
-	thumb_func_start sub_080CD5CC
-sub_080CD5CC: @ 0x080CD5CC
+	thumb_func_start CreatePhanPhan
+CreatePhanPhan: @ 0x080CD5CC
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r5, r0, #0
@@ -325914,8 +325914,8 @@ _080CF598:
 	.align 2, 0
 _080CF5A0: .4byte sub_080CF4A8
 
-	thumb_func_start sub_080CF5A4
-sub_080CF5A4: @ 0x080CF5A4
+	thumb_func_start CreateBonkers
+CreateBonkers: @ 0x080CF5A4
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -330174,8 +330174,8 @@ _080D166C:
 	pop {r0}
 	bx r0
 
-	thumb_func_start sub_080D168C
-sub_080D168C: @ 0x080D168C
+	thumb_func_start CreateMasterHand
+CreateMasterHand: @ 0x080D168C
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r5, r0, #0
@@ -338703,8 +338703,8 @@ sub_080D5618: @ 0x080D5618
 	bx lr
 	.align 2, 0
 
-	thumb_func_start sub_080D5624
-sub_080D5624: @ 0x080D5624
+	thumb_func_start CreateBoxy
+CreateBoxy: @ 0x080D5624
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -343345,8 +343345,8 @@ _080D7984:
 	pop {r0}
 	bx r0
 
-	thumb_func_start sub_080D7988
-sub_080D7988: @ 0x080D7988
+	thumb_func_start CreateBombar
+CreateBombar: @ 0x080D7988
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r5, r0, #0
@@ -359161,8 +359161,8 @@ sub_080DF2BC: @ 0x080DF2BC
 _080DF310: .4byte sub_080DBAF8
 _080DF314: .4byte 0xFFFFC000
 
-	thumb_func_start sub_080DF318
-sub_080DF318: @ 0x080DF318
+	thumb_func_start CreateCrazyHand
+CreateCrazyHand: @ 0x080DF318
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r5, r0, #0
@@ -369256,8 +369256,8 @@ _080E3E6C:
 	pop {r0}
 	bx r0
 
-	thumb_func_start sub_080E3E78
-sub_080E3E78: @ 0x080E3E78
+	thumb_func_start CreateGobbler
+CreateGobbler: @ 0x080E3E78
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -389591,8 +389591,8 @@ _080ED948:
 	.align 2, 0
 _080ED94C: .4byte 0xFFFFFC00
 
-	thumb_func_start sub_080ED950
-sub_080ED950: @ 0x080ED950
+	thumb_func_start CreateMegaTitan
+CreateMegaTitan: @ 0x080ED950
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -406291,8 +406291,8 @@ _080F57D8:
 	pop {r0}
 	bx r0
 
-	thumb_func_start sub_080F57DC
-sub_080F57DC: @ 0x080F57DC
+	thumb_func_start CreateDarkMetaKnight
+CreateDarkMetaKnight: @ 0x080F57DC
 	push {r4, r5, r6, r7, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -428266,8 +428266,8 @@ _081001FA:
 	bx r0
 	.align 2, 0
 
-	thumb_func_start sub_0810020C
-sub_0810020C: @ 0x0810020C
+	thumb_func_start CreateDarkMind
+CreateDarkMind: @ 0x0810020C
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -442927,8 +442927,8 @@ _08107328:
 	pop {r1}
 	bx r1
 
-	thumb_func_start sub_08107338
-sub_08107338: @ 0x08107338
+	thumb_func_start CreateExplosion
+CreateExplosion: @ 0x08107338
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r5, r0, #0
@@ -451947,8 +451947,8 @@ _0810B964: .4byte gDispCnt
 _0810B968: .4byte 0x0000DFFF
 _0810B96C: .4byte gBldRegs
 
-	thumb_func_start sub_0810B970
-sub_0810B970: @ 0x0810B970
+	thumb_func_start CreateDarkMindMirrors
+CreateDarkMindMirrors: @ 0x0810B970
 	push {r4, r5, r6, r7, lr}
 	mov r7, sl
 	mov r6, sb
@@ -470522,8 +470522,8 @@ _08114824:
 	pop {r0}
 	bx r0
 
-	thumb_func_start sub_08114830
-sub_08114830: @ 0x08114830
+	thumb_func_start CreateDarkMindTrigger
+CreateDarkMindTrigger: @ 0x08114830
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r5, r0, #0
@@ -479095,8 +479095,8 @@ _08118B44: .4byte gUnk_03000510
 _08118B48: .4byte gUnk_0203AD10
 _08118B4C: .4byte gUnk_08357AD4
 
-	thumb_func_start sub_08118B50
-sub_08118B50: @ 0x08118B50
+	thumb_func_start CreateMirrorToMetaKnight
+CreateMirrorToMetaKnight: @ 0x08118B50
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r5, r0, #0
@@ -479926,8 +479926,8 @@ nullsub_126: @ 0x081191C0
 	bx lr
 	.align 2, 0
 
-	thumb_func_start sub_081191C4
-sub_081191C4: @ 0x081191C4
+	thumb_func_start CreateSmallButton
+CreateSmallButton: @ 0x081191C4
 	push {r4, r5, r6, r7, lr}
 	sub sp, #4
 	adds r5, r0, #0
@@ -480046,8 +480046,8 @@ _081192B8: .4byte 0x00000FFF
 _081192BC: .4byte 0xFFFFF000
 _081192C0: .4byte gUnk_08351648
 
-	thumb_func_start sub_081192C4
-sub_081192C4: @ 0x081192C4
+	thumb_func_start CreateBigSwitch
+CreateBigSwitch: @ 0x081192C4
 	push {r4, r5, r6, r7, lr}
 	sub sp, #4
 	adds r5, r0, #0
@@ -481284,8 +481284,8 @@ sub_08119C0C: @ 0x08119C0C
 	str r1, [r0, #8]
 	bx lr
 
-	thumb_func_start sub_08119C18
-sub_08119C18: @ 0x08119C18
+	thumb_func_start CreateFire
+CreateFire: @ 0x08119C18
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -481391,8 +481391,8 @@ sub_08119CE0: @ 0x08119CE0
 	strh r1, [r0, #4]
 	bx lr
 
-	thumb_func_start sub_08119CE8
-sub_08119CE8: @ 0x08119CE8
+	thumb_func_start CreateMirrorDoor
+CreateMirrorDoor: @ 0x08119CE8
 	push {r4, r5, r6, r7, lr}
 	mov r7, sl
 	mov r6, sb
@@ -482744,8 +482744,8 @@ _0811A73A:
 	bx r1
 	.align 2, 0
 
-	thumb_func_start sub_0811A740
-sub_0811A740: @ 0x0811A740
+	thumb_func_start CreateShotzo
+CreateShotzo: @ 0x0811A740
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -484642,8 +484642,8 @@ _0811B4E8:
 	pop {r0}
 	bx r0
 
-	thumb_func_start sub_0811B4F0
-sub_0811B4F0: @ 0x0811B4F0
+	thumb_func_start CreateVertSlidingDoor
+CreateVertSlidingDoor: @ 0x0811B4F0
 	push {r4, r5, r6, r7, lr}
 	sub sp, #4
 	adds r5, r0, #0
@@ -493664,8 +493664,8 @@ _0811F976:
 _0811F984: .4byte gUnk_02022F40
 _0811F988: .4byte gUnk_02022EC0
 
-	thumb_func_start sub_0811F98C
-sub_0811F98C: @ 0x0811F98C
+	thumb_func_start CreateStarPlatform
+CreateStarPlatform: @ 0x0811F98C
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -494098,8 +494098,8 @@ _0811FCE2:
 _0811FCE8: .4byte gUnk_02023530
 _0811FCEC: .4byte 0x0000065E
 
-	thumb_func_start sub_0811FCF0
-sub_0811FCF0: @ 0x0811FCF0
+	thumb_func_start CreateLeftFacingFlame
+CreateLeftFacingFlame: @ 0x0811FCF0
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -494734,8 +494734,8 @@ _08120198:
 	.align 2, 0
 _081201A4: .4byte gUnk_02023530
 
-	thumb_func_start sub_081201A8
-sub_081201A8: @ 0x081201A8
+	thumb_func_start CreateLargeStarStoneBlock
+CreateLargeStarStoneBlock: @ 0x081201A8
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r5, r0, #0
@@ -497918,8 +497918,8 @@ _08121A0E:
 _08121A14: .4byte gUnk_02023530
 _08121A18: .4byte 0x0000065E
 
-	thumb_func_start sub_08121A1C
-sub_08121A1C: @ 0x08121A1C
+	thumb_func_start CreateKirbyCannon
+CreateKirbyCannon: @ 0x08121A1C
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
