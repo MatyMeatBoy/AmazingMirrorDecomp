@@ -246441,8 +246441,8 @@ _080A9C12:
 _080A9C18: .4byte gUnk_0203AD44
 _080A9C1C: .4byte gUnk_02020EE0
 
-	thumb_func_start sub_080A9C20
-sub_080A9C20: @ 0x080A9C20
+	thumb_func_start CreateDustCloud
+CreateDustCloud: @ 0x080A9C20
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r6, r0, #0
@@ -499180,8 +499180,8 @@ _081223EA:
 	.align 2, 0
 _081223F0: .4byte 0xFFFFF400
 
-	thumb_func_start sub_081223F4
-sub_081223F4: @ 0x081223F4
+	thumb_func_start Create8DirCannon
+Create8DirCannon: @ 0x081223F4
 	push {r4, r5, r6, lr}
 	sub sp, #4
 	adds r5, r0, #0
