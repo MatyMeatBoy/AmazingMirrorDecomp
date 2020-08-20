@@ -80,7 +80,7 @@ _080A4698:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r4, #0
 	movs r0, #0xe0
 	lsls r0, r0, #3
@@ -478,7 +478,7 @@ sub_080A49D0: @ 0x080A49D0
 	adds r4, r0, #0
 	ldr r2, _080A4A04 @ =sub_080A4728
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r2, #0
@@ -520,7 +520,7 @@ _080A4A22:
 	ldr r2, _080A4A44 @ =sub_080A47C8
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -568,7 +568,7 @@ sub_080A4A7C: @ 0x080A4A7C
 	push {lr}
 	ldr r2, _080A4A8C @ =sub_080A4840
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -652,7 +652,7 @@ _080A4AD4:
 	str r0, [r4, #8]
 _080A4B2C:
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r0, #0xd8
 	lsls r0, r0, #3
 	strh r0, [r4, #0x24]
@@ -803,7 +803,7 @@ sub_080A4C34: @ 0x080A4C34
 	adds r4, r0, #0
 	ldr r2, _080A4C54 @ =sub_080A5000
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -867,7 +867,7 @@ sub_080A4CA0: @ 0x080A4CA0
 	adds r4, r0, #0
 	ldr r2, _080A4CC0 @ =sub_080A4D0C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -1024,7 +1024,7 @@ sub_080A4DB0: @ 0x080A4DB0
 	adds r4, r0, #0
 	ldr r2, _080A4DD4 @ =sub_080A4E20
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	movs r0, #0x64
 	strh r0, [r4, #4]
 	adds r0, r4, #0
@@ -1178,7 +1178,7 @@ sub_080A4ED0: @ 0x080A4ED0
 	adds r4, r0, #0
 	ldr r2, _080A4EFC @ =sub_080A5084
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x52
 	movs r0, #0xa0
@@ -1367,7 +1367,7 @@ sub_080A5030: @ 0x080A5030
 	adds r4, r0, #0
 	ldr r2, _080A5050 @ =sub_080A5054
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -1522,7 +1522,7 @@ _080A512C:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080A5184 @ =gUnk_08351648
 	adds r0, r4, #0
 	adds r0, #0x82
@@ -2847,7 +2847,7 @@ _080A5B3A:
 	ldr r2, _080A5B64 @ =sub_080A58C0
 	adds r0, r4, #0
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -2949,7 +2949,7 @@ _080A5C0E:
 	ldr r2, _080A5C40 @ =sub_080A58C0
 	adds r0, r4, #0
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -3656,7 +3656,7 @@ sub_080A616C: @ 0x080A616C
 	adds r4, r0, #0
 	ldr r2, _080A6190 @ =sub_080A6210
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -3876,7 +3876,7 @@ _080A62F2:
 	ldr r2, _080A634C @ =sub_080A5C44
 	adds r0, r4, #0
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -5692,7 +5692,7 @@ sub_080A7188: @ 0x080A7188
 	adds r4, r0, #0
 	ldr r2, _080A71B0 @ =sub_080A5188
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x85
 	movs r0, #0
@@ -5715,7 +5715,7 @@ sub_080A71B4: @ 0x080A71B4
 	adds r4, r0, #0
 	ldr r2, _080A71E0 @ =sub_080A561C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -5765,7 +5765,7 @@ sub_080A7210: @ 0x080A7210
 	adds r4, r0, #0
 	ldr r2, _080A7234 @ =sub_080A58C0
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -5787,7 +5787,7 @@ sub_080A7238: @ 0x080A7238
 	adds r4, r0, #0
 	ldr r2, _080A7264 @ =sub_080A5B1C
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -5814,7 +5814,7 @@ sub_080A726C: @ 0x080A726C
 	adds r4, r0, #0
 	ldr r2, _080A72A4 @ =sub_080A5C44
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -5848,7 +5848,7 @@ sub_080A72AC: @ 0x080A72AC
 	adds r4, r0, #0
 	ldr r2, _080A72D4 @ =sub_080A5E30
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -5872,7 +5872,7 @@ sub_080A72D8: @ 0x080A72D8
 	adds r4, r0, #0
 	ldr r2, _080A72FC @ =sub_080A63A0
 	movs r1, #7
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -5996,7 +5996,7 @@ sub_080A73D4: @ 0x080A73D4
 	adds r4, r0, #0
 	ldr r2, _080A73F8 @ =sub_080A64F0
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -6043,7 +6043,7 @@ sub_080A742C: @ 0x080A742C
 	adds r4, r0, #0
 	ldr r2, _080A745C @ =sub_080A6704
 	movs r1, #9
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x41
 	rsbs r1, r1, #0
@@ -6071,7 +6071,7 @@ sub_080A7460: @ 0x080A7460
 	adds r4, r0, #0
 	ldr r2, _080A7494 @ =sub_080A6914
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x41
 	rsbs r1, r1, #0
@@ -6100,7 +6100,7 @@ sub_080A7498: @ 0x080A7498
 	adds r4, r0, #0
 	ldr r2, _080A74CC @ =sub_080A6AE8
 	movs r1, #0xb
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x41
 	rsbs r1, r1, #0
@@ -6209,7 +6209,7 @@ _080A753C:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -7553,7 +7553,7 @@ sub_080A7F64: @ 0x080A7F64
 	adds r4, r0, #0
 	ldr r2, _080A7FAC @ =sub_080A8048
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -7698,7 +7698,7 @@ _080A8070:
 	ldr r2, _080A808C @ =sub_080A75C4
 	adds r0, r5, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	b _080A80E6
 	.align 2, 0
 _080A8084: .4byte 0x000003FF
@@ -7722,7 +7722,7 @@ _080A8090:
 	ldr r2, _080A80D0 @ =sub_080A78E4
 	adds r0, r5, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4]
 	ldr r1, [r5, #0x40]
 	ldr r0, [r0, #0x40]
@@ -7756,7 +7756,7 @@ sub_080A80EC: @ 0x080A80EC
 	push {lr}
 	ldr r2, _080A80FC @ =sub_080A75C4
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -7773,7 +7773,7 @@ sub_080A8100: @ 0x080A8100
 	ldr r2, _080A812C @ =sub_080A78E4
 	adds r0, r5, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4]
 	ldr r1, [r5, #0x40]
 	ldr r0, [r0, #0x40]
@@ -7811,7 +7811,7 @@ sub_080A8148: @ 0x080A8148
 	ldr r2, _080A8160 @ =sub_080A7C0C
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	b _080A816E
 	.align 2, 0
 _080A8160: .4byte sub_080A7C0C
@@ -7819,7 +7819,7 @@ _080A8164:
 	ldr r2, _080A817C @ =sub_080A7A88
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 _080A816E:
 	ldr r0, [r4, #0xc]
 	movs r1, #2
@@ -7837,7 +7837,7 @@ sub_080A8180: @ 0x080A8180
 	adds r4, r0, #0
 	ldr r2, _080A81A0 @ =sub_080A7D90
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -7856,7 +7856,7 @@ sub_080A81A4: @ 0x080A81A4
 	adds r4, r0, #0
 	ldr r2, _080A81C0 @ =sub_080A81C4
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0xc0
 	lsls r1, r1, #3
@@ -7999,7 +7999,7 @@ _080A828C:
 	str r0, [r6, #0x40]
 	str r0, [r6, #0x48]
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r4, #0
 	movs r5, #0
 	movs r0, #0xe8
@@ -8600,7 +8600,7 @@ _080A86E0:
 	movs r3, #2
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080A8784 @ =gUnk_08351648
 	adds r0, r5, #0
 	adds r0, #0x82
@@ -8629,7 +8629,7 @@ sub_080A8788: @ 0x080A8788
 	adds r4, r0, #0
 	ldr r2, _080A8810 @ =sub_080A8834
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -8820,7 +8820,7 @@ sub_080A8904: @ 0x080A8904
 	adds r4, r0, #0
 	ldr r2, _080A8934 @ =sub_080A8338
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -8847,7 +8847,7 @@ sub_080A8938: @ 0x080A8938
 	adds r4, r0, #0
 	ldr r2, _080A8960 @ =sub_080A8964
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -8913,7 +8913,7 @@ sub_080A89B8: @ 0x080A89B8
 	adds r4, r0, #0
 	ldr r2, _080A89E0 @ =sub_080A8458
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -8937,7 +8937,7 @@ sub_080A89E8: @ 0x080A89E8
 	adds r4, r0, #0
 	ldr r2, _080A8A2C @ =sub_080A8A3C
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -9015,7 +9015,7 @@ _080A8A84:
 	ldr r2, _080A8AB8 @ =sub_080A8338
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	strh r5, [r0]
@@ -9042,7 +9042,7 @@ sub_080A8ABC: @ 0x080A8ABC
 	adds r4, r0, #0
 	ldr r2, _080A8AE4 @ =sub_080A8AE8
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -9103,7 +9103,7 @@ _080A8B30:
 	ldr r2, _080A8B64 @ =sub_080A8338
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	strh r5, [r0]
@@ -9130,7 +9130,7 @@ sub_080A8B68: @ 0x080A8B68
 	adds r4, r0, #0
 	ldr r2, _080A8BA8 @ =sub_080A8BB4
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -9575,7 +9575,7 @@ _080A8E64:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r5, #0
 	adds r0, #0x9e
 	strb r4, [r0]
@@ -9597,7 +9597,7 @@ sub_080A8EF4: @ 0x080A8EF4
 	adds r4, r0, #0
 	ldr r2, _080A8F60 @ =sub_080A8F64
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r5, r4, #0
 	adds r5, #0x50
 	movs r0, #0x80
@@ -10020,7 +10020,7 @@ _080A91EC:
 	strb r5, [r0]
 _080A9228:
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r0, #0xb0
 	lsls r0, r0, #3
 	strh r0, [r4, #0x24]
@@ -11222,7 +11222,7 @@ _080A9B50:
 	orrs r0, r1
 	str r0, [r4, #0xc]
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	bl sub_080AA94C
 	adds r0, r4, #0
@@ -11367,7 +11367,7 @@ _080A9C64:
 	movs r0, #0
 	str r0, [r5, #0x68]
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r5, #0
 	adds r0, #0xb0
 	ldr r1, [r0]
@@ -12415,7 +12415,7 @@ _080AA438:
 	movs r3, #4
 	bl sub_0803E308
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r0, #0xf0
 	lsls r0, r0, #3
 	strh r0, [r6, #0x24]
@@ -12455,7 +12455,7 @@ sub_080AA4EC: @ 0x080AA4EC
 	ldrb r1, [r0, #0xe]
 	ldr r2, _080AA514 @ =sub_080AA588
 	adds r0, r4, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x82
 	ldrb r0, [r0]
@@ -12988,7 +12988,7 @@ sub_080AA91C: @ 0x080AA91C
 	adds r4, r0, #0
 	ldr r2, _080AA948 @ =sub_080A9258
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -13013,7 +13013,7 @@ sub_080AA94C: @ 0x080AA94C
 	movs r1, #1
 	rsbs r1, r1, #0
 	ldr r2, _080AA95C @ =sub_080A9BB4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -13026,7 +13026,7 @@ sub_080AA960: @ 0x080AA960
 	movs r1, #1
 	rsbs r1, r1, #0
 	ldr r2, _080AA988 @ =sub_080A9CEC
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	movs r0, #0x1d
 	strh r0, [r4, #4]
 	adds r1, r4, #0
@@ -13100,7 +13100,7 @@ _080AA9D0:
 	orrs r0, r1
 	str r0, [r4, #8]
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	bl sub_080AAA94
 	adds r0, r4, #0
@@ -13264,7 +13264,7 @@ _080AAB0C:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080AAB70 @ =gUnk_08351648
 	adds r0, r4, #0
 	adds r0, #0x82
@@ -14500,7 +14500,7 @@ _080AB486:
 	ldr r2, _080AB4A0 @ =sub_080AB374
 	adds r0, r3, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 _080AB498:
 	pop {r4}
 	pop {r0}
@@ -14547,7 +14547,7 @@ _080AB4DA:
 	ldr r2, _080AB4F4 @ =sub_080AB374
 	adds r0, r3, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 _080AB4EC:
 	pop {r4, r5}
 	pop {r0}
@@ -14596,7 +14596,7 @@ _080AB53C:
 	ldr r2, _080AB5D4 @ =sub_080AB5F8
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x52
 	movs r2, #0
@@ -14836,7 +14836,7 @@ _080AB6F2:
 	ldr r2, _080AB71C @ =sub_080AB4A4
 	adds r0, r3, #0
 	movs r1, #6
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 _080AB714:
 	pop {r4, r5}
 	pop {r0}
@@ -14849,7 +14849,7 @@ sub_080AB720: @ 0x080AB720
 	push {lr}
 	ldr r2, _080AB730 @ =sub_080AB374
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -14861,7 +14861,7 @@ sub_080AB734: @ 0x080AB734
 	adds r4, r0, #0
 	ldr r2, _080AB750 @ =sub_080AB428
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x21
 	rsbs r1, r1, #0
@@ -14879,7 +14879,7 @@ sub_080AB754: @ 0x080AB754
 	adds r4, r0, #0
 	ldr r2, _080AB788 @ =sub_080AB5F8
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x62
 	ldrb r1, [r0]
@@ -15047,7 +15047,7 @@ _080AB870:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080AB8D8 @ =gUnk_08351648
 	adds r0, r4, #0
 	adds r0, #0x82
@@ -15270,7 +15270,7 @@ sub_080ABA40: @ 0x080ABA40
 	adds r7, r0, #0
 	ldr r2, _080ABA60 @ =sub_080ABB38
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r7, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -15476,7 +15476,7 @@ sub_080ABBBC: @ 0x080ABBBC
 	adds r4, r0, #0
 	ldr r2, _080ABBE4 @ =sub_080ABC18
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -15697,7 +15697,7 @@ _080ABD48:
 	ldr r2, _080ABD84 @ =sub_080ABC18
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x52
 	movs r1, #0
@@ -15721,7 +15721,7 @@ _080ABD88:
 	ldr r2, _080ABDB4 @ =sub_080ABC18
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x52
 	movs r1, #0
@@ -15769,7 +15769,7 @@ sub_080ABDE8: @ 0x080ABDE8
 	adds r4, r0, #0
 	ldr r2, _080ABE0C @ =sub_080ABE40
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -16451,7 +16451,7 @@ sub_080AC33C: @ 0x080AC33C
 	adds r4, r0, #0
 	ldr r2, _080AC368 @ =sub_080ABCE4
 	movs r1, #9
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x85
 	ldrb r0, [r1]
@@ -16561,7 +16561,7 @@ _080AC3E2:
 	ldr r2, _080AC434 @ =sub_080ACBEC
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	strh r6, [r5]
 	movs r0, #2
 	strh r0, [r4, #4]
@@ -16669,7 +16669,7 @@ _080AC4CC:
 	ldr r2, _080AC500 @ =sub_080ACBEC
 	adds r0, r7, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	strh r5, [r4]
 	movs r0, #2
 	strh r0, [r7, #4]
@@ -16836,7 +16836,7 @@ sub_080AC5E0: @ 0x080AC5E0
 	ldr r2, _080AC650 @ =sub_080AC71C
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #0x12
@@ -16863,7 +16863,7 @@ _080AC668:
 	ldr r2, _080AC6F8 @ =sub_080AC824
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 _080AC672:
 	adds r0, r4, #0
 	adds r0, #0x50
@@ -17013,7 +17013,7 @@ sub_080AC788: @ 0x080AC788
 	adds r4, r0, #0
 	ldr r2, _080AC808 @ =sub_080ACC60
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, _080AC80C @ =gUnk_02020EE0
 	ldr r0, _080AC810 @ =gUnk_0203AD3C
 	ldrb r2, [r0]
@@ -17100,7 +17100,7 @@ sub_080AC824: @ 0x080AC824
 	ldr r2, _080AC85C @ =sub_080ACBEC
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -17509,7 +17509,7 @@ _080ACB14:
 	str r0, [r4, #8]
 _080ACB58:
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	bl sub_080ACB74
 	adds r0, r4, #0
@@ -17526,7 +17526,7 @@ sub_080ACB74: @ 0x080ACB74
 	adds r4, r0, #0
 	ldr r2, _080ACB9C @ =sub_080ACBEC
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -17550,7 +17550,7 @@ sub_080ACBA4: @ 0x080ACBA4
 	adds r4, r0, #0
 	ldr r2, _080ACBC8 @ =sub_080AC45C
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -17633,7 +17633,7 @@ sub_080ACC44: @ 0x080ACC44
 	adds r4, r0, #0
 	ldr r2, _080ACC5C @ =sub_080AC380
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	movs r0, #0xb4
 	strh r0, [r4, #4]
 	pop {r4}
@@ -17658,7 +17658,7 @@ sub_080ACC60: @ 0x080ACC60
 	ldr r2, _080ACC84 @ =sub_080ACC90
 	adds r0, r3, #0
 	movs r1, #6
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	b _080ACC8C
 	.align 2, 0
 _080ACC84: .4byte sub_080ACC90
@@ -17681,7 +17681,7 @@ sub_080ACC90: @ 0x080ACC90
 	ldr r2, _080ACCBC @ =sub_080ACBEC
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -17781,7 +17781,7 @@ _080ACD3C:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080ACD9C @ =gUnk_08351648
 	adds r0, r5, #0
 	adds r0, #0x82
@@ -18067,7 +18067,7 @@ sub_080ACF68: @ 0x080ACF68
 	ldr r2, _080AD038 @ =sub_080AD068
 	adds r0, r4, #0
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r3, r4, #0
 	adds r3, #0x52
 	movs r0, #0x80
@@ -18310,7 +18310,7 @@ _080AD13A:
 	ldr r2, _080AD17C @ =sub_080ACEC0
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x11
 	rsbs r1, r1, #0
@@ -18601,7 +18601,7 @@ _080AD358:
 	ldr r2, _080AD374 @ =sub_080ACEC0
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x11
 	rsbs r1, r1, #0
@@ -18884,7 +18884,7 @@ _080AD55E:
 	ldr r2, _080AD578 @ =sub_080ACEC0
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x11
 	rsbs r1, r1, #0
@@ -18949,7 +18949,7 @@ sub_080AD5D4: @ 0x080AD5D4
 	adds r4, r0, #0
 	ldr r2, _080AD5F0 @ =sub_080ACEC0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x11
 	rsbs r1, r1, #0
@@ -18967,7 +18967,7 @@ sub_080AD5F4: @ 0x080AD5F4
 	adds r4, r0, #0
 	ldr r2, _080AD618 @ =sub_080AD18C
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -18988,7 +18988,7 @@ sub_080AD61C: @ 0x080AD61C
 	adds r4, r0, #0
 	ldr r2, _080AD63C @ =sub_080AD3D0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #1
 	ands r0, r1
@@ -19115,7 +19115,7 @@ _080AD6E8:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldrb r0, [r6, #0xe]
 	cmp r0, #5
 	bhi _080AD750
@@ -19363,7 +19363,7 @@ sub_080AD8F0: @ 0x080AD8F0
 	ldr r2, _080AD91C @ =sub_080AD958
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -19450,7 +19450,7 @@ _080AD9A4:
 	ldr r2, _080AD9C4 @ =sub_080AD8AC
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -19735,7 +19735,7 @@ _080ADB9E:
 	ldr r2, _080ADBCC @ =sub_080ADA30
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -19814,7 +19814,7 @@ _080ADC32:
 	ldr r2, _080ADC60 @ =sub_080ADA30
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -19871,7 +19871,7 @@ sub_080ADCA4: @ 0x080ADCA4
 	adds r5, r0, #0
 	ldr r2, _080ADCD8 @ =sub_080ADD74
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x80
 	movs r1, #0
@@ -20232,7 +20232,7 @@ _080ADF52:
 	ldr r2, _080ADF70 @ =sub_080ADB1C
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -20458,7 +20458,7 @@ sub_080AE100: @ 0x080AE100
 	adds r4, r0, #0
 	ldr r2, _080AE128 @ =sub_080AE1AC
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -21495,7 +21495,7 @@ sub_080AE85C: @ 0x080AE85C
 	adds r4, r0, #0
 	ldr r2, _080AE8F4 @ =sub_080AE910
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x52
 	movs r0, #0xc0
@@ -21904,7 +21904,7 @@ sub_080AEB68: @ 0x080AEB68
 	adds r4, r0, #0
 	ldr r2, _080AEB88 @ =sub_080AD8AC
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -21953,7 +21953,7 @@ sub_080AEBC4: @ 0x080AEBC4
 	push {lr}
 	ldr r2, _080AEBD4 @ =sub_080ADA08
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -21965,7 +21965,7 @@ sub_080AEBD8: @ 0x080AEBD8
 	adds r4, r0, #0
 	ldr r2, _080AEBF8 @ =sub_080ADA30
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -22015,7 +22015,7 @@ sub_080AEC34: @ 0x080AEC34
 	adds r4, r0, #0
 	ldr r2, _080AEC54 @ =sub_080ADB1C
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -22064,7 +22064,7 @@ sub_080AEC90: @ 0x080AEC90
 	push {lr}
 	ldr r2, _080AECA0 @ =sub_080ADDE0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -22076,7 +22076,7 @@ sub_080AECA4: @ 0x080AECA4
 	adds r4, r0, #0
 	ldr r2, _080AECC0 @ =sub_080AE678
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0xa0
 	lsls r1, r1, #1
@@ -22094,7 +22094,7 @@ sub_080AECC4: @ 0x080AECC4
 	adds r4, r0, #0
 	ldr r2, _080AECF0 @ =sub_080AE834
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0x66
@@ -22141,7 +22141,7 @@ sub_080AED1C: @ 0x080AED1C
 	push {lr}
 	ldr r2, _080AED2C @ =sub_080AED30
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -22206,7 +22206,7 @@ sub_080AED90: @ 0x080AED90
 	adds r4, r0, #0
 	ldr r2, _080AEDCC @ =sub_080AEDD0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r3, #0xc0
@@ -22322,7 +22322,7 @@ _080AEE48:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080AEEA0 @ =gUnk_08351648
 	adds r0, r4, #0
 	adds r0, #0x82
@@ -22375,7 +22375,7 @@ sub_080AEEA4: @ 0x080AEEA4
 	ldr r2, _080AEEEC @ =sub_080AF624
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	b _080AEF08
 	.align 2, 0
 _080AEEEC: .4byte sub_080AF624
@@ -22390,7 +22390,7 @@ _080AEEF0:
 	ldr r2, _080AEF10 @ =sub_080AF624
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 _080AEF08:
 	pop {r4}
 	pop {r0}
@@ -22578,7 +22578,7 @@ _080AF000:
 	movs r3, #2
 	bl sub_0803E308
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080AF0A4 @ =gUnk_08351648
 	adds r0, r6, #0
 	adds r0, #0x82
@@ -22607,7 +22607,7 @@ sub_080AF0A8: @ 0x080AF0A8
 	adds r4, r0, #0
 	ldr r2, _080AF14C @ =sub_080AF16C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -23291,7 +23291,7 @@ sub_080AF610: @ 0x080AF610
 	push {lr}
 	ldr r2, _080AF620 @ =sub_080AF624
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -23334,7 +23334,7 @@ sub_080AF65C: @ 0x080AF65C
 	adds r4, r0, #0
 	ldr r2, _080AF67C @ =sub_080AEEA4
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x85
 	movs r0, #0
@@ -23426,7 +23426,7 @@ _080AF6EC:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -23461,7 +23461,7 @@ sub_080AF754: @ 0x080AF754
 	adds r4, r0, #0
 	ldr r2, _080AF780 @ =sub_080AF7D4
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x85
 	movs r0, #0
@@ -23616,7 +23616,7 @@ sub_080AF878: @ 0x080AF878
 	adds r4, r0, #0
 	ldr r2, _080AF8A0 @ =sub_080AF958
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -23670,7 +23670,7 @@ sub_080AF8DC: @ 0x080AF8DC
 	adds r4, r0, #0
 	ldr r2, _080AF904 @ =sub_080AF958
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -23761,7 +23761,7 @@ _080AF97C:
 	ldr r2, _080AF9A8 @ =sub_080B0024
 	adds r0, r4, #0
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -24023,7 +24023,7 @@ sub_080AFB70: @ 0x080AFB70
 	adds r4, r0, #0
 	ldr r2, _080AFB94 @ =sub_080B00A4
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -24333,7 +24333,7 @@ _080AFDAE:
 	ldr r2, _080AFDD4 @ =sub_080B0024
 	adds r0, r4, #0
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	strh r7, [r5]
 	mov r0, r8
 	strh r7, [r0]
@@ -24350,7 +24350,7 @@ _080AFDD8:
 	ldr r2, _080AFE08 @ =sub_080AF9C4
 	adds r0, r4, #0
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	strh r6, [r5]
 	ldr r0, [r4, #8]
 	movs r1, #0x40
@@ -24375,7 +24375,7 @@ sub_080AFE0C: @ 0x080AFE0C
 	adds r4, r0, #0
 	ldr r2, _080AFE34 @ =sub_080AFEBC
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -24481,7 +24481,7 @@ sub_080AFEBC: @ 0x080AFEBC
 	ldr r2, _080AFEE8 @ =sub_080AFD80
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	strh r7, [r0]
@@ -24538,7 +24538,7 @@ _080AFF30:
 	ldr r2, _080AFF58 @ =sub_080B0024
 	adds r0, r4, #0
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	strh r7, [r0]
@@ -24557,7 +24557,7 @@ _080AFF5C:
 	ldr r2, _080AFF8C @ =sub_080AF9C4
 	adds r0, r4, #0
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	strh r5, [r0]
@@ -24582,7 +24582,7 @@ sub_080AFF90: @ 0x080AFF90
 	adds r4, r0, #0
 	ldr r2, _080AFFA8 @ =sub_080AFFAC
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r4, #0x85
 	movs r0, #0
 	strb r0, [r4]
@@ -24640,7 +24640,7 @@ sub_080AFFF8: @ 0x080AFFF8
 	adds r4, r0, #0
 	ldr r2, _080B0020 @ =sub_080B0024
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -24680,7 +24680,7 @@ sub_080B0040: @ 0x080B0040
 	adds r4, r0, #0
 	ldr r2, _080B0058 @ =sub_080B005C
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r4, #0x50
 	movs r0, #0
 	strh r0, [r4]
@@ -24713,7 +24713,7 @@ sub_080B0078: @ 0x080B0078
 	adds r4, r0, #0
 	ldr r2, _080B00A0 @ =sub_080AF9C4
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -24751,7 +24751,7 @@ sub_080B00BC: @ 0x080B00BC
 	adds r4, r0, #0
 	ldr r2, _080B00D8 @ =sub_080AFBFC
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -24768,7 +24768,7 @@ sub_080B00DC: @ 0x080B00DC
 	adds r4, r0, #0
 	ldr r2, _080B0108 @ =sub_080B010C
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #1
@@ -24819,7 +24819,7 @@ sub_080B0134: @ 0x080B0134
 	adds r4, r0, #0
 	ldr r2, _080B0154 @ =sub_080AFD80
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -24924,7 +24924,7 @@ _080B01E6:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080B0248 @ =gUnk_08351648
 	adds r0, r4, #0
 	adds r0, #0x82
@@ -25688,7 +25688,7 @@ _080B07A8:
 	ldr r2, _080B07E0 @ =sub_080B07E4
 	adds r0, r5, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	strh r4, [r0]
@@ -25756,7 +25756,7 @@ _080B0834:
 _080B0836:
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	b _080B0856
 	.align 2, 0
 _080B0840: .4byte sub_080B05C0
@@ -25764,7 +25764,7 @@ _080B0844:
 	ldr r2, _080B085C @ =sub_080B024C
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x52
 	movs r0, #0x80
@@ -26685,7 +26685,7 @@ _080B0F64:
 _080B0F66:
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	b _080B0F86
 	.align 2, 0
 _080B0F70: .4byte sub_080B05C0
@@ -26693,7 +26693,7 @@ _080B0F74:
 	ldr r2, _080B0F8C @ =sub_080B024C
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x52
 	movs r0, #0x80
@@ -26816,7 +26816,7 @@ _080B1048:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080B10A4 @ =gUnk_08351648
 	adds r0, r4, #0
 	adds r0, #0x82
@@ -26960,7 +26960,7 @@ sub_080B1174: @ 0x080B1174
 	adds r4, r0, #0
 	ldr r2, _080B11A8 @ =sub_080B10A8
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #4
@@ -27048,7 +27048,7 @@ sub_080B1218: @ 0x080B1218
 	adds r4, r0, #0
 	ldr r2, _080B1250 @ =sub_080B1254
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #2
@@ -27159,7 +27159,7 @@ _080B12D0:
 	movs r3, #7
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldrb r0, [r6, #0xe]
 	cmp r0, #0
 	blt _080B1308
@@ -27443,7 +27443,7 @@ _080B14F8:
 	ldr r2, _080B1534 @ =sub_080B1368
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -27608,7 +27608,7 @@ _080B1622:
 	ldr r2, _080B1688 @ =sub_080B1368
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -27763,7 +27763,7 @@ _080B1730:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r0, #0xc8
 	lsls r0, r0, #3
 	strh r0, [r4, #0x24]
@@ -28805,7 +28805,7 @@ _080B1F28:
 	movs r3, #2
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080B1FCC @ =gUnk_08351648
 	adds r0, r5, #0
 	adds r0, #0x82
@@ -28834,7 +28834,7 @@ sub_080B1FD0: @ 0x080B1FD0
 	adds r4, r0, #0
 	ldr r2, _080B2058 @ =sub_080B207C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -29016,7 +29016,7 @@ sub_080B2130: @ 0x080B2130
 	adds r4, r0, #0
 	ldr r2, _080B215C @ =sub_080B17BC
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r3, #0xaa
@@ -29042,7 +29042,7 @@ sub_080B2160: @ 0x080B2160
 	adds r4, r0, #0
 	ldr r2, _080B219C @ =sub_080B1368
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -29076,7 +29076,7 @@ sub_080B21A0: @ 0x080B21A0
 	adds r4, r0, #0
 	ldr r2, _080B21C4 @ =sub_080B14A0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -29107,7 +29107,7 @@ sub_080B21D8: @ 0x080B21D8
 	adds r4, r0, #0
 	ldr r2, _080B21FC @ =sub_080B1550
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -29138,7 +29138,7 @@ sub_080B2210: @ 0x080B2210
 	push {lr}
 	ldr r2, _080B2220 @ =sub_080B16A8
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -29236,7 +29236,7 @@ _080B2290:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r0, [r4, #0xc]
 	movs r1, #0x10
 	ands r0, r1
@@ -30442,7 +30442,7 @@ _080B2C08:
 	ldr r2, _080B2C28 @ =sub_080B2330
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -30480,7 +30480,7 @@ sub_080B2C48: @ 0x080B2C48
 	adds r4, r0, #0
 	ldr r2, _080B2C7C @ =sub_080B2710
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -30529,7 +30529,7 @@ sub_080B2CAC: @ 0x080B2CAC
 	adds r4, r0, #0
 	ldr r2, _080B2CCC @ =sub_080B2CD0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #1
 	eors r0, r1
@@ -30582,7 +30582,7 @@ sub_080B2D08: @ 0x080B2D08
 	adds r4, r0, #0
 	ldr r2, _080B2D2C @ =sub_080B2D68
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -30723,7 +30723,7 @@ _080B2DE8:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080B2E68 @ =gUnk_08351648
 	adds r0, r4, #0
 	adds r0, #0x82
@@ -30919,7 +30919,7 @@ _080B2F8C:
 	ldr r2, _080B2FC0 @ =sub_080B2E6C
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -30995,7 +30995,7 @@ _080B3030:
 	ldr r2, _080B3050 @ =sub_080B2F3C
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -31259,7 +31259,7 @@ sub_080B31F0: @ 0x080B31F0
 	ldr r2, _080B325C @ =sub_080B2FE4
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -31284,7 +31284,7 @@ _080B3260:
 	ldr r2, _080B3280 @ =sub_080B2F3C
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -31521,7 +31521,7 @@ sub_080B3420: @ 0x080B3420
 	adds r4, r0, #0
 	ldr r2, _080B346C @ =sub_080B3AF8
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -32300,7 +32300,7 @@ sub_080B3A18: @ 0x080B3A18
 	adds r4, r0, #0
 	ldr r2, _080B3A3C @ =sub_080B2E6C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -32339,7 +32339,7 @@ sub_080B3A60: @ 0x080B3A60
 	adds r4, r0, #0
 	ldr r2, _080B3A8C @ =sub_080B2FE4
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -32380,7 +32380,7 @@ sub_080B3AAC: @ 0x080B3AAC
 	adds r4, r0, #0
 	ldr r2, _080B3AD8 @ =sub_080B31F0
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -32427,7 +32427,7 @@ sub_080B3AF8: @ 0x080B3AF8
 	ldr r2, _080B3B28 @ =sub_080B2E6C
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -32558,7 +32558,7 @@ _080B3BE4:
 	movs r3, #7
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080B3C40 @ =gUnk_08351648
 	adds r0, r4, #0
 	adds r0, #0x82
@@ -32672,7 +32672,7 @@ sub_080B3CD8: @ 0x080B3CD8
 	adds r4, r0, #0
 	ldr r2, _080B3CFC @ =sub_080B3F08
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -32855,7 +32855,7 @@ _080B3E1C:
 	ldr r2, _080B3E5C @ =sub_080B3D40
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #1
 	eors r0, r1
@@ -32947,7 +32947,7 @@ _080B3EDC:
 	ldr r2, _080B3F04 @ =sub_080B3C44
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -33021,7 +33021,7 @@ sub_080B3F64: @ 0x080B3F64
 	adds r4, r0, #0
 	ldr r2, _080B3F9C @ =sub_080B3D40
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #1
 	eors r0, r1
@@ -33127,7 +33127,7 @@ _080B4018:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080B4088 @ =gUnk_08351648
 	adds r0, r4, #0
 	adds r0, #0x82
@@ -33565,7 +33565,7 @@ _080B4388:
 	ldr r2, _080B43AC @ =sub_080B408C
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0xac
 	ldr r0, [r1]
@@ -33792,7 +33792,7 @@ _080B4532:
 	ldr r2, _080B4550 @ =sub_080B58C0
 	adds r0, r4, #0
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	strh r6, [r5]
 	strh r6, [r7]
 	b _080B4562
@@ -33857,7 +33857,7 @@ _080B45BC:
 	ldr r2, _080B45E0 @ =sub_080B408C
 	adds r0, r5, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r5, #0
 	adds r1, #0xac
 	ldr r0, [r1]
@@ -34080,7 +34080,7 @@ _080B4758:
 	ldr r2, _080B477C @ =sub_080B58C0
 	adds r0, r5, #0
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	strh r4, [r6]
 	strh r4, [r7]
 	b _080B4790
@@ -34146,7 +34146,7 @@ _080B47E8:
 	ldr r2, _080B480C @ =sub_080B408C
 	adds r0, r5, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r5, #0
 	adds r1, #0xac
 	ldr r0, [r1]
@@ -34384,7 +34384,7 @@ _080B49A4:
 	ldr r2, _080B49C8 @ =sub_080B58C0
 	adds r0, r5, #0
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	strh r4, [r6]
 	strh r4, [r7]
 	b _080B49DC
@@ -34450,7 +34450,7 @@ _080B4A34:
 	ldr r2, _080B4A58 @ =sub_080B408C
 	adds r0, r5, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r5, #0
 	adds r1, #0xac
 	ldr r0, [r1]
@@ -34691,7 +34691,7 @@ _080B4BF4:
 	ldr r2, _080B4C18 @ =sub_080B58C0
 	adds r0, r5, #0
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	strh r4, [r6]
 	strh r4, [r7]
 	b _080B4C2C
@@ -34754,7 +34754,7 @@ _080B4C7E:
 	ldr r2, _080B4C94 @ =sub_080B58C0
 	mov r0, ip
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	strh r4, [r5]
 	strh r4, [r6]
 	b _080B4DEA
@@ -36207,7 +36207,7 @@ _080B5778:
 	ldr r2, _080B57B4 @ =sub_080B4C38
 	adds r0, r6, #0
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r6, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -36300,7 +36300,7 @@ _080B584E:
 	ldr r2, _080B5870 @ =sub_080B408C
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0xac
 	ldr r0, [r1]
@@ -36342,7 +36342,7 @@ sub_080B5898: @ 0x080B5898
 	adds r4, r0, #0
 	ldr r2, _080B58BC @ =sub_080B58C0
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -36391,7 +36391,7 @@ _080B58E6:
 	ldr r2, _080B590C @ =sub_080B5910
 	adds r0, r4, #0
 	movs r1, #0xd
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -36425,7 +36425,7 @@ _080B5932:
 	ldr r2, _080B5954 @ =sub_080B408C
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0xac
 	ldr r0, [r1]
@@ -36542,7 +36542,7 @@ sub_080B5A14: @ 0x080B5A14
 	adds r4, r0, #0
 	ldr r2, _080B5A34 @ =sub_080B4338
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -36561,7 +36561,7 @@ sub_080B5A38: @ 0x080B5A38
 	adds r4, r0, #0
 	ldr r2, _080B5A58 @ =sub_080B4570
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -36580,7 +36580,7 @@ sub_080B5A5C: @ 0x080B5A5C
 	adds r4, r0, #0
 	ldr r2, _080B5A7C @ =sub_080B479C
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -36599,7 +36599,7 @@ sub_080B5A80: @ 0x080B5A80
 	adds r4, r0, #0
 	ldr r2, _080B5AA0 @ =sub_080B49E8
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -36618,7 +36618,7 @@ sub_080B5AA4: @ 0x080B5AA4
 	adds r4, r0, #0
 	ldr r2, _080B5AC4 @ =sub_080B4C38
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -36637,7 +36637,7 @@ sub_080B5AC8: @ 0x080B5AC8
 	adds r4, r0, #0
 	ldr r2, _080B5AEC @ =sub_080B5B0C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -36754,7 +36754,7 @@ _080B5B84:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080B5BE4 @ =gUnk_08351648
 	adds r0, r4, #0
 	adds r0, #0x82
@@ -36992,7 +36992,7 @@ sub_080B5D70: @ 0x080B5D70
 	adds r4, r0, #0
 	ldr r2, _080B5E00 @ =sub_080B5E1C
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -37088,7 +37088,7 @@ sub_080B5E1C: @ 0x080B5E1C
 	ldr r2, _080B5E44 @ =sub_080B5BE8
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	b _080B5E54
 	.align 2, 0
 _080B5E44: .4byte sub_080B5BE8
@@ -37097,7 +37097,7 @@ _080B5E48:
 	adds r0, r4, #0
 	movs r1, #1
 	rsbs r1, r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 _080B5E54:
 	ldr r0, [r4, #8]
 	ldr r1, _080B5EFC @ =0xFFFFF7FF
@@ -37290,7 +37290,7 @@ _080B5F84:
 	str r0, [r4, #8]
 _080B5FD2:
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r1, #0
 	movs r0, #0xc8
 	lsls r0, r0, #3
@@ -37692,7 +37692,7 @@ _080B62C4:
 	ldr r2, _080B62F4 @ =sub_080B5BE8
 	adds r0, r7, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	b _080B6304
 	.align 2, 0
 _080B62F0: .4byte gUnk_08351648
@@ -37702,7 +37702,7 @@ _080B62F8:
 	adds r0, r7, #0
 	movs r1, #1
 	rsbs r1, r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 _080B6304:
 	ldr r0, [r7, #8]
 	ldr r1, _080B6330 @ =0xFFFFF7FF
@@ -38390,7 +38390,7 @@ sub_080B681C: @ 0x080B681C
 	ldr r2, _080B6838 @ =sub_080B5BE8
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	b _080B6848
 	.align 2, 0
 _080B6838: .4byte sub_080B5BE8
@@ -38399,7 +38399,7 @@ _080B683C:
 	rsbs r1, r1, #0
 	ldr r2, _080B6878 @ =sub_080B5BE8
 	adds r0, r4, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 _080B6848:
 	ldr r0, [r4, #8]
 	ldr r1, _080B687C @ =0xFFFFF7FF
@@ -38433,7 +38433,7 @@ sub_080B6880: @ 0x080B6880
 	push {lr}
 	ldr r2, _080B6890 @ =sub_080B60AC
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -38445,7 +38445,7 @@ sub_080B6894: @ 0x080B6894
 	adds r4, r0, #0
 	ldr r2, _080B68BC @ =sub_080B5CA4
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r3, #0x80
@@ -38470,7 +38470,7 @@ sub_080B68C0: @ 0x080B68C0
 	adds r4, r0, #0
 	ldr r2, _080B68FC @ =sub_080B6910
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -38527,7 +38527,7 @@ sub_080B6928: @ 0x080B6928
 	adds r4, r0, #0
 	ldr r2, _080B695C @ =sub_080B6960
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #5
 	rsbs r1, r1, #0
@@ -38640,7 +38640,7 @@ _080B69AC:
 	str r0, [r4, #8]
 _080B6A0E:
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldrb r0, [r6, #0xe]
 	cmp r0, #1
 	beq _080B6A34
@@ -38749,7 +38749,7 @@ sub_080B6AD8: @ 0x080B6AD8
 	adds r4, r0, #0
 	ldr r2, _080B6B10 @ =sub_080B6B68
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x84
 	movs r0, #7
@@ -38909,7 +38909,7 @@ sub_080B6BFC: @ 0x080B6BFC
 	adds r4, r0, #0
 	ldr r2, _080B6C2C @ =sub_080B7324
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x85
 	movs r0, #1
@@ -38981,7 +38981,7 @@ sub_080B6C78: @ 0x080B6C78
 	adds r4, r0, #0
 	ldr r2, _080B6CA4 @ =sub_080B7360
 	movs r1, #6
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x52
 	movs r1, #0
@@ -39909,7 +39909,7 @@ sub_080B7394: @ 0x080B7394
 	adds r4, r0, #0
 	ldr r2, _080B73C0 @ =sub_080B6CD8
 	movs r1, #7
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x52
 	movs r1, #0
@@ -39948,7 +39948,7 @@ sub_080B73D8: @ 0x080B73D8
 	adds r4, r0, #0
 	ldr r2, _080B7404 @ =sub_080B6D58
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -39973,7 +39973,7 @@ sub_080B7408: @ 0x080B7408
 	push {lr}
 	ldr r2, _080B7418 @ =sub_080B741C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -39993,7 +39993,7 @@ sub_080B7428: @ 0x080B7428
 	push {lr}
 	ldr r2, _080B7438 @ =sub_080B743C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -40027,7 +40027,7 @@ sub_080B7460: @ 0x080B7460
 	adds r4, r0, #0
 	ldr r2, _080B74B0 @ =sub_080B74B4
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -40173,7 +40173,7 @@ _080B7580:
 _080B7588:
 	str r0, [r4, #8]
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r0, [r4, #0x68]
 	ldr r1, _080B75BC @ =0xFFFFFEFF
 	ands r0, r1
@@ -42766,7 +42766,7 @@ sub_080B8954: @ 0x080B8954
 	adds r4, r0, #0
 	ldr r2, _080B897C @ =sub_080B89DC
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -43733,7 +43733,7 @@ sub_080B9048: @ 0x080B9048
 	adds r4, r0, #0
 	ldr r2, _080B9130 @ =sub_080BA36C
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	ldr r1, _080B9134 @ =0xFFFFFEBF
 	ands r0, r1
@@ -46260,7 +46260,7 @@ sub_080BA39C: @ 0x080BA39C
 	adds r4, r0, #0
 	ldr r2, _080BA3D8 @ =sub_080B937C
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -46303,7 +46303,7 @@ sub_080BA3EC: @ 0x080BA3EC
 	push {lr}
 	ldr r2, _080BA3FC @ =sub_080B94F4
 	movs r1, #6
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -46315,7 +46315,7 @@ sub_080BA400: @ 0x080BA400
 	adds r4, r0, #0
 	ldr r2, _080BA43C @ =sub_080B95F0
 	movs r1, #7
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -46359,7 +46359,7 @@ sub_080BA450: @ 0x080BA450
 	adds r4, r0, #0
 	ldr r2, _080BA494 @ =sub_080B976C
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r1, #0
@@ -46398,7 +46398,7 @@ sub_080BA498: @ 0x080BA498
 	adds r4, r0, #0
 	ldr r2, _080BA4C8 @ =sub_080B9810
 	movs r1, #9
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x85
 	ldrb r1, [r2]
@@ -46427,7 +46427,7 @@ sub_080BA4D0: @ 0x080BA4D0
 	adds r4, r0, #0
 	ldr r2, _080BA4EC @ =sub_080B998C
 	movs r1, #9
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0xa0
 	lsls r1, r1, #1
@@ -46445,7 +46445,7 @@ sub_080BA4F0: @ 0x080BA4F0
 	adds r4, r0, #0
 	ldr r2, _080BA528 @ =sub_080B9AF0
 	movs r1, #6
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -46494,7 +46494,7 @@ sub_080BA54C: @ 0x080BA54C
 	adds r4, r0, #0
 	ldr r2, _080BA578 @ =sub_080BA58C
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -46544,7 +46544,7 @@ sub_080BA5A4: @ 0x080BA5A4
 	push {lr}
 	ldr r2, _080BA5B4 @ =sub_080BA5B8
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -47415,7 +47415,7 @@ _080BABE4:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -47861,7 +47861,7 @@ _080BAF32:
 	ldr r2, _080BAF98 @ =sub_080BAC64
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -47951,7 +47951,7 @@ _080BB008:
 	ldr r2, _080BB048 @ =sub_080BAC64
 	adds r0, r5, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	bl sub_0803D368
 	adds r1, r5, #0
@@ -47993,7 +47993,7 @@ _080BB056:
 	ldr r2, _080BB07C @ =sub_080BBC68
 	adds r0, r5, #0
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 _080BB076:
 	pop {r4, r5}
 	pop {r0}
@@ -49480,7 +49480,7 @@ sub_080BBBF8: @ 0x080BBBF8
 	adds r4, r0, #0
 	ldr r2, _080BBC2C @ =sub_080BAC64
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r2, r4, #0
@@ -49517,7 +49517,7 @@ sub_080BBC40: @ 0x080BBC40
 	push {lr}
 	ldr r2, _080BBC50 @ =sub_080BAE04
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -49528,7 +49528,7 @@ sub_080BBC54: @ 0x080BBC54
 	push {lr}
 	ldr r2, _080BBC64 @ =sub_080BBC68
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -49563,7 +49563,7 @@ _080BBC8C:
 	ldr r2, _080BBCA4 @ =sub_080BAE04
 	adds r0, r3, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	b _080BBCB6
 	.align 2, 0
 _080BBCA4: .4byte sub_080BAE04
@@ -49586,7 +49586,7 @@ sub_080BBCBC: @ 0x080BBCBC
 	adds r4, r0, #0
 	ldr r2, _080BBCD4 @ =sub_080BBCD8
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r4, #0x50
 	movs r0, #0
 	strh r0, [r4]
@@ -49620,7 +49620,7 @@ _080BBCF0:
 	ldr r2, _080BBD10 @ =sub_080BBC68
 	adds r0, r4, #0
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 _080BBD08:
 	pop {r4}
 	pop {r0}
@@ -49634,7 +49634,7 @@ sub_080BBD14: @ 0x080BBD14
 	adds r4, r0, #0
 	ldr r2, _080BBD34 @ =sub_080BAFBC
 	movs r1, #6
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x85
 	movs r0, #0
@@ -49724,7 +49724,7 @@ _080BBDA4:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080BBE04 @ =gUnk_08351648
 	adds r0, r5, #0
 	adds r0, #0x82
@@ -49856,7 +49856,7 @@ sub_080BBEBC: @ 0x080BBEBC
 	adds r5, r0, #0
 	ldr r2, _080BBEE0 @ =sub_080BBF54
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -50494,7 +50494,7 @@ sub_080BC35C: @ 0x080BC35C
 	ldr r2, _080BC3D4 @ =sub_080BBE08
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	movs r0, #5
 	str r0, [sp]
 	adds r0, r4, #0
@@ -50592,7 +50592,7 @@ sub_080BC440: @ 0x080BC440
 	adds r4, r0, #0
 	ldr r2, _080BC4A0 @ =sub_080BBE08
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	movs r1, #5
 	rsbs r1, r1, #0
 	movs r5, #6
@@ -50640,7 +50640,7 @@ sub_080BC4A8: @ 0x080BC4A8
 	adds r4, r0, #0
 	ldr r2, _080BC4C0 @ =sub_080BC35C
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r4, #0x50
 	movs r0, #0
 	strh r0, [r4]
@@ -50727,7 +50727,7 @@ _080BC530:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080BC590 @ =gUnk_08351648
 	adds r0, r5, #0
 	adds r0, #0x82
@@ -50759,7 +50759,7 @@ sub_080BC594: @ 0x080BC594
 	adds r4, r0, #0
 	ldr r2, _080BC5C8 @ =sub_080BC604
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0x80
@@ -50970,7 +50970,7 @@ sub_080BC720: @ 0x080BC720
 	adds r4, r0, #0
 	ldr r2, _080BC754 @ =sub_080BC790
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -51250,7 +51250,7 @@ sub_080BC928: @ 0x080BC928
 	adds r4, r0, #0
 	ldr r2, _080BC958 @ =sub_080BCB94
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #1
 	eors r0, r1
@@ -51324,7 +51324,7 @@ sub_080BC9B0: @ 0x080BC9B0
 	adds r4, r0, #0
 	ldr r2, _080BCA48 @ =sub_080BCA64
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -51520,7 +51520,7 @@ _080BCB0E:
 	ldr r2, _080BCB48 @ =sub_080BC878
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_080897A0
 	b _080BCB6C
@@ -51539,7 +51539,7 @@ _080BCB5C:
 	ldr r2, _080BCB74 @ =sub_080BC878
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_080897A0
 _080BCB6C:
@@ -51555,7 +51555,7 @@ sub_080BCB78: @ 0x080BCB78
 	adds r4, r0, #0
 	ldr r2, _080BCB90 @ =sub_080BC878
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_080897A0
 	pop {r4}
@@ -51590,7 +51590,7 @@ sub_080BCBB8: @ 0x080BCBB8
 	push {lr}
 	ldr r2, _080BCBC8 @ =sub_080BCAC8
 	movs r1, #6
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -51673,7 +51673,7 @@ _080BCC38:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -52474,7 +52474,7 @@ _080BD256:
 	ldr r2, _080BD274 @ =sub_080BCCB0
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -52635,7 +52635,7 @@ _080BD37C:
 	ldr r2, _080BD3C8 @ =sub_080BCF24
 	adds r0, r7, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r7, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -52691,7 +52691,7 @@ _080BD3F0:
 	ldr r2, _080BD414 @ =sub_080BCCB0
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -52714,7 +52714,7 @@ sub_080BD418: @ 0x080BD418
 	adds r4, r0, #0
 	ldr r2, _080BD454 @ =sub_080BCF24
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -52755,7 +52755,7 @@ sub_080BD458: @ 0x080BD458
 	ldr r2, _080BD488 @ =sub_080BD2B4
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -52777,7 +52777,7 @@ sub_080BD48C: @ 0x080BD48C
 	adds r4, r0, #0
 	ldr r2, _080BD4D0 @ =sub_080BD038
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -52821,7 +52821,7 @@ sub_080BD4D4: @ 0x080BD4D4
 	ldr r2, _080BD520 @ =sub_080BD524
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xa0
 	movs r1, #0
@@ -52950,7 +52950,7 @@ _080BD5A8:
 	orrs r0, r1
 	str r0, [r4, #0x5c]
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r0, #0xd8
 	lsls r0, r0, #3
 	strh r0, [r4, #0x24]
@@ -53524,7 +53524,7 @@ _080BDA32:
 	ldr r2, _080BDA6C @ =sub_080BD634
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	strh r5, [r0]
@@ -54505,7 +54505,7 @@ sub_080BE228: @ 0x080BE228
 	adds r4, r0, #0
 	ldr r2, _080BE258 @ =sub_080BD634
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -54532,7 +54532,7 @@ sub_080BE25C: @ 0x080BE25C
 	adds r4, r0, #0
 	ldr r2, _080BE280 @ =sub_080BD988
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -54554,7 +54554,7 @@ sub_080BE284: @ 0x080BE284
 	adds r4, r0, #0
 	ldr r2, _080BE2A4 @ =sub_080BDA00
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -54686,7 +54686,7 @@ _080BE364:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldrb r0, [r6, #0xe]
 	cmp r0, #1
 	beq _080BE3A6
@@ -54931,7 +54931,7 @@ _080BE53A:
 	ldr r2, _080BE584 @ =sub_080BE404
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	movs r0, #0
 	strh r0, [r5]
 	ldr r0, [r4, #8]
@@ -55090,7 +55090,7 @@ sub_080BE67C: @ 0x080BE67C
 	adds r4, r0, #0
 	ldr r2, _080BE728 @ =sub_080BE74C
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r0, #0xc0
@@ -55327,7 +55327,7 @@ _080BE852:
 	ldr r2, _080BE894 @ =sub_080BE404
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -55387,7 +55387,7 @@ sub_080BE8C8: @ 0x080BE8C8
 	adds r4, r0, #0
 	ldr r2, _080BE8EC @ =sub_080BE404
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -55409,7 +55409,7 @@ sub_080BE8F0: @ 0x080BE8F0
 	adds r4, r0, #0
 	ldr r2, _080BE914 @ =sub_080BE4BC
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x85
 	ldrb r1, [r0]
@@ -55440,7 +55440,7 @@ sub_080BE928: @ 0x080BE928
 	adds r4, r0, #0
 	ldr r2, _080BE94C @ =sub_080BE95C
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -55487,7 +55487,7 @@ sub_080BE978: @ 0x080BE978
 	adds r4, r0, #0
 	ldr r2, _080BE9A4 @ =sub_080BE7B8
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -55512,7 +55512,7 @@ sub_080BE9A8: @ 0x080BE9A8
 	adds r4, r0, #0
 	ldr r2, _080BE9C8 @ =sub_080BE9CC
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -55540,7 +55540,7 @@ sub_080BE9D8: @ 0x080BE9D8
 	adds r4, r0, #0
 	ldr r2, _080BE9F8 @ =sub_080BE9FC
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -55634,7 +55634,7 @@ _080BEA4C:
 	movs r3, #7
 	bl sub_0803E308
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r4, #0
 	movs r5, #0
 	movs r0, #0xd8
@@ -56215,7 +56215,7 @@ _080BEEEA:
 	ldr r2, _080BEF18 @ =sub_080BEAE8
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -56302,7 +56302,7 @@ _080BEFA0:
 	ldr r2, _080BEFC0 @ =sub_080BED38
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -56533,7 +56533,7 @@ _080BF14E:
 	ldr r2, _080BF17C @ =sub_080BFC60
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -56596,7 +56596,7 @@ sub_080BF198: @ 0x080BF198
 	ldr r2, _080BF204 @ =sub_080BEF58
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -56632,7 +56632,7 @@ _080BF21A:
 	ldr r2, _080BF23C @ =sub_080BED38
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -56863,7 +56863,7 @@ _080BF3CA:
 	ldr r2, _080BF3F8 @ =sub_080BFC60
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -56922,7 +56922,7 @@ sub_080BF414: @ 0x080BF414
 	ldr r2, _080BF468 @ =sub_080BED38
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -57164,7 +57164,7 @@ _080BF60A:
 	ldr r2, _080BF638 @ =sub_080BFC60
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -57796,7 +57796,7 @@ _080BFA9E:
 	ldr r2, _080BFB14 @ =sub_080BEF58
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -57822,7 +57822,7 @@ _080BFB18:
 	ldr r2, _080BFB40 @ =sub_080BF198
 	adds r0, r4, #0
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -57928,7 +57928,7 @@ sub_080BFBE0: @ 0x080BFBE0
 	adds r4, r0, #0
 	ldr r2, _080BFC04 @ =sub_080BEAE8
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -57967,7 +57967,7 @@ sub_080BFC28: @ 0x080BFC28
 	adds r4, r0, #0
 	ldr r2, _080BFC4C @ =sub_080BFC60
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -58010,7 +58010,7 @@ sub_080BFC60: @ 0x080BFC60
 	ldr r2, _080BFC9C @ =sub_080BEAE8
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -58050,7 +58050,7 @@ sub_080BFCC0: @ 0x080BFCC0
 	adds r4, r0, #0
 	ldr r2, _080BFCEC @ =sub_080BEF58
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -58091,7 +58091,7 @@ sub_080BFD0C: @ 0x080BFD0C
 	adds r4, r0, #0
 	ldr r2, _080BFD38 @ =sub_080BF198
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -58132,7 +58132,7 @@ sub_080BFD58: @ 0x080BFD58
 	adds r4, r0, #0
 	ldr r2, _080BFD84 @ =sub_080BF414
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -58262,7 +58262,7 @@ _080BFE38:
 	movs r3, #8
 	bl sub_0803E308
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r4, #0
 	movs r5, #0
 	movs r0, #0xd8
@@ -58410,7 +58410,7 @@ sub_080BFF74: @ 0x080BFF74
 	adds r4, r0, #0
 	ldr r2, _080BFFCC @ =sub_080C0088
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r2, _080BFFD0 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080BFFD4 @ =0x00196225
@@ -58620,7 +58620,7 @@ _080C0102:
 	ldr r2, _080C0138 @ =sub_080BFEA0
 	adds r0, r5, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -59037,7 +59037,7 @@ sub_080C0440: @ 0x080C0440
 	adds r4, r0, #0
 	ldr r2, _080C0468 @ =sub_080BFEA0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -59060,7 +59060,7 @@ sub_080C046C: @ 0x080C046C
 	adds r4, r0, #0
 	ldr r2, _080C04A4 @ =sub_080C04B8
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -59118,7 +59118,7 @@ sub_080C04D4: @ 0x080C04D4
 	adds r4, r0, #0
 	ldr r2, _080C04F4 @ =sub_080C04F8
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -59154,7 +59154,7 @@ sub_080C0514: @ 0x080C0514
 	adds r4, r0, #0
 	ldr r2, _080C0544 @ =sub_080C00E0
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -59181,7 +59181,7 @@ sub_080C0548: @ 0x080C0548
 	adds r4, r0, #0
 	ldr r2, _080C0568 @ =sub_080C056C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -59209,7 +59209,7 @@ sub_080C0578: @ 0x080C0578
 	adds r4, r0, #0
 	ldr r2, _080C0598 @ =sub_080C059C
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -59306,7 +59306,7 @@ _080C05EC:
 	str r0, [r4, #8]
 _080C063E:
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080C0668 @ =gUnk_08351648
 	adds r0, r4, #0
 	adds r0, #0x82
@@ -59801,7 +59801,7 @@ sub_080C09E0: @ 0x080C09E0
 	adds r4, r0, #0
 	ldr r2, _080C0A78 @ =sub_080C0D18
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x82
 	movs r1, #0
@@ -59954,7 +59954,7 @@ _080C0AE0:
 	movs r3, #7
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r0, #0xc8
 	lsls r0, r0, #3
 	strh r0, [r4, #0x24]
@@ -60129,7 +60129,7 @@ sub_080C0C6C: @ 0x080C0C6C
 	adds r4, r0, #0
 	ldr r2, _080C0CB4 @ =sub_080C066C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0xa0
 	lsls r1, r1, #1
@@ -60170,7 +60170,7 @@ sub_080C0CBC: @ 0x080C0CBC
 	adds r4, r0, #0
 	ldr r2, _080C0CE8 @ =sub_080C0D68
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	ldr r1, _080C0CEC @ =0xFFFFFEBF
 	ands r0, r1
@@ -60196,7 +60196,7 @@ sub_080C0CF0: @ 0x080C0CF0
 	adds r4, r0, #0
 	ldr r2, _080C0D14 @ =sub_080C0B5C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #0xc]
 	movs r1, #1
 	orrs r0, r1
@@ -60364,7 +60364,7 @@ _080C0E0E:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080C0E6C @ =gUnk_08351648
 	adds r0, r4, #0
 	adds r0, #0x82
@@ -61169,7 +61169,7 @@ sub_080C1420: @ 0x080C1420
 	ldr r2, _080C1444 @ =sub_080C1658
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	b _080C1452
 	.align 2, 0
 _080C1444: .4byte sub_080C1658
@@ -61177,7 +61177,7 @@ _080C1448:
 	ldr r2, _080C1470 @ =sub_080C14A4
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 _080C1452:
 	ldr r2, [r4, #8]
 	movs r0, #0xa0
@@ -62435,7 +62435,7 @@ _080C1D98:
 	movs r3, #2
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080C1E34 @ =gUnk_08351648
 	adds r0, r5, #0
 	adds r0, #0x82
@@ -62464,7 +62464,7 @@ sub_080C1E38: @ 0x080C1E38
 	adds r4, r0, #0
 	ldr r2, _080C1EB8 @ =sub_080C1ED4
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, _080C1EBC @ =gUnk_02020EE0
 	ldr r0, _080C1EC0 @ =gUnk_0203AD3C
 	ldrb r2, [r0]
@@ -62644,7 +62644,7 @@ _080C1F96:
 	ldr r2, _080C1FD4 @ =sub_080C17D4
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r0, #0xc0
@@ -62761,7 +62761,7 @@ _080C206C:
 	ldr r2, _080C208C @ =sub_080C0E70
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -62953,7 +62953,7 @@ sub_080C21BC: @ 0x080C21BC
 	adds r4, r0, #0
 	ldr r2, _080C21F8 @ =sub_080C1F78
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r0, #0xc0
@@ -63060,7 +63060,7 @@ _080C226C:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldrb r0, [r6, #0xe]
 	cmp r0, #0
 	beq _080C22A8
@@ -63115,7 +63115,7 @@ _080C22FA:
 	ldr r2, _080C2338 @ =sub_080C233C
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r0, #0x80
@@ -63895,7 +63895,7 @@ sub_080C2900: @ 0x080C2900
 	push {lr}
 	ldr r2, _080C2910 @ =sub_080C2914
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -63929,7 +63929,7 @@ sub_080C293C: @ 0x080C293C
 	push {lr}
 	ldr r2, _080C294C @ =sub_080C2950
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -63964,7 +63964,7 @@ sub_080C2978: @ 0x080C2978
 	adds r4, r0, #0
 	ldr r2, _080C2990 @ =sub_080C2994
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r4, #0x52
 	movs r0, #0
 	strh r0, [r4]
@@ -63991,7 +63991,7 @@ sub_080C29A4: @ 0x080C29A4
 	adds r4, r0, #0
 	ldr r2, _080C29BC @ =sub_080C23B0
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r4, #0x50
 	movs r0, #0
 	strh r0, [r4]
@@ -64173,7 +64173,7 @@ _080C2AB4:
 	str r0, [r4, #8]
 _080C2B12:
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	bl sub_080C3058
 	adds r0, r4, #0
@@ -64198,7 +64198,7 @@ _080C2B3E:
 	ldr r2, _080C2BA8 @ =sub_080C2FC8
 	adds r0, r5, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r5, #8]
 	ldr r1, _080C2BAC @ =0xFFFFFDFF
 	ands r0, r1
@@ -64835,7 +64835,7 @@ sub_080C2FF4: @ 0x080C2FF4
 	adds r4, r0, #0
 	ldr r2, _080C3018 @ =sub_080C3020
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x52
 	movs r0, #0x80
@@ -64867,7 +64867,7 @@ sub_080C302C: @ 0x080C302C
 	adds r4, r0, #0
 	ldr r2, _080C3050 @ =sub_080C2BB4
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x52
 	movs r0, #0x80
@@ -64890,7 +64890,7 @@ sub_080C3058: @ 0x080C3058
 	adds r4, r0, #0
 	ldr r2, _080C3094 @ =sub_080C2D44
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #2
@@ -65016,7 +65016,7 @@ _080C312C:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -65132,7 +65132,7 @@ sub_080C3234: @ 0x080C3234
 	adds r4, r0, #0
 	ldr r2, _080C3254 @ =sub_080C3294
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -66806,7 +66806,7 @@ sub_080C3F2C: @ 0x080C3F2C
 	ldr r2, _080C3F74 @ =sub_080C3F90
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r5]
 	ldr r1, [r4, #0x40]
 	ldr r0, [r0, #0x40]
@@ -66886,7 +66886,7 @@ sub_080C3FAC: @ 0x080C3FAC
 	ldr r2, _080C3FF8 @ =sub_080C4010
 	adds r0, r3, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	b _080C4006
 	.align 2, 0
 _080C3FF4: .4byte 0x0000143F
@@ -66895,7 +66895,7 @@ _080C3FFC:
 	ldr r2, _080C400C @ =sub_080C4064
 	adds r0, r3, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 _080C4006:
 	pop {r0}
 	bx r0
@@ -67077,7 +67077,7 @@ _080C412A:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r0, [r4, #0xc]
 	movs r1, #0x10
 	ands r0, r1
@@ -67200,7 +67200,7 @@ sub_080C4248: @ 0x080C4248
 	adds r4, r0, #0
 	ldr r2, _080C4280 @ =sub_080C4300
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r2, _080C4284 @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _080C4288 @ =0x00196225
@@ -67346,7 +67346,7 @@ sub_080C4338: @ 0x080C4338
 	ldr r2, _080C43AC @ =sub_080C41B8
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	movs r0, #6
 	str r0, [sp]
 	adds r0, r4, #0
@@ -67394,7 +67394,7 @@ _080C43B0:
 	ldr r2, _080C4410 @ =sub_080C41B8
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	movs r0, #6
 	str r0, [sp]
 	adds r0, r4, #0
@@ -67520,7 +67520,7 @@ _080C447E:
 	ldr r2, _080C44D4 @ =sub_080C4338
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	ldrh r0, [r1]
@@ -67612,7 +67612,7 @@ sub_080C4570: @ 0x080C4570
 	adds r4, r0, #0
 	ldr r2, _080C45C8 @ =sub_080C41B8
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	movs r2, #5
 	rsbs r2, r2, #0
 	movs r0, #6
@@ -67668,7 +67668,7 @@ sub_080C45E0: @ 0x080C45E0
 	adds r4, r0, #0
 	ldr r2, _080C4604 @ =sub_080C4618
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -67732,7 +67732,7 @@ sub_080C4654: @ 0x080C4654
 	adds r4, r0, #0
 	ldr r2, _080C4670 @ =sub_080C4338
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r4, #0x50
 	ldrh r0, [r4]
 	lsls r0, r0, #0x10
@@ -67749,7 +67749,7 @@ sub_080C4674: @ 0x080C4674
 	push {lr}
 	ldr r2, _080C4684 @ =sub_080C4688
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -67775,7 +67775,7 @@ sub_080C46A0: @ 0x080C46A0
 	push {lr}
 	ldr r2, _080C46B0 @ =sub_080C4428
 	movs r1, #6
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -67863,7 +67863,7 @@ _080C472A:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080C4788 @ =gUnk_08351648
 	adds r0, r5, #0
 	adds r0, #0x82
@@ -67912,7 +67912,7 @@ _080C47B0:
 	ldr r2, _080C47E8 @ =sub_080C485C
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r3, #0x4d
@@ -68055,7 +68055,7 @@ sub_080C48B8: @ 0x080C48B8
 	adds r4, r0, #0
 	ldr r2, _080C48D8 @ =sub_080C47EC
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -68074,7 +68074,7 @@ sub_080C48DC: @ 0x080C48DC
 	adds r4, r0, #0
 	ldr r2, _080C48FC @ =sub_080C4900
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -68116,7 +68116,7 @@ sub_080C4928: @ 0x080C4928
 	adds r4, r0, #0
 	ldr r2, _080C4964 @ =sub_080C4968
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -68265,7 +68265,7 @@ _080C4A2E:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r0, [r5, #0xc]
 	movs r1, #0x10
 	ands r0, r1
@@ -68326,7 +68326,7 @@ sub_080C4ACC: @ 0x080C4ACC
 	adds r4, r0, #0
 	ldr r2, _080C4B2C @ =sub_080C4B70
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0xa0
 	lsls r1, r1, #1
@@ -68584,7 +68584,7 @@ sub_080C4CC0: @ 0x080C4CC0
 	adds r4, r0, #0
 	ldr r2, _080C4D0C @ =sub_080C4D10
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0xa0
 	lsls r1, r1, #1
@@ -69422,7 +69422,7 @@ sub_080C5340: @ 0x080C5340
 	adds r4, r0, #0
 	ldr r2, _080C5378 @ =sub_080C5398
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -69613,7 +69613,7 @@ _080C54AC:
 	orrs r0, r1
 	str r0, [r4, #0x5c]
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldrb r1, [r5, #0xe]
 	movs r0, #0x7f
 	ands r0, r1
@@ -71698,7 +71698,7 @@ sub_080C645C: @ 0x080C645C
 	ldr r5, _080C649C @ =sub_080C5B50
 	movs r1, #2
 	adds r2, r5, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	movs r6, #0
 	movs r0, #0
 	strh r0, [r4, #4]
@@ -72218,7 +72218,7 @@ _080C6820:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080C6880 @ =gUnk_08351648
 	adds r0, r4, #0
 	adds r0, #0x82
@@ -72424,7 +72424,7 @@ sub_080C69E4: @ 0x080C69E4
 	movs r1, #1
 	rsbs r1, r1, #0
 	ldr r2, _080C6A7C @ =sub_080C71C4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x83
 	ldrb r0, [r2]
@@ -72514,7 +72514,7 @@ sub_080C6AA0: @ 0x080C6AA0
 	movs r1, #1
 	rsbs r1, r1, #0
 	ldr r2, _080C6AD0 @ =sub_080C6B40
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -73378,7 +73378,7 @@ sub_080C70D8: @ 0x080C70D8
 	adds r4, r0, #0
 	ldr r2, _080C70F8 @ =sub_080C7118
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -73434,7 +73434,7 @@ sub_080C713C: @ 0x080C713C
 	adds r4, r0, #0
 	ldr r2, _080C7170 @ =sub_080C6884
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r3, #0x40
@@ -73465,7 +73465,7 @@ sub_080C7174: @ 0x080C7174
 	adds r4, r0, #0
 	ldr r2, _080C719C @ =sub_080C68F8
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -73618,7 +73618,7 @@ _080C7248:
 	orrs r0, r1
 	str r0, [r6, #0x5c]
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r4, #0
 	movs r5, #0
 	movs r0, #0xd8
@@ -74027,7 +74027,7 @@ sub_080C75D0: @ 0x080C75D0
 	adds r4, r0, #0
 	ldr r2, _080C75F4 @ =sub_080C769C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -74184,7 +74184,7 @@ sub_080C76EC: @ 0x080C76EC
 	adds r4, r0, #0
 	ldr r2, _080C7714 @ =sub_080C776C
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -74750,7 +74750,7 @@ sub_080C7B1C: @ 0x080C7B1C
 	adds r5, r0, #0
 	ldr r2, _080C7BF4 @ =sub_080C7C18
 	movs r1, #6
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, _080C7BF8 @ =gUnk_02020EE0
 	ldr r0, _080C7BFC @ =gUnk_0203AD3C
 	ldrb r2, [r0]
@@ -74927,7 +74927,7 @@ _080C7C94:
 	ldr r2, _080C7CBC @ =sub_080C776C
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -74965,7 +74965,7 @@ sub_080C7CD8: @ 0x080C7CD8
 	adds r4, r0, #0
 	ldr r2, _080C7D00 @ =sub_080C7D80
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -75252,7 +75252,7 @@ _080C7F1C:
 	ldr r2, _080C7F44 @ =sub_080C776C
 	adds r0, r5, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	bl sub_0803D368
 	adds r1, r5, #0
@@ -75748,7 +75748,7 @@ _080C82DC:
 	ldr r2, _080C8304 @ =sub_080C776C
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -76022,7 +76022,7 @@ _080C8504:
 	ldr r2, _080C852C @ =sub_080C776C
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -76104,7 +76104,7 @@ _080C85A0:
 	ldr r2, _080C8658 @ =sub_080C8678
 	adds r0, r5, #0
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -76516,7 +76516,7 @@ _080C88D8:
 	ldr r2, _080C8900 @ =sub_080C776C
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -76614,7 +76614,7 @@ _080C899C:
 	ldr r2, _080C89C4 @ =sub_080C776C
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -77136,7 +77136,7 @@ _080C8D44:
 	movs r3, #0xa
 	bl sub_0803E2B0
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r0, #0x90
 	lsls r0, r0, #2
 	strh r0, [r4, #0x24]
@@ -77415,7 +77415,7 @@ sub_080C8FA4: @ 0x080C8FA4
 	adds r4, r0, #0
 	ldr r2, _080C8FD4 @ =sub_080C9274
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -77473,7 +77473,7 @@ sub_080C9008: @ 0x080C9008
 	adds r4, r0, #0
 	ldr r2, _080C9028 @ =sub_080C72CC
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -77492,7 +77492,7 @@ sub_080C902C: @ 0x080C902C
 	adds r4, r0, #0
 	ldr r2, _080C9064 @ =sub_080C9084
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r2, r4, #0
@@ -77553,7 +77553,7 @@ sub_080C909C: @ 0x080C909C
 	adds r4, r0, #0
 	ldr r2, _080C90D8 @ =sub_080C7980
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r0, #0xc0
@@ -77588,7 +77588,7 @@ sub_080C90DC: @ 0x080C90DC
 	adds r4, r0, #0
 	ldr r2, _080C9114 @ =sub_080C9134
 	movs r1, #0xf
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r2, r4, #0
@@ -77649,7 +77649,7 @@ sub_080C914C: @ 0x080C914C
 	adds r4, r0, #0
 	ldr r2, _080C9168 @ =sub_080C8320
 	movs r1, #0x10
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -77674,7 +77674,7 @@ sub_080C9178: @ 0x080C9178
 	adds r4, r0, #0
 	ldr r2, _080C9194 @ =sub_080C83D0
 	movs r1, #0x11
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -77692,7 +77692,7 @@ sub_080C9198: @ 0x080C9198
 	adds r4, r0, #0
 	ldr r2, _080C91B4 @ =sub_080C8488
 	movs r1, #0x12
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -77710,7 +77710,7 @@ sub_080C91B8: @ 0x080C91B8
 	adds r4, r0, #0
 	ldr r2, _080C91F0 @ =sub_080C9280
 	movs r1, #7
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r2, r4, #0
@@ -77756,7 +77756,7 @@ sub_080C9210: @ 0x080C9210
 	adds r4, r0, #0
 	ldr r2, _080C922C @ =sub_080C8234
 	movs r1, #9
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -77774,7 +77774,7 @@ sub_080C9230: @ 0x080C9230
 	adds r4, r0, #0
 	ldr r2, _080C924C @ =sub_080C885C
 	movs r1, #0xe
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -77792,7 +77792,7 @@ sub_080C9250: @ 0x080C9250
 	adds r4, r0, #0
 	ldr r2, _080C9270 @ =sub_080C891C
 	movs r1, #0x13
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -77836,7 +77836,7 @@ sub_080C9298: @ 0x080C9298
 	adds r4, r0, #0
 	ldr r2, _080C92B4 @ =sub_080C7F64
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -77937,7 +77937,7 @@ _080C92FC:
 	movs r3, #0xc
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r1, #0
 	movs r0, #0xd8
 	lsls r0, r0, #3
@@ -78245,7 +78245,7 @@ sub_080C95D4: @ 0x080C95D4
 	adds r4, r0, #0
 	ldr r2, _080C95F8 @ =sub_080C96EC
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, [r4, #0x40]
 	movs r0, #0x80
 	ands r0, r1
@@ -78520,7 +78520,7 @@ sub_080C97F0: @ 0x080C97F0
 	adds r4, r0, #0
 	ldr r2, _080C9814 @ =sub_080C9900
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, [r4, #0x40]
 	movs r0, #0x80
 	ands r0, r1
@@ -79227,7 +79227,7 @@ sub_080C9D1C: @ 0x080C9D1C
 	ldr r2, _080C9D9C @ =sub_080C9E70
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x80
 	ldr r1, _080C9DA0 @ =gUnk_08351530
@@ -79274,7 +79274,7 @@ _080C9DAC:
 	ldr r2, _080C9E18 @ =sub_080CA2D8
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x80
 	ldr r1, _080C9E1C @ =gUnk_08351530
@@ -80758,7 +80758,7 @@ sub_080CA8FC: @ 0x080CA8FC
 	adds r4, r0, #0
 	ldr r2, _080CA920 @ =sub_080CAA68
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, [r4, #0x40]
 	movs r0, #0x80
 	ands r0, r1
@@ -81339,7 +81339,7 @@ _080CAD52:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080CADB4 @ =gUnk_08351648
 	adds r0, r4, #0
 	adds r0, #0x82
@@ -82257,7 +82257,7 @@ sub_080CB4A0: @ 0x080CB4A0
 	adds r4, r0, #0
 	ldr r2, _080CB4EC @ =sub_080CADB8
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r5, _080CB4F0 @ =gUnk_08355C86
 	movs r0, #0x85
 	adds r0, r0, r4
@@ -82300,7 +82300,7 @@ sub_080CB4F4: @ 0x080CB4F4
 	adds r4, r0, #0
 	ldr r2, _080CB514 @ =sub_080C939C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -82351,7 +82351,7 @@ sub_080CB550: @ 0x080CB550
 	adds r4, r0, #0
 	ldr r2, _080CB574 @ =sub_080C9A08
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, [r4, #0x40]
 	movs r0, #0x80
 	ands r0, r1
@@ -82408,7 +82408,7 @@ sub_080CB5BC: @ 0x080CB5BC
 	adds r4, r0, #0
 	ldr r2, _080CB5E0 @ =sub_080C9BB4
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, [r4, #0x40]
 	movs r0, #0x80
 	ands r0, r1
@@ -82465,7 +82465,7 @@ sub_080CB628: @ 0x080CB628
 	adds r4, r0, #0
 	ldr r2, _080CB64C @ =sub_080CA740
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, [r4, #0x40]
 	movs r0, #0x80
 	ands r0, r1
@@ -82522,7 +82522,7 @@ sub_080CB694: @ 0x080CB694
 	adds r4, r0, #0
 	ldr r2, _080CB6B8 @ =sub_080CAB14
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, [r4, #0x40]
 	movs r0, #0x80
 	ands r0, r1
@@ -82669,7 +82669,7 @@ _080CB786:
 	movs r3, #0xc
 	bl sub_0803E308
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r4, #0
 	movs r5, #0
 	movs r0, #0xd8
@@ -83407,7 +83407,7 @@ _080CBD5C:
 	ldr r2, _080CBDA4 @ =sub_080CB9F4
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -83445,7 +83445,7 @@ _080CBDA8:
 	ldr r2, _080CBDF8 @ =sub_080CB9F4
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -83487,7 +83487,7 @@ sub_080CBE1C: @ 0x080CBE1C
 	adds r4, r0, #0
 	ldr r2, _080CBEE0 @ =sub_080CBF00
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	ldr r0, _080CBEE4 @ =0x0000FF40
@@ -83801,7 +83801,7 @@ _080CC080:
 	ldr r2, _080CC0BC @ =sub_080CB9F4
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -83825,7 +83825,7 @@ sub_080CC0C0: @ 0x080CC0C0
 	adds r4, r0, #0
 	ldr r2, _080CC0E4 @ =sub_080CC138
 	movs r1, #6
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -83986,7 +83986,7 @@ _080CC1DE:
 	ldr r2, _080CC238 @ =sub_080CB9F4
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -84259,7 +84259,7 @@ sub_080CC408: @ 0x080CC408
 	movs r1, #1
 	rsbs r1, r1, #0
 	ldr r2, _080CC4AC @ =sub_080CC4C8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r1, #0
@@ -84363,7 +84363,7 @@ sub_080CC4C8: @ 0x080CC4C8
 	ldr r2, _080CC500 @ =sub_080CB9F4
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -84590,7 +84590,7 @@ _080CC682:
 	ldr r2, _080CC6C4 @ =sub_080CD370
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -84681,7 +84681,7 @@ _080CC748:
 	ldr r2, _080CC7F0 @ =sub_080CC818
 	adds r0, r5, #0
 	movs r1, #0xd
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -84813,7 +84813,7 @@ _080CC844:
 	ldr r2, _080CC870 @ =sub_080CB9F4
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	str r0, [r5]
@@ -85161,7 +85161,7 @@ _080CCAFC:
 	ldr r2, _080CCB34 @ =sub_080CB9F4
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -85284,7 +85284,7 @@ _080CCB7C:
 	bl sub_0803E308
 _080CCC06:
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r5, #0
 	bl sub_080CD2CC
 	ldr r1, _080CCC88 @ =gUnk_02020EE0
@@ -85435,7 +85435,7 @@ sub_080CCD24: @ 0x080CCD24
 	ldr r2, _080CCD3C @ =sub_080CCDF8
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	b _080CCD4A
 	.align 2, 0
 _080CCD3C: .4byte sub_080CCDF8
@@ -85443,7 +85443,7 @@ _080CCD40:
 	ldr r2, _080CCD68 @ =sub_080CCDF8
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 _080CCD4A:
 	adds r0, r4, #0
 	bl sub_0803D368
@@ -86163,7 +86163,7 @@ sub_080CD2A0: @ 0x080CD2A0
 	adds r4, r0, #0
 	ldr r2, _080CD2C8 @ =sub_080CB9F4
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -86191,7 +86191,7 @@ sub_080CD2CC: @ 0x080CD2CC
 	ldr r2, _080CD2E4 @ =sub_080CCCA8
 	adds r0, r1, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	b _080CD2F2
 	.align 2, 0
 _080CD2E4: .4byte sub_080CCCA8
@@ -86199,7 +86199,7 @@ _080CD2E8:
 	ldr r2, _080CD2F8 @ =sub_080CCCA8
 	adds r0, r1, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 _080CD2F2:
 	pop {r0}
 	bx r0
@@ -86212,7 +86212,7 @@ sub_080CD2FC: @ 0x080CD2FC
 	adds r4, r0, #0
 	ldr r2, _080CD31C @ =sub_080CB7E8
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -86231,7 +86231,7 @@ sub_080CD320: @ 0x080CD320
 	adds r4, r0, #0
 	ldr r2, _080CD340 @ =sub_080CD370
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -86316,7 +86316,7 @@ sub_080CD3B8: @ 0x080CD3B8
 	adds r4, r0, #0
 	ldr r2, _080CD3DC @ =sub_080CD3FC
 	movs r1, #7
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -86421,7 +86421,7 @@ sub_080CD47C: @ 0x080CD47C
 	adds r4, r0, #0
 	ldr r2, _080CD4C4 @ =sub_080CC26C
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	ldr r0, _080CD4C8 @ =0x0000FF80
@@ -86462,7 +86462,7 @@ sub_080CD4D0: @ 0x080CD4D0
 	adds r4, r0, #0
 	ldr r2, _080CD518 @ =sub_080CC2F4
 	movs r1, #9
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	ldr r0, _080CD51C @ =0x0000FF80
@@ -86503,7 +86503,7 @@ sub_080CD524: @ 0x080CD524
 	adds r4, r0, #0
 	ldr r2, _080CD560 @ =sub_080CC37C
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r1, #0
@@ -86539,7 +86539,7 @@ sub_080CD56C: @ 0x080CD56C
 	adds r4, r0, #0
 	ldr r2, _080CD584 @ =sub_080CC5A4
 	movs r1, #0xc
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r4, #0x50
 	movs r0, #0
 	strh r0, [r4]
@@ -86692,7 +86692,7 @@ _080CD638:
 	movs r3, #0x10
 	bl sub_0803E308
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r4, #0
 	movs r5, #0
 	movs r0, #0xd8
@@ -88178,7 +88178,7 @@ _080CE1D2:
 	ldr r2, _080CE214 @ =sub_080CF4A8
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -88222,7 +88222,7 @@ sub_080CE234: @ 0x080CE234
 	adds r4, r0, #0
 	ldr r2, _080CE2E0 @ =sub_080CE2FC
 	movs r1, #0x12
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r0, #0xff
@@ -88470,7 +88470,7 @@ _080CE424:
 	beq _080CE458
 	ldr r2, _080CE460 @ =sub_080CF4A8
 	adds r0, r4, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	strh r5, [r0]
@@ -88501,7 +88501,7 @@ sub_080CE464: @ 0x080CE464
 	adds r4, r0, #0
 	ldr r2, _080CE48C @ =sub_080CE4DC
 	movs r1, #7
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -88846,7 +88846,7 @@ _080CE6F8:
 	ldr r2, _080CE738 @ =sub_080CF4A8
 	adds r0, r5, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	strh r7, [r0]
@@ -88889,7 +88889,7 @@ sub_080CE758: @ 0x080CE758
 	adds r4, r0, #0
 	ldr r2, _080CE780 @ =sub_080CE800
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -89102,7 +89102,7 @@ _080CE8E8:
 	ldr r2, _080CE93C @ =sub_080CF4A8
 	adds r0, r5, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	strh r4, [r0]
@@ -89188,7 +89188,7 @@ _080CE9A4:
 	ldr r2, _080CEA54 @ =sub_080CEA7C
 	adds r0, r5, #0
 	movs r1, #0x15
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -89408,7 +89408,7 @@ sub_080CEB4C: @ 0x080CEB4C
 	movs r1, #1
 	rsbs r1, r1, #0
 	ldr r2, _080CEBB0 @ =sub_080CEBF8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -89518,7 +89518,7 @@ _080CEC16:
 	bne _080CEC64
 	ldr r2, _080CEC60 @ =sub_080CF4A8
 	adds r0, r4, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	strh r5, [r0]
@@ -89684,7 +89684,7 @@ sub_080CED7C: @ 0x080CED7C
 	adds r4, r0, #0
 	ldr r2, _080CEDA4 @ =sub_080CEE04
 	movs r1, #0xc
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -89826,7 +89826,7 @@ _080CEE82:
 	ldr r2, _080CEEC4 @ =sub_080CF4A8
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -90036,7 +90036,7 @@ _080CEFE0:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	bl sub_080CF0D4
 	ldr r1, _080CF0B4 @ =gUnk_02020EE0
@@ -90116,7 +90116,7 @@ sub_080CF0D4: @ 0x080CF0D4
 	adds r4, r0, #0
 	ldr r2, _080CF114 @ =sub_080CF148
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -90585,7 +90585,7 @@ sub_080CF44C: @ 0x080CF44C
 	adds r4, r0, #0
 	ldr r2, _080CF480 @ =sub_080CF4A8
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -90615,7 +90615,7 @@ sub_080CF484: @ 0x080CF484
 	adds r4, r0, #0
 	ldr r2, _080CF4A4 @ =sub_080CD6C0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -90653,7 +90653,7 @@ sub_080CF4C8: @ 0x080CF4C8
 	adds r4, r0, #0
 	ldr r2, _080CF4F0 @ =sub_080CDE64
 	movs r1, #0x10
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -90700,7 +90700,7 @@ sub_080CF51C: @ 0x080CF51C
 	ldr r5, [r4, #0x6c]
 	ldr r2, _080CF544 @ =sub_080CF558
 	movs r1, #0x1d
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r0, #0
@@ -90740,7 +90740,7 @@ sub_080CF558: @ 0x080CF558
 	ldr r2, _080CF5A0 @ =sub_080CF4A8
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -90861,7 +90861,7 @@ _080CF628:
 	movs r3, #0x14
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r1, #0
 	movs r0, #0xd8
 	lsls r0, r0, #3
@@ -91143,7 +91143,7 @@ sub_080CF898: @ 0x080CF898
 	adds r4, r0, #0
 	ldr r2, _080CF8E8 @ =sub_080D14AC
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -91189,7 +91189,7 @@ sub_080CF8F4: @ 0x080CF8F4
 	adds r4, r0, #0
 	ldr r2, _080CF914 @ =sub_080CF960
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -91642,7 +91642,7 @@ sub_080CFC50: @ 0x080CFC50
 	adds r5, r0, #0
 	ldr r2, _080CFC84 @ =sub_080CFF00
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	bl sub_0803D368
 	adds r1, r5, #0
@@ -92205,7 +92205,7 @@ sub_080D00AC: @ 0x080D00AC
 	adds r4, r0, #0
 	ldr r2, _080D0164 @ =sub_080D0180
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r0, #0xff
@@ -92843,7 +92843,7 @@ sub_080D0598: @ 0x080D0598
 	ldr r2, _080D05C8 @ =sub_080D062C
 	adds r0, r4, #0
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -93190,7 +93190,7 @@ _080D0814:
 	ldr r2, _080D0898 @ =sub_080D02E0
 	adds r0, r5, #0
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	bl sub_0803D368
 	adds r1, r5, #0
@@ -93415,7 +93415,7 @@ _080D09F8:
 	ldr r2, _080D0A68 @ =sub_080D02E0
 	adds r0, r5, #0
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	bl sub_0803D368
 	adds r1, r5, #0
@@ -93750,7 +93750,7 @@ _080D0C90:
 	ldr r2, _080D0CFC @ =sub_080D02E0
 	adds r0, r5, #0
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	bl sub_0803D368
 	adds r1, r5, #0
@@ -93804,7 +93804,7 @@ sub_080D0D34: @ 0x080D0D34
 	adds r4, r0, #0
 	ldr r2, _080D0D58 @ =sub_080D0DC0
 	movs r1, #0x12
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -94172,7 +94172,7 @@ _080D0FEC:
 	ldr r2, _080D1048 @ =sub_080D02E0
 	adds r0, r5, #0
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	bl sub_0803D368
 	adds r1, r5, #0
@@ -94533,7 +94533,7 @@ _080D1270:
 	bl sub_0803E308
 _080D12E8:
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r1, r4, #0
 	adds r1, #0x9e
 	movs r0, #0
@@ -94624,7 +94624,7 @@ sub_080D1394: @ 0x080D1394
 	ldr r2, _080D13AC @ =sub_080D140C
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	b _080D13BA
 	.align 2, 0
 _080D13AC: .4byte sub_080D140C
@@ -94632,7 +94632,7 @@ _080D13B0:
 	ldr r2, _080D1408 @ =sub_080D140C
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 _080D13BA:
 	adds r0, r4, #0
 	adds r0, #0xb0
@@ -94753,7 +94753,7 @@ sub_080D1488: @ 0x080D1488
 	adds r4, r0, #0
 	ldr r2, _080D14A8 @ =sub_080CF68C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -94789,7 +94789,7 @@ sub_080D14C8: @ 0x080D14C8
 	adds r4, r0, #0
 	ldr r2, _080D14F0 @ =sub_080CFAF4
 	movs r1, #7
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	ldr r0, _080D14F4 @ =0x0000FF80
@@ -94818,7 +94818,7 @@ sub_080D14F8: @ 0x080D14F8
 	ldr r2, _080D1528 @ =sub_080D02E0
 	adds r0, r4, #0
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -94914,7 +94914,7 @@ sub_080D15B4: @ 0x080D15B4
 	adds r4, r0, #0
 	ldr r2, _080D15D8 @ =sub_080D078C
 	movs r1, #0xb
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -94951,7 +94951,7 @@ sub_080D15F8: @ 0x080D15F8
 	adds r4, r0, #0
 	ldr r2, _080D161C @ =sub_080D08D8
 	movs r1, #0x11
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -94988,7 +94988,7 @@ sub_080D163C: @ 0x080D163C
 	adds r4, r0, #0
 	ldr r2, _080D1660 @ =sub_080D0AA0
 	movs r1, #0xc
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -95126,7 +95126,7 @@ _080D1728:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r4, #0
 	movs r5, #0
 	movs r0, #0xd8
@@ -95493,7 +95493,7 @@ sub_080D1A38: @ 0x080D1A38
 	adds r4, r0, #0
 	ldr r2, _080D1A88 @ =sub_080D1AD4
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -95648,7 +95648,7 @@ sub_080D1B60: @ 0x080D1B60
 	adds r4, r0, #0
 	ldr r2, _080D1BB0 @ =sub_080D1BB4
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r3, r4, #0
@@ -96229,7 +96229,7 @@ sub_080D1FB4: @ 0x080D1FB4
 	adds r4, r0, #0
 	ldr r2, _080D2000 @ =sub_080D2028
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -96635,7 +96635,7 @@ sub_080D22B0: @ 0x080D22B0
 	adds r4, r0, #0
 	ldr r2, _080D2308 @ =sub_080D230C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r3, r4, #0
@@ -97945,7 +97945,7 @@ sub_080D2C4C: @ 0x080D2C4C
 	adds r4, r0, #0
 	ldr r2, _080D2C88 @ =sub_080D2CB0
 	movs r1, #6
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -99383,7 +99383,7 @@ sub_080D36F8: @ 0x080D36F8
 	adds r4, r0, #0
 	ldr r2, _080D3730 @ =sub_080D379C
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -99688,7 +99688,7 @@ sub_080D394C: @ 0x080D394C
 	adds r4, r0, #0
 	ldr r2, _080D39A8 @ =sub_080D53C4
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -100045,7 +100045,7 @@ sub_080D3BF0: @ 0x080D3BF0
 	adds r4, r0, #0
 	ldr r2, _080D3C48 @ =sub_080D3C58
 	movs r1, #0xc
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r3, r4, #0
@@ -100648,7 +100648,7 @@ _080D405C:
 	ldr r2, _080D4124 @ =sub_080D5458
 	adds r0, r4, #0
 	movs r1, #0xe
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	movs r1, #0x10
 	rsbs r1, r1, #0
 	movs r2, #0xc
@@ -100770,7 +100770,7 @@ sub_080D4144: @ 0x080D4144
 	ldr r2, _080D41A8 @ =sub_080D41BC
 	adds r0, r4, #0
 	movs r1, #0xf
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #1
@@ -102071,7 +102071,7 @@ sub_080D4AF4: @ 0x080D4AF4
 	adds r4, r0, #0
 	ldr r2, _080D4B58 @ =sub_080D4B5C
 	movs r1, #0x16
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #1
@@ -102617,7 +102617,7 @@ _080D4EBC:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r0, #0x90
 	lsls r0, r0, #2
 	strh r0, [r4, #0x24]
@@ -102638,7 +102638,7 @@ sub_080D4F3C: @ 0x080D4F3C
 	adds r4, r0, #0
 	ldr r2, _080D4F70 @ =sub_080D5618
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -102996,7 +102996,7 @@ sub_080D51EC: @ 0x080D51EC
 	adds r4, r0, #0
 	ldr r2, _080D5214 @ =sub_080D1780
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -103019,7 +103019,7 @@ sub_080D5218: @ 0x080D5218
 	adds r4, r0, #0
 	ldr r2, _080D5248 @ =sub_080D1E10
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -103065,7 +103065,7 @@ sub_080D526C: @ 0x080D526C
 	adds r4, r0, #0
 	ldr r2, _080D52BC @ =sub_080D2088
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -103109,7 +103109,7 @@ sub_080D52C0: @ 0x080D52C0
 	movs r1, #1
 	rsbs r1, r1, #0
 	ldr r2, _080D52F4 @ =sub_080D25DC
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x85
 	movs r0, #0
@@ -103137,7 +103137,7 @@ sub_080D52F8: @ 0x080D52F8
 	adds r4, r0, #0
 	ldr r2, _080D5348 @ =sub_080D2EA8
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -103180,7 +103180,7 @@ sub_080D534C: @ 0x080D534C
 	adds r4, r0, #0
 	ldr r2, _080D538C @ =sub_080D30D0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -103215,7 +103215,7 @@ sub_080D5390: @ 0x080D5390
 	movs r1, #1
 	rsbs r1, r1, #0
 	ldr r2, _080D53C0 @ =sub_080D3380
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x9f
 	movs r0, #0
@@ -103280,7 +103280,7 @@ sub_080D540C: @ 0x080D540C
 	adds r4, r0, #0
 	ldr r2, _080D5454 @ =sub_080D39C8
 	movs r1, #0xb
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -103361,7 +103361,7 @@ sub_080D54A4: @ 0x080D54A4
 	adds r4, r0, #0
 	ldr r2, _080D54D4 @ =sub_080D43A8
 	movs r1, #0x10
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -103388,7 +103388,7 @@ sub_080D54D8: @ 0x080D54D8
 	adds r4, r0, #0
 	ldr r2, _080D5510 @ =sub_080D450C
 	movs r1, #0x10
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -103428,7 +103428,7 @@ sub_080D5514: @ 0x080D5514
 	ldr r2, _080D5570 @ =sub_080D459C
 	adds r0, r4, #0
 	movs r1, #0x11
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -103469,7 +103469,7 @@ sub_080D5574: @ 0x080D5574
 	adds r4, r0, #0
 	ldr r2, _080D55C8 @ =sub_080D4800
 	movs r1, #0xe
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #1
@@ -103512,7 +103512,7 @@ sub_080D55CC: @ 0x080D55CC
 	adds r4, r0, #0
 	ldr r2, _080D5614 @ =sub_080D48CC
 	movs r1, #0x11
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -103657,7 +103657,7 @@ _080D56C4:
 	movs r3, #0xa
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r1, #0
 	movs r0, #0xd8
 	lsls r0, r0, #3
@@ -104174,7 +104174,7 @@ _080D5AD0:
 	ldr r2, _080D5B28 @ =sub_080D5AB0
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	strh r5, [r7]
 	movs r0, #0x80
 	lsls r0, r0, #2
@@ -104201,7 +104201,7 @@ sub_080D5B2C: @ 0x080D5B2C
 	adds r4, r0, #0
 	ldr r2, _080D5B54 @ =sub_080D5BB0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -104449,7 +104449,7 @@ _080D5CE4:
 	ldr r2, _080D5D38 @ =sub_080D5AB0
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	strh r5, [r7]
 	movs r0, #0x80
 	lsls r0, r0, #2
@@ -104488,7 +104488,7 @@ sub_080D5D54: @ 0x080D5D54
 	adds r4, r0, #0
 	ldr r2, _080D5D7C @ =sub_080D5DD8
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -104736,7 +104736,7 @@ _080D5F0C:
 	ldr r2, _080D5F60 @ =sub_080D5AB0
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	strh r5, [r7]
 	movs r0, #0x80
 	lsls r0, r0, #2
@@ -104934,7 +104934,7 @@ sub_080D60B8: @ 0x080D60B8
 	adds r4, r0, #0
 	ldr r2, _080D60DC @ =sub_080D6194
 	movs r1, #7
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -105200,7 +105200,7 @@ _080D62AC:
 	ldr r2, _080D62F8 @ =sub_080D5AB0
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	strh r5, [r0]
@@ -105244,7 +105244,7 @@ sub_080D6318: @ 0x080D6318
 	adds r4, r0, #0
 	ldr r2, _080D63B8 @ =sub_080D63D4
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -105507,7 +105507,7 @@ _080D651E:
 	ldr r2, _080D6558 @ =sub_080D5AB0
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	strh r6, [r0]
@@ -105537,7 +105537,7 @@ sub_080D655C: @ 0x080D655C
 	movs r6, #0
 	ldr r2, _080D6588 @ =sub_080D6648
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -105718,7 +105718,7 @@ sub_080D66AC: @ 0x080D66AC
 	ldr r2, _080D66D0 @ =sub_080D6718
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	cmp r5, #1
 	beq _080D66D4
 	cmp r5, #2
@@ -105991,7 +105991,7 @@ sub_080D68B0: @ 0x080D68B0
 	adds r5, r0, #0
 	ldr r2, _080D6964 @ =sub_080D77DC
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -106092,7 +106092,7 @@ sub_080D6988: @ 0x080D6988
 	adds r4, r0, #0
 	ldr r2, _080D69B0 @ =sub_080D6A30
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -106316,7 +106316,7 @@ _080D6B00:
 	ldr r2, _080D6B8C @ =sub_080D5AB0
 	adds r0, r5, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	strh r4, [r0]
@@ -106361,7 +106361,7 @@ sub_080D6B9C: @ 0x080D6B9C
 	adds r4, r0, #0
 	ldr r2, _080D6BC4 @ =sub_080D6C0C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -106660,7 +106660,7 @@ _080D6DD4:
 	ldr r2, _080D6E18 @ =sub_080D5AB0
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -106869,7 +106869,7 @@ _080D6F34:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	bl sub_080D7020
 	ldr r1, _080D7008 @ =gUnk_02020EE0
@@ -106949,7 +106949,7 @@ sub_080D7020: @ 0x080D7020
 	adds r4, r0, #0
 	ldr r2, _080D7054 @ =sub_080D712C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -107342,7 +107342,7 @@ sub_080D730C: @ 0x080D730C
 	adds r4, r0, #0
 	ldr r2, _080D73A4 @ =sub_080D73C8
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #2
@@ -107919,7 +107919,7 @@ sub_080D777C: @ 0x080D777C
 	adds r4, r0, #0
 	ldr r2, _080D77B4 @ =sub_080D5AB0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -107949,7 +107949,7 @@ sub_080D77B8: @ 0x080D77B8
 	adds r4, r0, #0
 	ldr r2, _080D77D8 @ =sub_080D571C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -107974,7 +107974,7 @@ sub_080D77DC: @ 0x080D77DC
 	ldr r2, _080D7820 @ =sub_080D5AB0
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -108005,7 +108005,7 @@ sub_080D7824: @ 0x080D7824
 	adds r4, r0, #0
 	ldr r2, _080D784C @ =sub_080D5F7C
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -108054,7 +108054,7 @@ sub_080D787C: @ 0x080D787C
 	adds r4, r0, #0
 	ldr r2, _080D78A4 @ =sub_080D78D0
 	movs r1, #6
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -108116,7 +108116,7 @@ sub_080D78F0: @ 0x080D78F0
 	adds r4, r0, #0
 	ldr r2, _080D7910 @ =sub_080D7914
 	movs r1, #0xb
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -108150,7 +108150,7 @@ sub_080D792C: @ 0x080D792C
 	adds r4, r0, #0
 	ldr r2, _080D7954 @ =sub_080D6D90
 	movs r1, #0xc
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -108292,7 +108292,7 @@ _080D7A1E:
 	movs r3, #8
 	bl sub_0803E308
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r4, #0
 	movs r5, #0
 	movs r0, #0xd8
@@ -109747,7 +109747,7 @@ sub_080D850C: @ 0x080D850C
 	adds r4, r0, #0
 	ldr r2, _080D85A0 @ =sub_080D85BC
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -110040,7 +110040,7 @@ _080D8748:
 	ldr r2, _080D8784 @ =sub_080D7D28
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -110262,7 +110262,7 @@ _080D88C4:
 	ldr r2, _080D8934 @ =sub_080D7D28
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -111010,7 +111010,7 @@ sub_080D8E6C: @ 0x080D8E6C
 	adds r4, r0, #0
 	ldr r2, _080D8E8C @ =sub_080D8F34
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -111146,7 +111146,7 @@ _080D8F6C:
 	ldr r2, _080D8FA8 @ =sub_080D7D28
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -111510,7 +111510,7 @@ sub_080D923C: @ 0x080D923C
 	adds r4, r0, #0
 	ldr r2, _080D92DC @ =sub_080D92F8
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -111872,7 +111872,7 @@ _080D94DC:
 	ldr r2, _080D9544 @ =sub_080D7D28
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -112123,7 +112123,7 @@ _080D96A0:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r0, #0xd8
 	lsls r0, r0, #3
 	strh r0, [r4, #0x24]
@@ -112470,7 +112470,7 @@ _080D9934:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	bl sub_080D99A4
 	adds r0, r4, #0
@@ -112487,7 +112487,7 @@ sub_080D99A4: @ 0x080D99A4
 	adds r4, r0, #0
 	ldr r2, _080D99FC @ =sub_080D9A04
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -113164,7 +113164,7 @@ sub_080D9E94: @ 0x080D9E94
 	adds r4, r0, #0
 	ldr r2, _080D9ED0 @ =sub_080D7D28
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -113208,7 +113208,7 @@ sub_080D9EE8: @ 0x080D9EE8
 	adds r4, r0, #0
 	ldr r2, _080D9F4C @ =sub_080D9708
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -113266,7 +113266,7 @@ sub_080D9F54: @ 0x080D9F54
 	adds r4, r0, #0
 	ldr r2, _080D9F80 @ =sub_080D7A6C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -113291,7 +113291,7 @@ sub_080D9F84: @ 0x080D9F84
 	adds r4, r0, #0
 	ldr r2, _080D9FA4 @ =sub_080D7DCC
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r1, [r0]
@@ -113328,7 +113328,7 @@ sub_080D9FC8: @ 0x080D9FC8
 	adds r4, r0, #0
 	ldr r2, _080D9FE8 @ =sub_080D7DCC
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r1, [r0]
@@ -113365,7 +113365,7 @@ sub_080DA00C: @ 0x080DA00C
 	adds r4, r0, #0
 	ldr r2, _080DA02C @ =sub_080D7FF0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r1, [r0]
@@ -113402,7 +113402,7 @@ sub_080DA050: @ 0x080DA050
 	adds r4, r0, #0
 	ldr r2, _080DA06C @ =sub_080D8338
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -113420,7 +113420,7 @@ sub_080DA070: @ 0x080DA070
 	adds r4, r0, #0
 	ldr r2, _080DA098 @ =sub_080D8950
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0xb0
 	ldr r0, [r2]
@@ -113444,7 +113444,7 @@ sub_080DA09C: @ 0x080DA09C
 	adds r4, r0, #0
 	ldr r2, _080DA0B8 @ =sub_080D8C98
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -113462,7 +113462,7 @@ sub_080DA0BC: @ 0x080DA0BC
 	adds r4, r0, #0
 	ldr r2, _080DA0E0 @ =sub_080D9388
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -113620,7 +113620,7 @@ _080DA1C8:
 	movs r3, #7
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r1, #0
 	movs r0, #0xd8
 	lsls r0, r0, #3
@@ -115466,7 +115466,7 @@ _080DB096:
 	movs r3, #7
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080DB0F4 @ =gUnk_08351648
 	ldrb r1, [r5]
 	lsls r0, r1, #1
@@ -116192,7 +116192,7 @@ sub_080DB640: @ 0x080DB640
 	adds r4, r0, #0
 	ldr r2, _080DB660 @ =sub_080DA2BC
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -116618,7 +116618,7 @@ _080DB8EC:
 	movs r3, #0x1a
 	bl sub_0803E2B0
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080DBA04 @ =gUnk_02023530
 	adds r0, r5, #0
 	adds r0, #0x56
@@ -117231,7 +117231,7 @@ sub_080DBE3C: @ 0x080DBE3C
 	adds r4, r0, #0
 	ldr r2, _080DBE60 @ =sub_080DBEE0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, [r4, #0x40]
 	ldr r0, _080DBE64 @ =0x00007FFF
 	cmp r1, r0
@@ -117369,7 +117369,7 @@ sub_080DBF40: @ 0x080DBF40
 	adds r4, r0, #0
 	ldr r2, _080DC01C @ =sub_080DC050
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -118939,7 +118939,7 @@ sub_080DCB38: @ 0x080DCB38
 	adds r4, r0, #0
 	ldr r2, _080DCB7C @ =sub_080DF18C
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -119270,7 +119270,7 @@ sub_080DCDC0: @ 0x080DCDC0
 	adds r4, r0, #0
 	ldr r2, _080DCE04 @ =sub_080DF1E4
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -123600,7 +123600,7 @@ sub_080DF000: @ 0x080DF000
 	adds r4, r0, #0
 	ldr r2, _080DF028 @ =sub_080DBA1C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -123644,7 +123644,7 @@ _080DF05C:
 	ldr r2, _080DF084 @ =sub_080DC3D4
 	adds r0, r5, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	strh r4, [r0]
@@ -123668,7 +123668,7 @@ sub_080DF088: @ 0x080DF088
 	adds r4, r0, #0
 	ldr r2, _080DF0BC @ =sub_080DC6D8
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r1, #0
@@ -123699,7 +123699,7 @@ sub_080DF0C0: @ 0x080DF0C0
 	adds r4, r0, #0
 	ldr r2, _080DF0E8 @ =sub_080DC800
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -123721,7 +123721,7 @@ sub_080DF0EC: @ 0x080DF0EC
 	adds r4, r0, #0
 	ldr r2, _080DF114 @ =sub_080DC550
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -123744,7 +123744,7 @@ sub_080DF118: @ 0x080DF118
 	adds r4, r0, #0
 	ldr r2, _080DF154 @ =sub_080DC97C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r1, #0
@@ -123779,7 +123779,7 @@ sub_080DF158: @ 0x080DF158
 	adds r4, r0, #0
 	ldr r2, _080DF188 @ =sub_080DCA44
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -123870,7 +123870,7 @@ sub_080DF200: @ 0x080DF200
 	adds r4, r0, #0
 	ldr r2, _080DF218 @ =sub_080DCE28
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r4, #0x9f
 	movs r0, #0
 	strb r0, [r4]
@@ -123886,7 +123886,7 @@ sub_080DF21C: @ 0x080DF21C
 	adds r4, r0, #0
 	ldr r2, _080DF244 @ =sub_080DCEA8
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #4
@@ -123920,7 +123920,7 @@ sub_080DF258: @ 0x080DF258
 	adds r4, r0, #0
 	ldr r2, _080DF274 @ =sub_080DF278
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r4, #0x50
 	ldrh r0, [r4]
 	rsbs r0, r0, #0
@@ -123973,7 +123973,7 @@ sub_080DF2BC: @ 0x080DF2BC
 	adds r4, r0, #0
 	ldr r2, _080DF310 @ =sub_080DBAF8
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r2, #0
@@ -124137,7 +124137,7 @@ _080DF3E2:
 	movs r3, #0xa
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	adds r0, #0x82
 	ldrb r0, [r0]
@@ -124339,7 +124339,7 @@ sub_080DF5A4: @ 0x080DF5A4
 	adds r5, r0, #0
 	ldr r2, _080DF5E8 @ =sub_080E36C4
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r4, r5, #0
 	adds r4, #0x82
 	ldrb r0, [r4]
@@ -124713,7 +124713,7 @@ sub_080DF894: @ 0x080DF894
 	ldr r2, _080DF8CC @ =sub_080DF954
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x87
 	ldrb r0, [r0]
@@ -124876,7 +124876,7 @@ sub_080DF9D0: @ 0x080DF9D0
 	adds r4, r0, #0
 	ldr r2, _080DFA20 @ =sub_080DFA24
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r3, r4, #0
@@ -125743,7 +125743,7 @@ sub_080E003C: @ 0x080E003C
 	adds r4, r0, #0
 	ldr r2, _080E0094 @ =sub_080E0098
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r3, r4, #0
@@ -126892,7 +126892,7 @@ sub_080E08B0: @ 0x080E08B0
 	adds r4, r0, #0
 	ldr r2, _080E08F8 @ =sub_080E0920
 	movs r1, #6
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -128253,7 +128253,7 @@ sub_080E12C8: @ 0x080E12C8
 	adds r4, r0, #0
 	ldr r2, _080E1304 @ =sub_080E133C
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -128947,7 +128947,7 @@ sub_080E1800: @ 0x080E1800
 	adds r4, r0, #0
 	ldr r2, _080E1858 @ =sub_080E1868
 	movs r1, #0xc
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r3, r4, #0
@@ -129478,7 +129478,7 @@ _080E1BE4:
 	ldr r2, _080E1CAC @ =sub_080E3AE0
 	adds r0, r4, #0
 	movs r1, #0xe
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	movs r1, #0x10
 	rsbs r1, r1, #0
 	movs r2, #0xc
@@ -130799,7 +130799,7 @@ sub_080E25B4: @ 0x080E25B4
 	adds r4, r0, #0
 	ldr r2, _080E2618 @ =sub_080E261C
 	movs r1, #0x16
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #1
@@ -131644,7 +131644,7 @@ sub_080E2BE8: @ 0x080E2BE8
 	ldr r2, _080E2C28 @ =sub_080E2C78
 	adds r0, r4, #0
 	movs r1, #0x14
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r1, #0
@@ -131864,7 +131864,7 @@ sub_080E2D84: @ 0x080E2D84
 	adds r5, r4, #0
 	ldr r2, _080E2DB0 @ =sub_080E2E94
 	movs r1, #0x14
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -132067,7 +132067,7 @@ _080E2EDC:
 	adds r0, r7, #0
 	movs r1, #0x12
 	ldr r2, _080E2FD4 @ =sub_080E28CC
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r7, #0
 	bl sub_0803D368
 	adds r1, r7, #0
@@ -132104,7 +132104,7 @@ _080E2EDC:
 	mov r0, sl
 	movs r1, #0x12
 	ldr r2, _080E2FD4 @ =sub_080E28CC
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	mov r0, sl
 	bl sub_0803D368
 	mov r1, sl
@@ -132618,7 +132618,7 @@ _080E32EC:
 	movs r3, #8
 	bl sub_0803E2B0
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r0, #0x90
 	lsls r0, r0, #2
 	strh r0, [r4, #0x24]
@@ -132638,7 +132638,7 @@ sub_080E3370: @ 0x080E3370
 	adds r4, r0, #0
 	ldr r2, _080E33A0 @ =sub_080E3DE4
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -133143,7 +133143,7 @@ sub_080E3734: @ 0x080E3734
 	adds r4, r0, #0
 	ldr r2, _080E3754 @ =sub_080E3758
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x85
 	movs r0, #0
@@ -133218,7 +133218,7 @@ sub_080E37C4: @ 0x080E37C4
 	adds r4, r0, #0
 	ldr r2, _080E37EC @ =sub_080DF4C0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -133241,7 +133241,7 @@ sub_080E37F0: @ 0x080E37F0
 	adds r4, r0, #0
 	ldr r2, _080E3820 @ =sub_080DFC3C
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -133287,7 +133287,7 @@ sub_080E3844: @ 0x080E3844
 	adds r4, r0, #0
 	ldr r2, _080E3888 @ =sub_080DFDE0
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -133324,7 +133324,7 @@ sub_080E388C: @ 0x080E388C
 	adds r4, r0, #0
 	ldr r2, _080E38DC @ =sub_080DFE40
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -133368,7 +133368,7 @@ sub_080E38E0: @ 0x080E38E0
 	movs r1, #1
 	rsbs r1, r1, #0
 	ldr r2, _080E3914 @ =sub_080E0318
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x85
 	movs r0, #0
@@ -133396,7 +133396,7 @@ sub_080E3918: @ 0x080E3918
 	adds r4, r0, #0
 	ldr r2, _080E3968 @ =sub_080E0B44
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -133439,7 +133439,7 @@ sub_080E396C: @ 0x080E396C
 	adds r4, r0, #0
 	ldr r2, _080E39C0 @ =sub_080E0D40
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r3, r4, #0
@@ -133484,7 +133484,7 @@ sub_080E39C4: @ 0x080E39C4
 	movs r1, #1
 	rsbs r1, r1, #0
 	ldr r2, _080E39F4 @ =sub_080E0FC4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x9f
 	movs r0, #0
@@ -133510,7 +133510,7 @@ sub_080E39F8: @ 0x080E39F8
 	adds r4, r0, #0
 	ldr r2, _080E3A34 @ =sub_080E3A4C
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -133595,7 +133595,7 @@ sub_080E3A94: @ 0x080E3A94
 	adds r4, r0, #0
 	ldr r2, _080E3ADC @ =sub_080E1604
 	movs r1, #0xb
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -133684,7 +133684,7 @@ sub_080E3B2C: @ 0x080E3B2C
 	ldr r2, _080E3B94 @ =sub_080E1CCC
 	adds r0, r4, #0
 	movs r1, #0xf
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #1
@@ -133731,7 +133731,7 @@ sub_080E3B9C: @ 0x080E3B9C
 	adds r4, r0, #0
 	ldr r2, _080E3BCC @ =sub_080E1EC0
 	movs r1, #0x10
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -133758,7 +133758,7 @@ sub_080E3BD0: @ 0x080E3BD0
 	adds r4, r0, #0
 	ldr r2, _080E3C08 @ =sub_080E2024
 	movs r1, #0x10
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -133798,7 +133798,7 @@ sub_080E3C0C: @ 0x080E3C0C
 	ldr r2, _080E3C68 @ =sub_080E20B4
 	adds r0, r4, #0
 	movs r1, #0x11
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -133839,7 +133839,7 @@ sub_080E3C6C: @ 0x080E3C6C
 	adds r4, r0, #0
 	ldr r2, _080E3CC0 @ =sub_080E22EC
 	movs r1, #0xe
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #1
@@ -133882,7 +133882,7 @@ sub_080E3CC4: @ 0x080E3CC4
 	adds r4, r0, #0
 	ldr r2, _080E3D0C @ =sub_080E23B8
 	movs r1, #0x11
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -133921,7 +133921,7 @@ sub_080E3D10: @ 0x080E3D10
 	adds r4, r0, #0
 	ldr r2, _080E3D30 @ =sub_080E2834
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0xb8
 	movs r2, #0
@@ -133945,7 +133945,7 @@ sub_080E3D34: @ 0x080E3D34
 	ldr r2, _080E3D8C @ =sub_080E28CC
 	adds r0, r4, #0
 	movs r1, #0x12
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -133986,7 +133986,7 @@ sub_080E3D90: @ 0x080E3D90
 	adds r4, r0, #0
 	ldr r2, _080E3DE0 @ =sub_080E2FF8
 	movs r1, #0x15
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -134042,7 +134042,7 @@ sub_080E3DF8: @ 0x080E3DF8
 	adds r4, r0, #0
 	ldr r2, _080E3E18 @ =sub_080E3E24
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	ldr r1, _080E3E1C @ =0xFFFFF7FF
 	ands r0, r1
@@ -134212,7 +134212,7 @@ _080E3EBC:
 	movs r3, #0xc
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080E3FE4 @ =gUnk_02023530
 	adds r0, r4, #0
 	adds r0, #0x56
@@ -134783,7 +134783,7 @@ _080E43CC:
 	ldr r2, _080E4428 @ =sub_080E4488
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	ldr r1, _080E442C @ =0xFFFFFDFF
 	ands r0, r1
@@ -135541,7 +135541,7 @@ sub_080E498C: @ 0x080E498C
 	adds r4, r0, #0
 	ldr r2, _080E4A44 @ =sub_080E4A6C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -135837,7 +135837,7 @@ sub_080E4BD0: @ 0x080E4BD0
 	adds r4, r0, #0
 	ldr r2, _080E4C34 @ =sub_080E4CAC
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -136186,7 +136186,7 @@ sub_080E4E6C: @ 0x080E4E6C
 	adds r5, r4, #0
 	ldr r2, _080E4EBC @ =sub_080E4F0C
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -136375,7 +136375,7 @@ sub_080E4FD8: @ 0x080E4FD8
 	adds r4, r0, #0
 	ldr r2, _080E5008 @ =sub_080E50E0
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D5CC
 	adds r1, r4, #0
@@ -136924,7 +136924,7 @@ sub_080E53E8: @ 0x080E53E8
 	adds r5, r4, #0
 	ldr r2, _080E5438 @ =sub_080E5488
 	movs r1, #0xd
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -137114,7 +137114,7 @@ sub_080E5554: @ 0x080E5554
 	adds r4, r0, #0
 	ldr r2, _080E5614 @ =sub_080E5644
 	movs r1, #0xe
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x52
 	movs r0, #0
@@ -137582,7 +137582,7 @@ _080E58E4:
 	ldr r2, _080E5994 @ =sub_080E7A38
 	adds r0, r5, #0
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	movs r2, #0
@@ -137687,7 +137687,7 @@ sub_080E59B4: @ 0x080E59B4
 	movs r5, #1
 	ldr r2, _080E5A1C @ =sub_080E5A20
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -139444,7 +139444,7 @@ _080E66E0:
 	movs r3, #7
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r5, r4, #0
 	adds r5, #0xb0
 	ldr r0, [r5]
@@ -140229,7 +140229,7 @@ sub_080E6CDC: @ 0x080E6CDC
 	ldr r2, _080E6D38 @ =sub_080E6D4C
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D5CC
 	adds r1, r4, #0
@@ -140681,7 +140681,7 @@ _080E7038:
 	ldr r2, _080E706C @ =sub_080E7148
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r5, #8]
 	movs r1, #1
 	ands r0, r1
@@ -141283,7 +141283,7 @@ _080E747C:
 	ldr r2, _080E74CC @ =sub_080E6784
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0xa0
 	lsls r1, r1, #1
@@ -141359,7 +141359,7 @@ _080E753C:
 	ldr r2, _080E75FC @ =sub_080E7CF4
 	adds r0, r5, #0
 	movs r1, #7
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r5, #0
 	adds r2, #0x50
 	movs r0, #0
@@ -141939,7 +141939,7 @@ sub_080E79A4: @ 0x080E79A4
 	adds r4, r0, #0
 	ldr r2, _080E79CC @ =sub_080E6784
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0xa0
 	lsls r1, r1, #1
@@ -141963,7 +141963,7 @@ sub_080E79D4: @ 0x080E79D4
 	adds r4, r0, #0
 	ldr r2, _080E79F4 @ =sub_080E3FFC
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -141982,7 +141982,7 @@ sub_080E79F8: @ 0x080E79F8
 	adds r4, r0, #0
 	ldr r2, _080E7A14 @ =sub_080E5290
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -142000,7 +142000,7 @@ sub_080E7A18: @ 0x080E7A18
 	adds r4, r0, #0
 	ldr r2, _080E7A34 @ =sub_080E5760
 	movs r1, #0xf
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -142036,7 +142036,7 @@ sub_080E7A50: @ 0x080E7A50
 	ldr r2, _080E7A78 @ =sub_080E7A80
 	adds r0, r5, #0
 	movs r1, #6
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	movs r0, #0x88
 	lsls r0, r0, #1
 	adds r4, r4, r0
@@ -142074,7 +142074,7 @@ sub_080E7A9C: @ 0x080E7A9C
 	adds r4, r0, #0
 	ldr r2, _080E7AB8 @ =sub_080E7ABC
 	movs r1, #7
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -142136,7 +142136,7 @@ sub_080E7B0C: @ 0x080E7B0C
 	adds r4, r0, #0
 	ldr r2, _080E7B34 @ =sub_080E7B38
 	movs r1, #9
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -142174,7 +142174,7 @@ sub_080E7B50: @ 0x080E7B50
 	adds r4, r0, #0
 	ldr r2, _080E7B78 @ =sub_080E5AC4
 	movs r1, #0xb
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x52
 	movs r0, #0
@@ -142198,7 +142198,7 @@ sub_080E7B7C: @ 0x080E7B7C
 	adds r4, r0, #0
 	ldr r2, _080E7BA0 @ =sub_080E5B8C
 	movs r1, #0xc
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x52
 	movs r0, #0
@@ -142220,7 +142220,7 @@ sub_080E7BA4: @ 0x080E7BA4
 	adds r4, r0, #0
 	ldr r2, _080E7BC8 @ =sub_080E45BC
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -142241,7 +142241,7 @@ sub_080E7BCC: @ 0x080E7BCC
 	adds r4, r0, #0
 	ldr r2, _080E7BFC @ =sub_080E4784
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -142269,7 +142269,7 @@ sub_080E7C00: @ 0x080E7C00
 	adds r4, r0, #0
 	ldr r2, _080E7C4C @ =sub_080E5D04
 	movs r1, #0x11
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -142357,7 +142357,7 @@ sub_080E7CA8: @ 0x080E7CA8
 	push {lr}
 	ldr r2, _080E7CB8 @ =sub_080E6E1C
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -142369,7 +142369,7 @@ sub_080E7CBC: @ 0x080E7CBC
 	adds r4, r0, #0
 	ldr r2, _080E7CF0 @ =sub_080E72C0
 	movs r1, #6
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, [r4, #8]
 	movs r0, #0x40
 	orrs r1, r0
@@ -142422,7 +142422,7 @@ sub_080E7D1C: @ 0x080E7D1C
 	adds r4, r0, #0
 	ldr r2, _080E7D34 @ =sub_080E7D38
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	movs r0, #0x10
 	strh r0, [r4, #4]
 	pop {r4}
@@ -142444,7 +142444,7 @@ sub_080E7D38: @ 0x080E7D38
 	ldr r2, _080E7D6C @ =sub_080E6784
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0xa0
 	lsls r1, r1, #1
@@ -142546,7 +142546,7 @@ _080E7DB8:
 	movs r3, #7
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	bl sub_080EAD0C
 	adds r1, r4, #0
@@ -142970,7 +142970,7 @@ sub_080E8178: @ 0x080E8178
 	adds r4, r0, #0
 	ldr r2, _080E81A8 @ =sub_080EACD8
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -143138,7 +143138,7 @@ _080E82DA:
 	ldr r2, _080E82FC @ =sub_080E83A8
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, [r4, #0x40]
 	movs r0, #0x80
 	ands r0, r1
@@ -143327,7 +143327,7 @@ sub_080E8430: @ 0x080E8430
 	ldr r2, _080E8460 @ =sub_080E8738
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, [r4, #0x40]
 	movs r0, #0x80
 	ands r0, r1
@@ -143498,7 +143498,7 @@ sub_080E8588: @ 0x080E8588
 	ldr r2, _080E85BC @ =sub_080E8738
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, [r4, #0x40]
 	movs r0, #0x80
 	ands r0, r1
@@ -144210,7 +144210,7 @@ sub_080E8B08: @ 0x080E8B08
 	adds r4, r0, #0
 	ldr r2, _080E8BE4 @ =sub_080E8CF0
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r5, r4, #0
 	adds r5, #0x50
 	movs r1, #0
@@ -144336,7 +144336,7 @@ sub_080E8C04: @ 0x080E8C04
 	adds r4, r0, #0
 	ldr r2, _080E8CD4 @ =sub_080E8CF0
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r5, r4, #0
 	adds r5, #0x50
 	movs r0, #0xd0
@@ -144654,7 +144654,7 @@ sub_080E8E74: @ 0x080E8E74
 	adds r4, r0, #0
 	ldr r2, _080E8F50 @ =sub_080E8F74
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r3, r4, #0
 	adds r3, #0x50
 	ldr r0, _080E8F54 @ =0x000001A1
@@ -146045,7 +146045,7 @@ _080E98DC:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	bl sub_080E9948
 	adds r0, r4, #0
@@ -146062,7 +146062,7 @@ sub_080E9948: @ 0x080E9948
 	adds r4, r0, #0
 	ldr r2, _080E9990 @ =sub_080E99F0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -146315,7 +146315,7 @@ sub_080E9B18: @ 0x080E9B18
 	adds r4, r0, #0
 	ldr r2, _080E9B4C @ =sub_080E9BA0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -146659,7 +146659,7 @@ _080E9D60:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r0, #0xb0
 	lsls r0, r0, #2
 	strh r0, [r4, #0x24]
@@ -146679,7 +146679,7 @@ sub_080E9DD4: @ 0x080E9DD4
 	adds r4, r0, #0
 	ldr r2, _080E9E10 @ =sub_080E9E58
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -147030,7 +147030,7 @@ sub_080EA084: @ 0x080EA084
 	adds r4, r0, #0
 	ldr r2, _080EA0D4 @ =sub_080EA0D8
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -147392,7 +147392,7 @@ sub_080EA340: @ 0x080EA340
 	adds r4, r0, #0
 	ldr r2, _080EA3A8 @ =sub_080EB0DC
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -148029,7 +148029,7 @@ _080EA814:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	bl sub_080EA874
 	adds r0, r4, #0
@@ -148046,7 +148046,7 @@ sub_080EA874: @ 0x080EA874
 	adds r4, r0, #0
 	ldr r2, _080EA8BC @ =sub_080E9448
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -148147,7 +148147,7 @@ _080EA904:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	bl sub_080EA95C
 	adds r0, r4, #0
@@ -148164,7 +148164,7 @@ sub_080EA95C: @ 0x080EA95C
 	adds r4, r0, #0
 	ldr r2, _080EA988 @ =sub_080E95E8
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -148253,7 +148253,7 @@ _080EA9D0:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r5, #0
 	bl sub_080E9B18
 	adds r0, r5, #0
@@ -148270,7 +148270,7 @@ sub_080EAA30: @ 0x080EAA30
 	adds r4, r0, #0
 	ldr r2, _080EAA7C @ =sub_080EB0B8
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -148377,7 +148377,7 @@ _080EAAC4:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r5, #0
 	bl sub_080EA084
 	adds r0, r5, #0
@@ -148453,7 +148453,7 @@ _080EAB68:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	bl sub_080EA340
 	adds r0, r4, #0
@@ -148470,7 +148470,7 @@ sub_080EABC0: @ 0x080EABC0
 	adds r4, r0, #0
 	ldr r2, _080EAC08 @ =sub_080E7F98
 	movs r1, #0x10
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	movs r0, #0x80
 	lsls r0, r0, #8
 	str r0, [r4, #0x40]
@@ -148512,7 +148512,7 @@ sub_080EAC18: @ 0x080EAC18
 	adds r4, r0, #0
 	ldr r2, _080EAC44 @ =sub_080E8050
 	movs r1, #0x11
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -148537,7 +148537,7 @@ sub_080EAC48: @ 0x080EAC48
 	adds r4, r0, #0
 	ldr r2, _080EAC7C @ =sub_080EAC80
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0xb0
@@ -148644,7 +148644,7 @@ sub_080EAD0C: @ 0x080EAD0C
 	adds r4, r0, #0
 	ldr r2, _080EAD38 @ =sub_080E7EBC
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -148670,7 +148670,7 @@ sub_080EAD3C: @ 0x080EAD3C
 	adds r4, r0, #0
 	ldr r2, _080EAD60 @ =sub_080EAD8C
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, [r4, #0x40]
 	movs r0, #0x80
 	ands r0, r1
@@ -148728,7 +148728,7 @@ sub_080EADA4: @ 0x080EADA4
 	adds r4, r0, #0
 	ldr r2, _080EADE0 @ =sub_080E8DAC
 	movs r1, #7
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -148763,7 +148763,7 @@ sub_080EADE4: @ 0x080EADE4
 	adds r4, r0, #0
 	ldr r2, _080EAE08 @ =sub_080EAE34
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, [r4, #0x40]
 	movs r0, #0x80
 	ands r0, r1
@@ -148821,7 +148821,7 @@ sub_080EAE4C: @ 0x080EAE4C
 	adds r4, r0, #0
 	ldr r2, _080EAE74 @ =sub_080EAE78
 	movs r1, #7
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -148864,7 +148864,7 @@ sub_080EAE98: @ 0x080EAE98
 	adds r4, r0, #0
 	ldr r2, _080EAEC0 @ =sub_080EAEC4
 	movs r1, #0xd
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -148915,7 +148915,7 @@ sub_080EAEF4: @ 0x080EAEF4
 	adds r4, r0, #0
 	ldr r2, _080EAF20 @ =sub_080E9034
 	movs r1, #0xe
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -148940,7 +148940,7 @@ sub_080EAF24: @ 0x080EAF24
 	adds r4, r0, #0
 	ldr r2, _080EAF4C @ =sub_080EAF50
 	movs r1, #0xf
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -149032,7 +149032,7 @@ sub_080EAFDC: @ 0x080EAFDC
 	adds r4, r0, #0
 	ldr r2, _080EB024 @ =sub_080EB028
 	movs r1, #0x12
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r0, #0xff
@@ -149090,7 +149090,7 @@ sub_080EB044: @ 0x080EB044
 	adds r4, r0, #0
 	ldr r2, _080EB080 @ =sub_080EB088
 	movs r1, #0x13
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -149335,7 +149335,7 @@ _080EB1E2:
 	movs r3, #0xa
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r1, r5, #0
 	adds r1, #0x9e
 	movs r0, #0
@@ -150123,7 +150123,7 @@ _080EB860:
 	ldr r2, _080EB894 @ =sub_080EB9AC
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -150569,7 +150569,7 @@ sub_080EBBD0: @ 0x080EBBD0
 	adds r4, r5, #0
 	ldr r2, _080EBC80 @ =sub_080ED5FC
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -150702,7 +150702,7 @@ sub_080EBCDC: @ 0x080EBCDC
 	adds r4, r0, #0
 	ldr r2, _080EBD28 @ =sub_080EBD4C
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -151008,7 +151008,7 @@ sub_080EBF34: @ 0x080EBF34
 	adds r5, r0, #0
 	ldr r2, _080EBFA8 @ =sub_080ED67C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -151299,7 +151299,7 @@ _080EC188:
 	ldr r2, _080EC1D4 @ =sub_080ED6D0
 	adds r0, r4, #0
 	movs r1, #7
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -151355,7 +151355,7 @@ sub_080EC1F4: @ 0x080EC1F4
 	adds r5, r4, #0
 	ldr r2, _080EC220 @ =sub_080EC308
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -151587,7 +151587,7 @@ sub_080EC3B8: @ 0x080EC3B8
 	adds r5, r4, #0
 	ldr r2, _080EC3E4 @ =sub_080EC44C
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -151762,7 +151762,7 @@ sub_080EC504: @ 0x080EC504
 	movs r1, #1
 	rsbs r1, r1, #0
 	ldr r2, _080EC560 @ =sub_080ED77C
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -152237,7 +152237,7 @@ _080EC8A6:
 	bl sub_0803E2B0
 _080EC8B8:
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r0, #0xc8
 	lsls r0, r0, #3
 	strh r0, [r5, #0x24]
@@ -152275,7 +152275,7 @@ sub_080EC8E8: @ 0x080EC8E8
 	ldr r2, _080EC938 @ =sub_080ECDE0
 	mov r0, r8
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	mov r0, r8
 	adds r0, #0x50
 	strh r4, [r0]
@@ -153879,7 +153879,7 @@ sub_080ED520: @ 0x080ED520
 	adds r4, r0, #0
 	ldr r2, _080ED548 @ =sub_080EB2C0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -153902,7 +153902,7 @@ sub_080ED54C: @ 0x080ED54C
 	adds r4, r0, #0
 	ldr r2, _080ED574 @ =sub_080EB39C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -153926,7 +153926,7 @@ sub_080ED578: @ 0x080ED578
 	adds r4, r0, #0
 	ldr r2, _080ED5A4 @ =sub_080ED5AC
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -153968,7 +153968,7 @@ sub_080ED5C4: @ 0x080ED5C4
 	adds r4, r0, #0
 	ldr r2, _080ED5F4 @ =sub_080EB4B8
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -154131,7 +154131,7 @@ sub_080ED704: @ 0x080ED704
 	adds r4, r0, #0
 	ldr r2, _080ED740 @ =sub_080ED748
 	movs r1, #7
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r3, #0
@@ -154245,7 +154245,7 @@ sub_080ED7D8: @ 0x080ED7D8
 	adds r4, r0, #0
 	ldr r2, _080ED81C @ =sub_080ED828
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	movs r0, #0xa8
 	lsls r0, r0, #0xa
 	str r0, [r4, #0x40]
@@ -154331,7 +154331,7 @@ sub_080ED87C: @ 0x080ED87C
 	adds r4, r0, #0
 	ldr r2, _080ED8B0 @ =sub_080ED8B8
 	movs r1, #0xb
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r5, #0
@@ -154369,7 +154369,7 @@ sub_080ED8C4: @ 0x080ED8C4
 	adds r4, r0, #0
 	ldr r2, _080ED8EC @ =sub_080ED8F0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -154550,7 +154550,7 @@ _080ED9E8:
 	movs r3, #4
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r1, #0
 	movs r0, #0xe8
 	lsls r0, r0, #3
@@ -154866,7 +154866,7 @@ _080EDCBE:
 	ldr r2, _080EDD00 @ =sub_080EDD0C
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x21
 	rsbs r1, r1, #0
@@ -155611,7 +155611,7 @@ sub_080EE264: @ 0x080EE264
 	ldrb r6, [r5]
 	ldr r2, _080EE334 @ =sub_080EE358
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -155958,7 +155958,7 @@ sub_080EE514: @ 0x080EE514
 	ldrb r6, [r5]
 	ldr r2, _080EE570 @ =sub_080EE588
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, [r4, #0x40]
 	movs r0, #0x90
 	lsls r0, r0, #6
@@ -156892,7 +156892,7 @@ sub_080EEC24: @ 0x080EEC24
 	ldr r2, _080EED2C @ =sub_080EED48
 	adds r0, r5, #0
 	movs r1, #7
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	str r4, [r5, #0x68]
 	ldr r0, [r5, #0x5c]
 	movs r1, #0x80
@@ -157567,7 +157567,7 @@ _080EF120:
 	movs r3, #8
 	bl sub_0803E308
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r6, #0
 	bl sub_080EF1A8
 	movs r0, #0xb4
@@ -157626,7 +157626,7 @@ _080EF1F6:
 	ldr r2, _080EF224 @ =sub_080EF2A0
 	adds r0, r5, #0
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	cmp r4, #0
 	beq _080EF208
 	movs r0, #0xb
@@ -158333,7 +158333,7 @@ _080EF730:
 	ldr r2, _080EF75C @ =sub_080EF7D8
 	adds r0, r5, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	cmp r4, #0
 	beq _080EF742
 	movs r0, #1
@@ -159168,7 +159168,7 @@ sub_080EFD4C: @ 0x080EFD4C
 	movs r1, #1
 	rsbs r1, r1, #0
 	ldr r2, _080EFD7C @ =sub_080EFE9C
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -160041,7 +160041,7 @@ sub_080F0410: @ 0x080F0410
 	movs r1, #1
 	rsbs r1, r1, #0
 	ldr r2, _080F0440 @ =sub_080F0474
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -160219,7 +160219,7 @@ sub_080F0554: @ 0x080F0554
 	movs r1, #1
 	rsbs r1, r1, #0
 	ldr r2, _080F0588 @ =sub_080F05CC
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -160787,7 +160787,7 @@ sub_080F097C: @ 0x080F097C
 	movs r1, #1
 	rsbs r1, r1, #0
 	ldr r2, _080F09A4 @ =sub_080F09E4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -161197,7 +161197,7 @@ sub_080F0CAC: @ 0x080F0CAC
 	movs r1, #1
 	rsbs r1, r1, #0
 	ldr r2, _080F0CDC @ =sub_080F0D10
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -161415,7 +161415,7 @@ sub_080F0E44: @ 0x080F0E44
 	movs r1, #1
 	rsbs r1, r1, #0
 	ldr r2, _080F0E6C @ =sub_080F0EAC
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -161790,7 +161790,7 @@ sub_080F1134: @ 0x080F1134
 	movs r1, #1
 	rsbs r1, r1, #0
 	ldr r2, _080F1158 @ =sub_080F118C
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x83
 	ldrb r1, [r2]
@@ -161989,7 +161989,7 @@ sub_080F12A8: @ 0x080F12A8
 	movs r1, #1
 	rsbs r1, r1, #0
 	ldr r2, _080F12C4 @ =sub_080F12F8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x83
 	ldrb r0, [r1]
@@ -162352,7 +162352,7 @@ _080F1510:
 	movs r3, #8
 	bl sub_0803E308
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r6, #0
 	bl sub_080F1598
 	movs r0, #0xb4
@@ -162411,7 +162411,7 @@ _080F15E6:
 	ldr r2, _080F1614 @ =sub_080F1690
 	adds r0, r5, #0
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	cmp r4, #0
 	beq _080F15F8
 	movs r0, #0xb
@@ -163105,7 +163105,7 @@ _080F1B08:
 	ldr r2, _080F1B34 @ =sub_080F1BB0
 	adds r0, r5, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	cmp r4, #0
 	beq _080F1B1A
 	movs r0, #1
@@ -163943,7 +163943,7 @@ _080F20E8:
 	movs r3, #8
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r5, #0
 	bl sub_080F2170
 	movs r0, #0xb4
@@ -164002,7 +164002,7 @@ _080F21BE:
 	ldr r2, _080F21EC @ =sub_080F2268
 	adds r0, r5, #0
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	cmp r4, #0
 	beq _080F21D0
 	movs r0, #0xb
@@ -164709,7 +164709,7 @@ _080F26F8:
 	ldr r2, _080F2724 @ =sub_080F27A0
 	adds r0, r5, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	cmp r4, #0
 	beq _080F270A
 	movs r0, #1
@@ -165556,7 +165556,7 @@ _080F2CEC:
 	movs r3, #8
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r5, #0
 	bl sub_080F2D74
 	movs r0, #0xb4
@@ -165615,7 +165615,7 @@ _080F2DC2:
 	ldr r2, _080F2DF0 @ =sub_080F2E6C
 	adds r0, r5, #0
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	cmp r4, #0
 	beq _080F2DD4
 	movs r0, #0xb
@@ -166307,7 +166307,7 @@ _080F32E0:
 	ldr r2, _080F330C @ =sub_080F3388
 	adds r0, r5, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	cmp r4, #0
 	beq _080F32F2
 	movs r0, #1
@@ -168436,7 +168436,7 @@ _080F4316:
 	ldrb r4, [r1]
 	adds r0, r6, #0
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r6, #0
 	movs r1, #0x3c
 	movs r2, #0xcf
@@ -168805,7 +168805,7 @@ _080F45C8:
 	movs r3, #0xa
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r1, r5, #0
 	adds r1, #0x9e
 	movs r0, #0
@@ -168830,7 +168830,7 @@ sub_080F462C: @ 0x080F462C
 	adds r4, r0, #0
 	ldr r2, _080F46B8 @ =sub_080F5778
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x52
 	movs r1, #0
@@ -168915,7 +168915,7 @@ sub_080F46DC: @ 0x080F46DC
 	adds r4, r0, #0
 	ldr r2, _080F4708 @ =sub_080F4818
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x52
 	movs r0, #0xff
@@ -169129,7 +169129,7 @@ _080F4896:
 	ldr r2, _080F48EC @ =sub_080F4924
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x21
 	rsbs r1, r1, #0
@@ -169687,7 +169687,7 @@ _080F4CCC:
 	ldr r2, _080F4D20 @ =sub_080F4DC4
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x21
 	rsbs r1, r1, #0
@@ -170389,7 +170389,7 @@ sub_080F521C: @ 0x080F521C
 	adds r4, r0, #0
 	ldr r2, _080F527C @ =sub_080F5284
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x52
 	movs r0, #0
@@ -170770,7 +170770,7 @@ _080F54B8:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r5, #0
 	bl sub_080F55A8
 	ldr r1, _080F5588 @ =gUnk_02020EE0
@@ -170851,7 +170851,7 @@ sub_080F55A8: @ 0x080F55A8
 	adds r4, r0, #0
 	ldr r2, _080F55DC @ =sub_080F57B4
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -170928,7 +170928,7 @@ sub_080F5640: @ 0x080F5640
 	adds r4, r0, #0
 	ldr r2, _080F5668 @ =sub_080EDAD0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -170954,7 +170954,7 @@ sub_080F566C: @ 0x080F566C
 	ldrb r5, [r6]
 	ldr r2, _080F569C @ =sub_080EE76C
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x20
 	orrs r0, r1
@@ -170980,7 +170980,7 @@ sub_080F56A8: @ 0x080F56A8
 	adds r4, r0, #0
 	ldr r2, _080F56E4 @ =sub_080F56E8
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #1
@@ -171256,7 +171256,7 @@ _080F5820:
 	movs r3, #0xa
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _080F595C @ =gUnk_02023530
 	adds r0, r5, #0
 	adds r0, #0x56
@@ -171623,7 +171623,7 @@ _080F5BB0:
 	ldr r2, _080F5CC0 @ =sub_080F5DA0
 	mov r0, r8
 	movs r1, #0x1f
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	movs r0, #0xe0
 	lsls r0, r0, #9
 	mov r1, r8
@@ -172735,7 +172735,7 @@ sub_080F6454: @ 0x080F6454
 	adds r4, r0, #0
 	ldr r2, _080F6520 @ =sub_080F6544
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r3, #0
@@ -173104,7 +173104,7 @@ sub_080F6728: @ 0x080F6728
 	adds r7, r0, #0
 	ldr r2, _080F6818 @ =sub_080F6824
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r7, #0
 	adds r0, #0x50
 	movs r4, #0
@@ -173592,7 +173592,7 @@ sub_080F6AEC: @ 0x080F6AEC
 	ldr r2, _080F6DF0 @ =sub_080F6ED8
 	adds r0, r7, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r7, #0
 	adds r0, #0x85
 	mov r1, sl
@@ -174256,7 +174256,7 @@ sub_080F704C: @ 0x080F704C
 	adds r7, r0, #0
 	ldr r2, _080F7140 @ =sub_080F714C
 	movs r1, #0x1f
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r7, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -175707,7 +175707,7 @@ _080F7B5C:
 	ldr r2, _080F7B88 @ =sub_080F7DB8
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -176605,7 +176605,7 @@ sub_080F8204: @ 0x080F8204
 	adds r4, r0, #0
 	ldr r2, _080F822C @ =sub_080F8300
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -176941,7 +176941,7 @@ sub_080F8490: @ 0x080F8490
 	adds r4, r0, #0
 	ldr r2, _080F84B4 @ =sub_080F850C
 	movs r1, #0xb
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -177314,7 +177314,7 @@ _080F8774:
 	ldr r2, _080F8798 @ =sub_080FFF84
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	strh r5, [r6]
 	mov r2, r8
 	strh r5, [r2]
@@ -177362,7 +177362,7 @@ sub_080F87C8: @ 0x080F87C8
 	adds r4, r0, #0
 	ldr r2, _080F87EC @ =sub_080F88C0
 	movs r1, #0xf
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -177787,7 +177787,7 @@ _080F8B1C:
 	ldr r2, _080F8B40 @ =sub_080FFF84
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	strh r5, [r6]
 	mov r2, r8
 	strh r5, [r2]
@@ -177835,7 +177835,7 @@ sub_080F8B70: @ 0x080F8B70
 	adds r4, r0, #0
 	ldr r2, _080F8B94 @ =sub_080F8C84
 	movs r1, #0xb
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xac
 	ldr r0, [r0]
@@ -178287,7 +178287,7 @@ _080F8EF0:
 	ldr r2, _080F8F14 @ =sub_080FFF84
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	strh r5, [r6]
 	mov r2, r8
 	strh r5, [r2]
@@ -178410,7 +178410,7 @@ sub_080F8FD0: @ 0x080F8FD0
 	ldr r2, _080F9024 @ =sub_080F90CC
 	adds r0, r4, #0
 	movs r1, #0x15
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, [r4, #8]
 	movs r0, #3
 	rsbs r0, r0, #0
@@ -178836,7 +178836,7 @@ sub_080F9310: @ 0x080F9310
 	ldr r2, _080F93C4 @ =sub_080F93E0
 	adds r0, r5, #0
 	movs r1, #0x10
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r5, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -179155,7 +179155,7 @@ _080F95A8:
 	ldr r2, _080F95D0 @ =sub_080FFF84
 	adds r0, r6, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r6, #0
 	adds r0, #0x50
 	strh r4, [r0]
@@ -179191,7 +179191,7 @@ sub_080F95D4: @ 0x080F95D4
 	ldr r2, _080F9614 @ =sub_080F96B4
 	adds r0, r4, #0
 	movs r1, #0x1a
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, [r4, #8]
 	movs r0, #3
 	rsbs r0, r0, #0
@@ -179650,7 +179650,7 @@ _080F9968:
 	ldr r2, _080F9990 @ =sub_080FFF84
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	mov r3, r8
 	strh r5, [r3]
 	adds r0, r4, #0
@@ -180220,7 +180220,7 @@ sub_080F9DA8: @ 0x080F9DA8
 	ldr r2, _080F9DEC @ =sub_080F9E18
 	adds r0, r4, #0
 	movs r1, #0x18
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -180566,7 +180566,7 @@ sub_080FA048: @ 0x080FA048
 	ldr r2, _080FA090 @ =sub_080FA0BC
 	adds r0, r4, #0
 	movs r1, #0x19
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -180918,7 +180918,7 @@ sub_080FA2EC: @ 0x080FA2EC
 	ldr r2, _080FA354 @ =sub_080FA4AC
 	adds r0, r4, #0
 	movs r1, #0xb
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -181275,7 +181275,7 @@ sub_080FA5C0: @ 0x080FA5C0
 	ldr r2, _080FA614 @ =sub_080FA82C
 	adds r0, r5, #0
 	movs r1, #0x1c
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r5, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -181443,7 +181443,7 @@ sub_080FA70C: @ 0x080FA70C
 	ldr r2, _080FA768 @ =sub_080FA82C
 	adds r0, r5, #0
 	movs r1, #0x1c
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r5, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -182090,7 +182090,7 @@ _080FABEE:
 	ldr r2, _080FAC40 @ =sub_080F850C
 	adds r0, r5, #0
 	movs r1, #0xd
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	movs r0, #0xc
 	strh r0, [r5, #4]
 	adds r1, r5, #0
@@ -182603,7 +182603,7 @@ sub_080FB000: @ 0x080FB000
 	adds r5, r4, #0
 	ldr r2, _080FB040 @ =sub_080FB0C4
 	movs r1, #0x10
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -182911,7 +182911,7 @@ _080FB252:
 	str r0, [r4, #8]
 	adds r0, r4, #0
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -183228,7 +183228,7 @@ _080FB4D0:
 	ldr r2, _080FB4E8 @ =sub_080F850C
 	adds r0, r4, #0
 	movs r1, #0xd
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	movs r0, #0xc
 	strh r0, [r4, #4]
 	adds r1, r4, #0
@@ -183477,7 +183477,7 @@ _080FB6AA:
 	ldr r2, _080FB6FC @ =sub_080FB700
 	adds r0, r4, #0
 	movs r1, #0x22
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r0, #0xff
@@ -192667,7 +192667,7 @@ _080FFEC6:
 	ldr r2, _080FFEF0 @ =sub_080FFF84
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -192693,7 +192693,7 @@ sub_080FFEF4: @ 0x080FFEF4
 	adds r4, r0, #0
 	ldr r2, _080FFF28 @ =sub_080F6104
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -192722,7 +192722,7 @@ sub_080FFF2C: @ 0x080FFF2C
 	adds r4, r0, #0
 	ldr r2, _080FFF5C @ =sub_080F6300
 	movs r1, #0x29
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -192749,7 +192749,7 @@ sub_080FFF60: @ 0x080FFF60
 	adds r4, r0, #0
 	ldr r2, _080FFF80 @ =sub_080F5974
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -192802,7 +192802,7 @@ sub_080FFFB8: @ 0x080FFFB8
 	lsrs r5, r5, #0x18
 	ldr r2, _080FFFE4 @ =sub_080F99BC
 	movs r1, #4
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x9e
 	movs r1, #0
@@ -192835,7 +192835,7 @@ sub_080FFFE8: @ 0x080FFFE8
 	ldr r2, _0810002C @ =sub_080F9A2C
 	adds r0, r4, #0
 	movs r1, #0x17
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -192877,7 +192877,7 @@ sub_08100048: @ 0x08100048
 	adds r4, r0, #0
 	ldr r2, _08100090 @ =sub_080FA9E8
 	movs r1, #0x18
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -192918,7 +192918,7 @@ sub_08100094: @ 0x08100094
 	adds r4, r0, #0
 	ldr r2, _081000BC @ =sub_080FAC64
 	movs r1, #0x17
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #3
 	rsbs r1, r1, #0
@@ -192942,7 +192942,7 @@ sub_081000C0: @ 0x081000C0
 	adds r4, r0, #0
 	ldr r2, _081000EC @ =sub_081000F0
 	movs r1, #0x1e
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -192990,7 +192990,7 @@ sub_0810010C: @ 0x0810010C
 	ldr r2, _08100168 @ =sub_080FB9FC
 	adds r0, r4, #0
 	movs r1, #0x2a
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0xff
@@ -193269,7 +193269,7 @@ _0810026E:
 	movs r3, #0x3c
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _081003D4 @ =gUnk_02023530
 	adds r0, r5, #0
 	adds r0, #0x56
@@ -194713,7 +194713,7 @@ sub_08100EA0: @ 0x08100EA0
 	adds r5, r4, #0
 	ldr r2, _08100F0C @ =sub_08100F18
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #2
@@ -195314,7 +195314,7 @@ _0810136C:
 	ldr r2, _08101398 @ =sub_08109C8C
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #2
@@ -195694,7 +195694,7 @@ _08101650:
 	ldr r2, _08101690 @ =sub_08101784
 	adds r0, r5, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	strh r4, [r0]
@@ -195931,7 +195931,7 @@ sub_0810181C: @ 0x0810181C
 	adds r5, r4, #0
 	ldr r2, _0810185C @ =sub_08101B28
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -196107,7 +196107,7 @@ sub_08101968: @ 0x08101968
 	ldr r2, _081019B0 @ =sub_08101B28
 	adds r0, r5, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	strh r4, [r0]
@@ -196217,7 +196217,7 @@ sub_08101A40: @ 0x08101A40
 	ldr r2, _08101A88 @ =sub_08101B28
 	adds r0, r5, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	strh r4, [r0]
@@ -197925,7 +197925,7 @@ sub_081026E0: @ 0x081026E0
 	adds r5, r0, #0
 	ldr r2, _081027A0 @ =sub_081027C0
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r5, #0
 	adds r1, #0x50
 	movs r4, #0
@@ -198235,7 +198235,7 @@ _08102958:
 	ldr r2, _08102A5C @ =sub_08109A00
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r3, #0
@@ -198384,7 +198384,7 @@ sub_08102A80: @ 0x08102A80
 	adds r5, r6, #0
 	ldr r2, _08102B98 @ =sub_08102D9C
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r6, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -198991,7 +198991,7 @@ sub_08102F3C: @ 0x08102F3C
 	adds r4, r0, #0
 	ldr r2, _08102FCC @ =sub_08102FD0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -199184,7 +199184,7 @@ sub_081030A8: @ 0x081030A8
 	adds r4, r0, #0
 	ldr r2, _081030DC @ =sub_08109A38
 	movs r1, #6
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -199260,7 +199260,7 @@ sub_08103138: @ 0x08103138
 	adds r6, r4, #0
 	ldr r2, _081031F4 @ =sub_08103268
 	movs r1, #7
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r3, #0
@@ -199895,7 +199895,7 @@ _08103600:
 	ldr r2, _08103684 @ =sub_08103380
 	adds r0, r5, #0
 	movs r1, #0xb
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	strh r7, [r0]
@@ -200185,7 +200185,7 @@ _08103844:
 	ldr r2, _081038C8 @ =sub_08103380
 	adds r0, r5, #0
 	movs r1, #0xb
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	strh r7, [r0]
@@ -200229,7 +200229,7 @@ sub_081038CC: @ 0x081038CC
 	ldr r2, _08103908 @ =sub_081039AC
 	adds r0, r5, #0
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	strh r4, [r0]
@@ -200349,7 +200349,7 @@ sub_081039AC: @ 0x081039AC
 	ldr r2, _081039FC @ =sub_08103380
 	adds r0, r4, #0
 	movs r1, #0xb
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	strh r5, [r0]
@@ -200436,7 +200436,7 @@ sub_08103A64: @ 0x08103A64
 	ldr r2, _08103AA4 @ =sub_08103AE4
 	adds r0, r5, #0
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	ldr r3, _08103AA8 @ =0x0000FFC0
@@ -200663,7 +200663,7 @@ _08103C1C:
 	ldr r2, _08103C64 @ =sub_08103380
 	adds r0, r5, #0
 	movs r1, #0xb
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	strh r4, [r0]
@@ -200702,7 +200702,7 @@ sub_08103C68: @ 0x08103C68
 	ldr r2, _08103CC0 @ =sub_08103CD0
 	adds r0, r5, #0
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	movs r3, #0
@@ -200914,7 +200914,7 @@ _08103E14:
 	ldr r2, _08103E5C @ =sub_08103380
 	adds r0, r5, #0
 	movs r1, #0xb
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	strh r4, [r0]
@@ -201087,7 +201087,7 @@ _08103F74:
 	ldr r2, _08103FBC @ =sub_08103380
 	adds r0, r5, #0
 	movs r1, #0xb
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	strh r4, [r0]
@@ -201183,7 +201183,7 @@ sub_08104028: @ 0x08104028
 	ldr r2, _08104078 @ =sub_08104080
 	adds r0, r4, #0
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r2, #0
@@ -201489,7 +201489,7 @@ _0810427C:
 	ldr r2, _081042C4 @ =sub_08103380
 	adds r0, r5, #0
 	movs r1, #0xb
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	strh r4, [r7]
 	strh r4, [r6]
 	ldr r0, [r5, #8]
@@ -201528,7 +201528,7 @@ sub_081042C8: @ 0x081042C8
 	ldr r2, _081043A4 @ =sub_08104424
 	adds r0, r6, #0
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r6, #0
 	adds r0, #0x50
 	movs r2, #0
@@ -201739,7 +201739,7 @@ _08104484:
 	ldr r2, _081044CC @ =sub_08103380
 	adds r0, r4, #0
 	movs r1, #0xb
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	strh r5, [r0]
@@ -201818,7 +201818,7 @@ sub_0810451C: @ 0x0810451C
 	ldr r2, _08104578 @ =sub_0810457C
 	adds r0, r4, #0
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r3, #0
@@ -202034,7 +202034,7 @@ _081046B8:
 	ldr r2, _08104700 @ =sub_08103380
 	adds r0, r5, #0
 	movs r1, #0xb
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	strh r4, [r0]
@@ -202073,7 +202073,7 @@ sub_08104704: @ 0x08104704
 	ldr r2, _081047B4 @ =sub_081047D0
 	adds r0, r5, #0
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	movs r2, #0
@@ -202224,7 +202224,7 @@ _08104830:
 	ldr r2, _08104878 @ =sub_08103380
 	adds r0, r4, #0
 	movs r1, #0xb
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	strh r5, [r0]
@@ -202447,7 +202447,7 @@ sub_081049E8: @ 0x081049E8
 	ldr r2, _08104A3C @ =sub_08104AA8
 	adds r0, r5, #0
 	movs r1, #7
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	movs r2, #0
@@ -202788,7 +202788,7 @@ sub_08104C80: @ 0x08104C80
 	ldr r2, _08104CD4 @ =sub_08104CD8
 	adds r0, r5, #0
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	strh r4, [r0]
@@ -202930,7 +202930,7 @@ sub_08104D94: @ 0x08104D94
 	beq _08104DF8
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -204755,7 +204755,7 @@ _08105B74:
 	movs r3, #4
 	bl sub_0803E2B0
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r0, #0x90
 	lsls r0, r0, #2
 	strh r0, [r4, #0x24]
@@ -205940,7 +205940,7 @@ _08106494:
 	movs r3, #4
 	bl sub_0803E308
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r0, #0x90
 	lsls r0, r0, #2
 	strh r0, [r6, #0x24]
@@ -205958,7 +205958,7 @@ sub_08106508: @ 0x08106508
 	adds r4, r0, #0
 	ldr r2, _081065A4 @ =sub_081065B0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x83
 	ldrb r0, [r2]
@@ -206356,7 +206356,7 @@ sub_08106804: @ 0x08106804
 	adds r6, r2, #0
 	ldr r2, _08106870 @ =sub_08109E98
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x83
 	ldrb r0, [r2]
@@ -206482,7 +206482,7 @@ sub_081068F8: @ 0x081068F8
 	ldr r2, _081069B8 @ =sub_08109F40
 	adds r0, r5, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r5, #0
 	adds r2, #0x83
 	ldrb r0, [r2]
@@ -207863,7 +207863,7 @@ _0810737C:
 	movs r3, #4
 	bl sub_0803E308
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r0, #0xc0
 	lsls r0, r0, #3
 	strh r0, [r6, #0x24]
@@ -208403,7 +208403,7 @@ _081077C4:
 	movs r3, #8
 	bl sub_0803E2B0
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	bl sub_081099C0
 	adds r0, r4, #0
@@ -212577,7 +212577,7 @@ sub_08109960: @ 0x08109960
 	adds r4, r0, #0
 	ldr r2, _0810998C @ =sub_08105CE0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0xa0
 	adds r2, r4, #0
@@ -212613,7 +212613,7 @@ sub_081099A4: @ 0x081099A4
 	adds r4, r0, #0
 	ldr r2, _081099BC @ =sub_08107408
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r4, #0x9f
 	movs r0, #0
 	strb r0, [r4]
@@ -212629,7 +212629,7 @@ sub_081099C0: @ 0x081099C0
 	movs r1, #1
 	rsbs r1, r1, #0
 	ldr r2, _081099D0 @ =sub_0810A098
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -212641,7 +212641,7 @@ sub_081099D4: @ 0x081099D4
 	adds r4, r0, #0
 	ldr r2, _081099FC @ =sub_081003EC
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -212745,7 +212745,7 @@ sub_08109A8C: @ 0x08109A8C
 	ldr r2, _08109AD0 @ =sub_08103404
 	adds r0, r5, #0
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	movs r2, #0
@@ -212783,7 +212783,7 @@ sub_08109AD4: @ 0x08109AD4
 	ldr r2, _08109B18 @ =sub_08103688
 	adds r0, r5, #0
 	movs r1, #8
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	movs r2, #0
@@ -212821,7 +212821,7 @@ sub_08109B1C: @ 0x08109B1C
 	ldr r2, _08109B60 @ =sub_08103E60
 	adds r0, r5, #0
 	movs r1, #0xa
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	movs r2, #0
@@ -212969,7 +212969,7 @@ sub_08109C40: @ 0x08109C40
 	adds r4, r0, #0
 	ldr r2, _08109C6C @ =sub_08109C74
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #2
@@ -213034,7 +213034,7 @@ sub_08109CB4: @ 0x08109CB4
 	adds r4, r0, #0
 	ldr r2, _08109CE8 @ =sub_08109CEC
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -213123,7 +213123,7 @@ sub_08109D5C: @ 0x08109D5C
 	adds r4, r0, #0
 	ldr r2, _08109D94 @ =sub_081013C8
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #2
@@ -213154,7 +213154,7 @@ sub_08109D98: @ 0x08109D98
 	adds r4, r0, #0
 	ldr r2, _08109DC0 @ =sub_08101560
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #2
@@ -213257,7 +213257,7 @@ sub_08109E4C: @ 0x08109E4C
 	adds r5, r0, #0
 	ldr r2, _08109E7C @ =sub_08105BF0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r5, #0
 	adds r1, #0xa0
 	adds r4, r5, #0
@@ -213348,7 +213348,7 @@ sub_08109EF8: @ 0x08109EF8
 	adds r4, r0, #0
 	ldr r2, _08109F3C @ =sub_08106874
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x83
 	ldrb r0, [r2]
@@ -213423,7 +213423,7 @@ sub_08109F90: @ 0x08109F90
 	adds r4, r0, #0
 	ldr r2, _08109FB8 @ =sub_08107560
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	movs r2, #0
 	movs r0, #0x28
 	strh r0, [r4, #4]
@@ -213446,7 +213446,7 @@ sub_08109FBC: @ 0x08109FBC
 	adds r4, r0, #0
 	ldr r2, _08109FF0 @ =sub_08109FF4
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #2
@@ -217375,7 +217375,7 @@ _0810BE26:
 	ldr r2, _0810BE78 @ =sub_0810BE7C
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r2, #0
@@ -217801,7 +217801,7 @@ sub_0810C15C: @ 0x0810C15C
 	mov r8, r5
 	ldr r2, _0810C2D0 @ =sub_08113D2C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	bl sub_08034E14
 	adds r1, r0, #0
@@ -218133,7 +218133,7 @@ sub_0810C414: @ 0x0810C414
 	ldr r2, _0810C4A4 @ =sub_08113D68
 	adds r0, r5, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r5, #0
 	adds r1, #0x50
 	movs r4, #0
@@ -218197,7 +218197,7 @@ sub_0810C4AC: @ 0x0810C4AC
 	adds r4, r0, #0
 	ldr r2, _0810C508 @ =sub_0810C510
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r3, #0
@@ -218383,7 +218383,7 @@ sub_0810C62C: @ 0x0810C62C
 	adds r5, r0, #0
 	ldr r2, _0810C69C @ =sub_0810C6A4
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r5, #0
 	adds r1, #0x50
 	movs r4, #0
@@ -218832,7 +218832,7 @@ sub_0810C9C8: @ 0x0810C9C8
 	adds r4, r0, #0
 	ldr r2, _0810CA14 @ =sub_0810CA50
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -219202,7 +219202,7 @@ sub_0810CC90: @ 0x0810CC90
 	adds r6, r4, #0
 	ldr r2, _0810CD70 @ =sub_08113E14
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #5
 	rsbs r1, r1, #0
@@ -219479,7 +219479,7 @@ sub_0810CEB0: @ 0x0810CEB0
 	adds r5, r4, #0
 	ldr r2, _0810CEE8 @ =sub_0810CF60
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #5
 	rsbs r1, r1, #0
@@ -219957,7 +219957,7 @@ sub_0810D234: @ 0x0810D234
 	adds r5, r4, #0
 	ldr r2, _0810D26C @ =sub_0810D2EC
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #5
 	rsbs r1, r1, #0
@@ -220221,7 +220221,7 @@ sub_0810D430: @ 0x0810D430
 	adds r4, r0, #0
 	ldr r2, _0810D498 @ =sub_0810D4E0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -220568,7 +220568,7 @@ sub_0810D6C0: @ 0x0810D6C0
 	adds r4, r0, #0
 	ldr r2, _0810D6F4 @ =sub_0810D730
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #5
 	rsbs r1, r1, #0
@@ -220797,7 +220797,7 @@ sub_0810D870: @ 0x0810D870
 	adds r5, r4, #0
 	ldr r2, _0810D8B4 @ =sub_0810D914
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #5
 	rsbs r1, r1, #0
@@ -221368,7 +221368,7 @@ sub_0810DCA4: @ 0x0810DCA4
 	adds r4, r0, #0
 	ldr r2, _0810DCEC @ =sub_0810DD60
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -221649,7 +221649,7 @@ sub_0810DED0: @ 0x0810DED0
 	adds r6, r4, #0
 	ldr r2, _0810DF14 @ =sub_0810DF60
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r5, r4, #0
 	adds r5, #0x52
 	movs r0, #0
@@ -221954,7 +221954,7 @@ sub_0810E110: @ 0x0810E110
 	adds r6, r4, #0
 	ldr r2, _0810E148 @ =sub_0810E230
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, _0810E14C @ =0x00000135
 	adds r2, r4, r0
 	movs r1, #0
@@ -222211,7 +222211,7 @@ sub_0810E300: @ 0x0810E300
 	adds r4, r0, #0
 	ldr r2, _0810E330 @ =sub_081141D0
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -222258,7 +222258,7 @@ sub_0810E354: @ 0x0810E354
 	adds r6, r4, #0
 	ldr r2, _0810E38C @ =sub_0810E4A0
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -222555,7 +222555,7 @@ sub_0810E590: @ 0x0810E590
 	adds r5, r4, #0
 	ldr r2, _0810E5C8 @ =sub_0810E65C
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x52
 	movs r3, #0
@@ -222824,7 +222824,7 @@ _0810E780:
 	ldr r2, _0810E7C8 @ =sub_081141D0
 	adds r0, r5, #0
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	strh r4, [r6]
 	adds r0, r5, #0
 	adds r0, #0x52
@@ -222959,7 +222959,7 @@ _0810E888:
 	ldr r2, _0810E8C8 @ =sub_081141D0
 	adds r0, r6, #0
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	strh r4, [r5]
 	adds r0, r6, #0
 	adds r0, #0x52
@@ -222991,7 +222991,7 @@ sub_0810E8D0: @ 0x0810E8D0
 	adds r5, r4, #0
 	ldr r2, _0810E900 @ =sub_0810E938
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x52
 	movs r0, #0
@@ -223193,7 +223193,7 @@ sub_0810EA50: @ 0x0810EA50
 	adds r4, r0, #0
 	ldr r2, _0810EB0C @ =sub_081141F4
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #5
 	rsbs r1, r1, #0
@@ -224455,7 +224455,7 @@ _0810F368:
 	movs r3, #4
 	bl sub_0803E2B0
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	bl sub_08114528
 	adds r0, r4, #0
@@ -224536,7 +224536,7 @@ sub_0810F4A0: @ 0x0810F4A0
 	ldr r5, [r4, #0x70]
 	ldr r2, _0810F4D0 @ =sub_0810F5A4
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0xa0
 	movs r0, #0x90
@@ -224903,7 +224903,7 @@ sub_0810F77C: @ 0x0810F77C
 	ldr r5, [r4, #0x70]
 	ldr r2, _0810F7C4 @ =sub_0810F818
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0xa0
 	movs r3, #0
@@ -225211,7 +225211,7 @@ sub_0810F9D4: @ 0x0810F9D4
 	ldr r5, [r4, #0x70]
 	ldr r2, _0810FA08 @ =sub_081144A0
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r2, #0x80
 	lsls r2, r2, #2
@@ -225414,7 +225414,7 @@ sub_0810FB68: @ 0x0810FB68
 	adds r4, r0, #0
 	ldr r2, _0810FC28 @ =sub_0810FC44
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r1, #0
@@ -225711,7 +225711,7 @@ sub_0810FDA4: @ 0x0810FDA4
 	adds r4, r0, #0
 	ldr r2, _0810FE80 @ =sub_0810FE9C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #2
 	rsbs r1, r1, #0
@@ -226487,7 +226487,7 @@ sub_081103C8: @ 0x081103C8
 	adds r4, r0, #0
 	ldr r2, _081103F0 @ =sub_081104C8
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D46C
 	adds r1, r4, #0
@@ -226900,7 +226900,7 @@ sub_081106F4: @ 0x081106F4
 	adds r4, r0, #0
 	ldr r2, _08110714 @ =sub_0811076C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, [r4, #0x40]
 	movs r0, #0xfc
 	lsls r0, r0, #7
@@ -227261,7 +227261,7 @@ sub_081109AC: @ 0x081109AC
 	adds r4, r0, #0
 	ldr r2, _08110A1C @ =sub_081145EC
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #2
 	rsbs r1, r1, #0
@@ -227322,7 +227322,7 @@ sub_08110A20: @ 0x08110A20
 	ldr r5, [r4, #0x70]
 	ldr r2, _08110A88 @ =sub_08110B64
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -227634,7 +227634,7 @@ sub_08110C68: @ 0x08110C68
 	ldr r5, [r4, #0x70]
 	ldr r2, _08110CB0 @ =sub_08110DEC
 	movs r1, #3
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #2
@@ -227846,7 +227846,7 @@ sub_08110DEC: @ 0x08110DEC
 	ldr r2, _08110E28 @ =sub_08110C10
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, [r4, #0x40]
 	movs r0, #0x80
 	lsls r0, r0, #8
@@ -227896,7 +227896,7 @@ sub_08110E60: @ 0x08110E60
 	adds r4, r0, #0
 	ldr r2, _08110F00 @ =sub_081144EC
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -228686,7 +228686,7 @@ _08111430:
 	lsls r0, r0, #3
 	strh r0, [r4, #0x24]
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r1, _0811151C @ =gUnk_02020EE0
 	ldr r0, _08111520 @ =gUnk_0203AD3C
 	ldrb r2, [r0]
@@ -229408,7 +229408,7 @@ _081119C8:
 	lsls r0, r0, #3
 	strh r0, [r4, #0x24]
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r4, #0
 	bl sub_08113BEC
 	adds r0, r4, #0
@@ -232424,7 +232424,7 @@ _081131B0:
 	lsls r0, r0, #3
 	strh r0, [r5, #0x24]
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r5, #0
 	bl sub_08113C10
 	adds r0, r5, #0
@@ -233624,7 +233624,7 @@ sub_08113B68: @ 0x08113B68
 	adds r4, r0, #0
 	ldr r2, _08113B94 @ =sub_0810F428
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0xa0
 	movs r0, #0x90
@@ -233663,7 +233663,7 @@ sub_08113BAC: @ 0x08113BAC
 	ldr r4, [r5, #0x70]
 	ldr r2, _08113BE4 @ =sub_08114708
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r5, #0
 	adds r2, #0x50
 	movs r0, #0x80
@@ -233695,7 +233695,7 @@ sub_08113BEC: @ 0x08113BEC
 	adds r4, r0, #0
 	ldr r2, _08113C0C @ =sub_08111AEC
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -233714,7 +233714,7 @@ sub_08113C10: @ 0x08113C10
 	adds r4, r0, #0
 	ldr r2, _08113C30 @ =sub_0811323C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -233790,7 +233790,7 @@ sub_08113C9C: @ 0x08113C9C
 	adds r4, r0, #0
 	ldr r2, _08113CC8 @ =sub_08113CCC
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -233832,7 +233832,7 @@ sub_08113CE8: @ 0x08113CE8
 	adds r4, r0, #0
 	ldr r2, _08113D28 @ =sub_0810BFC0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r3, #0
@@ -233966,7 +233966,7 @@ sub_08113DE8: @ 0x08113DE8
 	adds r4, r0, #0
 	ldr r2, _08113E10 @ =sub_0810BD28
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -234007,7 +234007,7 @@ sub_08113E30: @ 0x08113E30
 	adds r5, r4, #0
 	ldr r2, _08113E6C @ =sub_0810CD98
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -234059,7 +234059,7 @@ sub_08113E98: @ 0x08113E98
 	adds r4, r0, #0
 	ldr r2, _08113EDC @ =sub_08113EE8
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -234114,7 +234114,7 @@ sub_08113F00: @ 0x08113F00
 	adds r4, r0, #0
 	ldr r2, _08113F30 @ =sub_08113F38
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -234158,7 +234158,7 @@ sub_08113F50: @ 0x08113F50
 	adds r4, r0, #0
 	ldr r2, _08113F80 @ =sub_08113F88
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -234202,7 +234202,7 @@ sub_08113FA0: @ 0x08113FA0
 	adds r4, r0, #0
 	ldr r2, _08113FD8 @ =sub_0810D0EC
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -234269,7 +234269,7 @@ sub_0811401C: @ 0x0811401C
 	adds r4, r0, #0
 	ldr r2, _0811404C @ =sub_08114054
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -234313,7 +234313,7 @@ sub_0811406C: @ 0x0811406C
 	adds r4, r0, #0
 	ldr r2, _0811409C @ =sub_081140A4
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -234356,7 +234356,7 @@ sub_081140BC: @ 0x081140BC
 	adds r4, r0, #0
 	ldr r2, _081140EC @ =sub_0810DB14
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -234384,7 +234384,7 @@ sub_081140F4: @ 0x081140F4
 	adds r4, r0, #0
 	ldr r2, _08114128 @ =sub_0810DC2C
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, _0811412C @ =0x00000129
 	adds r0, r4, r1
 	movs r2, #0
@@ -234415,7 +234415,7 @@ sub_08114130: @ 0x08114130
 	adds r4, r0, #0
 	ldr r2, _08114168 @ =sub_0810E7D0
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x52
 	movs r2, #0
@@ -234448,7 +234448,7 @@ sub_08114170: @ 0x08114170
 	adds r4, r0, #0
 	ldr r2, _081141A4 @ =sub_081141AC
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -234540,7 +234540,7 @@ sub_08114218: @ 0x08114218
 	adds r4, r0, #0
 	ldr r2, _08114248 @ =sub_08114250
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -234584,7 +234584,7 @@ sub_08114268: @ 0x08114268
 	adds r4, r0, #0
 	ldr r2, _081142A8 @ =sub_0810EB30
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -234622,7 +234622,7 @@ sub_081142B0: @ 0x081142B0
 	adds r5, r4, #0
 	ldr r2, _081142E4 @ =sub_0810EC0C
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #5
 	rsbs r1, r1, #0
@@ -234671,7 +234671,7 @@ sub_08114310: @ 0x08114310
 	adds r4, r0, #0
 	ldr r2, _08114340 @ =sub_08114348
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -234715,7 +234715,7 @@ sub_08114360: @ 0x08114360
 	adds r4, r0, #0
 	ldr r2, _081143A4 @ =sub_0810ECB4
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -234754,7 +234754,7 @@ sub_081143AC: @ 0x081143AC
 	adds r4, r0, #0
 	ldr r2, _081143EC @ =sub_0810EDA0
 	movs r1, #5
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r5, #0
@@ -234789,7 +234789,7 @@ sub_081143F0: @ 0x081143F0
 	adds r4, r0, #0
 	ldr r2, _0811441C @ =sub_08114420
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -234952,7 +234952,7 @@ sub_08114528: @ 0x08114528
 	adds r4, r0, #0
 	ldr r2, _08114550 @ =sub_08114554
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x80
 	lsls r1, r1, #2
@@ -235088,7 +235088,7 @@ sub_0811461C: @ 0x0811461C
 	adds r4, r0, #0
 	ldr r2, _0811463C @ =sub_08110C10
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r1, [r4, #0x40]
 	movs r0, #0x80
 	lsls r0, r0, #8
@@ -235284,7 +235284,7 @@ sub_08114784: @ 0x08114784
 	adds r4, r0, #0
 	ldr r2, _081147AC @ =sub_08113310
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -235485,7 +235485,7 @@ _08114874:
 	movs r3, #0x28
 	bl sub_0803E308
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r6, #0
 	adds r0, #0x9e
 	strb r4, [r0]
@@ -235831,7 +235831,7 @@ _08114BBC:
 	ldr r2, _08114C2C @ =sub_08114C44
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r3, #0
@@ -236373,7 +236373,7 @@ sub_08114FF4: @ 0x08114FF4
 	adds r4, r0, #0
 	ldr r2, _0811509C @ =sub_081150C0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -236573,7 +236573,7 @@ sub_08115180: @ 0x08115180
 	adds r4, r0, #0
 	ldr r2, _08115224 @ =sub_08115240
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -236782,7 +236782,7 @@ sub_0811530C: @ 0x0811530C
 	adds r4, r0, #0
 	ldr r2, _08115360 @ =sub_08115370
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -236942,7 +236942,7 @@ _08115448:
 	ldr r2, _08115490 @ =sub_08114CBC
 	adds r0, r6, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r6, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -237416,7 +237416,7 @@ sub_08115814: @ 0x08115814
 	adds r4, r0, #0
 	ldr r2, _08115884 @ =sub_0811589C
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -239906,7 +239906,7 @@ sub_08116BC0: @ 0x08116BC0
 	adds r5, r0, #0
 	ldr r2, _08116BF8 @ =sub_08118964
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r5, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -240177,7 +240177,7 @@ sub_08116DE4: @ 0x08116DE4
 	adds r4, r0, #0
 	ldr r2, _08116E30 @ =sub_08116E74
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r2, r4, #0
 	adds r2, #0x50
 	movs r0, #0
@@ -240456,7 +240456,7 @@ sub_08116FFC: @ 0x08116FFC
 	adds r4, r0, #0
 	ldr r2, _081170B0 @ =sub_08118A00
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -240557,7 +240557,7 @@ sub_081170D0: @ 0x081170D0
 	adds r4, r0, #0
 	ldr r2, _08117190 @ =sub_08118A1C
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -242009,7 +242009,7 @@ _08117C00:
 	movs r3, #4
 	bl sub_0803E308
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r0, #0x90
 	lsls r0, r0, #2
 	strh r0, [r6, #0x24]
@@ -243257,7 +243257,7 @@ sub_08118600: @ 0x08118600
 	lsrs r6, r2, #0x10
 	ldr r2, _08118668 @ =sub_08118AC8
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r2, _0811866C @ =gRngVal
 	ldr r1, [r2]
 	ldr r0, _08118670 @ =0x00196225
@@ -243311,7 +243311,7 @@ sub_08118678: @ 0x08118678
 	adds r4, r0, #0
 	ldr r2, _081186B4 @ =sub_08114CBC
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -243344,7 +243344,7 @@ sub_081186B8: @ 0x081186B8
 	adds r4, r0, #0
 	ldr r2, _081186EC @ =sub_081186F0
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -243410,7 +243410,7 @@ sub_08118734: @ 0x08118734
 	adds r4, r0, #0
 	ldr r2, _08118770 @ =sub_08115284
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -243461,7 +243461,7 @@ sub_0811879C: @ 0x0811879C
 	adds r4, r0, #0
 	ldr r2, _081187CC @ =sub_081187D0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -243510,7 +243510,7 @@ sub_081187F4: @ 0x081187F4
 	adds r4, r0, #0
 	ldr r2, _08118824 @ =sub_08115504
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -243537,7 +243537,7 @@ sub_08118828: @ 0x08118828
 	adds r4, r0, #0
 	ldr r2, _08118864 @ =sub_08115638
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	bl sub_0803D368
 	adds r1, r4, #0
@@ -243569,7 +243569,7 @@ sub_08118868: @ 0x08118868
 	adds r4, r0, #0
 	ldr r2, _08118898 @ =sub_08115E2C
 	movs r1, #1
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -243597,7 +243597,7 @@ sub_0811889C: @ 0x0811889C
 	adds r4, r0, #0
 	ldr r2, _081188E8 @ =sub_08116654
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -243637,7 +243637,7 @@ sub_081188EC: @ 0x081188EC
 	adds r4, r0, #0
 	ldr r2, _08118920 @ =sub_08116920
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0x50
 	movs r1, #0
@@ -243667,7 +243667,7 @@ sub_08118928: @ 0x08118928
 	adds r4, r0, #0
 	ldr r2, _0811895C @ =sub_081169E4
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r1, r4, #0
 	adds r1, #0x50
 	movs r0, #0
@@ -244018,7 +244018,7 @@ _08118B94:
 	movs r3, #8
 	bl sub_0803E308
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r0, #0xf8
 	lsls r0, r0, #3
 	strh r0, [r6, #0x24]
@@ -244193,7 +244193,7 @@ _08118D30:
 	ldr r2, _08118D54 @ =sub_08119184
 	adds r0, r5, #0
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	b _08118D6C
 	.align 2, 0
 _08118D50: .4byte 0xFFFFC400
@@ -244207,7 +244207,7 @@ _08118D58:
 	ldr r2, _08118D7C @ =sub_081191A8
 	adds r0, r5, #0
 	movs r1, #2
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 _08118D6C:
 	add sp, #4
 	pop {r3, r4}
@@ -244872,7 +244872,7 @@ _0811920C:
 	str r0, [r7, #0x44]
 	str r0, [r7, #0x4c]
 	adds r0, r7, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _081192C0 @ =gUnk_08351648
 	adds r0, r7, #0
 	adds r0, #0x82
@@ -244972,7 +244972,7 @@ _08119308:
 	movs r3, #0xe
 	bl sub_0803E308
 	adds r0, r7, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _08119388 @ =gUnk_08351648
 	adds r0, r7, #0
 	adds r0, #0x82
@@ -245001,7 +245001,7 @@ sub_0811938C: @ 0x0811938C
 	adds r5, r4, #0
 	ldr r2, _081193E0 @ =sub_08119980
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	adds r0, r4, #0
 	adds r0, #0xb8
 	ldrh r0, [r0]
@@ -246204,7 +246204,7 @@ _08119C5C:
 	movs r3, #7
 	bl sub_0803E308
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _08119CCC @ =gUnk_08351648
 	adds r0, r4, #0
 	adds r0, #0x82
@@ -247673,7 +247673,7 @@ _0811A784:
 	movs r3, #6
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	adds r0, r5, #0
 	adds r0, #0xb0
 	ldr r0, [r0]
@@ -249168,7 +249168,7 @@ _0811B1FC:
 	movs r3, #2
 	bl sub_0803E308
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _0811B2A0 @ =gUnk_08351648
 	adds r0, r5, #0
 	adds r0, #0x82
@@ -249197,7 +249197,7 @@ sub_0811B2A4: @ 0x0811B2A4
 	adds r4, r0, #0
 	ldr r2, _0811B330 @ =sub_0811B34C
 	movs r1, #0
-	bl sub_0809F7D8
+	bl ObjectSetFunc
 	ldr r0, [r4, #8]
 	movs r1, #0x40
 	orrs r0, r1
@@ -249567,7 +249567,7 @@ _0811B534:
 	movs r3, #8
 	bl sub_0803E2B0
 	adds r0, r7, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _0811B5B4 @ =gUnk_08351648
 	adds r0, r7, #0
 	adds r0, #0x82
@@ -254733,7 +254733,7 @@ _0811DD20:
 	movs r3, #8
 	bl sub_0803E2B0
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _0811DD90 @ =gUnk_08351648
 	adds r0, r4, #0
 	adds r0, #0x82
@@ -256422,7 +256422,7 @@ _0811EA0A:
 	movs r3, #7
 	bl sub_0803E2B0
 	adds r0, r7, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _0811EA5C @ =gUnk_08351648
 	adds r0, r7, #0
 	adds r0, #0x82
@@ -258619,7 +258619,7 @@ _0811F9D0:
 	adds r0, r4, #0
 	bl sub_0803E2B0
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _0811FA8C @ =gUnk_08351648
 	adds r0, r4, #0
 	adds r0, #0x82
@@ -259050,7 +259050,7 @@ _0811FD96:
 	str r0, [r4, #0x18]
 _0811FDB0:
 	adds r0, r4, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	movs r2, #4
 	rsbs r2, r2, #0
 	movs r0, #4
@@ -259510,7 +259510,7 @@ _081200F2:
 	movs r3, #0xf
 	bl sub_0803E2B0
 	adds r0, r7, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _08120144 @ =gUnk_08351648
 	adds r0, r7, #0
 	adds r0, #0x82
@@ -259686,7 +259686,7 @@ _0812024E:
 	movs r3, #0x10
 	bl sub_0803E2B0
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _0812029C @ =gUnk_08351648
 	adds r0, r6, #0
 	adds r0, #0x82
@@ -261644,7 +261644,7 @@ _08121142:
 	movs r3, #0x10
 	bl sub_0803E2B0
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _08121190 @ =gUnk_08351648
 	adds r0, r6, #0
 	adds r0, #0x82
@@ -262257,7 +262257,7 @@ _08121602:
 	movs r3, #0x10
 	bl sub_0803E2B0
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _08121650 @ =gUnk_08351648
 	adds r0, r6, #0
 	adds r0, #0x82
@@ -262851,7 +262851,7 @@ _08121A60:
 	str r0, [r5, #0x40]
 	str r0, [r5, #0x48]
 	adds r0, r5, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _08121AF4 @ =gUnk_08351648
 	adds r0, r5, #0
 	adds r0, #0x82
@@ -264104,7 +264104,7 @@ _08122438:
 	movs r3, #8
 	bl sub_0803E308
 	adds r0, r6, #0
-	bl sub_0809F3E0
+	bl ObjectInitSprite
 	ldr r2, _081224B4 @ =gUnk_08351648
 	adds r0, r6, #0
 	adds r0, #0x82
