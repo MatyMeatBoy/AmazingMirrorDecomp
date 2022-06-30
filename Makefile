@@ -73,7 +73,7 @@ infoshell = $(foreach line, $(shell $1 | sed "s/ /__SPACE__/g"), $(info $(subst 
 
 # Build tools when building the rom
 # Disable dependency scanning for clean/tidy/tools
-ifeq (,$(filter-out all compare rom speed_eaters unk_8D94B9C,$(MAKECMDGOALS)))
+ifeq (,$(filter-out all compare rom speed_eaters unk_8D94B9C unk_8E1FE28,$(MAKECMDGOALS)))
 $(call infoshell, $(MAKE) tools)
 else
 NODEP := 1
@@ -101,7 +101,7 @@ TOOLDIRS := $(filter-out tools/agbcc tools/binutils,$(wildcard tools/*))
 TOOLBASE = $(TOOLDIRS:tools/%=%)
 TOOLS = $(foreach tool,$(TOOLBASE),tools/$(tool)/$(tool)$(EXE))
 
-.PHONY: all rom tools clean-tools mostlyclean clean compare tidy speed_eaters unk_8D94B9C $(TOOLDIRS)
+.PHONY: all rom tools clean-tools mostlyclean clean compare tidy speed_eaters unk_8D94B9C unk_8E1FE28 $(TOOLDIRS)
 
 MAKEFLAGS += --no-print-directory
 
@@ -125,12 +125,13 @@ compare: all
 SUBGAME_LOADERS := multi_boot/subgame_loaders
 
 mostlyclean: tidy
-	rm -f sound/direct_sound_samples/*.bin
-	rm -f $(SONG_OBJS) $(MID_SUBDIR)/*.s
-	find . \( -iname '*.1bpp' -o -iname '*.4bpp' -o -iname '*.8bpp' -o -iname '*.gbapal' -o -iname '*.lz' -o -iname '*.latfont' -o -iname '*.hwjpnfont' -o -iname '*.fwjpnfont' \) -exec rm {} +
-	rm -f $(AUTO_GEN_TARGETS)
+	@rm -f sound/direct_sound_samples/*.bin
+	@rm -f $(SONG_OBJS) $(MID_SUBDIR)/*.s
+	@find . \( -iname '*.1bpp' -o -iname '*.4bpp' -o -iname '*.8bpp' -o -iname '*.gbapal' -o -iname '*.lz' -o -iname '*.latfont' -o -iname '*.hwjpnfont' -o -iname '*.fwjpnfont' \) -exec rm {} +
+	@rm -f $(AUTO_GEN_TARGETS)
 	@$(MAKE) -C $(SUBGAME_LOADERS) $@
 	@$(MAKE) -C multi_boot/unk_8D94B9C $@
+	@$(MAKE) -C multi_boot/unk_8E1FE28 $@
 
 clean-tools:
 	@$(foreach tooldir,$(TOOLDIRS),$(MAKE) clean -C $(tooldir);)
@@ -138,12 +139,14 @@ clean-tools:
 clean: mostlyclean clean-tools
 	@$(MAKE) -C $(SUBGAME_LOADERS) $@
 	@$(MAKE) -C multi_boot/unk_8D94B9C $@
+	@$(MAKE) -C multi_boot/unk_8E1FE28 $@
 
 tidy:
-	rm -f $(ROM) $(ELF) $(MAP)
-	rm -r build/*
+	@rm -f $(ROM) $(ELF) $(MAP)
+	@rm -r build/*
 	@$(MAKE) -C $(SUBGAME_LOADERS) $@
 	@$(MAKE) -C multi_boot/unk_8D94B9C $@
+	@$(MAKE) -C multi_boot/unk_8E1FE28 $@
 
 include graphics_file_rules.mk
 include songs.mk
@@ -166,12 +169,16 @@ sound/songs/%.s: sound/songs/%.mid
 
 speed_eaters: ;
 unk_8D94B9C: ;
+unk_8E1FE28: ;
 
 $(SUBGAME_LOADERS)/speed_eaters.gba: speed_eaters
 	@$(MAKE) -C $(SUBGAME_LOADERS) COMPARE=$(COMPARE)
 
 multi_boot/unk_8D94B9C/unk_8D94B9C.gba: unk_8D94B9C
 	@$(MAKE) -C multi_boot/unk_8D94B9C COMPARE=$(COMPARE)
+
+multi_boot/unk_8E1FE28/unk_8E1FE28.gba: unk_8E1FE28
+	@$(MAKE) -C multi_boot/unk_8E1FE28 COMPARE=$(COMPARE)
 
 $(C_BUILDDIR)/m4a.o: CC1 := tools/agbcc/bin/old_agbcc
 $(C_BUILDDIR)/agb_sram.o: CFLAGS := -mthumb-interwork -Wimplicit -Wparentheses -Werror -O1 -g -fhex-asm

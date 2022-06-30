@@ -107,9 +107,9 @@ m4aSoundInit: @ 0x020072A8
 	ldr r1, _02007300 @ =gUnk_03000000
 	ldr r2, _02007304 @ =0x04000100
 	bl CpuSet
-	ldr r0, _02007308 @ =0x0201F0B0
+	ldr r0, _02007308 @ =gUnk_0201F0B0
 	bl SoundInit_rev01
-	ldr r0, _0200730C @ =0x020200F0
+	ldr r0, _0200730C @ =gUnk_020200F0
 	bl MPlayExtender
 	ldr r0, _02007310 @ =0x0095FA00
 	bl SoundMode_rev01
@@ -128,7 +128,7 @@ _020072DA:
 	bl MPlayOpen_rev01
 	ldrh r0, [r5, #0xa]
 	strb r0, [r4, #0xb]
-	ldr r0, _0200731C @ =0x020202B0
+	ldr r0, _0200731C @ =gUnk_020202B0
 	str r0, [r4, #0x18]
 	adds r5, #0xc
 	subs r6, #1
@@ -142,12 +142,12 @@ _020072F6:
 _020072FC: .4byte SoundMainRAM
 _02007300: .4byte gUnk_03000000
 _02007304: .4byte 0x04000100
-_02007308: .4byte 0x0201F0B0
-_0200730C: .4byte 0x020200F0
+_02007308: .4byte gUnk_0201F0B0
+_0200730C: .4byte gUnk_020200F0
 _02007310: .4byte 0x0095FA00
 _02007314: .4byte 0x00000003
 _02007318: .4byte gUnk_02011130
-_0200731C: .4byte 0x020202B0
+_0200731C: .4byte gUnk_020202B0
 
 	thumb_func_start m4aSoundMain
 m4aSoundMain: @ 0x02007320
@@ -505,7 +505,7 @@ MPlayExtender: @ 0x02007564
 	bne _02007624
 	adds r0, r6, #1
 	str r0, [r4]
-	ldr r1, _02007640 @ =0x02020060
+	ldr r1, _02007640 @ =gUnk_02020060
 	ldr r0, _02007644 @ =ply_memacc
 	str r0, [r1, #0x20]
 	ldr r0, _02007648 @ =ply_lfos_rev01
@@ -576,7 +576,7 @@ _02007630: .4byte 0x04000080
 _02007634: .4byte 0x04000063
 _02007638: .4byte 0x03007FF0
 _0200763C: .4byte 0x68736D53
-_02007640: .4byte 0x02020060
+_02007640: .4byte gUnk_02020060
 _02007644: .4byte ply_memacc
 _02007648: .4byte ply_lfos_rev01
 _0200764C: .4byte ply_mod_rev01
@@ -600,24 +600,24 @@ MusicPlayerJumpTableCopy: @ 0x0200767C
 	thumb_func_start ClearChain_rev
 ClearChain_rev: @ 0x02007680
 	push {lr}
-	ldr r1, _02007690 @ =0x020200E8
+	ldr r1, _02007690 @ =gUnk_020200E8
 	ldr r1, [r1]
 	bl _call_via_r1
 	pop {r0}
 	bx r0
 	.align 2, 0
-_02007690: .4byte 0x020200E8
+_02007690: .4byte gUnk_020200E8
 
 	thumb_func_start Clear64byte_rev
 Clear64byte_rev: @ 0x02007694
 	push {lr}
-	ldr r1, _020076A4 @ =0x020200EC
+	ldr r1, _020076A4 @ =gUnk_020200EC
 	ldr r1, [r1]
 	bl _call_via_r1
 	pop {r0}
 	bx r0
 	.align 2, 0
-_020076A4: .4byte 0x020200EC
+_020076A4: .4byte gUnk_020200EC
 
 	thumb_func_start SoundInit_rev01
 SoundInit_rev01: @ 0x020076A8
@@ -699,7 +699,7 @@ _020076D2:
 	str r0, [r5, #0x2c]
 	str r0, [r5, #0x30]
 	str r0, [r5, #0x3c]
-	ldr r4, _02007798 @ =0x02020060
+	ldr r4, _02007798 @ =gUnk_02020060
 	adds r0, r4, #0
 	bl MPlyJmpTblCopy
 	str r4, [r5, #0x34]
@@ -727,7 +727,7 @@ _02007788: .4byte 0x03007FF0
 _0200778C: .4byte 0x050003EC
 _02007790: .4byte ply_note_rev01
 _02007794: .4byte DummyFunc_rev
-_02007798: .4byte 0x02020060
+_02007798: .4byte gUnk_02020060
 _0200779C: .4byte 0x68736D53
 
 	thumb_func_start SampFreqSet_rev01
@@ -2755,14 +2755,14 @@ _0200864C:
 	cmp r3, r0
 	bhs _0200866C
 _02008658:
-	ldr r0, _02008668 @ =0x02020064
+	ldr r0, _02008668 @ =gUnk_02020064
 	ldr r2, [r0]
 	adds r0, r4, #0
 	adds r1, r6, #0
 	bl _call_via_r2
 	b _02008672
 	.align 2, 0
-_02008668: .4byte 0x02020064
+_02008668: .4byte gUnk_02020064
 _0200866C:
 	ldr r0, [r6, #0x40]
 	adds r0, #4
