@@ -4,7 +4,7 @@ Compiled C coverage in measured main-object text: **99.282%** (1,403,624 / 1,413
 
 **ROM match: not verified.** This is an unlinked source inventory, not the complete-game matching percentage.
 
-C functions: 5,717 / 5,783. Existing names: 761 / 5,783; names are not independently validated semantics.
+C functions: 5,717 / 5,783. Existing names: 769 / 5,783; names are not independently validated semantics.
 
 Pending assembly: 4,468 bytes. Intentionally retained assembly: 3,816 bytes. Unattributed padding/text: 1,872 bytes.
 

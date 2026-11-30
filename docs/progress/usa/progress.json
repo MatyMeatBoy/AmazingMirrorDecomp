@@ -21,7 +21,7 @@
     "unattributed_bytes": 1872,
     "functions": 5783,
     "c_functions": 5717,
-    "named_functions": 761
+    "named_functions": 769
   },
   "modules": [
     {
@@ -1336,15 +1336,15 @@
           "function": true
         },
         {
-          "name": "sub_0811938C",
+          "name": "SwitchSetFunc",
           "aliases": [
-            "sub_0811938C"
+            "SwitchSetFunc"
           ],
           "section": ".text",
           "offset": 456,
           "size": 160,
           "kind": "c",
-          "named": false,
+          "named": true,
           "function": true
         },
         {
@@ -1372,15 +1372,15 @@
           "function": false
         },
         {
-          "name": "sub_081194DC",
+          "name": "SwitchCheckPressAndGiveTomato",
           "aliases": [
-            "sub_081194DC"
+            "SwitchCheckPressAndGiveTomato"
           ],
           "section": ".text",
           "offset": 792,
           "size": 758,
           "kind": "c",
-          "named": false,
+          "named": true,
           "function": true
         },
         {
@@ -1396,39 +1396,39 @@
           "function": false
         },
         {
-          "name": "sub_081197D4",
+          "name": "SwitchUpdatePressState",
           "aliases": [
-            "sub_081197D4"
+            "SwitchUpdatePressState"
           ],
           "section": ".text",
           "offset": 1552,
           "size": 428,
           "kind": "c",
-          "named": false,
+          "named": true,
           "function": true
         },
         {
-          "name": "sub_08119980",
+          "name": "SwitchMain",
           "aliases": [
-            "sub_08119980"
+            "SwitchMain"
           ],
           "section": ".text",
           "offset": 1980,
           "size": 160,
           "kind": "c",
-          "named": false,
+          "named": true,
           "function": true
         },
         {
-          "name": "sub_08119A20",
+          "name": "SwitchUpdateHeldCount",
           "aliases": [
-            "sub_08119A20"
+            "SwitchUpdateHeldCount"
           ],
           "section": ".text",
           "offset": 2140,
           "size": 136,
           "kind": "c",
-          "named": false,
+          "named": true,
           "function": true
         },
         {
@@ -1456,15 +1456,15 @@
           "function": false
         },
         {
-          "name": "sub_08119B3C",
+          "name": "SwitchTryWorldMapUnlock",
           "aliases": [
-            "sub_08119B3C"
+            "SwitchTryWorldMapUnlock"
           ],
           "section": ".text",
           "offset": 2424,
           "size": 120,
           "kind": "c",
-          "named": false,
+          "named": true,
           "function": true
         },
         {
@@ -1492,27 +1492,27 @@
           "function": false
         },
         {
-          "name": "sub_08119BB8",
+          "name": "SwitchUpdateCPUKirbyTrigger",
           "aliases": [
-            "sub_08119BB8"
+            "SwitchUpdateCPUKirbyTrigger"
           ],
           "section": ".text",
           "offset": 2548,
           "size": 84,
           "kind": "c",
-          "named": false,
+          "named": true,
           "function": true
         },
         {
-          "name": "sub_08119C0C",
+          "name": "SwitchDespawn",
           "aliases": [
-            "sub_08119C0C"
+            "SwitchDespawn"
           ],
           "section": ".text",
           "offset": 2632,
           "size": 12,
           "kind": "c",
-          "named": false,
+          "named": true,
           "function": true
         }
       ],
@@ -1524,7 +1524,7 @@
       "unattributed_bytes": 8,
       "functions": 13,
       "c_functions": 13,
-      "named_functions": 2
+      "named_functions": 10
     },
     {
       "source": "src/big_waddle_dee.c",
@@ -83033,8 +83033,8 @@
       "named_functions": 0
     }
   ],
-  "baseline_commit": "a7741f41ac618644579c2e52afe25b0f60a65c77",
-  "source_fingerprint": "f6c99028a9355dd85131ed2f8c4e35ed04967c38ee88406d701ae8c80a19e924",
+  "baseline_commit": "a6a3aaac404916349d5945f0f6e595f171c63710",
+  "source_fingerprint": "4f812c72e6722891bfceb35f575f58f114a4998dfef93a43819235471c6f85a8",
   "data": {
     "identified_bytes": null,
     "total_bytes": null,
@@ -83060,38 +83060,42 @@
       },
       "multi_boot/subgame_loaders/payload": {
         "<none>": 1,
-        ".s": 7,
+        ".s": 5,
         ".inc": 9,
         ".mk": 1,
-        ".h": 11,
+        ".h": 15,
         ".ld": 1,
-        ".sha1": 1
+        ".sha1": 1,
+        ".c": 3
       },
       "multi_boot/unk_8D94B9C": {
         "<none>": 1,
-        ".s": 12,
+        ".s": 11,
         ".inc": 10,
         ".mk": 1,
-        ".h": 11,
+        ".h": 15,
         ".ld": 1,
+        ".c": 2,
         ".sha1": 1
       },
       "multi_boot/unk_8E1FE28": {
         "<none>": 1,
-        ".s": 12,
+        ".s": 11,
         ".inc": 10,
         ".mk": 1,
-        ".h": 11,
+        ".h": 15,
         ".ld": 1,
+        ".c": 2,
         ".sha1": 1
       },
       "multi_boot/unk_8E8490C": {
         "<none>": 1,
-        ".s": 12,
+        ".s": 11,
         ".inc": 10,
         ".mk": 1,
-        ".h": 11,
+        ".h": 15,
         ".ld": 1,
+        ".c": 2,
         ".sha1": 1
       }
     },
@@ -83103,8 +83107,8 @@
         "union_bytes": 9573332
       },
       "multi_boot/subgame_loaders/payload": {
-        "directives": 23,
-        "union_bytes": 11848
+        "directives": 20,
+        "union_bytes": 11544
       },
       "multi_boot/unk_8D94B9C": {
         "directives": 216,
