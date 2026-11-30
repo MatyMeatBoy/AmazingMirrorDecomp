@@ -2,7 +2,7 @@
 <text x="14" y="28" font-size="17">AmazingMirrorDecomp | Inventario de funciones</text>
 <text x="14" y="50" font-size="12">Área = bytes del objeto fuente; no representa posiciones ni huecos regionales europeos.</text>
 <text x="14" y="72" font-size="12">Verde: C verificado EU | Amarillo: C disponible pendiente EU / borrador | Gris: ASM</text>
-<rect x="8.00" y="87.00" width="32.64" height="37.70" fill="#e4bd4c"><title>Juego y motor :: asm/sub_0800F044.s :: sub_0800F044 | drafts | 3596 source-object bytes</title></rect>
+<rect x="8.00" y="87.00" width="32.64" height="37.70" fill="#484f58"><title>Juego y motor :: asm/sub_0800F044.s :: sub_0800F044 | pending_asm | 3596 source-object bytes</title></rect>
 <rect x="8.00" y="125.20" width="32.64" height="34.81" fill="#238636"><title>Juego y motor :: src/object_collision.c :: ProcessObjectCollisionLists | verified_c | 3324 source-object bytes</title></rect>
 <rect x="8.00" y="160.51" width="32.64" height="32.18" fill="#238636"><title>Juego y motor :: src/kirby.c :: KirbySwim | verified_c | 3076 source-object bytes</title></rect>
 <rect x="8.00" y="193.19" width="32.64" height="31.01" fill="#238636"><title>Juego y motor :: src/palette_effects.c :: ApplyPaletteDarkening | verified_c | 2966 source-object bytes</title></rect>
@@ -301,7 +301,7 @@
 <rect x="268.43" y="87.00" width="15.63" height="16.09" fill="#238636"><title>Juego y motor :: src/code_0806F780.c :: sub_080711A8 | verified_c | 760 source-object bytes</title></rect>
 <rect x="268.43" y="103.59" width="15.63" height="16.09" fill="#238636"><title>Juego y motor :: src/code_08138D64.c :: sub_0813CDE4 | verified_c | 760 source-object bytes</title></rect>
 <rect x="268.43" y="120.18" width="15.63" height="16.09" fill="#238636"><title>Juego y motor :: src/kirby.c :: sub_0805EF18 | verified_c | 760 source-object bytes</title></rect>
-<rect x="268.43" y="136.77" width="15.63" height="16.05" fill="#238636"><title>Juego y motor :: src/big_small_switch.c :: sub_081194DC | verified_c | 758 source-object bytes</title></rect>
+<rect x="268.43" y="136.77" width="15.63" height="16.05" fill="#238636"><title>Juego y motor :: src/big_small_switch.c :: SwitchCheckPressAndGiveTomato | verified_c | 758 source-object bytes</title></rect>
 <rect x="268.43" y="153.31" width="15.63" height="16.05" fill="#238636"><title>Juego y motor :: src/master_hand.c :: sub_080D2954 | verified_c | 758 source-object bytes</title></rect>
 <rect x="268.43" y="169.86" width="15.63" height="16.00" fill="#238636"><title>Juego y motor :: src/code_0806F780.c :: sub_0807A4F4 | verified_c | 756 source-object bytes</title></rect>
 <rect x="268.43" y="186.36" width="15.63" height="16.00" fill="#238636"><title>Juego y motor :: src/dark_meta_knight.c :: sub_080FC6D4 | verified_c | 756 source-object bytes</title></rect>
@@ -913,7 +913,7 @@
 <rect x="495.79" y="99.39" width="11.60" height="12.01" fill="#238636"><title>Juego y motor :: src/dark_mind.c :: sub_0810DF60 | verified_c | 430 source-object bytes</title></rect>
 <rect x="495.79" y="111.90" width="11.60" height="12.01" fill="#238636"><title>Juego y motor :: src/gobbler.c :: sub_080E50E0 | verified_c | 430 source-object bytes</title></rect>
 <rect x="495.79" y="124.40" width="11.60" height="12.01" fill="#238636"><title>Juego y motor :: src/subgames.c :: sub_0813119C | verified_c | 430 source-object bytes</title></rect>
-<rect x="495.79" y="136.91" width="11.60" height="11.95" fill="#238636"><title>Juego y motor :: src/big_small_switch.c :: sub_081197D4 | verified_c | 428 source-object bytes</title></rect>
+<rect x="495.79" y="136.91" width="11.60" height="11.95" fill="#238636"><title>Juego y motor :: src/big_small_switch.c :: SwitchUpdatePressState | verified_c | 428 source-object bytes</title></rect>
 <rect x="495.79" y="149.36" width="11.60" height="11.95" fill="#238636"><title>Juego y motor :: src/code_080023A4.c :: sub_0800A2B4 | verified_c | 428 source-object bytes</title></rect>
 <rect x="495.79" y="161.81" width="11.60" height="11.95" fill="#238636"><title>Juego y motor :: src/code_080023A4.c :: sub_0800A460 | verified_c | 428 source-object bytes</title></rect>
 <rect x="495.79" y="174.26" width="11.60" height="11.95" fill="#238636"><title>Juego y motor :: src/code_0806F780.c :: sub_0807F840 | verified_c | 428 source-object bytes</title></rect>
@@ -2760,8 +2760,8 @@
 <rect x="753.78" y="317.20" width="7.04" height="7.07" fill="#238636"><title>Juego y motor :: src/squishy.c :: sub_080AF7D4 | verified_c | 162 source-object bytes</title></rect>
 <rect x="761.31" y="317.20" width="7.04" height="7.07" fill="#238636"><title>Juego y motor :: src/ufo.c :: sub_080C4ACC | verified_c | 162 source-object bytes</title></rect>
 <rect x="768.85" y="317.20" width="7.04" height="7.07" fill="#238636"><title>Juego y motor :: src/warp_star.c :: sub_0800C42C | verified_c | 162 source-object bytes</title></rect>
-<rect x="776.39" y="317.20" width="6.94" height="7.07" fill="#238636"><title>Juego y motor :: src/big_small_switch.c :: sub_0811938C | verified_c | 160 source-object bytes</title></rect>
-<rect x="783.83" y="317.20" width="6.94" height="7.07" fill="#238636"><title>Juego y motor :: src/big_small_switch.c :: sub_08119980 | verified_c | 160 source-object bytes</title></rect>
+<rect x="776.39" y="317.20" width="6.94" height="7.07" fill="#238636"><title>Juego y motor :: src/big_small_switch.c :: SwitchSetFunc | verified_c | 160 source-object bytes</title></rect>
+<rect x="783.83" y="317.20" width="6.94" height="7.07" fill="#238636"><title>Juego y motor :: src/big_small_switch.c :: SwitchMain | verified_c | 160 source-object bytes</title></rect>
 <rect x="791.28" y="317.20" width="6.94" height="7.07" fill="#238636"><title>Juego y motor :: src/blockin.c :: sub_080A4728 | verified_c | 160 source-object bytes</title></rect>
 <rect x="798.72" y="317.20" width="6.94" height="7.07" fill="#238636"><title>Juego y motor :: src/code_0800ECAC_2.c :: sub_08013A60 | verified_c | 160 source-object bytes</title></rect>
 <rect x="806.17" y="317.20" width="6.94" height="7.07" fill="#238636"><title>Juego y motor :: src/code_0800ECAC_2.c :: sub_08017C24 | verified_c | 160 source-object bytes</title></rect>
@@ -2996,7 +2996,7 @@
 <rect x="922.71" y="339.23" width="6.50" height="6.44" fill="#238636"><title>Juego y motor :: src/master_hand.c :: sub_080D1AD4 | verified_c | 138 source-object bytes</title></rect>
 <rect x="929.71" y="339.23" width="6.50" height="6.44" fill="#238636"><title>Juego y motor :: src/subgame_menu.c :: sub_0801ED08 | verified_c | 138 source-object bytes</title></rect>
 <rect x="936.71" y="339.23" width="6.50" height="6.44" fill="#238636"><title>Juego y motor :: src/wiz.c :: sub_080EAF50 | verified_c | 138 source-object bytes</title></rect>
-<rect x="943.71" y="339.23" width="6.40" height="6.44" fill="#238636"><title>Juego y motor :: src/big_small_switch.c :: sub_08119A20 | verified_c | 136 source-object bytes</title></rect>
+<rect x="943.71" y="339.23" width="6.40" height="6.44" fill="#238636"><title>Juego y motor :: src/big_small_switch.c :: SwitchUpdateHeldCount | verified_c | 136 source-object bytes</title></rect>
 <rect x="950.61" y="339.23" width="6.40" height="6.44" fill="#238636"><title>Juego y motor :: src/code_0800ECAC_2.c :: sub_08017548 | verified_c | 136 source-object bytes</title></rect>
 <rect x="957.51" y="339.23" width="6.40" height="6.44" fill="#238636"><title>Juego y motor :: src/code_08026044.c :: sub_08026610 | verified_c | 136 source-object bytes</title></rect>
 <rect x="964.41" y="339.23" width="6.40" height="6.44" fill="#238636"><title>Juego y motor :: src/code_08026044.c :: sub_0802A764 | verified_c | 136 source-object bytes</title></rect>
@@ -3197,7 +3197,7 @@
 <rect x="758.91" y="458.72" width="6.12" height="5.99" fill="#238636"><title>Juego y motor :: src/bonkers.c :: BonkersNutFly | verified_c | 122 source-object bytes</title></rect>
 <rect x="758.91" y="465.20" width="6.12" height="5.99" fill="#238636"><title>Juego y motor :: src/code_0800ECAC_2.c :: sub_08013F48 | verified_c | 122 source-object bytes</title></rect>
 <rect x="758.91" y="471.69" width="6.12" height="5.99" fill="#238636"><title>Juego y motor :: src/subgames.c :: sub_0812E588 | verified_c | 122 source-object bytes</title></rect>
-<rect x="758.91" y="478.17" width="6.12" height="5.88" fill="#238636"><title>Juego y motor :: src/big_small_switch.c :: sub_08119B3C | verified_c | 120 source-object bytes</title></rect>
+<rect x="758.91" y="478.17" width="6.12" height="5.88" fill="#238636"><title>Juego y motor :: src/big_small_switch.c :: SwitchTryWorldMapUnlock | verified_c | 120 source-object bytes</title></rect>
 <rect x="758.91" y="484.55" width="6.12" height="5.88" fill="#238636"><title>Juego y motor :: src/blockin.c :: sub_080A47C8 | verified_c | 120 source-object bytes</title></rect>
 <rect x="758.91" y="490.93" width="6.12" height="5.88" fill="#238636"><title>Juego y motor :: src/bonkers.c :: BonkersNutInit | verified_c | 120 source-object bytes</title></rect>
 <rect x="758.91" y="497.31" width="6.12" height="5.88" fill="#238636"><title>Juego y motor :: src/code_080023A4.c :: sub_080025AC | verified_c | 120 source-object bytes</title></rect>
@@ -3802,7 +3802,7 @@
 <rect x="813.93" y="532.88" width="4.93" height="5.07" fill="#238636"><title>Juego y motor :: src/soarar.c :: sub_080ABDE8 | verified_c | 86 source-object bytes</title></rect>
 <rect x="813.93" y="538.45" width="4.93" height="5.07" fill="#238636"><title>Juego y motor :: src/ufo.c :: sub_080C5340 | verified_c | 86 source-object bytes</title></rect>
 <rect x="813.93" y="544.02" width="4.93" height="4.94" fill="#238636"><title>Juego y motor :: src/batafire.c :: sub_080CB4A0 | verified_c | 84 source-object bytes</title></rect>
-<rect x="813.93" y="549.46" width="4.93" height="4.94" fill="#238636"><title>Juego y motor :: src/big_small_switch.c :: sub_08119BB8 | verified_c | 84 source-object bytes</title></rect>
+<rect x="813.93" y="549.46" width="4.93" height="4.94" fill="#238636"><title>Juego y motor :: src/big_small_switch.c :: SwitchUpdateCPUKirbyTrigger | verified_c | 84 source-object bytes</title></rect>
 <rect x="813.93" y="554.91" width="4.93" height="4.94" fill="#238636"><title>Juego y motor :: src/boxy.c :: sub_080D787C | verified_c | 84 source-object bytes</title></rect>
 <rect x="813.93" y="560.35" width="4.93" height="4.94" fill="#238636"><title>Juego y motor :: src/chip.c :: sub_080AB4A4 | verified_c | 84 source-object bytes</title></rect>
 <rect x="813.93" y="565.79" width="4.93" height="4.94" fill="#238636"><title>Juego y motor :: src/code_080023A4.c :: CreateObject | verified_c | 84 source-object bytes</title></rect>
@@ -5583,7 +5583,7 @@
 <rect x="966.41" y="574.38" width="1.62" height="1.83" fill="#238636"><title>Juego y motor :: src/sprite.c :: AnimCmd_4 | verified_c | 14 source-object bytes</title></rect>
 <rect x="966.41" y="576.70" width="1.62" height="1.83" fill="#238636"><title>Juego y motor :: src/warp_star.c :: sub_0800DFB8 | verified_c | 14 source-object bytes</title></rect>
 <rect x="966.41" y="579.03" width="1.62" height="1.50" fill="#238636"><title>Juego y motor :: src/ability_objects.c :: sub_080AAA94 | verified_c | 12 source-object bytes</title></rect>
-<rect x="966.41" y="581.03" width="1.62" height="1.50" fill="#238636"><title>Juego y motor :: src/big_small_switch.c :: sub_08119C0C | verified_c | 12 source-object bytes</title></rect>
+<rect x="966.41" y="581.03" width="1.62" height="1.50" fill="#238636"><title>Juego y motor :: src/big_small_switch.c :: SwitchDespawn | verified_c | 12 source-object bytes</title></rect>
 <rect x="966.41" y="583.02" width="1.62" height="1.50" fill="#238636"><title>Juego y motor :: src/boss_challenge_door.c :: sub_081191A8 | verified_c | 12 source-object bytes</title></rect>
 <rect x="966.41" y="585.02" width="1.62" height="1.50" fill="#238636"><title>Juego y motor :: src/boss_challenge_door.c :: sub_081191B4 | verified_c | 12 source-object bytes</title></rect>
 <rect x="966.41" y="587.01" width="1.62" height="1.50" fill="#238636"><title>Juego y motor :: src/code_080023A4.c :: sub_08002E3C | verified_c | 12 source-object bytes</title></rect>

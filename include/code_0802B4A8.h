@@ -38,7 +38,7 @@ struct Unk_0802B4A8 {
 }; /* size = 0x2C0 */
 
 struct Unk_0802CE64 {
-    /* 0x00 */ struct Sprite spr;
+    /* 0x00 */ struct Sprite sprite;
     /* 0x28 */ struct Unk_0802B4A8 *parent;
     /* 0x2C */ s32 unk2C;
     /* 0x30 */ s32 unk30;

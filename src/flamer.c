@@ -856,7 +856,7 @@ static void sub_080B998C(struct Object *flamer)
 
 static void sub_080B9AF0(struct Object *flamer)
 {
-    u32 attr = 1;
+    u32 collisionAttribute = 1;
     u8 tile;
     s16 offset;
 
@@ -869,10 +869,10 @@ static void sub_080B9AF0(struct Object *flamer)
     {
         s32 dx = (flamer->kirby3->base.x + offset - flamer->base.x) >> 8;
         s32 dy = (flamer->base.y - flamer->kirby3->base.y) >> 8;
-        u16 dist = Sqrt((dx * dx + dy * dy) * 0x100);
+        u16 distance = Sqrt((dx * dx + dy * dy) * 0x100);
 
-        dx = dx * 0x100 / dist;
-        dy = dy * 0x100 / dist;
+        dx = dx * 0x100 / distance;
+        dy = dy * 0x100 / distance;
         flamer->base.xspeed = dx * 0x10;
         flamer->base.yspeed = dy * 0x10;
         flamer->base.counter = Macro_080B89DC(flamer, 12, 9, 6);
@@ -881,27 +881,27 @@ static void sub_080B9AF0(struct Object *flamer)
     {
         tile = GetCollisionTile(flamer->base.unk56,
             ((flamer->base.x >> 8) + flamer->base.unk3E) >> 4, ((flamer->base.y >> 8) + flamer->base.unk3D) >> 4);
-        attr |= gCollisionAttributes[tile];
+        collisionAttribute |= gCollisionAttributes[tile];
     }
     if (Macro_0809FF6C(flamer, flamer->base.unk3C * 0x100, flamer->base.unk3D * 0x100))
     {
         tile = GetCollisionTile(flamer->base.unk56,
             ((flamer->base.x >> 8) + flamer->base.unk3C) >> 4, ((flamer->base.y >> 8) + flamer->base.unk3D) >> 4);
-        attr |= gCollisionAttributes[tile];
+        collisionAttribute |= gCollisionAttributes[tile];
     }
     if (Macro_0809FF6C(flamer, flamer->base.unk3E * 0x100, flamer->base.unk3F * 0x100))
     {
         tile = GetCollisionTile(flamer->base.unk56,
             ((flamer->base.x >> 8) + flamer->base.unk3E) >> 4, ((flamer->base.y >> 8) + flamer->base.unk3F) >> 4);
-        attr |= gCollisionAttributes[tile];
+        collisionAttribute |= gCollisionAttributes[tile];
     }
     if (Macro_0809FF6C(flamer, flamer->base.unk3C * 0x100, flamer->base.unk3F * 0x100))
     {
         tile = GetCollisionTile(flamer->base.unk56,
             ((flamer->base.x >> 8) + flamer->base.unk3C) >> 4, ((flamer->base.y >> 8) + flamer->base.unk3F) >> 4);
-        attr |= gCollisionAttributes[tile];
+        collisionAttribute |= gCollisionAttributes[tile];
     }
-    if (attr == 1)
+    if (collisionAttribute == 1)
     {
         if (flamer->unk9E)
         {
@@ -915,18 +915,16 @@ static void sub_080B9AF0(struct Object *flamer)
 
 static struct EffectObject *sub_080B9DF0(struct Object *flamer, s8 a1)
 {
-    struct Task *t = TaskCreate(sub_080BA004, sizeof(struct EffectObject), 0x3500, TASK_USE_IWRAM, ObjectBaseDestroy);
-    struct EffectObject *tmp = TaskGetStructPtr(t), *effectObject = tmp;
-    s32 val;
+    struct Task *task = TaskCreate(sub_080BA004, sizeof(struct EffectObject), 0x3500, TASK_USE_IWRAM, ObjectBaseDestroy);
+    struct EffectObject *tmp = TaskGetStructPtr(task), *effectObject = tmp;
 
-    ClearEffectObject(tmp);
+    ClearEffectObject(effectObject);
     effectObject->header.kind = 3;
     effectObject->x = flamer->base.x;
     effectObject->y = flamer->base.y;
     effectObject->parent = flamer;
     effectObject->roomId = flamer->base.roomId;
-    val = gUnk_083547E0[a1 & 3];
-    effectObject->y += val * 0x100;
+    effectObject->y += gUnk_083547E0[a1 & 3] * 0x100;
     if (Macro_0810B1F4(&flamer->base))
         effectObject->flags |= 0x2000;
     effectObject->flags |= 0x4000;
@@ -1113,7 +1111,7 @@ static void sub_080BA5B8(struct Object *flamer)
     flamer->base.flags |= 4;
 }
 
-static void nullsub_125(struct Object *flamer)
+static void nullsub_125(struct Object *flamer UNUSED)
 {
 }
 
