@@ -3,7 +3,7 @@
 <desc id="desc">Byte-weighted unlinked main-object text. Original assembly and unattributed text are separate. No ROM match established.</desc>
 <rect width="1000" height="680" fill="#0d1117"/>
 <text x="14" y="26" fill="#e6edf3" font-size="18">AmazingMirrorDecomp | existing function names</text>
-<text x="14" y="49" fill="#e6edf3" font-size="13">761/5783 existing names | ROM match: not verified</text>
+<text x="14" y="49" fill="#e6edf3" font-size="13">769/5783 existing names | ROM match: not verified</text>
 <text x="14" y="69" fill="#e6edf3" font-size="11">Scope: unlinked main .text objects; archives, multiboot, non-text and cartridge header excluded.</text>
 <g><title>src/kirby.c: 205,848 measured bytes</title>
 <rect x="9.00" y="85.00" width="34.77" height="30.24" fill="#238636"><title>src/kirby.c :: KirbySwim | 3076 bytes | c | object offset 0x1C580</title></rect>
@@ -6086,18 +6086,18 @@
 <rect x="834.75" y="426.31" width="1.32" height="0.00" fill="#484f58"><title>src/mirror_door.c :: &lt;unattributed&gt; | 2 bytes | unknown | object offset 0xA56</title></rect>
 </g>
 <g><title>src/big_small_switch.c: 2,644 measured bytes</title>
-<rect x="838.56" y="398.39" width="12.62" height="17.56" fill="#484f58"><title>src/big_small_switch.c :: sub_081194DC | 758 bytes | c | object offset 0x318</title></rect>
-<rect x="838.56" y="416.45" width="12.62" height="9.70" fill="#484f58"><title>src/big_small_switch.c :: sub_081197D4 | 428 bytes | c | object offset 0x610</title></rect>
+<rect x="838.56" y="398.39" width="12.62" height="17.56" fill="#238636"><title>src/big_small_switch.c :: SwitchCheckPressAndGiveTomato | 758 bytes | c | object offset 0x318</title></rect>
+<rect x="838.56" y="416.45" width="12.62" height="9.70" fill="#238636"><title>src/big_small_switch.c :: SwitchUpdatePressState | 428 bytes | c | object offset 0x610</title></rect>
 <rect x="851.69" y="398.39" width="8.56" height="8.34" fill="#238636"><title>src/big_small_switch.c :: CreateSmallSwitch | 256 bytes | c | object offset 0x0</title></rect>
 <rect x="860.74" y="398.39" width="6.58" height="8.34" fill="#238636"><title>src/big_small_switch.c :: CreateBigSwitch | 200 bytes | c | object offset 0x100</title></rect>
 <rect x="851.69" y="407.23" width="7.90" height="5.97" fill="#484f58"><title>src/big_small_switch.c :: sub_0811942C | 174 bytes | c | object offset 0x268</title></rect>
-<rect x="860.09" y="407.23" width="7.23" height="5.97" fill="#484f58"><title>src/big_small_switch.c :: sub_0811938C | 160 bytes | c | object offset 0x1C8</title></rect>
-<rect x="851.69" y="413.70" width="6.89" height="6.27" fill="#484f58"><title>src/big_small_switch.c :: sub_08119980 | 160 bytes | c | object offset 0x7BC</title></rect>
+<rect x="860.09" y="407.23" width="7.23" height="5.97" fill="#238636"><title>src/big_small_switch.c :: SwitchSetFunc | 160 bytes | c | object offset 0x1C8</title></rect>
+<rect x="851.69" y="413.70" width="6.89" height="6.27" fill="#238636"><title>src/big_small_switch.c :: SwitchMain | 160 bytes | c | object offset 0x7BC</title></rect>
 <rect x="851.69" y="420.47" width="6.89" height="5.68" fill="#484f58"><title>src/big_small_switch.c :: sub_08119AA8 | 146 bytes | c | object offset 0x8E4</title></rect>
-<rect x="859.08" y="413.70" width="8.24" height="4.36" fill="#484f58"><title>src/big_small_switch.c :: sub_08119A20 | 136 bytes | c | object offset 0x85C</title></rect>
-<rect x="859.08" y="418.57" width="4.14" height="7.58" fill="#484f58"><title>src/big_small_switch.c :: sub_08119B3C | 120 bytes | c | object offset 0x978</title></rect>
-<rect x="863.72" y="418.57" width="3.60" height="5.91" fill="#484f58"><title>src/big_small_switch.c :: sub_08119BB8 | 84 bytes | c | object offset 0x9F4</title></rect>
-<rect x="863.72" y="424.97" width="1.74" height="1.18" fill="#484f58"><title>src/big_small_switch.c :: sub_08119C0C | 12 bytes | c | object offset 0xA48</title></rect>
+<rect x="859.08" y="413.70" width="8.24" height="4.36" fill="#238636"><title>src/big_small_switch.c :: SwitchUpdateHeldCount | 136 bytes | c | object offset 0x85C</title></rect>
+<rect x="859.08" y="418.57" width="4.14" height="7.58" fill="#238636"><title>src/big_small_switch.c :: SwitchTryWorldMapUnlock | 120 bytes | c | object offset 0x978</title></rect>
+<rect x="863.72" y="418.57" width="3.60" height="5.91" fill="#238636"><title>src/big_small_switch.c :: SwitchUpdateCPUKirbyTrigger | 84 bytes | c | object offset 0x9F4</title></rect>
+<rect x="863.72" y="424.97" width="1.74" height="1.18" fill="#238636"><title>src/big_small_switch.c :: SwitchDespawn | 12 bytes | c | object offset 0xA48</title></rect>
 <rect x="865.96" y="424.97" width="0.25" height="0.34" fill="#484f58"><title>src/big_small_switch.c :: &lt;unattributed&gt; | 2 bytes | unknown | object offset 0x316</title></rect>
 <rect x="865.96" y="425.81" width="0.25" height="0.34" fill="#484f58"><title>src/big_small_switch.c :: &lt;unattributed&gt; | 2 bytes | unknown | object offset 0x60E</title></rect>
 <rect x="866.70" y="424.97" width="0.62" height="0.06" fill="#484f58"><title>src/big_small_switch.c :: &lt;unattributed&gt; | 2 bytes | unknown | object offset 0x976</title></rect>
