@@ -13,8 +13,8 @@
 <text x="230" y="151" font-size="14">5,646</text>
 <text x="325" y="151" font-size="14">5,644</text>
 <text x="465" y="151" font-size="14">0</text>
-<text x="595" y="151" font-size="14">2</text>
-<text x="720" y="151" font-size="14">0</text>
+<text x="595" y="151" font-size="14">1</text>
+<text x="720" y="151" font-size="14">1</text>
 <text x="850" y="151" font-size="14">0</text>
 <text x="16" y="182" font-size="14">SDK / bibliotecas</text>
 <text x="230" y="182" font-size="14">143</text>
@@ -34,14 +34,14 @@
 <text x="230" y="244" font-size="14">5,791</text>
 <text x="325" y="244" font-size="14">5,725</text>
 <text x="465" y="244" font-size="14">0</text>
-<text x="595" y="244" font-size="14">2</text>
-<text x="720" y="244" font-size="14">0</text>
+<text x="595" y="244" font-size="14">1</text>
+<text x="720" y="244" font-size="14">1</text>
 <text x="850" y="244" font-size="14">64</text>
 <text x="16" y="285" font-size="16">Nombres existentes / sin nombre descriptivo</text>
-<text x="16" y="313" font-size="13">Juego y motor: 621 / 5,025</text>
+<text x="16" y="313" font-size="13">Juego y motor: 629 / 5,017</text>
 <text x="506" y="313" font-size="13">SDK / bibliotecas: 132 / 11</text>
 <text x="16" y="340" font-size="13">Arranque: 2 / 0</text>
-<text x="506" y="340" font-size="13">Total: 755 / 5,036</text>
+<text x="506" y="340" font-size="13">Total: 763 / 5,028</text>
 <text x="16" y="375" font-size="16">Bibliotecas del compilador y programas auxiliares (contados aparte del principal)</text>
 <text x="16" y="405" font-size="12">Programa</text>
 <text x="590" y="405" font-size="12">Funciones</text>
@@ -78,7 +78,7 @@
 <text x="690" y="562" font-size="12">1</text>
 <text x="790" y="562" font-size="12">0</text>
 <text x="900" y="562" font-size="12">355</text>
-<text x="16" y="590" font-size="13">Todos los programas: 1,248 nombres existentes / 5,712 sin nombre descriptivo.</text>
+<text x="16" y="590" font-size="13">Todos los programas: 1,256 nombres existentes / 5,704 sin nombre descriptivo.</text>
 <text x="16" y="610" font-size="12">Las copias de biblioteca en distintos programas se cuentan por separado. Aliases no se duplican.</text>
 <text x="16" y="633" font-size="12">C disponible / borradores sin crédito EU. Nombres existentes pendientes de auditoría semántica.</text>
 <text x="16" y="655" font-size="12">Fuentes sin inventariar o funciones regionales aún no delimitadas no reciben un total inventado.</text>

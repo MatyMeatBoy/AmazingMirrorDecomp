@@ -305,7 +305,7 @@
 <rect x="266.60" y="216.49" width="15.64" height="15.93" fill="#238636"><title>src/code_0806F780.c :: sub_080711A8 | 0x080711F0 | 760 bytes</title></rect>
 <rect x="266.60" y="232.91" width="15.64" height="15.93" fill="#238636"><title>src/code_08138D64.c :: sub_0813CDE4 | 0x0813CE9C | 760 bytes</title></rect>
 <rect x="266.60" y="249.34" width="15.64" height="15.88" fill="#238636"><title>src/master_hand.c :: sub_080D2954 | 0x080D299C | 758 bytes</title></rect>
-<rect x="266.60" y="265.72" width="15.64" height="15.88" fill="#238636"><title>src/big_small_switch.c :: sub_081194DC | 0x08119524 | 758 bytes</title></rect>
+<rect x="266.60" y="265.72" width="15.64" height="15.88" fill="#238636"><title>src/big_small_switch.c :: SwitchCheckPressAndGiveTomato | 0x08119524 | 758 bytes</title></rect>
 <rect x="266.60" y="282.10" width="15.64" height="15.84" fill="#238636"><title>src/kirby.c :: sub_08055920 | 0x08055968 | 756 bytes</title></rect>
 <rect x="266.60" y="298.44" width="15.64" height="15.84" fill="#238636"><title>src/kirby.c :: sub_08064DF4 | 0x08064E3C | 756 bytes</title></rect>
 <rect x="266.60" y="314.78" width="15.64" height="15.84" fill="#238636"><title>src/code_0806F780.c :: sub_0807A4F4 | 0x0807A53C | 756 bytes</title></rect>
@@ -922,7 +922,7 @@
 <rect x="494.39" y="230.18" width="11.83" height="11.61" fill="#238636"><title>src/code_0806F780.c :: sub_0807F840 | 0x0807F888 | 428 bytes</title></rect>
 <rect x="494.39" y="242.29" width="11.83" height="11.61" fill="#238636"><title>src/code_0806F780.c :: sub_08098F6C | 0x08098FB4 | 428 bytes</title></rect>
 <rect x="494.39" y="254.41" width="11.83" height="11.61" fill="#238636"><title>src/golem.c :: sub_080C5CB8 | 0x080C5D00 | 428 bytes</title></rect>
-<rect x="494.39" y="266.52" width="11.83" height="11.61" fill="#238636"><title>src/big_small_switch.c :: sub_081197D4 | 0x0811981C | 428 bytes</title></rect>
+<rect x="494.39" y="266.52" width="11.83" height="11.61" fill="#238636"><title>src/big_small_switch.c :: SwitchUpdatePressState | 0x0811981C | 428 bytes</title></rect>
 <rect x="494.39" y="278.63" width="11.83" height="11.61" fill="#238636"><title>src/pause_world_map.c :: CreateWorldMapLine | 0x081253A0 | 428 bytes</title></rect>
 <rect x="494.39" y="290.74" width="11.83" height="11.61" fill="#238636"><title>src/subgames.c :: sub_081334DC | 0x08133584 | 428 bytes</title></rect>
 <rect x="494.39" y="302.85" width="11.83" height="11.61" fill="#238636"><title>src/subgames.c :: sub_081378D4 | 0x0813797C | 428 bytes</title></rect>
@@ -2794,8 +2794,8 @@
 <rect x="880.36" y="314.52" width="7.00" height="6.94" fill="#238636"><title>src/gobbler.c :: sub_080E4E6C | 0x080E4EB4 | 160 bytes</title></rect>
 <rect x="887.86" y="314.52" width="7.00" height="6.94" fill="#238636"><title>src/gobbler.c :: sub_080E53E8 | 0x080E5430 | 160 bytes</title></rect>
 <rect x="895.36" y="314.52" width="7.00" height="6.94" fill="#238636"><title>src/dark_mind.c :: sub_08113508 | 0x08113550 | 160 bytes</title></rect>
-<rect x="902.86" y="314.52" width="7.00" height="6.94" fill="#238636"><title>src/big_small_switch.c :: sub_0811938C | 0x081193D4 | 160 bytes</title></rect>
-<rect x="910.36" y="314.52" width="7.00" height="6.94" fill="#238636"><title>src/big_small_switch.c :: sub_08119980 | 0x081199C8 | 160 bytes</title></rect>
+<rect x="902.86" y="314.52" width="7.00" height="6.94" fill="#238636"><title>src/big_small_switch.c :: SwitchSetFunc | 0x081193D4 | 160 bytes</title></rect>
+<rect x="910.36" y="314.52" width="7.00" height="6.94" fill="#238636"><title>src/big_small_switch.c :: SwitchMain | 0x081199C8 | 160 bytes</title></rect>
 <rect x="917.85" y="314.52" width="7.00" height="6.94" fill="#238636"><title>src/shotzo.c :: sub_0811A934 | 0x0811A97C | 160 bytes</title></rect>
 <rect x="925.35" y="314.52" width="7.00" height="6.94" fill="#238636"><title>src/pause_area_map.c :: AreaMapDoPalettePulse | 0x08127A5C | 160 bytes</title></rect>
 <rect x="932.85" y="314.52" width="7.00" height="6.94" fill="#238636"><title>src/logo.c :: LogoCopyPalette | 0x08138B4C | 160 bytes</title></rect>
@@ -3037,7 +3037,7 @@
 <rect x="743.94" y="425.74" width="6.42" height="6.36" fill="#238636"><title>src/dark_mind.c :: sub_08114954 | 0x0811499C | 136 bytes</title></rect>
 <rect x="743.94" y="432.60" width="6.42" height="6.36" fill="#238636"><title>src/dark_mind.c :: sub_08115284 | 0x081152CC | 136 bytes</title></rect>
 <rect x="743.94" y="439.46" width="6.42" height="6.36" fill="#238636"><title>src/dark_mind.c :: sub_08115814 | 0x0811585C | 136 bytes</title></rect>
-<rect x="743.94" y="446.32" width="6.42" height="6.36" fill="#238636"><title>src/big_small_switch.c :: sub_08119A20 | 0x08119A68 | 136 bytes</title></rect>
+<rect x="743.94" y="446.32" width="6.42" height="6.36" fill="#238636"><title>src/big_small_switch.c :: SwitchUpdateHeldCount | 0x08119A68 | 136 bytes</title></rect>
 <rect x="743.94" y="453.18" width="6.42" height="6.36" fill="#238636"><title>src/pause_world_map.c :: WorldMapLineDrawn | 0x081256AC | 136 bytes</title></rect>
 <rect x="743.94" y="460.04" width="6.42" height="6.36" fill="#238636"><title>src/subgames.c :: sub_0812DB2C | 0x0812DBD4 | 136 bytes</title></rect>
 <rect x="743.94" y="466.90" width="6.42" height="6.36" fill="#238636"><title>src/subgames.c :: sub_08131524 | 0x081315CC | 136 bytes</title></rect>
@@ -3249,7 +3249,7 @@
 <rect x="764.08" y="434.58" width="5.97" height="5.98" fill="#238636"><title>src/dark_mind.c :: sub_08114B28 | 0x08114B70 | 120 bytes</title></rect>
 <rect x="764.08" y="441.06" width="5.97" height="5.98" fill="#238636"><title>src/dark_mind.c :: sub_08114C44 | 0x08114C8C | 120 bytes</title></rect>
 <rect x="764.08" y="447.54" width="5.97" height="5.98" fill="#238636"><title>src/dark_mind.c :: sub_08118600 | 0x08118648 | 120 bytes</title></rect>
-<rect x="764.08" y="454.01" width="5.97" height="5.98" fill="#238636"><title>src/big_small_switch.c :: sub_08119B3C | 0x08119B84 | 120 bytes</title></rect>
+<rect x="764.08" y="454.01" width="5.97" height="5.98" fill="#238636"><title>src/big_small_switch.c :: SwitchTryWorldMapUnlock | 0x08119B84 | 120 bytes</title></rect>
 <rect x="764.08" y="460.49" width="5.97" height="5.98" fill="#238636"><title>src/kirby_cannon.c :: sub_08121AF8 | 0x08121B40 | 120 bytes</title></rect>
 <rect x="764.08" y="466.96" width="5.97" height="5.98" fill="#238636"><title>src/pause_world_map.c :: WorldMapToGame | 0x08126B84 | 120 bytes</title></rect>
 <rect x="764.08" y="473.44" width="5.97" height="5.98" fill="#238636"><title>src/subgames.c :: sub_0812CD5C | 0x0812CE04 | 120 bytes</title></rect>
@@ -3876,7 +3876,7 @@
 <rect x="845.35" y="416.63" width="4.97" height="4.86" fill="#238636"><title>src/mega_titan.c :: sub_080F4818 | 0x080F4860 | 84 bytes</title></rect>
 <rect x="850.82" y="416.63" width="4.97" height="4.86" fill="#238636"><title>src/dark_mind.c :: sub_081039AC | 0x081039F4 | 84 bytes</title></rect>
 <rect x="856.28" y="416.63" width="4.97" height="4.86" fill="#238636"><title>src/dark_mind.c :: sub_0810E300 | 0x0810E348 | 84 bytes</title></rect>
-<rect x="861.75" y="416.63" width="4.97" height="4.86" fill="#238636"><title>src/big_small_switch.c :: sub_08119BB8 | 0x08119C00 | 84 bytes</title></rect>
+<rect x="861.75" y="416.63" width="4.97" height="4.86" fill="#238636"><title>src/big_small_switch.c :: SwitchUpdateCPUKirbyTrigger | 0x08119C00 | 84 bytes</title></rect>
 <rect x="867.21" y="416.63" width="4.97" height="4.86" fill="#238636"><title>src/shotzo.c :: sub_0811AA2C | 0x0811AA74 | 84 bytes</title></rect>
 <rect x="872.68" y="416.63" width="4.97" height="4.86" fill="#238636"><title>src/unknown_87.c :: sub_0812102C | 0x08121074 | 84 bytes</title></rect>
 <rect x="878.14" y="416.63" width="4.97" height="4.86" fill="#238636"><title>src/pause_world_map.c :: WorldMapLineInit | 0x081265A8 | 84 bytes</title></rect>
@@ -5644,7 +5644,7 @@
 <rect x="967.86" y="557.74" width="1.51" height="1.58" fill="#238636"><title>src/dark_mind.c :: sub_08113C90 | 0x08113CD8 | 12 bytes</title></rect>
 <rect x="969.87" y="557.74" width="1.51" height="1.58" fill="#238636"><title>src/boss_challenge_door.c :: sub_081191A8 | 0x081191F0 | 12 bytes</title></rect>
 <rect x="971.88" y="557.74" width="1.51" height="1.58" fill="#238636"><title>src/boss_challenge_door.c :: sub_081191B4 | 0x081191FC | 12 bytes</title></rect>
-<rect x="973.90" y="557.74" width="1.51" height="1.58" fill="#238636"><title>src/big_small_switch.c :: sub_08119C0C | 0x08119C54 | 12 bytes</title></rect>
+<rect x="973.90" y="557.74" width="1.51" height="1.58" fill="#238636"><title>src/big_small_switch.c :: SwitchDespawn | 0x08119C54 | 12 bytes</title></rect>
 <rect x="975.91" y="557.74" width="1.51" height="1.58" fill="#238636"><title>src/pause_world_map.c :: WorldMapUnlockMoonlightMansion | 0x081264A8 | 12 bytes</title></rect>
 <rect x="977.92" y="557.74" width="1.51" height="1.58" fill="#238636"><title>src/pause_world_map.c :: WorldMapUnlockRainbowRouteEast | 0x081264B4 | 12 bytes</title></rect>
 <rect x="979.93" y="557.74" width="1.51" height="1.58" fill="#238636"><title>src/pause_world_map.c :: WorldMapUnlockRainbowRouteSouth | 0x081264C0 | 12 bytes</title></rect>

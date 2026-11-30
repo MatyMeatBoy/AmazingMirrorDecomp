@@ -1125,13 +1125,13 @@
     },
     {
       "source": "src/big_small_switch.c",
-      "name": "sub_0811938C",
+      "name": "SwitchSetFunc",
       "aliases": [
-        "sub_0811938C"
+        "SwitchSetFunc"
       ],
       "domain": "game",
       "state": "verified_c",
-      "existing_name": false,
+      "existing_name": true,
       "source_object_bytes": 160,
       "eu_start": 1151956,
       "eu_bytes": 160
@@ -1151,52 +1151,52 @@
     },
     {
       "source": "src/big_small_switch.c",
-      "name": "sub_081194DC",
+      "name": "SwitchCheckPressAndGiveTomato",
       "aliases": [
-        "sub_081194DC"
+        "SwitchCheckPressAndGiveTomato"
       ],
       "domain": "game",
       "state": "verified_c",
-      "existing_name": false,
+      "existing_name": true,
       "source_object_bytes": 758,
       "eu_start": 1152292,
       "eu_bytes": 758
     },
     {
       "source": "src/big_small_switch.c",
-      "name": "sub_081197D4",
+      "name": "SwitchUpdatePressState",
       "aliases": [
-        "sub_081197D4"
+        "SwitchUpdatePressState"
       ],
       "domain": "game",
       "state": "verified_c",
-      "existing_name": false,
+      "existing_name": true,
       "source_object_bytes": 428,
       "eu_start": 1153052,
       "eu_bytes": 428
     },
     {
       "source": "src/big_small_switch.c",
-      "name": "sub_08119980",
+      "name": "SwitchMain",
       "aliases": [
-        "sub_08119980"
+        "SwitchMain"
       ],
       "domain": "game",
       "state": "verified_c",
-      "existing_name": false,
+      "existing_name": true,
       "source_object_bytes": 160,
       "eu_start": 1153480,
       "eu_bytes": 160
     },
     {
       "source": "src/big_small_switch.c",
-      "name": "sub_08119A20",
+      "name": "SwitchUpdateHeldCount",
       "aliases": [
-        "sub_08119A20"
+        "SwitchUpdateHeldCount"
       ],
       "domain": "game",
       "state": "verified_c",
-      "existing_name": false,
+      "existing_name": true,
       "source_object_bytes": 136,
       "eu_start": 1153640,
       "eu_bytes": 136
@@ -1216,13 +1216,13 @@
     },
     {
       "source": "src/big_small_switch.c",
-      "name": "sub_08119B3C",
+      "name": "SwitchTryWorldMapUnlock",
       "aliases": [
-        "sub_08119B3C"
+        "SwitchTryWorldMapUnlock"
       ],
       "domain": "game",
       "state": "verified_c",
-      "existing_name": false,
+      "existing_name": true,
       "source_object_bytes": 120,
       "eu_start": 1153924,
       "eu_bytes": 120
@@ -1242,26 +1242,26 @@
     },
     {
       "source": "src/big_small_switch.c",
-      "name": "sub_08119BB8",
+      "name": "SwitchUpdateCPUKirbyTrigger",
       "aliases": [
-        "sub_08119BB8"
+        "SwitchUpdateCPUKirbyTrigger"
       ],
       "domain": "game",
       "state": "verified_c",
-      "existing_name": false,
+      "existing_name": true,
       "source_object_bytes": 84,
       "eu_start": 1154048,
       "eu_bytes": 84
     },
     {
       "source": "src/big_small_switch.c",
-      "name": "sub_08119C0C",
+      "name": "SwitchDespawn",
       "aliases": [
-        "sub_08119C0C"
+        "SwitchDespawn"
       ],
       "domain": "game",
       "state": "verified_c",
-      "existing_name": false,
+      "existing_name": true,
       "source_object_bytes": 12,
       "eu_start": 1154132,
       "eu_bytes": 12
@@ -64683,7 +64683,7 @@
         "compiled": true,
         "assembled": true,
         "compiler_flags": "-mthumb-interwork -Wimplicit -Wparentheses -Werror -O2 -fhex-asm -f2003-patch -ffix-debug-line -g",
-        "object_sha256": "a66c2275cb0c1268c305b9c3194c04d4ea899f85e3d1fc48930f0bccb49b0b44",
+        "object_sha256": "85dbe156cc8cff481598f437953757e0ec262ca38a7585dee1ae1c184f79db38",
         "c_functions": [
           "CreateShotzo",
           "CreateShotzoBullet",
@@ -75192,34 +75192,20 @@
         "sub_0800F044"
       ],
       "domain": "game",
-      "state": "drafts",
+      "state": "pending_asm",
       "existing_name": false,
-      "source_object_bytes": 3596,
-      "draft_source": "docs/research/drafts/sub_0800F044.c",
-      "draft_evidence": "docs/research/drafts/sub_0800F044.evidence.json",
-      "draft_compilation": {
-        "source": "docs/research/drafts/sub_0800F044.c",
-        "nonmatching": false,
-        "compiled": true,
-        "assembled": true,
-        "compiler_flags": "-mthumb-interwork -Wimplicit -Wparentheses -Werror -O2 -fhex-asm -f2003-patch -ffix-debug-line -g",
-        "object_sha256": "0c056889e8ad82be3f5363bdc2a79ecdf73d3ddd76819a00a3aa1891bd7f0237",
-        "c_functions": [
-          "sub_0800F044"
-        ],
-        "text_bytes": 3576
-      }
+      "source_object_bytes": 3596
     }
   ],
   "game": {
     "verified_c": 5644,
     "c_pending_eu": 0,
-    "drafts": 2,
-    "pending_asm": 0,
+    "drafts": 1,
+    "pending_asm": 1,
     "original_asm": 0,
     "total": 5646,
-    "existing_names": 621,
-    "unnamed": 5025
+    "existing_names": 629,
+    "unnamed": 5017
   },
   "sdk": {
     "verified_c": 81,
@@ -75244,14 +75230,16 @@
   "all": {
     "verified_c": 5725,
     "c_pending_eu": 0,
-    "drafts": 2,
-    "pending_asm": 0,
+    "drafts": 1,
+    "pending_asm": 1,
     "original_asm": 64,
     "total": 5791,
-    "existing_names": 755,
-    "unnamed": 5036
+    "existing_names": 763,
+    "unnamed": 5028
   },
-  "draft_issues": [],
+  "draft_issues": [
+    "sub_0800F044.evidence.json: Draft dependency changed: include/object.h"
+  ],
   "additional_inventory": {
     "available": true,
     "scope": "Compiled source function instances in separate programs; no European matching credit.",
