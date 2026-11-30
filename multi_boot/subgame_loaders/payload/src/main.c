@@ -86,8 +86,14 @@ static void sub_020384D0(void)
     INTR_VECTOR = gIntrMainBuf;
     DmaFill32(3, 0xA0, OAM, OAM_SIZE);
     REG_IE = INTR_FLAG_VBLANK;
-    // Cartridge header: fixed value 0x96 and game code "B8KE"
+    // Cartridge header: fixed value 0x96 and regional game code
+#ifdef REGION_EU
+    // "B8KP"
+    if (*(vu8 *)0x080000B2 == 0x96 && *(u32 *)0x080000AC == 0x504B3842)
+#else
+    // "B8KE"
     if (*(vu8 *)0x080000B2 == 0x96 && *(u32 *)0x080000AC == 0x454B3842)
+#endif
         REG_IE |= INTR_FLAG_GAMEPAK;
     REG_DISPSTAT = DISPSTAT_VBLANK_INTR;
     REG_IME = 1;
