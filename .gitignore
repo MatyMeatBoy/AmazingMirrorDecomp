@@ -67,3 +67,8 @@ _Deparsed_XSubs.pm
 # Reproducible reporting tools and tests are maintained source, not scratch files.
 !tools/progress/*.py
 !tests/*.py
+
+# worker toolkit
+.claims/
+.venv-kabi/
+tools/permuter/
