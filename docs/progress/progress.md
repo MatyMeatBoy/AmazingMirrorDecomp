@@ -35,20 +35,3 @@ Inventario de fuentes principales: excluye archivos de biblioteca del compilador
 Borrador C significa definición alternativa legible; no recibe crédito C verificado. Los nombres existentes no equivalen a nombres auditados.
 SDK agrupa SRAM, m4a, MultiSio, MultiBoot, Sio32MultiLoad y wrappers BIOS. Los adaptadores específicos del juego permanecen en juego/motor. Arranque contiene crt0.
 Inventario completo: [functions.json](functions.json).
-
-## Bibliotecas del compilador y auxiliares
-
-**Total contabilizado: 6,960 funciones**, incluidas las copias de biblioteca de cada programa. No es un total europeo verificado.
-
-| Programa | Funciones | C disponible | C EU verificado | ASM |
-|---|---:|---:|---:|---:|
-| Principal: libc/libgcc | 76 | 56 | 56 | 20 |
-| multi_boot/subgame_loaders | 1 | 0 | 0 | 1 |
-| multi_boot/subgame_loaders/payload | 47 | 0 | 0 | 47 |
-| multi_boot/unk_8D94B9C | 344 | 1 | 0 | 343 |
-| multi_boot/unk_8E1FE28 | 345 | 1 | 0 | 344 |
-| multi_boot/unk_8E8490C | 356 | 1 | 0 | 355 |
-
-Solo las instancias del programa principal con prueba regional reciben crédito C EU; las copias auxiliares no heredan esa prueba. Los aliases comparten una función. La entrada manual __start del cargador se cuenta una vez; no se cuentan etiquetas internas.
-
-Nombre existente en todo el inventario: **1,256**; sin nombre descriptivo: **5,704**. Las propuestas externas sin revisar no se cuentan como nombres confirmados.
