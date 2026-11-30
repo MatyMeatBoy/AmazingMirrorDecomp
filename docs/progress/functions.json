@@ -64683,7 +64683,7 @@
         "compiled": true,
         "assembled": true,
         "compiler_flags": "-mthumb-interwork -Wimplicit -Wparentheses -Werror -O2 -fhex-asm -f2003-patch -ffix-debug-line -g",
-        "object_sha256": "c6e60af53c7febaa4b576eafbea14ba231d714e83cfc6bbfca7abb7f633f81dd",
+        "object_sha256": "1a7a86ed50a4cbed9b9dbeb55e7f04c4f286ad5b0e744e90f9b8f8707221f6c5",
         "c_functions": [
           "CreateShotzo",
           "CreateShotzoBullet",

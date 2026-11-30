@@ -15,6 +15,19 @@ Verified source-backed local data: 185,410 unique bytes. C initializers and incl
 
 Owned local full-ROM rebuild receipt; CI validates current source evidence and does not obtain the ROM.
 
+## Programas multiboot auxiliares (C EU verificado)
+
+C multiboot verificado: **44 funciones, 8,514 bytes** (fila aparte; no suma al porcentaje del programa principal).
+
+| Programa | Objetivo | Funciones C | Bytes C | Copias EU comparadas |
+|---|---|---:|---:|---:|
+| Speed Eaters loader payload | `multi_boot/subgame_loaders/payload` | 23 | 7,752 | 5 (0xD782E0, 0xD9AE7C, 0xDBD908, 0xDE0564, 0xE03248) |
+| Speed Eaters sub-game | `multi_boot/unk_8D94B9C` | 7 | 254 | 5 (0xD7C410, 0xD9EE9C, 0xDC1AF0, 0xDE47C0, 0xE07290) |
+| Crackity Hack sub-game | `multi_boot/unk_8E1FE28` | 7 | 254 | 1 (0xE2A0CC) |
+| Wave Ride sub-game | `multi_boot/unk_8E8490C` | 7 | 254 | 5 (0xE63DB4, 0xE90D68, 0xEBDCA4, 0xEEAC00, 0xF17A94) |
+
+Cada objeto C se compila con el perfil europeo, se reubica y se compara byte a byte con cada copia de la imagen en la ROM EU; ensamblador y datos siguen siendo bytes originales.
+
 ## Funciones por categoría
 
 | Categoría | Total | C EU verificado | C pendiente EU | Borrador C | ASM pendiente | ASM conservado |
