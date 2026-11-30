@@ -28,7 +28,12 @@ def provenance(root,include_libraries=False):
     tracked=subprocess.check_output(['git','ls-files','--cached','--others','--exclude-standard','-z'],cwd=root).decode().split('\0')
     prefixes=('src/','include/','asm/','constants/','graphics/','tools/preproc/','tools/gbagfx/')
     paths={name for name in tracked if name and (name.startswith(prefixes) or name in {'Makefile','GNUmakefile','linker.ld','make_tools.mk','graphics_file_rules.mk','audio_rules.mk'})}
-    paths.update('tools/progress/'+name+'.py' for name in ('eu_match','eu_build','metadata_build','library_metadata'))
+    paths.update('tools/progress/'+name+'.py' for name in ('eu_match','eu_build','metadata_build','library_metadata','eu_multiboot'))
+    # Multiboot C verified by eu_multiboot: sources, headers and link order of each target.
+    from eu_multiboot import TARGETS
+    for spec in TARGETS:
+        base=spec['target']+'/'
+        paths.update(name for name in tracked if name.startswith((base+'src/',base+'include/')) or name in {base+'linker.ld',base+'Makefile'})
     hashes,modes={},{}
     for name in sorted(paths):
         path=root/name
@@ -176,8 +181,11 @@ def build(root,rom_path):
         pending.append(dict(offset=cursor,size=len(original)-cursor,kind='owned_rom_fallback'))
     if bytes(rebuilt)!=original or hashlib.sha1(rebuilt).hexdigest()!=EU_SHA1:
         raise ValueError('full EU ROM comparison failed')
+    import eu_multiboot
+    receipt['multiboot']=eu_multiboot.verify(root,original)
     receipt.update(analysis_only=False,rom_match_verified=True,full_rom_byte_compare=True,expected_sha1=EU_SHA1,rebuilt_sha1=hashlib.sha1(rebuilt).hexdigest(),rom_size=len(original),credited_c_bytes=sum(s['size'] for s in c_spans),code_bytes=CODE_END-188,c_spans=c_spans,pending_spans=pending,modules=modules,matcher_sha256=digest(root/'tools/progress/eu_match.py'),builder_sha256=digest(Path(__file__)),method='compiled ELF ARM REL relocation; complete local-section proof; owned ROM fallback outside credited spans')
     receipt['inputs_sha256'],receipt['source_hash_modes']=provenance(root,include_libraries=True)
+    receipt['multiboot_verifier_sha256']=receipt['inputs_sha256']['tools/progress/eu_multiboot.py']
     if receipt['inputs_sha256']!=initial_hashes or receipt['source_hash_modes']!=initial_modes:
         raise ValueError('source inputs changed during EU build')
     from metadata_build import validate_manifest
@@ -194,6 +202,8 @@ def build(root,rom_path):
     (out/'katam_eu.gba').write_bytes(rebuilt)
     (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
     print(len(modules),'verified modules;',receipt['credited_c_bytes'],'C bytes;',100*receipt['credited_c_bytes']/receipt['code_bytes'],'%; full16MiB compare+SHA1 OK')
+    mb=receipt['multiboot']
+    print('multiboot C:',mb['function_count'],'functions,',mb['function_bytes'],'bytes in',len(mb['targets']),'targets;',sum(t['copy_count'] for t in mb['targets']),'EU image copies byte-compared OK')
     return receipt
 
 

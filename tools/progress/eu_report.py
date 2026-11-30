@@ -51,6 +51,48 @@ def source_data_spans(receipt):
     return spans
 
 
+def assess_multiboot(receipt, inputs, main_verified):
+    """Auxiliary multiboot C evidence; never part of the main-game C percentage."""
+    mb = receipt.get('multiboot')
+    if mb is None:
+        return {'available': False, 'verified': False, 'issues': ['No multiboot verification in receipt'], 'rows': [],
+                'function_count': 0, 'function_bytes': 0}
+    issues = []
+    try:
+        from eu_multiboot import TARGETS
+        expected = {t['target']: tuple(t['images']) for t in TARGETS}
+    except ImportError:
+        expected = {}; issues.append('Multiboot verifier unavailable')
+    if not hash_value(receipt.get('multiboot_verifier_sha256')) or receipt.get('multiboot_verifier_sha256') != inputs.get('tools/progress/eu_multiboot.py'):
+        issues.append('Multiboot verifier fingerprint missing or changed')
+    rows = []
+    targets = mb.get('targets', []) if isinstance(mb, dict) else []
+    if {t.get('target') for t in targets} != set(expected):
+        issues.append('Multiboot target set changed')
+    for t in targets:
+        images = tuple(c.get('image_offset') for c in t.get('copies', []))
+        if t.get('verified') is not True or images != expected.get(t.get('target')):
+            issues.append('Multiboot target not verified: '+str(t.get('target')))
+        for source in t.get('sources', []):
+            name = source.get('source')
+            if not safe_path(name) or not name.startswith('multi_boot/') or not name.endswith('.c') or name not in inputs:
+                issues.append('Multiboot C source fingerprint missing: '+str(name))
+            if not hash_value(source.get('object_sha256')) or source.get('function_count') != len(source.get('functions', [])):
+                issues.append('Multiboot object evidence incomplete: '+str(name))
+            for copy in t.get('copies', []):
+                if [o.get('source') for o in copy.get('objects', [])].count(name) != 1:
+                    issues.append('Multiboot copy evidence incomplete: '+str(name))
+        rows.append({'program': t.get('program'), 'target': t.get('target'), 'functions': t.get('function_count', 0),
+                     'bytes': t.get('function_bytes', 0), 'copies': len(images),
+                     'image_offsets': ['0x%X' % i for i in images if isinstance(i, int)]})
+    verified = main_verified and not issues
+    return {'available': True, 'verified': verified, 'issues': sorted(set(issues)),
+            'scope': 'Auxiliary multiboot C functions relocated and byte-compared with every listed EU image copy; separate from the main-game percentage.',
+            'rows': rows if verified else [],
+            'function_count': sum(r['functions'] for r in rows) if verified else 0,
+            'function_bytes': sum(r['bytes'] for r in rows) if verified else 0}
+
+
 def assess(receipt, root):
     if not isinstance(receipt, dict):
         raise ValueError('Receipt must be an object')
@@ -183,7 +225,8 @@ def assess(receipt, root):
             'source_inputs_sha256': inputs, 'source_hash_modes': modes,
             'compiler': compiler, 'compiler_binary_sha256': binaries, 'compiler_recipe': recipe,
             'source_manifest_sha256': receipt.get('source_manifest_sha256'),
-            'library_profiles':receipt.get('library_profiles',{}),'library_compiler':receipt.get('library_compiler',{})}
+            'library_profiles':receipt.get('library_profiles',{}),'library_compiler':receipt.get('library_compiler',{}),
+            'multiboot_c':assess_multiboot(receipt,inputs,verified)}
 
 
 def cells(report):
@@ -220,6 +263,18 @@ def treemap(report, names=False):
     return '\n'.join(parts+['</svg>'])
 
 
+def multiboot_markdown(mb):
+    if not mb.get('verified'):
+        return 'Programas multiboot: C sin verificar para Europa' + (' ('+'; '.join(mb.get('issues',[]))+')' if mb.get('issues') else '') + '.\n'
+    lines = ['## Programas multiboot auxiliares (C EU verificado)', '',
+             f"C multiboot verificado: **{mb['function_count']:,} funciones, {mb['function_bytes']:,} bytes** (fila aparte; no suma al porcentaje del programa principal).", '',
+             '| Programa | Objetivo | Funciones C | Bytes C | Copias EU comparadas |', '|---|---|---:|---:|---:|']
+    for row in mb['rows']:
+        lines.append(f"| {row['program']} | `{row['target']}` | {row['functions']:,} | {row['bytes']:,} | {row['copies']} ({', '.join(row['image_offsets'])}) |")
+    lines += ['', 'Cada objeto C se compila con el perfil europeo, se reubica y se compara byte a byte con cada copia de la imagen en la ROM EU; ensamblador y datos siguen siendo bytes originales.', '']
+    return '\n'.join(lines)
+
+
 def markdown(report):
     language_note = 'All original multilingual bytes, including Spanish, are preserved by a verified full-ROM rebuild.' if report['rom_match_verified'] else 'Current source evidence does not establish a verified multilingual ROM rebuild.'
     from function_inventory import markdown as function_markdown
@@ -231,7 +286,7 @@ def markdown(report):
         language_note+' Language-specific gameplay testing is separate.', '',
         'Cartridge header: 188 excluded bytes. Data-format recovery is not measured. USA source metrics are a separate reference.', '',
         f"Verified source-backed local data: {report['source_backed_data_bytes']:,} unique bytes. C initializers and included assets remain distinct from audited semantic formats.", '',
-        report['verification_scope'], '', function_markdown(report.get('function_inventory',{})), '', *report['verification_issues'], '']).rstrip()+'\n'
+        report['verification_scope'], '', multiboot_markdown(report.get('multiboot_c',{})), function_markdown(report.get('function_inventory',{})), '', *report['verification_issues'], '']).rstrip()+'\n'
 
 
 def write(report, out):
@@ -279,7 +334,7 @@ def main():
         if not result['rom_match_verified']:
             raise ValueError('Cannot record an unverified receipt')
         fields = {'schema_version','analysis_only','rom_match_verified','full_rom_byte_compare','expected_sha1','rebuilt_sha1','eu_sha1','rom_size','code_end','credited_c_bytes','c_spans','inputs_sha256','source_hash_modes','compiler','compiler_binary_sha256','compiler_recipe','source_manifest_sha256','matcher_sha256','builder_sha256'}
-        fields.update(k for k in ('library_profiles','library_compiler','library_manifest_sha256','library_inputs_sha256') if k in receipt)
+        fields.update(k for k in ('library_profiles','library_compiler','library_manifest_sha256','library_inputs_sha256','multiboot','multiboot_verifier_sha256') if k in receipt)
         compact = {key:receipt[key] for key in sorted(fields)}
         compact['source_data_spans'] = source_data_spans(receipt)
         compact['c_spans'] = sorted(compact['c_spans'],key=lambda s:(s['start'],s['source']))
@@ -287,6 +342,8 @@ def main():
         args.record.write_text(json.dumps(compact,indent=2,sort_keys=True)+'\n',encoding='utf-8',newline='\n')
     write(result,args.out)
     print(json.dumps({k:result[k] for k in ('rom_match_verified','credited_c_bytes','c_percent','verification_issues')},indent=2))
+    mb=result['multiboot_c']
+    print(json.dumps({'multiboot_verified':mb['verified'],'multiboot_c_functions':mb['function_count'],'multiboot_c_bytes':mb['function_bytes'],'multiboot_issues':mb['issues']},indent=2))
 
 
 if __name__ == '__main__':
