@@ -24,7 +24,7 @@ class EuropeReportTests(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
         self.root = Path(self.tmp.name)
-        paths = ['src/example.c', *self.m.RECIPES]
+        paths = ['src/example.c', 'tools/progress/eu_multiboot.py', *self.m.RECIPES]
         hashes = {}; modes = {}
         for name in paths:
             path = self.root/name
