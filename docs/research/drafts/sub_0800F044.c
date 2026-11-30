@@ -1,6 +1,6 @@
 // TODO(match): NONMATCHING research draft for sub_0800F044; not default game code.
-// Default builds keep asm/sub_0800F044.s. Against EU, 694 of 1741 normalized
-// disassembly lines still differ (register allocation/spill slots, frame 0x38
+// Default builds keep asm/sub_0800F044.s. Against EU, 714 of 1741 normalized
+// disassembly lines still differ (register allocation/spill slots, frame 0x34
 // versus 0x3C); control flow and call order follow the reference.
 // TODO(layout): unk1C..unk2B are treated as one 5x5 byte grid (row stride 5,
 // centre [2][2] at 0x28) through GRID(); the header still declares three
@@ -43,7 +43,7 @@ void sub_0800F044(struct Unk_02038590 *a1) {
         onSlope = TRUE;
         break;
     }
-    r5 = q = GRID(a1)[2];
+    r5 = GRID(a1)[2];
     if ((u16)array[0] >= (kirbyCellX - 1) || (kirbyCellX - 1) >= (u16)array[2])
         r5[1] = 0xFF;
     else if (GRID(a1)[2][2])
@@ -108,7 +108,7 @@ void sub_0800F044(struct Unk_02038590 *a1) {
             r5[3] = 0;
         }
     }
-
+    q = GRID(a1)[2];
     if ((u16)array[0] >= kirbyCellX + 2 || kirbyCellX + 2 >= (u16)array[2])
         q[4] = 0xFF;
     else if (GRID(a1)[2][3])
