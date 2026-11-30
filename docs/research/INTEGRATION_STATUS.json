@@ -59,6 +59,46 @@
         "named_functions": 761
       },
       "rom_match_verified": false
+    },
+    {
+      "upstream_pr": 413,
+      "source_head": "7c0831e49ce3fdea81ebf5cbb2ac5b1521047fb3",
+      "branch": "claude/prs-nov30",
+      "status": "merged locally; EU rebuild full 16 MiB compare + SHA1 OK (multi_boot/** changes are outside the EU C build and served from owned-ROM fallback)",
+      "rom_match_verified": true,
+      "eu_c_percent": 99.23421
+    },
+    {
+      "upstream_pr": 414,
+      "source_head": "1dd40c1d47b86116c023f46426132e0ec4a20d8d",
+      "branch": "claude/prs-nov30",
+      "status": "merged locally; EU rebuild full 16 MiB compare + SHA1 OK (multi_boot/** changes are outside the EU C build and served from owned-ROM fallback)",
+      "rom_match_verified": true,
+      "eu_c_percent": 99.23421
+    },
+    {
+      "upstream_pr": 415,
+      "source_head": "4a70c06c5d8cdb782acfd7e5d2071ff500a210a7",
+      "branch": "claude/prs-nov30",
+      "status": "merged locally; EU rebuild full 16 MiB compare + SHA1 OK (multi_boot/** changes are outside the EU C build and served from owned-ROM fallback)",
+      "rom_match_verified": true,
+      "eu_c_percent": 99.23421
+    },
+    {
+      "upstream_pr": 416,
+      "source_head": "692e8ad963ae9f3902258b09ca2d1c7ff8c18263",
+      "branch": "claude/prs-nov30",
+      "status": "merged locally; EU rebuild full 16 MiB compare + SHA1 OK (multi_boot/** changes are outside the EU C build and served from owned-ROM fallback)",
+      "rom_match_verified": true,
+      "eu_c_percent": 99.23421
+    },
+    {
+      "upstream_pr": 417,
+      "source_head": "71b9fc765ff36a0e0b230ac0b5b3c935b6b1a8bf",
+      "branch": "claude/prs-nov30",
+      "status": "merged locally; EU rebuild full 16 MiB compare + SHA1 OK (multi_boot/** changes are outside the EU C build and served from owned-ROM fallback)",
+      "rom_match_verified": true,
+      "eu_c_percent": 99.23421
     }
   ],
   "combined": {
