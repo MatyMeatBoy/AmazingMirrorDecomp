@@ -4,7 +4,7 @@
   "region": "EU",
   "game_code": "B8KP",
   "expected_sha1": "6f478a455383a2a12378f292581dfd7300300700",
-  "rom_match_verified": true,
+  "rom_match_verified": false,
   "verification_scope": "Owned local full-ROM rebuild receipt; CI validates current source evidence and does not obtain the ROM.",
   "code_end_offset": 1427220,
   "code_bytes": 1427032,
@@ -57837,7 +57837,7 @@
   "preferred_language": "Spanish (original selectable option)",
   "preserved_asset_region_bytes": 15349996,
   "data_identification_percent": null,
-  "source_backed_data_bytes": 185410,
+  "source_backed_data_bytes": 0,
   "source_data_scope": "Relocated local C data and included assets; not semantic format-identification credit.",
   "source_data_spans": [
     {
@@ -64721,8 +64721,6 @@
       "object_sha256": "3af97444adaa4a0d78a7774e6ba00a9b48c1a61a56d948aabdac8009a1b1694c"
     }
   ],
-  "verification_issues": [],
-  "stale_inputs": [],
   "source_inputs_sha256": {
     "GNUmakefile": "1fdd803da96dac3981eaf03e100d2c849c321f7ca043e59889c96dfec2ed1696",
     "Makefile": "b90b25b3d67aeaff71a4afa9994d6fdac4201ffff11fe1518bbcb11e0167117c",
@@ -64925,7 +64923,7 @@
     "include/batafire.h": "a4a1f59bb431926a74541fb3dc1668c55ea2185d7e3a66da97633f9f90985adf",
     "include/batty.h": "8ca0346481435d82d20f2992b131d5fd3ff0656dc2e9473c0ca810ad6563c939",
     "include/bg.h": "a20be5e009445cc647ee7002a6be9da7fc2145330fedd0b818aeac36f962827d",
-    "include/big_small_switch.h": "b82cfadae85dabc46a39b1bb1485a58a658e0c509455ad78178e6085fa48fa43",
+    "include/big_small_switch.h": "969abc34e3ccfd910a87da2f53943861cb052b85676a6ee11a9bc5f937b8ea42",
     "include/big_waddle_dee.h": "818dda53cae2298dc8c1a37513b3da7d2a245816d004a66a3abf353b5057e489",
     "include/blipper.h": "c960ff3874781e86ac8ee56a01c92d1b3072ea24c37e4e34892e7a85237458ed",
     "include/blockin.h": "b74e0e20bb3a619b4857555cf23ccd16675b698def2a52256600e38743d32706",
@@ -64949,7 +64947,7 @@
     "include/code_08025650.h": "1fc7f13b10cd69e332dad362eb70f1791d2598ca28be768313d05f3a00fd2b34",
     "include/code_080257A8.h": "0f41e8f1687547c2da23cbda139058f12eb5de275572b2f28d9f6b8c62cdf3d7",
     "include/code_08026044.h": "3c2f5f68d80f98f9cd292ad7ec40f4ac33f6a18649b2e8921c226ff88358d776",
-    "include/code_0802B4A8.h": "c7e48594ca0fe2c32e6b9ab5d3ebbc4fa8cc3458b463f4c660eff629d686bf13",
+    "include/code_0802B4A8.h": "bbb60615a1847d8bd54d85da96eadd911fc066ddc0defbeef0a0ca469393114a",
     "include/code_0802E16C.h": "96ed4e24cd8110440016d4edfa9ac5ffd493bfd7b3aa2a1db7db6c9a7e76b89f",
     "include/code_0802E57C.h": "be35566af53dd2eeee57e064c78777f150b1ad054a9ade9be8918a6393597e99",
     "include/code_080332BC.h": "a30a129df5a9a67186879985cd4727567c87f3271d865545364b93f326423d14",
@@ -64989,7 +64987,7 @@
     "include/gba/m4a.h": "aa6100f9187fed6508888ca7d0ee2c5ff250053b5757bc1e1b5c6a8a9c9be6ce",
     "include/gba/macro.h": "940f984d83685717e490d6cf95206d941a970cf0ea7a5a55310f196aca1d8660",
     "include/gba/multi_boot.h": "736e91044cc7058ef6120b06e61abfb7d332c65d5d8383b0b7a331adb4324974",
-    "include/gba/syscall.h": "4fb9bd36e4794998a4b403eb2eaeb53f7253675177c819e43ad368e803e55186",
+    "include/gba/syscall.h": "12aeca6e5337974433862026a94b24946a1337b07fe3b897e682efcffe21e1d7",
     "include/gba/types.h": "8e093c6018f50eff5865ffdb5d265a7f036836d2763c47e34545ee2dddb4f92c",
     "include/gbplayer.h": "faaca035b8112d6acc63ee21a76c6696bbd823be8bc5a1de4046d9b6dcce5b82",
     "include/giant_rocky.h": "55872f78cc3439d48968de4de5d3cbc33c5ed3d2e6f92405af084b375a34b0a1",
@@ -65024,7 +65022,7 @@
     "include/level.h": "26fa5db672aa6b5b9f965263c5ae87b86acedc8c846350b15021429d8aae9e33",
     "include/lever_wall.h": "a8ab3f17d97f83889376474aced7cdd9f257bb40bba34f8d6e03723343ff1b62",
     "include/logo.h": "5098d05b383ec9301e64bf0300ff3c12124f4c832d5ed0670182203348769bc6",
-    "include/main.h": "2c499f29940471179697769a0a7aa4ac3c54cf71a75b0d2bb2a1a4a301512e48",
+    "include/main.h": "09b4785946b4082a83e26b1bb24d7e558104197098966f571b3710f3fbe327fe",
     "include/malloc_ewram.h": "07a543ecd96a1ec2e5ee7d44f02b463d746082061fc788025274317828468180",
     "include/malloc_vram.h": "ae4bbdab2f80995d113d211e79e5dfff59f7bccc715a3a496febf4cd09da7979",
     "include/master_hand.h": "6508bcb7f93cdf4e2ffa5b40d570c5339cdf48bc145b3924529922eac6cf3e30",
@@ -65037,14 +65035,14 @@
     "include/moley.h": "b9c9c1f6235d64c78612a983b847a5623ac04f83056aed0b18af02514c9e8958",
     "include/mr_frosty.h": "7ee1252f535b9662129c1de35b57e288bfb1a812b6599214606fffc0f2c344c6",
     "include/multi_08019F28.h": "4323fa87a8cd70c1530af7d6f9e60fb648706e7ca4fc05889bd35e0cd5eb4b30",
-    "include/multi_08030C94.h": "7fe56af6bbc055ffab06022d0e70f25ff46243f4b7144cac6c9e657ab6f5920d",
+    "include/multi_08030C94.h": "6850bbdf824a66b780a1c53613c8279e673be103ec925f2085334f6b2759fce7",
     "include/multi_08032E98.h": "79b2068f905bb009fcf52b23c740e91e537f3c61b43f9c53b675d1d75474bc32",
     "include/multi_boot.h": "85a222f6ce71f3069bd4cd227a20d2ff10094433b94c6c2b51b38507121640c7",
     "include/multi_boot_util.h": "4796460dda66a2c10e0db093b89c8fb6a2fa9e389037746df4ce724b3c0b9a59",
-    "include/multi_sio.h": "e11cc83a27c12a34030521c77457c82358354a3685e4fd1d368862d5f2b6e002",
+    "include/multi_sio.h": "5497cb98e030de84593b9a8eddaaa674173dc48006b39ecc707a99898783168e",
     "include/multi_sio_util.h": "4e1bf1369a16e334f018d28977f2ee1b86bd02ba44bcea45c63fbea078716a25",
     "include/noddy.h": "359654e6234d32cbd6fce4f3d010762cd6961fdff48245a326d35ce0c79d5b29",
-    "include/object.h": "df88c4ea4d7ab4fbdbb3aad1db04a781589d4d808d5d66b9a982c8df3211724d",
+    "include/object.h": "df87ba5d12ad2136e5d2a931d078f999e11a89db9be89ad6d6be2270d3be2b07",
     "include/object_collision.h": "61f66a4583e5a63b82568684c894002cabd0435f241d0e7116ff961fd1bf8e35",
     "include/object_spawner.h": "72c174df450ac7221e226d41b12a25713708f99c30d06dbd0db808c24fcbf1ac",
     "include/palette.h": "bd4a514db733ca95c50917db8f4bfb7e4be1d9b5cf0e9a659b83cbfd8a640d24",
@@ -65067,7 +65065,7 @@
     "include/shard.h": "404b31b5a17792b3a6c3afd6473ae466f25b64705828a203df7c1cd0324357c0",
     "include/shooty.h": "90f297a3c3187ed4ac19a953e97aac0afd11df1e4b63abb07b93de6444a5899f",
     "include/shotzo.h": "245c408a80f4312744e3bdf345cd8aedfb4778a4d1d934cd2ee395eb03024c4c",
-    "include/sio32_multi_load.h": "28b3bda874c4898ad9d3d10f6031680da1e45f6d95d02c4dda4855aefd7b9530",
+    "include/sio32_multi_load.h": "7fc73ddf51878c437c2f20afc81bc9f9a3310bfb07bc7a621759dfce11340ca6",
     "include/sir_kibble.h": "2276b6e7a6a9c13d922403a0e6c2bf46f66768a6c119a60812c7006fa7e3d7a5",
     "include/snooter.h": "406feb08d9a88d461574bc4067654b74115cdb7a701cc977a0ab08b878e57427",
     "include/soarar.h": "b524afb25842b4f8394067bc48253242699a9c9bf92fd45ca8f46f2e85c37661",
@@ -65179,12 +65177,12 @@
     "src/ability_objects.c": "9d4083a4db5d2a1eb13e7c3427575592a82d228445562e2e55901f29cfe040a7",
     "src/agb_sram.c": "d3dba1f0b1ca1fd8fd2b623c18ea7a394c8f9a2cae98731378b733d2585fe0cc",
     "src/bang_bang.c": "ef24b84cf98670519a6058f815c9a6996e81511b708b64936fc68549605abb26",
-    "src/batafire.c": "849480666edb3a628be6a97afa78544a3086b76d2ae59e5eeacac9a49c089357",
+    "src/batafire.c": "5f5e838ad39247569873463e702e4beb1a12af0ab19b43c5a38cc11250b380e5",
     "src/batty.c": "4f09527f8f8047c6562f0b3975e27c798ef216c056f2eb9f744c7e3f74c3fffa",
     "src/bg.c": "11fc6aee660c159fc8d6699946a757f3092c28f0365edaee52ea089258e46ba4",
-    "src/big_small_switch.c": "40d1ebed7b6a1a253ecd39e2f1ceb02afdb8b3250aa83b7d70bf6742649acbed",
+    "src/big_small_switch.c": "c1baeb5be69eb1e807ece232c515c0e25945252fcc8e85173bca5074218f8520",
     "src/big_waddle_dee.c": "4c01cc50168ea1a652f0679c6018bf29877c36ae5ebd138a4de9f6797297c674",
-    "src/blipper.c": "e9e26112a752f07747348256667603c4cd1ce8380a4aa49574a22abf63ef121e",
+    "src/blipper.c": "80e137ba083ec52cb4a9bbc02f2bec02149b7c0b37b5d1da049356a3723b6bb3",
     "src/blockin.c": "b0e9768b0d44e6243e9822a6294d2cc7efd60241cdb715335b2cc207c54ed0e2",
     "src/bombar.c": "492189b4add8fb678a88475fcad3eb44ba944aefb0eb1980ee02f7c6e082a8b5",
     "src/bomber.c": "276d2f3e5fd2a4bb54808c515b1c9c1ea53c72379009344941c596ee4bde2799",
@@ -65197,10 +65195,10 @@
     "src/bronto_burt.c": "4cca38d388ec3bee7d852ba3491b0945581984048e272d77b468a69c9f28fb82",
     "src/build_info.c": "dc26ede79be72cf9e385ff64492710afa43b9c405dd287b35507b784a307ef30",
     "src/cannon_fuse.c": "2bbb3b3e55f8736515b397dc512ab962977a6cc380b0aa87399d467f1e915cc9",
-    "src/chest.c": "7f1bab6c90268325bbca3099e3d15977ce7a8f5897362a6df306fb6df9721d28",
+    "src/chest.c": "6ac415dd5ba59ad5441b8e0c9f7d3b086b63b026cdb2e40eaa3e8fee4de5451f",
     "src/chip.c": "ecf54a4db5006fb4f5d7e6e33683543db23fbf84c1b2d2d31e609f05c0e69135",
     "src/code_080023A4.c": "08b7fbfa7f826d127c4a1cb0615d03d19b84be1ce19168eabba302f8f61f5062",
-    "src/code_0800E0E4.c": "eeb0646d35c1c1bf1a3e2a9662b5b0db648c09b93bf29ec5a4420a76f1a0522c",
+    "src/code_0800E0E4.c": "2bb00626a906b3b9ce5720dc3a4cbca5bd3974a3c16dc7f5753047682a168bf3",
     "src/code_0800ECAC.c": "51ad597a920e408494d2eb7ef35385d904248b4b5f6bb829d476cdcb840ac186",
     "src/code_0800ECAC_2.c": "6f33454f6c4b8caba6dba664d2cdc88d64ba18f40e55a793225c804aad946a90",
     "src/code_0801C6F8.c": "8764be30eb41591c931e5e16d420a4429cf577a5950578b5f1a8047cf45a76fe",
@@ -65209,11 +65207,11 @@
     "src/code_08025650.c": "6bb0e5fa580195ab6b44199ff34f739235510415c76508f5607064d19ed8ac98",
     "src/code_080257A8.c": "581bbc8e897b4cc53685ef3a7b5aa9d3bb5da086f287095662d5acbb890da5d7",
     "src/code_08026044.c": "69d9db45042ea3e8ce24ee8c21937e1c38d1926396941e3637153ac0de5f441d",
-    "src/code_0802B4A8.c": "c61023160d2e1952e3510828b189a17f15db0aff7f9e430fc18cea21aba416b0",
+    "src/code_0802B4A8.c": "b99eb58cbdd8b775b275215610e53dde183728e84b4d3d6e1f55efd07c0952d2",
     "src/code_0802E16C.c": "ad70b7e29b2e2b43a0d33ded95cf2dd4aa868c3dfd0317967e3fdee4d333f852",
     "src/code_0802E57C.c": "30d1d2035164815d7e15be3699d8b09885edfeb40760ecb5c12d3ac26c82a14f",
     "src/code_080332BC.c": "8e5da55e68717e12f8789ecacd9a69d7c17e79c0597ad554b83b0dd269046568",
-    "src/code_0806F780.c": "1b5c233be155e54a862a65c4b7297525750f583ae2c22688409f161872a6f6d3",
+    "src/code_0806F780.c": "098f5e3cc554029eb7770f55719dd4f425e2778565a53a8c3774510fa7d03e18",
     "src/code_08123950.c": "d958f67aefbc728b0ffadd21caa8809636ebc362fd1529455e929c63305058a9",
     "src/code_08138D64.c": "30b69dbd4667f1feceadbb51adceec7b3e3fde5400a64914fde7e99610d9bc80",
     "src/code_0814A828.c": "dd3970f1147e8d5248697c3a86cd9c2af37f6d8ca7baacfa7017e0d95c7532ad",
@@ -65225,8 +65223,8 @@
     "src/crazy_hand.c": "feb8348f40ff80003fad78b417a984c9c920c93537cedc1d221852f939f45fe7",
     "src/cupie.c": "ac135a3d86ba15e73de5ccb5327778aafe1504303f8dbbee22e7a57d5980303a",
     "src/cutscene_trigger.c": "34f88af11ba160fc3c347372885c1e5dda821ba112301cec49cee1a80af8954f",
-    "src/dark_meta_knight.c": "82396e86abd3e93e604a6f13ecb6eafbbc76ff6bbd6b69cf83a6b0168b1cf337",
-    "src/dark_mind.c": "ddb0dc5b7a97575c6fc685c4fc619e0e9d54ef5b22a53b90fcf951adbe5b26f4",
+    "src/dark_meta_knight.c": "6a2ddf873de9523312a6a49c9664b019c13219d69644fdbf49be2bf9bee1cb3f",
+    "src/dark_mind.c": "43557e36aaafe9aabb38bfb77ae5da0f15197c21297b5714034148966098efb3",
     "src/data/pause_menu/areamap_rooms.c": "ad6e2b3fbc8e463e1a0f7574cc5f0082299ed3950b4ac85eb7b071cce8bcd70b",
     "src/data/room_tiled_bgs/cabbage_cavern_1.c": "e6b4a42929f2d41f7d5fc99833895141d3733eefbaf75ebd4bbc7142b1179099",
     "src/data/room_tiled_bgs/cabbage_cavern_2.c": "cd07165fca612c3bdf642cec44b48772f55f42618354f661a7ad00a3a5c1f672",
@@ -65268,19 +65266,19 @@
     "src/eight_dir_cannon.c": "d515181431b7a0bdaa1ae2153f0002960c953720fd685265ed023b32e68ebfa0",
     "src/fire.c": "0d93d9ce05bff49dc81d897fae1934975481ea86b2cef68fb75550eef7f6c08f",
     "src/flame_column.c": "caa4e090e558ae9436ae5d68022708cc475a8bb4e9ee327b64e74c0f080217b5",
-    "src/flamer.c": "05c9ebff37521f40b57a082918fc829a1aef8c47c18f6dca8ef92da90a857b8c",
+    "src/flamer.c": "eee8566284690f68667488e4615f254c61a76d5a3278d4a19b1479416a97854b",
     "src/foley.c": "191a5c0f0e95c3fa6399cfba2b0a094b44edb7ceb7dac6ef22f785b9a95086ad",
     "src/gbplayer.c": "dbfba7100a4d15ac46027942dae0c13eeca06e3368da29ef4fbeeb593716038e",
     "src/giant_rocky.c": "9fa854741936822e081f14f14e3d2f10697626cc66a51d5ca2fdd5e08a170d59",
-    "src/glunk.c": "2ec5b28deb0f3bd7c998c482a6361a7a19cb32a68c144a179367971449be18b8",
+    "src/glunk.c": "d9c464064704c20f4fb6cb8f377bb3f9e6dfc589fc464540a0890d99a1de50a9",
     "src/goal_game_bonus.c": "27a322cf4fc777ba9c940d22ac491f50c9d7425fda438b335659d263f8c1a88b",
-    "src/gobbler.c": "9844b0ad631d625da20adcd798be6cd2a12fa68678a5678e0ec9398fae2e9f15",
+    "src/gobbler.c": "26faeda61914dbb26a6ec9a9a25b44b2baffbc3fa57a0487bc07a01bcc3e4598",
     "src/golem.c": "1e7a1065e81b463910f65e5c4258f649598e417d9e30579ed15b97dc3328e1bd",
     "src/gordo.c": "ca8df6540e6a57d49d5656f241c342ed6d0586915f8a37ef8940992ea427f39a",
     "src/haley.c": "0a6c79add7c54335bd6fbd9109b91c1f41337d747aff6f1bb620a50b4690e9c1",
     "src/hammer_peg.c": "6246be98bdba0dac543b6da5e43c22fd90ad5bb904834988e15c186a8c52954e",
     "src/heavy_knight.c": "98907869dd91eb52f3208ab3c559379dadc5ee0ee1e2c6baf63877196a601074",
-    "src/hot_head.c": "e7d04fcfbe8d0d20c0b1b00b4c7a2b97e9b2c98926cd880b40fbee1534fde7eb",
+    "src/hot_head.c": "dbd9257392d335ff0ac9817e5a267a4f5a6e14ee1c952505dd52f5ea586c12a7",
     "src/hud.c": "90a9f5a5d622bb947930d361170934b2a635d213084f043e9dd5d301664f0b8c",
     "src/in_game_interlude.c": "50bdbeecf93e6064bba769cccd5510f9aa17c053d2bf450a2311f4f1bee1cbb0",
     "src/inhalable_star.c": "2b391831748b865974dd687036f316533cf2b2ca85f330047aa86623a4b30919",
@@ -65288,10 +65286,10 @@
     "src/input_recorder.c": "c81823430a143ba88340aa9105549e9835735b36c3d81251bbdda381cb72837b",
     "src/intro.c": "fa8ccd7c88da92b3194115a0c2680c214352bca354f88d916e5167d3db052ba2",
     "src/jack.c": "2fa2aa485d18690953330a71d9c2b0b467f0a17b3e20f65ed38c69597a828406",
-    "src/king_golem.c": "c1048d17a1173f032bc3030ede21d5bf0cf4f5f2b792813f2adaa76156968b8a",
+    "src/king_golem.c": "1339bb5b416c5bb1d50e025107bd0fd613ba1fdff2a9cbb90f8e335adbba0ca3",
     "src/kirby.c": "7851d6b4d900af039bbf5055891f2e71980af5b8a148fbfb77ddc70f2c9aef0d",
     "src/kirby_cannon.c": "238707acc89816ff22db2bc8618fc7962cb2e61dafde8d249803f3cebbe61bfd",
-    "src/kracko.c": "955f78e532bb059321eaa4867d599ca813b0ee4de068a583bbff6f1a4bb7bcdf",
+    "src/kracko.c": "ebc3c35f33c6f350d85321f1b8d91dea037b984d5783ea8e21eb1bd3ba28f597",
     "src/large_star_stone_block.c": "5fc3a312ee60beaf12ca6071f74b0b9dc85d2227b0f7ca4985542491e37fd6c5",
     "src/large_star_stone_block_88.c": "57a9b4edcc8f8ae1c37def1dd734e5b287a317a22d0be144a33fe627d80f822a",
     "src/large_star_stone_block_89.c": "61189b8ce655ace1a2bd58353ee61ded479f7b56ce709350a089113d9b2f9a30",
@@ -65309,32 +65307,32 @@
     "src/malloc_vram.c": "4eac4d86cb25915555249370d3fc5cf0463990b68e070618af9ea2f608e78a8e",
     "src/master_hand.c": "82bd0897667efbc2948f2312703d5c8ce6526f540074a7ae837a3f979c4d7559",
     "src/master_sword.c": "f7dac2ed4152cf20cf6bfd43572b83bb45428904d5b9314d99baa3927887b4e6",
-    "src/mega_titan.c": "c6838c0335a97cd5803e04541c1fc7f644fae0fe916a43cce7a71439109e62ba",
+    "src/mega_titan.c": "1b32b487efed5be4ee751fc3d21853be96179294d783e90eb19201ef78897e24",
     "src/metal_guardian.c": "d5597303f75fe452904cee6d6dc85966ab994e6676d5f6a4625919c8cb34609b",
     "src/minny.c": "29a1c9cf31463c103b0f16bcb565281c4618f1ec149ec0a66b19cda26208e16d",
     "src/mirra.c": "ccd192fb871176790ac13a53aabb3bc30c5e9d1b136134cc0390eaccc4e9bf70",
     "src/mirror_door.c": "36747c423d4b9abae7767a617e2d027dfef3b211859afc8008d622f81be31e9c",
-    "src/moley.c": "1484bf665d1487ada6fd67a034ab4c45c1c2912e90beac0ca3600e86e45f3f26",
+    "src/moley.c": "6c8546d57eb763f3f170869c56524004d3f9047767edb39b5de28088d22946ad",
     "src/mr_frosty.c": "e3c41caf940cf38013d3a28aba08a6249e1b4ba1afa6bec3f0ea98e5b306a516",
-    "src/multi_08019F28.c": "c7f25ae6bbee41f61f95dd4553b86bee09ec3f14aa3b672458f3863d373f3f93",
-    "src/multi_08030C94.c": "bd5119aa4362eabb01863481635e76bd0266d9d18e46bb29ce91177a092646ac",
+    "src/multi_08019F28.c": "f32737b1b3a5b01aa12f91d519c44bfc807727a4ba039af6f3798b9b29107354",
+    "src/multi_08030C94.c": "d1a39e14a5302fdf71e2b321a16f27dd3ace79fb93565b06741a90850f4a6b23",
     "src/multi_08032E98.c": "7d5591fc31b912a1f5af030ea125bc385d05713bcbef1f4bf059a7d7b73532d6",
     "src/multi_boot.c": "47b1d31ac49307f5b4d8cd8c6f5dcea7e97aac201bb0023534b0533b52aeedec",
     "src/multi_boot_util.c": "85614f371a32aead14769f27fc610b83529c93c2491be82f8026adb5b0516845",
     "src/multi_sio.c": "ed640c032831b0fcab0d0f4d124f4078cfd457e014ab459fac1364d02b927abc",
     "src/multi_sio_util.c": "8ef837bb6b4e0deda392c13f8c4c65a204d3776f5dfccbcd3d6c07d42a37bdf3",
-    "src/noddy.c": "9ff6cbfca625250814890980fe63048f9f22158dc7658bb95f90c6d6b0870d84",
+    "src/noddy.c": "b96dfabc1e66addc78afe7bfc971dc5b1229d158dc98003e83d046698c50136f",
     "src/object.c": "a8dafe88feef039bf1e707a8f238283e9e753029198f7fb613fbe9837b9be645",
     "src/object_collision.c": "43fb7b24465e927c2ff886ef2a8e0bbca6ba07e6b4080575a5be0c9d1b64ecf2",
     "src/object_spawner.c": "a3427cf631e98357980adc692a3811c77cb6c04220403eb78b21d3fa611fc32f",
     "src/palette.c": "d9c1545d28decbd8c6b6bd7d8ee338af2c5df7990ec3e11fb580fb0213ff160c",
-    "src/palette_effects.c": "288f32ea4c8bd504ff088bf747e490abbe6e8e84f6ef973f38a1c77616e453d8",
+    "src/palette_effects.c": "94a18df098bc32891ad28463d9c93f8e76030c108478010d30ae66f57c14406c",
     "src/parasol.c": "fe32bf4a1ce1c3ca280fee1d1248d851961a3c0f305ed2d3da7a95962133a487",
     "src/pause_area_map.c": "3a21f408c5698be3da6f4fe7a4b7886d97a422e823853cf6ce1171f4e0a1b218",
     "src/pause_fade.c": "eba9364341d6a27e6e4d5c099c5ef59aeb3223cd0641bbf43358b53d2e0e6a1f",
     "src/pause_help.c": "f9688b4a8c489c74b17d3eb3d42c3cc523c867e77be3bf447a6efac8d2cf7c44",
     "src/pause_world_map.c": "5bc9373c2fe492bb9bd9560a68bb445560b098c9b88ec9cae39764417c7ca0b7",
-    "src/pengy.c": "154b9ba4cd245e2602435a76e711e07d9b5cd12bc39f6e11993d76b327805b30",
+    "src/pengy.c": "a31ecac183ec3f96ac709f1c30bc544e320f68dce6b32deb4619549371125823",
     "src/phan_phan.c": "b0397b58555bafef0e6b67dd54d79d0fbadd65c9e70e2e30fd254e86e055672f",
     "src/prank.c": "9bb0a1618ecebd976aee3de9e626678501286eaa9b9f9621321bbaa08c15d249",
     "src/rocky.c": "682619c2005c942108ca7e390281a36d344b86d40192b434e46a66b963f091cb",
@@ -65343,10 +65341,10 @@
     "src/scarfy.c": "927b12bcfad781e9e62904814be709bc7ade6cb71a6a3bfac259a6f0668af791",
     "src/scroll_lock.c": "3fa36067847a2f6a1cf81d9836281b2a21cd91f31cf306e99b4b8350b94b984e",
     "src/shadow_kirby.c": "56589fcf78a3d9beaa7d465349addeb5081c73bd34a649d7bd2bcd6769e4a57b",
-    "src/shard.c": "6fb11aa5be7ccc631fee61b92b79f5306868c53b630afce6565a132babcaae2b",
+    "src/shard.c": "9a3737e6077be0302110e9db7058f5cc9df9c1c10d17ad8853b64af2a51779ea",
     "src/shooty.c": "b3c63c18c66c6c35a1eccbf98b4986a3a6a3ff6e70ee8595d813a043a08969c2",
     "src/shotzo.c": "3bc926a76d1389b9a536a4e14923c82978ae04047bda7753005639e6d4cfdea7",
-    "src/sio32_multi_load.c": "ebdc3d19ebc452c336f39027dcb38ab5d86c520e4393f79ebd848467a3549a98",
+    "src/sio32_multi_load.c": "def4447c9b1c9cb997271248dfca16ac4ee5e42adf9c626c7f50a696b6d8b92e",
     "src/sir_kibble.c": "872bce61866a37486130c39cfc22d0372e1e97bd63f88d7325437175a6729e2e",
     "src/snooter.c": "c0b3c18ad5d4927540c51bd69cb51008b6f7ec88de4cf7aa6aa08943bd7fc283",
     "src/soarar.c": "40899879e9a2015cfb46b834229771dea8c3be15b1d401bdf86dc43448878ef0",
@@ -65354,11 +65352,11 @@
     "src/sparky.c": "3a66f65c0672ccef925653447c2e019297a4b572ece464e147d72c187476e7ed",
     "src/special_doors.c": "f48500b907885dd787d640aaf11b90324a5288ca899c0fcb773521357418b88d",
     "src/special_hub_mirror.c": "b3535e446105eee889e35a293534afc517b012be51563fd39afbc69cd074c541",
-    "src/sprite.c": "34e2ba0fcad962be94f87a00e78485bb0a641fc45c8299347ee97dd326c8cea8",
+    "src/sprite.c": "480e3c8848caffa0e6602b28e2d24133448f1a2983351b2c198113734bb386ea",
     "src/squishy.c": "b4f4aa6183121462b8340e04b010117a5be852d4cc642fb487baa599dd35712b",
     "src/star_platform.c": "00d5232b087e84ede80cf9d5660d0b5fccd26e962555068832546e3a3b58dc2d",
     "src/star_stone_block.c": "2d06b7f2a8e114344c15de66fc5543435b7aebdc32eefec46faa17cf7c0f4428",
-    "src/subgame_menu.c": "7e8ea0e7b3e327cb210e9bae7088306a43ac2370fc7a48a96d87598ed716a91c",
+    "src/subgame_menu.c": "b4c38946e941d9d637ab9f9d4ac1149c5979003fd3f96910b1d2b0a10b604299",
     "src/subgames.c": "7ae70a1f590a044574e44aa01bdde796d232da1acbee59f3e4d2018fd306cf53",
     "src/sword_knight.c": "859f9eca58b5c78cc6a8da207082bcc16e282a5432da2f5acfe46604b740abe0",
     "src/task.c": "e0e3c7163187b65faa68d0107643e3b3dbd7be6016186326228eaae26369e20d",
@@ -65374,11 +65372,46 @@
     "src/unknown_87.c": "7242d05d42e46a813339245eb3c85353b21c0aa7a6a717d06ea49a67337ca501",
     "src/vert_sliding_door.c": "602dedc5b5780fd445c67f2a6f08dca345e52b28798d642f36b01a9fa2592715",
     "src/waddle_dee.c": "2d8a2fb72a703ea99a0380be19cb4c48378833c32c485b06f0342506ed0c9aa1",
-    "src/waddle_doo.c": "7814e48e7a5a26dffffb96ffb89cb321a43f3ed4f0927816d3d0d8182814a476",
-    "src/warp_star.c": "b1d86e05d2a1ab721fc8df866c5221b63423931a33c6685df596df86cf9ad60a",
+    "src/waddle_doo.c": "c5800083cc82856f859ab0b355a3c53bfdfd95544f46c98c4c6241d6513f0f77",
+    "src/warp_star.c": "b2789a060b65d237f4fa88c64e8a00a7b2b7757b2e324f3d29d1a9083dc9232c",
     "src/warp_star_data.c": "461a262b29b559554d79ad13cb4bbeaa16c1b0b124e9f997b0a197e816056089",
     "src/wheelie.c": "65f2decf3d6b0d39840bf646ab52b610c7220773f1efb6875eee081cfc196c1d",
     "src/wiz.c": "a5f77fb4eabdf00a2d23a8f9981e8df64c5a74d2110e14a529fcdd4fc23ee143",
+    "tools/agbcc/ginclude/limits.h": "b1ca5da9af53e461e21a61c0f063335843dca090deaca819fbc03b9445d25336",
+    "tools/agbcc/ginclude/stddef.h": "0bd065aeddd8467b20b91c35ef7e969ad178b63cc2825471ab4a65f7722db0c0",
+    "tools/agbcc/libc/Makefile": "ed7384b74016b868d83c4da55a77c9e25ae3c7cdac7a5064bf5dc7d17c7e7d75",
+    "tools/agbcc/libc/errno/errno.c": "b8289e696607e597adb5a1dcd3386cd06fa1503ddb63281847def1af652b54c7",
+    "tools/agbcc/libc/include/_ansi.h": "98221b391010195de4e2824879860b7fe98a8f6bc8ab2c5eaa2a3b029b4f1ad4",
+    "tools/agbcc/libc/include/errno.h": "9e59a1690bc10eb1ecef743bc1ee5aa99e428a53a19700f9737655c00e9b73c9",
+    "tools/agbcc/libc/include/machine/ieeefp.h": "882a2513ec522efde3e532b7dc6a8e0831b559807df3fdb670d8ad380167d5b1",
+    "tools/agbcc/libc/include/machine/time.h": "9da292a66d5b30e812464b0c184782d4de7971f1b29d201926bee6d75ea3f596",
+    "tools/agbcc/libc/include/machine/types.h": "e715a9de8ae996150b49523ae83666ef736a9eceef53726435da58fc9227c741",
+    "tools/agbcc/libc/include/math.h": "55f32acee2fc08b8544db1794d9af0564de388cf45f62636c38ec1522f2ceb3c",
+    "tools/agbcc/libc/include/reent.h": "dfde5846b345c7979e66eaf1070cca469a9ecb5600dfa6aa752d7a03d9c18ac0",
+    "tools/agbcc/libc/include/string.h": "c681435b7d34caf736616669fe42ad40c1756f98850145da53c8ff54aeb19572",
+    "tools/agbcc/libc/include/sys/_types.h": "71a2a78b9af882aee475b25bc5761f1680d40342097922dd55414513ad8074ca",
+    "tools/agbcc/libc/include/sys/config.h": "daeed98c0fda9675cce19327d2bd4180bb47335bcae63845cee8ef7d39a4404e",
+    "tools/agbcc/libc/include/sys/errno.h": "b865d58ecd04b1b877b94865621e5cc948eb986b6951ba64fde1447d563f00de",
+    "tools/agbcc/libc/include/sys/reent.h": "2f29999d7f38ef2c601ed48643d4c06abd733c8e8d3a59b7a4f84adb0e722595",
+    "tools/agbcc/libc/include/time.h": "3dba057c07887703abb77ec94ed1d28ab95c144a8ee683ae18773dc6ab9aa5d0",
+    "tools/agbcc/libc/math/ef_pow.c": "1aefe49460615372cb2fe67cf7de72ed75f50c682d400a141d8b4714d8bc53af",
+    "tools/agbcc/libc/math/ef_sqrt.c": "55dce6ae436e7b2570200f70692e9dfd5add01a8f8504e50eca08aa4713aec67",
+    "tools/agbcc/libc/math/fdlibm.h": "23a16a735cea8da3249cacc47a08ec2f3a7296a284e139a5d4bc83856daca9eb",
+    "tools/agbcc/libc/math/s_matherr.c": "2418d753aee84b3b3698ccee872a82d7459793af9c707d9fbadc95d68365ab25",
+    "tools/agbcc/libc/math/s_rint.c": "847035d77df2fc24130f29bc784a202053a48c4066eadf02495f3dc154a63ebd",
+    "tools/agbcc/libc/math/sf_copysign.c": "29f9fac19328beb4eebe6f2cd41bd8b6a30b8fca589210cdd49e1a853cdbcc35",
+    "tools/agbcc/libc/math/sf_fabs.c": "7714898070107896198789fbf8a64aae3092d5f0e03af50facb23eb5951b6dff",
+    "tools/agbcc/libc/math/sf_finite.c": "27ae495b9f65f3ed5e04522eb36feaec9718742e8baa366b490b7306e0d8b421",
+    "tools/agbcc/libc/math/sf_isnan.c": "2e315a0421ae7acca9b9ea1854af87a821b47ac5ae86bab27eeb365fcd11eb8a",
+    "tools/agbcc/libc/math/sf_scalbn.c": "ad11ee48edac3c813fb306f1411629530421b056acb89b30a5b0507b760b0db4",
+    "tools/agbcc/libc/math/wf_pow.c": "c7c080e5687008f1bd04272657e9a40f0150af8dd09dbd04da59a4218195e7dd",
+    "tools/agbcc/libc/string/memcpy.c": "89ee5338c9b7afed59068cfb408769c0c46cefe0c59f979731a4520311e53990",
+    "tools/agbcc/libc/string/memset.c": "86793e2d167133a652d5a31b89708e4cbcefc2192c27b0ba781977c8c473d32a",
+    "tools/agbcc/libgcc/Makefile": "1d8fd23aca24e65521490e81647999cad3ec82068c3aca98b7fb840778c30a2a",
+    "tools/agbcc/libgcc/fp-bit-base.c": "9aa27be26b945edde2c6ef81d0289724d1d9ca1e756a1a98230ab58de46091eb",
+    "tools/agbcc/libgcc/lib1thumb.asm": "8c1f8305f4fcf59f18d3140e32a77988ea76026d442e6bbcfe3c1c0b821362f4",
+    "tools/agbcc/libgcc/libgcc2.c": "c3ed778d0fb6787db6b6671ef2868d1478a2b71f1c5caba3eb2b7d65a599ff6d",
+    "tools/agbcc/libgcc/longlong.h": "33a4c8087413a4e6ed87bda28aac36e872b03f53c2151087f4b3e3c74140b1a5",
     "tools/gbagfx/.gitignore": "e31cdf496eed28c468ed04c4e1ea167b6fa6992009ba46551773352ceb4de1df",
     "tools/gbagfx/LICENSE": "49f7647d391dc12a0f0f552a295111337337a022fd057b624364521871375c95",
     "tools/gbagfx/Makefile": "8fbdc682fc242a18ba71046820df204efd17a762e29f289248969627dad1d04d",
@@ -65424,42 +65457,7 @@
     "tools/progress/eu_match.py": "fc8f85ba93e282cee14a20f5ecd98f13c98cb0b500786fc08cce32e8facf7c12",
     "tools/progress/eu_multiboot.py": "0a8c8350d860bdd1d3361a7a2f031d083fd7169439b5b9ae83d6474e7140382e",
     "tools/progress/library_metadata.py": "0a237e5fee54836e0389eee87bff9955fcec65159fc7eb845b7a454b1b979466",
-    "tools/progress/metadata_build.py": "4f40595716848e96708cc5b17ca4deac7b71b0ae7c646e2299d53d3230f35e19",
-    "tools/agbcc/libc/Makefile": "ed7384b74016b868d83c4da55a77c9e25ae3c7cdac7a5064bf5dc7d17c7e7d75",
-    "tools/agbcc/libgcc/Makefile": "1d8fd23aca24e65521490e81647999cad3ec82068c3aca98b7fb840778c30a2a",
-    "tools/agbcc/ginclude/stddef.h": "0bd065aeddd8467b20b91c35ef7e969ad178b63cc2825471ab4a65f7722db0c0",
-    "tools/agbcc/libc/include/_ansi.h": "98221b391010195de4e2824879860b7fe98a8f6bc8ab2c5eaa2a3b029b4f1ad4",
-    "tools/agbcc/libc/include/errno.h": "9e59a1690bc10eb1ecef743bc1ee5aa99e428a53a19700f9737655c00e9b73c9",
-    "tools/agbcc/libc/include/machine/ieeefp.h": "882a2513ec522efde3e532b7dc6a8e0831b559807df3fdb670d8ad380167d5b1",
-    "tools/agbcc/libc/include/machine/time.h": "9da292a66d5b30e812464b0c184782d4de7971f1b29d201926bee6d75ea3f596",
-    "tools/agbcc/libc/include/machine/types.h": "e715a9de8ae996150b49523ae83666ef736a9eceef53726435da58fc9227c741",
-    "tools/agbcc/libc/include/math.h": "55f32acee2fc08b8544db1794d9af0564de388cf45f62636c38ec1522f2ceb3c",
-    "tools/agbcc/libc/include/sys/config.h": "daeed98c0fda9675cce19327d2bd4180bb47335bcae63845cee8ef7d39a4404e",
-    "tools/agbcc/libc/include/sys/errno.h": "b865d58ecd04b1b877b94865621e5cc948eb986b6951ba64fde1447d563f00de",
-    "tools/agbcc/libc/include/sys/reent.h": "2f29999d7f38ef2c601ed48643d4c06abd733c8e8d3a59b7a4f84adb0e722595",
-    "tools/agbcc/libc/include/time.h": "3dba057c07887703abb77ec94ed1d28ab95c144a8ee683ae18773dc6ab9aa5d0",
-    "tools/agbcc/libc/math/fdlibm.h": "23a16a735cea8da3249cacc47a08ec2f3a7296a284e139a5d4bc83856daca9eb",
-    "tools/agbcc/libc/math/wf_pow.c": "c7c080e5687008f1bd04272657e9a40f0150af8dd09dbd04da59a4218195e7dd",
-    "tools/agbcc/libc/math/ef_pow.c": "1aefe49460615372cb2fe67cf7de72ed75f50c682d400a141d8b4714d8bc53af",
-    "tools/agbcc/libc/math/ef_sqrt.c": "55dce6ae436e7b2570200f70692e9dfd5add01a8f8504e50eca08aa4713aec67",
-    "tools/agbcc/libc/math/s_matherr.c": "2418d753aee84b3b3698ccee872a82d7459793af9c707d9fbadc95d68365ab25",
-    "tools/agbcc/libc/math/s_rint.c": "847035d77df2fc24130f29bc784a202053a48c4066eadf02495f3dc154a63ebd",
-    "tools/agbcc/libc/math/sf_fabs.c": "7714898070107896198789fbf8a64aae3092d5f0e03af50facb23eb5951b6dff",
-    "tools/agbcc/libc/math/sf_finite.c": "27ae495b9f65f3ed5e04522eb36feaec9718742e8baa366b490b7306e0d8b421",
-    "tools/agbcc/libc/math/sf_isnan.c": "2e315a0421ae7acca9b9ea1854af87a821b47ac5ae86bab27eeb365fcd11eb8a",
-    "tools/agbcc/ginclude/limits.h": "b1ca5da9af53e461e21a61c0f063335843dca090deaca819fbc03b9445d25336",
-    "tools/agbcc/libc/math/sf_scalbn.c": "ad11ee48edac3c813fb306f1411629530421b056acb89b30a5b0507b760b0db4",
-    "tools/agbcc/libc/math/sf_copysign.c": "29f9fac19328beb4eebe6f2cd41bd8b6a30b8fca589210cdd49e1a853cdbcc35",
-    "tools/agbcc/libgcc/lib1thumb.asm": "8c1f8305f4fcf59f18d3140e32a77988ea76026d442e6bbcfe3c1c0b821362f4",
-    "tools/agbcc/libgcc/fp-bit-base.c": "9aa27be26b945edde2c6ef81d0289724d1d9ca1e756a1a98230ab58de46091eb",
-    "tools/agbcc/libgcc/libgcc2.c": "c3ed778d0fb6787db6b6671ef2868d1478a2b71f1c5caba3eb2b7d65a599ff6d",
-    "tools/agbcc/libgcc/longlong.h": "33a4c8087413a4e6ed87bda28aac36e872b03f53c2151087f4b3e3c74140b1a5",
-    "tools/agbcc/libc/errno/errno.c": "b8289e696607e597adb5a1dcd3386cd06fa1503ddb63281847def1af652b54c7",
-    "tools/agbcc/libc/include/reent.h": "dfde5846b345c7979e66eaf1070cca469a9ecb5600dfa6aa752d7a03d9c18ac0",
-    "tools/agbcc/libc/include/sys/_types.h": "71a2a78b9af882aee475b25bc5761f1680d40342097922dd55414513ad8074ca",
-    "tools/agbcc/libc/string/memcpy.c": "89ee5338c9b7afed59068cfb408769c0c46cefe0c59f979731a4520311e53990",
-    "tools/agbcc/libc/include/string.h": "c681435b7d34caf736616669fe42ad40c1756f98850145da53c8ff54aeb19572",
-    "tools/agbcc/libc/string/memset.c": "86793e2d167133a652d5a31b89708e4cbcefc2192c27b0ba781977c8c473d32a"
+    "tools/progress/metadata_build.py": "4f40595716848e96708cc5b17ca4deac7b71b0ae7c646e2299d53d3230f35e19"
   },
   "source_hash_modes": {
     "GNUmakefile": "lf",
@@ -66117,6 +66115,41 @@
     "src/warp_star_data.c": "lf",
     "src/wheelie.c": "lf",
     "src/wiz.c": "lf",
+    "tools/agbcc/ginclude/limits.h": "lf",
+    "tools/agbcc/ginclude/stddef.h": "lf",
+    "tools/agbcc/libc/Makefile": "lf",
+    "tools/agbcc/libc/errno/errno.c": "lf",
+    "tools/agbcc/libc/include/_ansi.h": "lf",
+    "tools/agbcc/libc/include/errno.h": "lf",
+    "tools/agbcc/libc/include/machine/ieeefp.h": "lf",
+    "tools/agbcc/libc/include/machine/time.h": "lf",
+    "tools/agbcc/libc/include/machine/types.h": "lf",
+    "tools/agbcc/libc/include/math.h": "lf",
+    "tools/agbcc/libc/include/reent.h": "lf",
+    "tools/agbcc/libc/include/string.h": "lf",
+    "tools/agbcc/libc/include/sys/_types.h": "lf",
+    "tools/agbcc/libc/include/sys/config.h": "lf",
+    "tools/agbcc/libc/include/sys/errno.h": "lf",
+    "tools/agbcc/libc/include/sys/reent.h": "lf",
+    "tools/agbcc/libc/include/time.h": "lf",
+    "tools/agbcc/libc/math/ef_pow.c": "lf",
+    "tools/agbcc/libc/math/ef_sqrt.c": "lf",
+    "tools/agbcc/libc/math/fdlibm.h": "lf",
+    "tools/agbcc/libc/math/s_matherr.c": "lf",
+    "tools/agbcc/libc/math/s_rint.c": "lf",
+    "tools/agbcc/libc/math/sf_copysign.c": "lf",
+    "tools/agbcc/libc/math/sf_fabs.c": "lf",
+    "tools/agbcc/libc/math/sf_finite.c": "lf",
+    "tools/agbcc/libc/math/sf_isnan.c": "lf",
+    "tools/agbcc/libc/math/sf_scalbn.c": "lf",
+    "tools/agbcc/libc/math/wf_pow.c": "lf",
+    "tools/agbcc/libc/string/memcpy.c": "lf",
+    "tools/agbcc/libc/string/memset.c": "lf",
+    "tools/agbcc/libgcc/Makefile": "lf",
+    "tools/agbcc/libgcc/fp-bit-base.c": "lf",
+    "tools/agbcc/libgcc/lib1thumb.asm": "lf",
+    "tools/agbcc/libgcc/libgcc2.c": "lf",
+    "tools/agbcc/libgcc/longlong.h": "lf",
     "tools/gbagfx/.gitignore": "lf",
     "tools/gbagfx/LICENSE": "lf",
     "tools/gbagfx/Makefile": "lf",
@@ -66162,46 +66195,11 @@
     "tools/progress/eu_match.py": "lf",
     "tools/progress/eu_multiboot.py": "lf",
     "tools/progress/library_metadata.py": "lf",
-    "tools/progress/metadata_build.py": "lf",
-    "tools/agbcc/libc/Makefile": "lf",
-    "tools/agbcc/libgcc/Makefile": "lf",
-    "tools/agbcc/ginclude/stddef.h": "lf",
-    "tools/agbcc/libc/include/_ansi.h": "lf",
-    "tools/agbcc/libc/include/errno.h": "lf",
-    "tools/agbcc/libc/include/machine/ieeefp.h": "lf",
-    "tools/agbcc/libc/include/machine/time.h": "lf",
-    "tools/agbcc/libc/include/machine/types.h": "lf",
-    "tools/agbcc/libc/include/math.h": "lf",
-    "tools/agbcc/libc/include/sys/config.h": "lf",
-    "tools/agbcc/libc/include/sys/errno.h": "lf",
-    "tools/agbcc/libc/include/sys/reent.h": "lf",
-    "tools/agbcc/libc/include/time.h": "lf",
-    "tools/agbcc/libc/math/fdlibm.h": "lf",
-    "tools/agbcc/libc/math/wf_pow.c": "lf",
-    "tools/agbcc/libc/math/ef_pow.c": "lf",
-    "tools/agbcc/libc/math/ef_sqrt.c": "lf",
-    "tools/agbcc/libc/math/s_matherr.c": "lf",
-    "tools/agbcc/libc/math/s_rint.c": "lf",
-    "tools/agbcc/libc/math/sf_fabs.c": "lf",
-    "tools/agbcc/libc/math/sf_finite.c": "lf",
-    "tools/agbcc/libc/math/sf_isnan.c": "lf",
-    "tools/agbcc/ginclude/limits.h": "lf",
-    "tools/agbcc/libc/math/sf_scalbn.c": "lf",
-    "tools/agbcc/libc/math/sf_copysign.c": "lf",
-    "tools/agbcc/libgcc/lib1thumb.asm": "lf",
-    "tools/agbcc/libgcc/fp-bit-base.c": "lf",
-    "tools/agbcc/libgcc/libgcc2.c": "lf",
-    "tools/agbcc/libgcc/longlong.h": "lf",
-    "tools/agbcc/libc/errno/errno.c": "lf",
-    "tools/agbcc/libc/include/reent.h": "lf",
-    "tools/agbcc/libc/include/sys/_types.h": "lf",
-    "tools/agbcc/libc/string/memcpy.c": "lf",
-    "tools/agbcc/libc/include/string.h": "lf",
-    "tools/agbcc/libc/string/memset.c": "lf"
+    "tools/progress/metadata_build.py": "lf"
   },
   "compiler": {
-    "commit": "59b966ed1b8f371856dcf99f1546c2fe89c678ca",
     "branch": "new_newlib_pret",
+    "commit": "59b966ed1b8f371856dcf99f1546c2fe89c678ca",
     "sha256": "846715d8bae7326bab569bb97e1c747de9a73732d0fd505e642f372018a96583"
   },
   "compiler_binary_sha256": {
@@ -66212,49 +66210,30 @@
     "sha256": "4f40595716848e96708cc5b17ca4deac7b71b0ae7c646e2299d53d3230f35e19",
     "default_cflags": "-mthumb-interwork -Wimplicit -Wparentheses -Werror -O2 -fhex-asm -f2003-patch -ffix-debug-line -g",
     "exceptions": {
-      "src/task.c": "omit -Werror",
       "src/agb_sram.c": "old_agbcc -O1, omit -f2003-patch",
-      "src/m4a.c": "old_agbcc"
+      "src/m4a.c": "old_agbcc",
+      "src/task.c": "omit -Werror"
     },
     "excluded": [
       "src/data/**/*.c (data-only)",
       "multi_boot/**",
       "linked libraries"
     ],
-    "sizes": "ELF STT_FUNC sizes; zero sizes inferred to next function or section end; gaps unattributed",
+    "preprocessor_flags": "-E -iquote include -Wno-trigraphs -DMODERN=0 -I tools/agbcc/include -I tools/agbcc -nostdinc -iquote include -DREVISION=0 -DENGLISH -DREGION_EU",
     "region": "eu",
-    "preprocessor_flags": "-E -iquote include -Wno-trigraphs -DMODERN=0 -I tools/agbcc/include -I tools/agbcc -nostdinc -iquote include -DREVISION=0 -DENGLISH -DREGION_EU"
+    "sha256": "4f40595716848e96708cc5b17ca4deac7b71b0ae7c646e2299d53d3230f35e19",
+    "sizes": "ELF STT_FUNC sizes; zero sizes inferred to next function or section end; gaps unattributed"
   },
   "source_manifest_sha256": "c0e21c3ddd8fe72c98d12d413dc47897340347a6bf35a3a5e9bc22c1f6887f68",
   "library_profiles": {
-    "libc.a:wf_pow.o": {
-      "source": "tools/agbcc/libc/math/wf_pow.c",
-      "cpp_flags": [
-        "-I",
-        "<root>/tools/agbcc/ginclude",
-        "-I",
-        "<root>/tools/agbcc/libc/include",
-        "-nostdinc",
-        "-undef",
-        "-DABORT_PROVIDED",
-        "-DHAVE_GETTIMEOFDAY",
-        "-D__thumb__",
-        "-DARM_RDI_MONITOR",
-        "-D__GNUC__",
-        "-DINTERNAL_NEWLIB",
-        "-D__USER_LABEL_PREFIX__="
-      ],
-      "compiler_flags": [
-        "-O2",
-        "-fno-builtin"
-      ],
-      "assembler_flags": [
-        "-mcpu=arm7tdmi"
-      ],
-      "source_kind": "c"
-    },
     "libc.a:ef_pow.o": {
-      "source": "tools/agbcc/libc/math/ef_pow.c",
+      "assembler_flags": [
+        "-mcpu=arm7tdmi"
+      ],
+      "compiler_flags": [
+        "-O2",
+        "-fno-builtin"
+      ],
       "cpp_flags": [
         "-I",
         "<root>/tools/agbcc/ginclude",
@@ -66270,17 +66249,17 @@
         "-DINTERNAL_NEWLIB",
         "-D__USER_LABEL_PREFIX__="
       ],
-      "compiler_flags": [
-        "-O2",
-        "-fno-builtin"
-      ],
-      "assembler_flags": [
-        "-mcpu=arm7tdmi"
-      ],
+      "source": "tools/agbcc/libc/math/ef_pow.c",
       "source_kind": "c"
     },
     "libc.a:ef_sqrt.o": {
-      "source": "tools/agbcc/libc/math/ef_sqrt.c",
+      "assembler_flags": [
+        "-mcpu=arm7tdmi"
+      ],
+      "compiler_flags": [
+        "-O2",
+        "-fno-builtin"
+      ],
       "cpp_flags": [
         "-I",
         "<root>/tools/agbcc/ginclude",
@@ -66296,17 +66275,95 @@
         "-DINTERNAL_NEWLIB",
         "-D__USER_LABEL_PREFIX__="
       ],
+      "source": "tools/agbcc/libc/math/ef_sqrt.c",
+      "source_kind": "c"
+    },
+    "libc.a:errno.o": {
+      "assembler_flags": [
+        "-mcpu=arm7tdmi"
+      ],
       "compiler_flags": [
         "-O2",
         "-fno-builtin"
       ],
+      "cpp_flags": [
+        "-I",
+        "<root>/tools/agbcc/ginclude",
+        "-I",
+        "<root>/tools/agbcc/libc/include",
+        "-nostdinc",
+        "-undef",
+        "-DABORT_PROVIDED",
+        "-DHAVE_GETTIMEOFDAY",
+        "-D__thumb__",
+        "-DARM_RDI_MONITOR",
+        "-D__GNUC__",
+        "-DINTERNAL_NEWLIB",
+        "-D__USER_LABEL_PREFIX__="
+      ],
+      "source": "tools/agbcc/libc/errno/errno.c",
+      "source_kind": "c"
+    },
+    "libc.a:memcpy.o": {
       "assembler_flags": [
         "-mcpu=arm7tdmi"
       ],
+      "compiler_flags": [
+        "-O2",
+        "-fno-builtin"
+      ],
+      "cpp_flags": [
+        "-I",
+        "<root>/tools/agbcc/ginclude",
+        "-I",
+        "<root>/tools/agbcc/libc/include",
+        "-nostdinc",
+        "-undef",
+        "-DABORT_PROVIDED",
+        "-DHAVE_GETTIMEOFDAY",
+        "-D__thumb__",
+        "-DARM_RDI_MONITOR",
+        "-D__GNUC__",
+        "-DINTERNAL_NEWLIB",
+        "-D__USER_LABEL_PREFIX__="
+      ],
+      "source": "tools/agbcc/libc/string/memcpy.c",
+      "source_kind": "c"
+    },
+    "libc.a:memset.o": {
+      "assembler_flags": [
+        "-mcpu=arm7tdmi"
+      ],
+      "compiler_flags": [
+        "-O2",
+        "-fno-builtin"
+      ],
+      "cpp_flags": [
+        "-I",
+        "<root>/tools/agbcc/ginclude",
+        "-I",
+        "<root>/tools/agbcc/libc/include",
+        "-nostdinc",
+        "-undef",
+        "-DABORT_PROVIDED",
+        "-DHAVE_GETTIMEOFDAY",
+        "-D__thumb__",
+        "-DARM_RDI_MONITOR",
+        "-D__GNUC__",
+        "-DINTERNAL_NEWLIB",
+        "-D__USER_LABEL_PREFIX__="
+      ],
+      "source": "tools/agbcc/libc/string/memset.c",
       "source_kind": "c"
     },
     "libc.a:s_matherr.o": {
-      "source": "tools/agbcc/libc/math/s_matherr.c",
+      "assembler_flags": [
+        "-mcpu=arm7tdmi"
+      ],
+      "compiler_flags": [
+        "-O2",
+        "-fno-builtin"
+      ],
       "cpp_flags": [
         "-I",
         "<root>/tools/agbcc/ginclude",
@@ -66322,147 +66379,43 @@
         "-DINTERNAL_NEWLIB",
         "-D__USER_LABEL_PREFIX__="
       ],
-      "compiler_flags": [
-        "-O2",
-        "-fno-builtin"
-      ],
-      "assembler_flags": [
-        "-mcpu=arm7tdmi"
-      ],
+      "source": "tools/agbcc/libc/math/s_matherr.c",
       "source_kind": "c"
     },
     "libc.a:s_rint.o": {
+      "assembler_flags": [
+        "-mcpu=arm7tdmi"
+      ],
+      "compiler_flags": [
+        "-O2",
+        "-fno-builtin"
+      ],
+      "cpp_flags": [
+        "-I",
+        "<root>/tools/agbcc/ginclude",
+        "-I",
+        "<root>/tools/agbcc/libc/include",
+        "-nostdinc",
+        "-undef",
+        "-DABORT_PROVIDED",
+        "-DHAVE_GETTIMEOFDAY",
+        "-D__thumb__",
+        "-DARM_RDI_MONITOR",
+        "-D__GNUC__",
+        "-DINTERNAL_NEWLIB",
+        "-D__USER_LABEL_PREFIX__="
+      ],
       "source": "tools/agbcc/libc/math/s_rint.c",
-      "cpp_flags": [
-        "-I",
-        "<root>/tools/agbcc/ginclude",
-        "-I",
-        "<root>/tools/agbcc/libc/include",
-        "-nostdinc",
-        "-undef",
-        "-DABORT_PROVIDED",
-        "-DHAVE_GETTIMEOFDAY",
-        "-D__thumb__",
-        "-DARM_RDI_MONITOR",
-        "-D__GNUC__",
-        "-DINTERNAL_NEWLIB",
-        "-D__USER_LABEL_PREFIX__="
-      ],
-      "compiler_flags": [
-        "-O2",
-        "-fno-builtin"
-      ],
-      "assembler_flags": [
-        "-mcpu=arm7tdmi"
-      ],
-      "source_kind": "c"
-    },
-    "libc.a:sf_fabs.o": {
-      "source": "tools/agbcc/libc/math/sf_fabs.c",
-      "cpp_flags": [
-        "-I",
-        "<root>/tools/agbcc/ginclude",
-        "-I",
-        "<root>/tools/agbcc/libc/include",
-        "-nostdinc",
-        "-undef",
-        "-DABORT_PROVIDED",
-        "-DHAVE_GETTIMEOFDAY",
-        "-D__thumb__",
-        "-DARM_RDI_MONITOR",
-        "-D__GNUC__",
-        "-DINTERNAL_NEWLIB",
-        "-D__USER_LABEL_PREFIX__="
-      ],
-      "compiler_flags": [
-        "-O2",
-        "-fno-builtin"
-      ],
-      "assembler_flags": [
-        "-mcpu=arm7tdmi"
-      ],
-      "source_kind": "c"
-    },
-    "libc.a:sf_finite.o": {
-      "source": "tools/agbcc/libc/math/sf_finite.c",
-      "cpp_flags": [
-        "-I",
-        "<root>/tools/agbcc/ginclude",
-        "-I",
-        "<root>/tools/agbcc/libc/include",
-        "-nostdinc",
-        "-undef",
-        "-DABORT_PROVIDED",
-        "-DHAVE_GETTIMEOFDAY",
-        "-D__thumb__",
-        "-DARM_RDI_MONITOR",
-        "-D__GNUC__",
-        "-DINTERNAL_NEWLIB",
-        "-D__USER_LABEL_PREFIX__="
-      ],
-      "compiler_flags": [
-        "-O2",
-        "-fno-builtin"
-      ],
-      "assembler_flags": [
-        "-mcpu=arm7tdmi"
-      ],
-      "source_kind": "c"
-    },
-    "libc.a:sf_isnan.o": {
-      "source": "tools/agbcc/libc/math/sf_isnan.c",
-      "cpp_flags": [
-        "-I",
-        "<root>/tools/agbcc/ginclude",
-        "-I",
-        "<root>/tools/agbcc/libc/include",
-        "-nostdinc",
-        "-undef",
-        "-DABORT_PROVIDED",
-        "-DHAVE_GETTIMEOFDAY",
-        "-D__thumb__",
-        "-DARM_RDI_MONITOR",
-        "-D__GNUC__",
-        "-DINTERNAL_NEWLIB",
-        "-D__USER_LABEL_PREFIX__="
-      ],
-      "compiler_flags": [
-        "-O2",
-        "-fno-builtin"
-      ],
-      "assembler_flags": [
-        "-mcpu=arm7tdmi"
-      ],
-      "source_kind": "c"
-    },
-    "libc.a:sf_scalbn.o": {
-      "source": "tools/agbcc/libc/math/sf_scalbn.c",
-      "cpp_flags": [
-        "-I",
-        "<root>/tools/agbcc/ginclude",
-        "-I",
-        "<root>/tools/agbcc/libc/include",
-        "-nostdinc",
-        "-undef",
-        "-DABORT_PROVIDED",
-        "-DHAVE_GETTIMEOFDAY",
-        "-D__thumb__",
-        "-DARM_RDI_MONITOR",
-        "-D__GNUC__",
-        "-DINTERNAL_NEWLIB",
-        "-D__USER_LABEL_PREFIX__="
-      ],
-      "compiler_flags": [
-        "-O2",
-        "-fno-builtin"
-      ],
-      "assembler_flags": [
-        "-mcpu=arm7tdmi"
-      ],
       "source_kind": "c"
     },
     "libc.a:sf_copysign.o": {
-      "source": "tools/agbcc/libc/math/sf_copysign.c",
+      "assembler_flags": [
+        "-mcpu=arm7tdmi"
+      ],
+      "compiler_flags": [
+        "-O2",
+        "-fno-builtin"
+      ],
       "cpp_flags": [
         "-I",
         "<root>/tools/agbcc/ginclude",
@@ -66478,17 +66431,144 @@
         "-DINTERNAL_NEWLIB",
         "-D__USER_LABEL_PREFIX__="
       ],
+      "source": "tools/agbcc/libc/math/sf_copysign.c",
+      "source_kind": "c"
+    },
+    "libc.a:sf_fabs.o": {
+      "assembler_flags": [
+        "-mcpu=arm7tdmi"
+      ],
       "compiler_flags": [
         "-O2",
         "-fno-builtin"
       ],
+      "cpp_flags": [
+        "-I",
+        "<root>/tools/agbcc/ginclude",
+        "-I",
+        "<root>/tools/agbcc/libc/include",
+        "-nostdinc",
+        "-undef",
+        "-DABORT_PROVIDED",
+        "-DHAVE_GETTIMEOFDAY",
+        "-D__thumb__",
+        "-DARM_RDI_MONITOR",
+        "-D__GNUC__",
+        "-DINTERNAL_NEWLIB",
+        "-D__USER_LABEL_PREFIX__="
+      ],
+      "source": "tools/agbcc/libc/math/sf_fabs.c",
+      "source_kind": "c"
+    },
+    "libc.a:sf_finite.o": {
       "assembler_flags": [
         "-mcpu=arm7tdmi"
       ],
+      "compiler_flags": [
+        "-O2",
+        "-fno-builtin"
+      ],
+      "cpp_flags": [
+        "-I",
+        "<root>/tools/agbcc/ginclude",
+        "-I",
+        "<root>/tools/agbcc/libc/include",
+        "-nostdinc",
+        "-undef",
+        "-DABORT_PROVIDED",
+        "-DHAVE_GETTIMEOFDAY",
+        "-D__thumb__",
+        "-DARM_RDI_MONITOR",
+        "-D__GNUC__",
+        "-DINTERNAL_NEWLIB",
+        "-D__USER_LABEL_PREFIX__="
+      ],
+      "source": "tools/agbcc/libc/math/sf_finite.c",
+      "source_kind": "c"
+    },
+    "libc.a:sf_isnan.o": {
+      "assembler_flags": [
+        "-mcpu=arm7tdmi"
+      ],
+      "compiler_flags": [
+        "-O2",
+        "-fno-builtin"
+      ],
+      "cpp_flags": [
+        "-I",
+        "<root>/tools/agbcc/ginclude",
+        "-I",
+        "<root>/tools/agbcc/libc/include",
+        "-nostdinc",
+        "-undef",
+        "-DABORT_PROVIDED",
+        "-DHAVE_GETTIMEOFDAY",
+        "-D__thumb__",
+        "-DARM_RDI_MONITOR",
+        "-D__GNUC__",
+        "-DINTERNAL_NEWLIB",
+        "-D__USER_LABEL_PREFIX__="
+      ],
+      "source": "tools/agbcc/libc/math/sf_isnan.c",
+      "source_kind": "c"
+    },
+    "libc.a:sf_scalbn.o": {
+      "assembler_flags": [
+        "-mcpu=arm7tdmi"
+      ],
+      "compiler_flags": [
+        "-O2",
+        "-fno-builtin"
+      ],
+      "cpp_flags": [
+        "-I",
+        "<root>/tools/agbcc/ginclude",
+        "-I",
+        "<root>/tools/agbcc/libc/include",
+        "-nostdinc",
+        "-undef",
+        "-DABORT_PROVIDED",
+        "-DHAVE_GETTIMEOFDAY",
+        "-D__thumb__",
+        "-DARM_RDI_MONITOR",
+        "-D__GNUC__",
+        "-DINTERNAL_NEWLIB",
+        "-D__USER_LABEL_PREFIX__="
+      ],
+      "source": "tools/agbcc/libc/math/sf_scalbn.c",
+      "source_kind": "c"
+    },
+    "libc.a:wf_pow.o": {
+      "assembler_flags": [
+        "-mcpu=arm7tdmi"
+      ],
+      "compiler_flags": [
+        "-O2",
+        "-fno-builtin"
+      ],
+      "cpp_flags": [
+        "-I",
+        "<root>/tools/agbcc/ginclude",
+        "-I",
+        "<root>/tools/agbcc/libc/include",
+        "-nostdinc",
+        "-undef",
+        "-DABORT_PROVIDED",
+        "-DHAVE_GETTIMEOFDAY",
+        "-D__thumb__",
+        "-DARM_RDI_MONITOR",
+        "-D__GNUC__",
+        "-DINTERNAL_NEWLIB",
+        "-D__USER_LABEL_PREFIX__="
+      ],
+      "source": "tools/agbcc/libc/math/wf_pow.c",
       "source_kind": "c"
     },
     "libgcc.a:_call_via_rX.o": {
-      "source": "tools/agbcc/libgcc/lib1thumb.asm",
+      "assembler_flags": [
+        "-mcpu=arm7tdmi"
+      ],
+      "compiler_flags": [],
       "cpp_flags": [
         "-undef",
         "-nostdinc",
@@ -66496,14 +66576,14 @@
         "-x",
         "assembler-with-cpp"
       ],
-      "compiler_flags": [],
-      "assembler_flags": [
-        "-mcpu=arm7tdmi"
-      ],
+      "source": "tools/agbcc/libgcc/lib1thumb.asm",
       "source_kind": "asm"
     },
     "libgcc.a:_divsi3.o": {
-      "source": "tools/agbcc/libgcc/lib1thumb.asm",
+      "assembler_flags": [
+        "-mcpu=arm7tdmi"
+      ],
+      "compiler_flags": [],
       "cpp_flags": [
         "-undef",
         "-nostdinc",
@@ -66511,14 +66591,14 @@
         "-x",
         "assembler-with-cpp"
       ],
-      "compiler_flags": [],
-      "assembler_flags": [
-        "-mcpu=arm7tdmi"
-      ],
+      "source": "tools/agbcc/libgcc/lib1thumb.asm",
       "source_kind": "asm"
     },
     "libgcc.a:_dvmd_tls.o": {
-      "source": "tools/agbcc/libgcc/lib1thumb.asm",
+      "assembler_flags": [
+        "-mcpu=arm7tdmi"
+      ],
+      "compiler_flags": [],
       "cpp_flags": [
         "-undef",
         "-nostdinc",
@@ -66526,14 +66606,31 @@
         "-x",
         "assembler-with-cpp"
       ],
-      "compiler_flags": [],
+      "source": "tools/agbcc/libgcc/lib1thumb.asm",
+      "source_kind": "asm"
+    },
+    "libgcc.a:_lshrdi3.o": {
       "assembler_flags": [
         "-mcpu=arm7tdmi"
       ],
-      "source_kind": "asm"
+      "compiler_flags": [
+        "-O2"
+      ],
+      "cpp_flags": [
+        "-undef",
+        "-I",
+        "<root>/tools/agbcc/ginclude",
+        "-nostdinc",
+        "-DL_lshrdi3"
+      ],
+      "source": "tools/agbcc/libgcc/libgcc2.c",
+      "source_kind": "c"
     },
     "libgcc.a:_modsi3.o": {
-      "source": "tools/agbcc/libgcc/lib1thumb.asm",
+      "assembler_flags": [
+        "-mcpu=arm7tdmi"
+      ],
+      "compiler_flags": [],
       "cpp_flags": [
         "-undef",
         "-nostdinc",
@@ -66541,14 +66638,48 @@
         "-x",
         "assembler-with-cpp"
       ],
-      "compiler_flags": [],
+      "source": "tools/agbcc/libgcc/lib1thumb.asm",
+      "source_kind": "asm"
+    },
+    "libgcc.a:_muldi3.o": {
       "assembler_flags": [
         "-mcpu=arm7tdmi"
       ],
-      "source_kind": "asm"
+      "compiler_flags": [
+        "-O2"
+      ],
+      "cpp_flags": [
+        "-undef",
+        "-I",
+        "<root>/tools/agbcc/ginclude",
+        "-nostdinc",
+        "-DL_muldi3"
+      ],
+      "source": "tools/agbcc/libgcc/libgcc2.c",
+      "source_kind": "c"
+    },
+    "libgcc.a:_negdi2.o": {
+      "assembler_flags": [
+        "-mcpu=arm7tdmi"
+      ],
+      "compiler_flags": [
+        "-O2"
+      ],
+      "cpp_flags": [
+        "-undef",
+        "-I",
+        "<root>/tools/agbcc/ginclude",
+        "-nostdinc",
+        "-DL_negdi2"
+      ],
+      "source": "tools/agbcc/libgcc/libgcc2.c",
+      "source_kind": "c"
     },
     "libgcc.a:_udivsi3.o": {
-      "source": "tools/agbcc/libgcc/lib1thumb.asm",
+      "assembler_flags": [
+        "-mcpu=arm7tdmi"
+      ],
+      "compiler_flags": [],
       "cpp_flags": [
         "-undef",
         "-nostdinc",
@@ -66556,14 +66687,14 @@
         "-x",
         "assembler-with-cpp"
       ],
-      "compiler_flags": [],
-      "assembler_flags": [
-        "-mcpu=arm7tdmi"
-      ],
+      "source": "tools/agbcc/libgcc/lib1thumb.asm",
       "source_kind": "asm"
     },
     "libgcc.a:_umodsi3.o": {
-      "source": "tools/agbcc/libgcc/lib1thumb.asm",
+      "assembler_flags": [
+        "-mcpu=arm7tdmi"
+      ],
+      "compiler_flags": [],
       "cpp_flags": [
         "-undef",
         "-nostdinc",
@@ -66571,14 +66702,16 @@
         "-x",
         "assembler-with-cpp"
       ],
-      "compiler_flags": [],
-      "assembler_flags": [
-        "-mcpu=arm7tdmi"
-      ],
+      "source": "tools/agbcc/libgcc/lib1thumb.asm",
       "source_kind": "asm"
     },
     "libgcc.a:dp-bit.o": {
-      "source": "tools/agbcc/libgcc/fp-bit-base.c",
+      "assembler_flags": [
+        "-mcpu=arm7tdmi"
+      ],
+      "compiler_flags": [
+        "-O2"
+      ],
       "cpp_flags": [
         "-undef",
         "-I",
@@ -66587,16 +66720,16 @@
         "-DFLOAT_BIT_ORDER_MISMATCH",
         "-DFLOAT_WORD_ORDER_MISMATCH"
       ],
-      "compiler_flags": [
-        "-O2"
-      ],
-      "assembler_flags": [
-        "-mcpu=arm7tdmi"
-      ],
+      "source": "tools/agbcc/libgcc/fp-bit-base.c",
       "source_kind": "c"
     },
     "libgcc.a:fp-bit.o": {
-      "source": "tools/agbcc/libgcc/fp-bit-base.c",
+      "assembler_flags": [
+        "-mcpu=arm7tdmi"
+      ],
+      "compiler_flags": [
+        "-O2"
+      ],
       "cpp_flags": [
         "-undef",
         "-I",
@@ -66605,151 +66738,27 @@
         "-DFLOAT",
         "-DFLOAT_BIT_ORDER_MISMATCH"
       ],
-      "compiler_flags": [
-        "-O2"
-      ],
-      "assembler_flags": [
-        "-mcpu=arm7tdmi"
-      ],
-      "source_kind": "c"
-    },
-    "libgcc.a:_lshrdi3.o": {
-      "source": "tools/agbcc/libgcc/libgcc2.c",
-      "cpp_flags": [
-        "-undef",
-        "-I",
-        "<root>/tools/agbcc/ginclude",
-        "-nostdinc",
-        "-DL_lshrdi3"
-      ],
-      "compiler_flags": [
-        "-O2"
-      ],
-      "assembler_flags": [
-        "-mcpu=arm7tdmi"
-      ],
-      "source_kind": "c"
-    },
-    "libgcc.a:_muldi3.o": {
-      "source": "tools/agbcc/libgcc/libgcc2.c",
-      "cpp_flags": [
-        "-undef",
-        "-I",
-        "<root>/tools/agbcc/ginclude",
-        "-nostdinc",
-        "-DL_muldi3"
-      ],
-      "compiler_flags": [
-        "-O2"
-      ],
-      "assembler_flags": [
-        "-mcpu=arm7tdmi"
-      ],
-      "source_kind": "c"
-    },
-    "libgcc.a:_negdi2.o": {
-      "source": "tools/agbcc/libgcc/libgcc2.c",
-      "cpp_flags": [
-        "-undef",
-        "-I",
-        "<root>/tools/agbcc/ginclude",
-        "-nostdinc",
-        "-DL_negdi2"
-      ],
-      "compiler_flags": [
-        "-O2"
-      ],
-      "assembler_flags": [
-        "-mcpu=arm7tdmi"
-      ],
-      "source_kind": "c"
-    },
-    "libc.a:errno.o": {
-      "source": "tools/agbcc/libc/errno/errno.c",
-      "cpp_flags": [
-        "-I",
-        "<root>/tools/agbcc/ginclude",
-        "-I",
-        "<root>/tools/agbcc/libc/include",
-        "-nostdinc",
-        "-undef",
-        "-DABORT_PROVIDED",
-        "-DHAVE_GETTIMEOFDAY",
-        "-D__thumb__",
-        "-DARM_RDI_MONITOR",
-        "-D__GNUC__",
-        "-DINTERNAL_NEWLIB",
-        "-D__USER_LABEL_PREFIX__="
-      ],
-      "compiler_flags": [
-        "-O2",
-        "-fno-builtin"
-      ],
-      "assembler_flags": [
-        "-mcpu=arm7tdmi"
-      ],
-      "source_kind": "c"
-    },
-    "libc.a:memcpy.o": {
-      "source": "tools/agbcc/libc/string/memcpy.c",
-      "cpp_flags": [
-        "-I",
-        "<root>/tools/agbcc/ginclude",
-        "-I",
-        "<root>/tools/agbcc/libc/include",
-        "-nostdinc",
-        "-undef",
-        "-DABORT_PROVIDED",
-        "-DHAVE_GETTIMEOFDAY",
-        "-D__thumb__",
-        "-DARM_RDI_MONITOR",
-        "-D__GNUC__",
-        "-DINTERNAL_NEWLIB",
-        "-D__USER_LABEL_PREFIX__="
-      ],
-      "compiler_flags": [
-        "-O2",
-        "-fno-builtin"
-      ],
-      "assembler_flags": [
-        "-mcpu=arm7tdmi"
-      ],
-      "source_kind": "c"
-    },
-    "libc.a:memset.o": {
-      "source": "tools/agbcc/libc/string/memset.c",
-      "cpp_flags": [
-        "-I",
-        "<root>/tools/agbcc/ginclude",
-        "-I",
-        "<root>/tools/agbcc/libc/include",
-        "-nostdinc",
-        "-undef",
-        "-DABORT_PROVIDED",
-        "-DHAVE_GETTIMEOFDAY",
-        "-D__thumb__",
-        "-DARM_RDI_MONITOR",
-        "-D__GNUC__",
-        "-DINTERNAL_NEWLIB",
-        "-D__USER_LABEL_PREFIX__="
-      ],
-      "compiler_flags": [
-        "-O2",
-        "-fno-builtin"
-      ],
-      "assembler_flags": [
-        "-mcpu=arm7tdmi"
-      ],
+      "source": "tools/agbcc/libgcc/fp-bit-base.c",
       "source_kind": "c"
     }
   },
   "library_compiler": {
-    "commit": "59b966ed1b8f371856dcf99f1546c2fe89c678ca",
     "binaries": {
+      "assembler": "c9e98e73e718ecfd3eab6c7f82f93e745991be73ee36d9484d664c140d000bcf",
       "compiler": "eed3c83276121b4d1b552ff968261312b684b4fd3c0b231203b690609b114494",
-      "cpp": "222b8da432c19458420bd16956a64e35a95b7af185c73e1c99c5e1f2f36a7861",
-      "assembler": "c9e98e73e718ecfd3eab6c7f82f93e745991be73ee36d9484d664c140d000bcf"
-    }
+      "cpp": "222b8da432c19458420bd16956a64e35a95b7af185c73e1c99c5e1f2f36a7861"
+    },
+    "commit": "59b966ed1b8f371856dcf99f1546c2fe89c678ca"
+  },
+  "multiboot_c": {
+    "available": false,
+    "verified": false,
+    "issues": [
+      "No multiboot verification in receipt"
+    ],
+    "rows": [],
+    "function_count": 0,
+    "function_bytes": 0
   },
   "multiboot_c": {
     "available": true,
@@ -66833,8 +66842,8 @@
       "src/sio32_multi_load.c"
     ],
     "game": {
-      "verified_c": 5644,
-      "c_pending_eu": 0,
+      "verified_c": 0,
+      "c_pending_eu": 5644,
       "drafts": 1,
       "pending_asm": 1,
       "original_asm": 0,
@@ -66843,8 +66852,8 @@
       "unnamed": 5017
     },
     "sdk": {
-      "verified_c": 81,
-      "c_pending_eu": 0,
+      "verified_c": 0,
+      "c_pending_eu": 81,
       "drafts": 0,
       "pending_asm": 0,
       "original_asm": 62,
@@ -66863,8 +66872,8 @@
       "unnamed": 0
     },
     "all": {
-      "verified_c": 5725,
-      "c_pending_eu": 0,
+      "verified_c": 0,
+      "c_pending_eu": 5725,
       "drafts": 1,
       "pending_asm": 1,
       "original_asm": 64,
