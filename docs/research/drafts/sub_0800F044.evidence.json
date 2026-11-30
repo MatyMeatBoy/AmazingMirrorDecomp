@@ -3,7 +3,7 @@
   "symbol": "sub_0800F044",
   "classification": "compilable_readable_draft_not_matching",
   "source": "docs/research/drafts/sub_0800F044.c",
-  "source_sha256": "120570d35a224fd402d8f66d1f30c81b28798df0f813667f41e6ef90218526b5",
+  "source_sha256": "af72cc6763787a588721732acf4a66738c36e83517b4d510344e1639f1b32d5a",
   "source_hash_mode": "lf",
   "dependent_headers_sha256": {
     "include/bg.h": "a20be5e009445cc647ee7002a6be9da7fc2145330fedd0b818aeac36f962827d",
@@ -71,10 +71,9 @@
   "compilation": {
     "compiled": true,
     "assembled": true,
-    "object_artifact": "build/research/terrain_isolated.o",
-    "object_sha256": "0cb987b36b2890a342245a487d48eea271e873412fba18760d6d71119bcc8c86",
-    "text_size": 3576,
-    "text_sha256": "6332e525e42734709648a7bf9b7ebd813f15e28be30929fbeb807ea3623e5b28"
+    "object_artifact": "tools/progress/draft_inventory.py compile_source",
+    "object_sha256": "c521c24dc36b0ac304a71789c48dc014e82d7987de150829d1f52d300514df0f",
+    "text_size": 3464
   },
   "eu_reference": {
     "rom_sha1": "6f478a455383a2a12378f292581dfd7300300700",
