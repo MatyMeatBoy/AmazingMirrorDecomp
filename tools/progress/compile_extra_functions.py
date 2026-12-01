@@ -9,9 +9,10 @@ sys.path.insert(0,str(ROOT/'tools/progress'))
 from eu_match import Elf
 TEMP=Path(tempfile.mkdtemp(prefix='kirby-extra-functions-'))
 ENV=os.environ.copy()
-if os.name=='nt':ENV['PATH']='C:/msys64/ucrt64/bin;C:/msys64/usr/bin;'+ENV['PATH']
-CPP=Path('C:/msys64/ucrt64/bin/gcc.exe') if os.name=='nt' else Path(shutil.which('gcc') or '/missing-gcc')
-AS=Path('C:/msys64/ucrt64/bin/arm-none-eabi-as.exe') if os.name=='nt' else Path(shutil.which('arm-none-eabi-as') or '/missing-as')
+MSYS=Path(os.environ.get('MSYS2_ROOT','C:/msys64'))
+if os.name=='nt':ENV['PATH']=str(MSYS/'ucrt64/bin')+';'+str(MSYS/'usr/bin')+';'+ENV.get('PATH','')
+CPP=MSYS/'ucrt64/bin/gcc.exe' if os.name=='nt' else Path(shutil.which('gcc') or '/missing-gcc')
+AS=MSYS/'ucrt64/bin/arm-none-eabi-as.exe' if os.name=='nt' else Path(shutil.which('arm-none-eabi-as') or '/missing-as')
 CC=ROOT/('tools/agbcc/bin/old_agbcc'+('.exe' if os.name=='nt' else ''))
 parser=argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--out',type=Path,default=ROOT/'build/research/extra_function_inventory_portable.json')

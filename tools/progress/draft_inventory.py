@@ -13,10 +13,11 @@ CFLAGS='-mthumb-interwork -Wimplicit -Wparentheses -Werror -O2 -fhex-asm -f2003-
 
 def compile_source(root,source,nonmatching=False):
     root=Path(root);exe='.exe' if os.name=='nt' else ''
-    gcc='C:/msys64/ucrt64/bin/gcc.exe' if os.name=='nt' else 'gcc'
-    assembler='C:/msys64/ucrt64/bin/arm-none-eabi-as.exe' if os.name=='nt' else 'arm-none-eabi-as'
+    msys=Path(os.environ.get('MSYS2_ROOT','C:/msys64'))
+    gcc=str(msys/'ucrt64/bin/gcc.exe') if os.name=='nt' else 'gcc'
+    assembler=str(msys/'ucrt64/bin/arm-none-eabi-as.exe') if os.name=='nt' else 'arm-none-eabi-as'
     env=os.environ.copy()
-    if os.name=='nt':env['PATH']='C:/msys64/ucrt64/bin;C:/msys64/usr/bin;'+env['PATH']
+    if os.name=='nt':env['PATH']=str(msys/'ucrt64/bin')+';'+str(msys/'usr/bin')+';'+env.get('PATH','')
     def run(args,data=None):
         result=subprocess.run([str(a) for a in args],input=data,cwd=root,env=env,capture_output=True)
         if result.returncode:raise ValueError('Draft compilation failed: '+result.stderr.decode(errors='replace'))

@@ -86,8 +86,9 @@ def image_headers(rom):
 
 def tools():
     if os.name == 'nt':
-        base = Path('C:/msys64/ucrt64/bin')
-        return base/'arm-none-eabi-cpp.exe', base/'arm-none-eabi-as.exe', {'PATH': str(base)+os.pathsep+'C:/msys64/usr/bin'+os.pathsep+os.environ.get('PATH', '')}
+        msys = Path(os.environ.get('MSYS2_ROOT', 'C:/msys64'))
+        base = msys/'ucrt64/bin'
+        return base/'arm-none-eabi-cpp.exe', base/'arm-none-eabi-as.exe', {'PATH': str(base)+os.pathsep+str(msys/'usr/bin')+os.pathsep+os.environ.get('PATH', '')}
     return Path(shutil.which('arm-none-eabi-cpp') or 'arm-none-eabi-cpp'), Path(shutil.which('arm-none-eabi-as') or 'arm-none-eabi-as'), {}
 
 
