@@ -164,7 +164,8 @@ def input_fingerprint(root,region='eu'):
     paths += [root/('tools/preproc/preproc' + ('.exe' if os.name == 'nt' else ''))]
     game_inputs = preprocessor_flags(region).encode()+b'\0'+b''.join(p.relative_to(root).as_posix().encode()+b'\0'+p.read_bytes() for p in sorted(set(paths)) if p.is_file())
     for name in ('gcc', 'arm-none-eabi-as'):
-        tool = Path('C:/msys64/ucrt64/bin')/(name+'.exe') if os.name == 'nt' else Path(shutil.which(name) or '/missing-tool')
+        fallback = Path(os.environ.get('MSYS2_ROOT', 'C:/msys64'))/'ucrt64/bin'/(name+'.exe')
+        tool = Path(shutil.which(name) or fallback)
         if not tool.is_file():
             raise ValueError('missing tool: '+name)
         game_inputs += name.encode()+b'\0'+tool.read_bytes()
@@ -240,7 +241,7 @@ def build(root, jobs, bash,region='eu'):
     command = asset_make_command(assets)
     if command:
         asset_script += 'make -C tools/gbagfx; ' + command
-        run([bash, '-lc', asset_script], root)
+        run([bash, '-c', asset_script], root)
     fingerprint = input_fingerprint(root,region)
     def compile_one(source):
         relative = source.relative_to(root).as_posix()
@@ -263,7 +264,7 @@ def build(root, jobs, bash,region='eu'):
         prefix = 'export PATH=/ucrt64/bin:/usr/bin:$PATH; set -e -o pipefail; '
         if os.name == 'nt':
             prefix += 'cd ' + q('/' + root.drive[0].lower() + root.as_posix()[2:]) + '; '
-        run([bash, '-lc', prefix + script], root)
+        run([bash, '-c', prefix + script], root)
         kinds = function_kinds((root/preprocessed).read_text(errors='replace')) if source.suffix == '.c' else {}
         sections = read_elf(obj.read_bytes())
         symbols = []
@@ -290,7 +291,7 @@ def build(root, jobs, bash,region='eu'):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--jobs', type=int, default=4)
-    parser.add_argument('--bash', default='C:/msys64/usr/bin/bash.exe' if os.name == 'nt' else 'bash')
+    parser.add_argument('--bash', default=str(Path(os.environ.get('MSYS2_ROOT', 'C:/msys64'))/'usr/bin/bash.exe') if os.name == 'nt' else 'bash')
     parser.add_argument('--region',choices=('eu','us'),default='eu')
     args = parser.parse_args()
     build(Path(__file__).resolve().parents[2], args.jobs, args.bash,args.region)

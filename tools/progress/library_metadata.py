@@ -100,7 +100,7 @@ def tools(root):
     for key,name in [('cpp','gcc'),('assembler','arm-none-eabi-as')]:
         candidate=shutil.which(name)
         if candidate is None and os.name=='nt':
-            candidate=str(Path('C:/msys64/ucrt64/bin')/(name+suffix))
+            candidate=str(Path(os.environ.get('MSYS2_ROOT', 'C:/msys64'))/'ucrt64/bin'/(name+suffix))
         result[key]=Path(candidate or '/missing-tool')
     if any(not path.is_file() for path in result.values()):
         raise ValueError('missing library metadata toolchain')
@@ -110,7 +110,8 @@ def tools(root):
 def run(command,root,data=None):
     env=os.environ.copy()
     if os.name=='nt':
-        env['PATH']='C:/msys64/ucrt64/bin;C:/msys64/usr/bin;'+env.get('PATH','')
+        msys = Path(os.environ.get('MSYS2_ROOT', 'C:/msys64'))
+        env['PATH']=str(msys/'ucrt64/bin')+';'+str(msys/'usr/bin')+';'+env.get('PATH','')
     result=subprocess.run([str(arg) for arg in command],input=data,cwd=root,env=env,capture_output=True)
     if result.returncode:
         raise ValueError(result.stderr.decode(errors='replace'))
